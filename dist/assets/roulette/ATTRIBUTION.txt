@@ -1,0 +1,17 @@
+European Roulette Wheel by rattenheimer
+https://sketchfab.com/3d-models/european-roulette-wheel-c6ee40fcfa104233be6aec8e23095a04
+
+Creative Commons Attribution 4.0 International
+https://creativecommons.org/licenses/by/4.0/
+
+The credited FBX was obtained from the public dogabeey/roulette-game repository:
+https://github.com/dogabeey/roulette-game/blob/681684e1cf5eccbea5c80413f8a58098ae701e21/Assets/AssetFiles/Models/roulette_wheel.fbx
+https://github.com/dogabeey/roulette-game/blob/681684e1cf5eccbea5c80413f8a58098ae701e21/Assets/licenses.txt
+
+Pitch Roulette converted the FBX to an indexed, self-contained GLB and centered,
+scaled, grouped, and recolored it to match the royal blue theme. The optional online
+Sketchfab viewer shows the creator's original model.
+
+The interactive home table uses the adapted 37-pocket model and an animated ball.
+The loading and compatibility artwork is an orthographic render of the same
+model with brass details and studio lighting.

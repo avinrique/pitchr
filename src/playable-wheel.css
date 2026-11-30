@@ -1,0 +1,27 @@
+.shell .hero .play-table {
+  position: relative;
+  width: min(100%, 525px);
+  aspect-ratio: 1.33;
+  min-width: 0;
+  isolation: isolate;
+}
+.play-table[data-renderer="live"]::before {
+  content: ""; position: absolute; inset: 26% 5% 4%; z-index: -1; border-radius: 50%;
+  background: radial-gradient(ellipse closest-side, #01030edb 0 50%, #0507178a 83%, transparent);
+  filter: blur(9px);
+}
+.shell .hero .play-table .play-poster {
+  position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%);
+  width: auto; height: 93%; max-width: 100%;
+}
+.live-roulette { position: absolute; inset: 0; cursor: grab; touch-action: pan-y; border-radius: 12px; }
+.live-roulette:active { cursor: grabbing; }
+.play-table[data-renderer="loading"] .live-roulette { opacity: 0; }
+.play-view-note {
+  margin-block: 2px 4px; min-height: 1.4em; color: #d9d0b8;
+  font-size: .75rem; font-weight: 550; letter-spacing: .045em; text-align: center;
+}
+@media (min-width: 700px) {
+  .shell .hero .play-table { width: min(112%, 580px); }
+}
+.pitch-engraving { display: block; width: 100%; height: 100%; object-fit: cover; }

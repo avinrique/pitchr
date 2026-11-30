@@ -1,0 +1,100 @@
+/* The case file, term book and round ledger share the table's ink and brass. */
+.card.casefile {
+  --paper-edge: #ab8d57;
+  --ledger-rule: #68749566;
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  padding: clamp(21px, 3.8vw, 54px);
+  border: 1px solid #67718b80;
+  border-top-color: var(--paper-edge);
+  border-radius: 4px;
+  background: linear-gradient(118deg, #18243b, #101a2e 64%, #0f192b);
+  box-shadow: 0 20px 50px #04071733;
+}
+.card.casefile::before {
+  content: ""; position: absolute; pointer-events: none; z-index: -1; inset: 0;
+  background: linear-gradient(135deg,#c19d5520,transparent 30%), repeating-linear-gradient(0deg,transparent 0 3px,#ffffff02 3px 4px);
+}
+.casefile .section-heading { padding-bottom: 18px; border-bottom: 1px solid var(--ledger-rule); }
+.casefile h2 { margin-block: 10px 12px; line-height: 1.02; }
+.casefile .section-heading > p { max-width: 65ch; }
+.case-index, .deck-track { display: flex; align-items: center; }
+.case-index { justify-content: space-between; padding-bottom: 18px; margin-bottom: 16px; border-bottom: 1px solid var(--ledger-rule); }
+.deck-track { gap: 5px; }
+.deck-track i { width: clamp(13px, 2vw, 22px); height: 4px; background: #56647b; }
+.deck-track i[data-step=done] { background: #9d8c66; }
+.deck-track i[data-step=current] { background: #f0d99c; }
+.case-sector { color: #c8d1e0; font-size: .79rem; font-weight: 600; letter-spacing: .03em; }
+.case-sector b { color: #988358; font-weight: 400; margin-inline: 4px; }
+.casefile .facts > div { border-color: var(--ledger-rule); }
+.casefile .facts dt, .casefile .market dt, .casefile .receipt dt {
+  color: #d7c79e; font-weight: 650; font-size: .73rem; text-transform: uppercase; letter-spacing: .075em;
+}
+.casefile .facts dd { line-height: 1.6; color: #e4e7eb; }
+.casefile .investment {
+  align-self: start; padding: clamp(16px, 2vw, 24px); border-radius: 3px;
+  background: linear-gradient(125deg,#111b30,#0b1324); border-color: var(--ledger-rule); border-top-color: var(--paper-edge);
+}
+.casefile .market > div { border-bottom: 1px solid #43516c66; padding-bottom: 7px; }
+.casefile .market dd { font-variant-numeric: tabular-nums; }
+.casefile .stake-label { align-items: center; border-top: 0; color: var(--muted); }
+.casefile .stake-label strong { font: 500 clamp(1.6rem, 3vw, 2.3rem)/1.1 Georgia, serif; color: var(--ivory); }
+.casefile input[type=range] {
+  appearance: none; background-color: transparent;
+  background-image: linear-gradient(to right,#eed398,#d4af6b);
+  background-position: left center; background-repeat: no-repeat; cursor: pointer;
+}
+.casefile input[type=range]::-webkit-slider-runnable-track { height: 3px; background: #abb7ce55; border-radius: 2px; }
+.casefile input[type=range]::-moz-range-track { height: 3px; background: #abb7ce55; }
+.casefile input[type=range]::-webkit-slider-thumb {
+  appearance: none; width: 16px; height: 16px; border: 2px solid #eee1ba; border-radius: 50%;
+  margin-top: -6.5px; background: #ad8e58; box-shadow: 0 1px 4px #000b;
+}
+.casefile .button { border-radius: 4px; }
+.casefile .presets .button { min-width: 55px; }
+.casefile .actions { margin-top: 19px; }
+.casefile .outcome-number { color: inherit; font-family: Georgia,serif; font-weight: 500; }
+.casefile .outcome-number.gain { color: var(--gain); }
+.casefile .outcome-number.loss { color: var(--loss); }
+.receipt { display: flex; flex-wrap: wrap; gap: 26px; padding-block: 12px; margin-block: 10px 18px; border-block: 1px solid var(--ledger-rule); }
+.receipt dd { margin-top: 4px; font-variant-numeric: tabular-nums; }
+@media (max-width:759px), (pointer:coarse) and (max-height:500px) {
+  dialog.pitch-popup:has(.outcome) {
+    --receipt-height:calc(100dvh - max(12px,env(safe-area-inset-top)) - 2px);
+    inset:auto env(safe-area-inset-right) 0 env(safe-area-inset-left); margin:0 auto;
+    width:min(510px,calc(100% - env(safe-area-inset-left) - env(safe-area-inset-right)));
+    max-width:100%; max-height:calc(var(--receipt-height) + 2px); overflow:hidden; border-radius:14px 14px 0 0;
+  }
+  dialog.pitch-popup .outcome {
+    display:grid; grid-template-rows:minmax(0,1fr) auto; max-height:var(--receipt-height);
+    padding:0;
+  }
+  .outcome-content { overflow-y:auto; overscroll-behavior:contain; padding:18px 20px; }
+  .pitch-popup .outcome .actions {
+    margin:0; padding:12px 20px max(12px,env(safe-area-inset-bottom)); gap:16px;
+    border-top:1px solid #716448; background:#111d31;
+  }
+  .outcome .actions .button { flex:1; min-height:46px; }
+  .card.casefile.portfolio-review { overflow:clip; --review-padding:clamp(21px,3.8vw,54px); }
+  .portfolio-review .actions {
+    position:sticky; bottom:0; z-index:1;
+    display:grid; grid-template-columns:1fr 1fr;
+    margin:16px calc(0px - var(--review-padding)) calc(0px - var(--review-padding));
+    padding:11px 12px max(11px,env(safe-area-inset-bottom));
+    border-top:1px solid #716448; background:#111d31;
+  }
+}
+.casefile .lesson, .casefile .range { border-radius: 3px; border-color: var(--ledger-rule); background: #101a2c; }
+.casefile .review-metrics { gap: 0; border-block: 1px solid var(--ledger-rule); }
+.casefile .review-metrics > div { background: transparent; border: 0; border-radius: 0; padding: 14px 8px; }
+.casefile .review-metrics dd { font-family: Georgia,serif; font-weight: 500; }
+.casefile .secondary-metrics dd { font-family: inherit; font-size: .92rem; }
+.casefile .term-grid details, .casefile .decision-list li { border: 0; border-bottom: 1px solid var(--ledger-rule); border-radius: 0; background: transparent; }
+.casefile .term-grid summary { padding-block: 15px; }
+.casefile .search-label { margin-block: 18px; }
+@media (min-width: 800px) {
+  .casefile.pitch-case .pitch-layout { grid-template-columns: minmax(0,1.5fr) minmax(285px,.88fr); gap: clamp(25px,4vw,52px); }
+  .casefile .facts > div { display: grid; gap: 18px; grid-template-columns: 80px minmax(0,1fr); padding-block: 8px 18px; }
+  .casefile .facts dt { margin-top: 5px; }
+}

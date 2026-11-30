@@ -1,0 +1,57 @@
+.deck-command { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:12px 28px; padding:clamp(13px,1.6vw,24px) clamp(16px,3vw,42px); border-top:1px solid #8b7652; border-radius:0 0 13px 13px; background:linear-gradient(115deg,#19273b,#10192b 76%); }
+.deck-command-heading {min-width:0;}
+.deck-command-status {display:flex;align-items:center;gap:9px;font:560 .76rem/1.25 system-ui,sans-serif;color:#c3cddd;font-variant-numeric:tabular-nums;}
+.deck-command-status > span:first-child {color:#e5cc99;}
+.deck-command-status > i {width:3px;height:3px;background:#a79a7d;border-radius:50%;}
+.decision-meter {display:flex;gap:3px;margin-left:1px;}
+.decision-meter b {width:10px;height:4px;border-radius:1px;border:1px solid #8291a5;}
+.decision-meter b[data-settled="true"] {background:#e5cd92;border-color:#e5cd92;}
+.deck-command h2 {font-size:clamp(1.35rem,2.3vw,2.1rem);line-height:1.15;margin:.22em 0 0;}
+.compare-trigger {display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:0 16px;min-height:44px;border:1px solid #9a8967;border-radius:5px;background:#1a2940;color:#fbefd5;font-weight:650;font-size:.88rem;}
+.compare-trigger:enabled:hover {background:#283a51;border-color:#edc985;}
+.pitch-popup:has(.pitch-comparison) {width:min(740px,calc(100% - 24px));}
+.pitch-comparison {padding:clamp(16px,3vw,30px);color:var(--ivory);background:linear-gradient(125deg,#18273d,#101b2d);}
+.pitch-comparison h2 {font-size:clamp(1.8rem,3vw,2.65rem);line-height:1.06;}
+.pitch-comparison table {width:100%;border-collapse:collapse;table-layout:fixed;font-variant-numeric:tabular-nums;}
+.pitch-comparison .company-column {width:46%;}
+.pitch-comparison caption {caption-side:top;text-align:left;color:#c4cee0;margin:7px 0 20px;font-size:.88rem;}
+.pitch-comparison tr {border-bottom:1px solid #40506a;position:relative;}
+.pitch-comparison tbody tr:last-child {border-bottom:0;}
+.pitch-comparison thead th {font-size:.75rem;font-weight:550;color:#d7c399;padding:0 0 8px;text-align:right;}
+.pitch-comparison th:first-child {text-align:left;}
+.pitch-comparison tbody th {padding:0;}
+.pitch-comparison td {padding:13px 0;text-align:right;font-size:clamp(.82rem,1.9vw,1.05rem);font-weight:600;white-space:nowrap;}
+.compare-company {min-height:56px;display:flex;align-items:center;gap:11px;text-align:left;padding:8px 4px 8px 0;color:var(--ivory);}
+.compare-company::after {content:"";position:absolute;inset:0;cursor:pointer;}
+.compare-company:focus-visible {outline:0;}
+.compare-company:focus-visible::after {outline:2px solid var(--gold);outline-offset:1px;border-radius:3px;}
+.pitch-comparison tr:has(.compare-company:hover),.pitch-comparison tr:focus-within {background:#26364b;}
+.compare-company img {width:40px;height:40px;object-fit:cover;border:1px solid #a48f66;border-radius:4px;}
+.compare-company strong,.compare-company small {display:block;}
+.compare-company strong {font-size:1rem;font-weight:650;line-height:1.15;}
+.compare-company small {margin-top:3px;color:#bdc9d8;font-weight:450;font-size:.78rem;line-height:1.15;}
+.compare-company small[data-decided="true"] {color:#e3c78f;}
+.compare-company svg {color:#d8bf91;flex:none;}
+@media(max-width:550px) {
+  .deck-command {gap:12px;padding:14px;}
+  .deck-command h2 {font-size:1.36rem;}
+  .deck-command-status {gap:6px;font-size:.71rem;}
+  .decision-meter {gap:2px;} .decision-meter b {width:7px;}
+  .compare-trigger {padding:0 12px;font-size:.79rem;}
+  .pitch-comparison {padding:16px 12px;}
+  .pitch-comparison .company-column {width:38%;}
+  .pitch-comparison thead th {font-size:.69rem;}
+  .compare-company {min-height:56px;gap:3px;}
+  .compare-company img,.compare-company svg {display:none;}
+  .compare-company strong {font-size:.83rem;}
+  .compare-company small {font-size:.68rem;}
+}
+
+.shell-at-table .footer:has(>button:only-child) {justify-content:flex-end;}
+@media(max-width:550px) {
+  .deck-command:has(.compare-trigger) {display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 8px;}
+  .deck-command:has(.compare-trigger) .deck-command-heading {display:contents;}
+  .deck-command:has(.compare-trigger) .deck-command-status {grid-column:1/-1;}
+  .deck-command:has(.compare-trigger) h2 {font-size:1.22rem;margin:0;}
+  .deck-command .compare-trigger {padding-inline:10px;gap:6px;}
+}

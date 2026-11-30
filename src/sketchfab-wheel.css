@@ -1,0 +1,15 @@
+.wheel-inspector { margin-top: 14px; }
+.wheel-inspector__viewer { margin-top: 10px; }
+.wheel-inspector__viewer iframe {
+  display: block;
+  width: 100%;
+  height: clamp(240px, 54vw, 520px);
+  background: var(--navy);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+.wheel-inspector__viewer p { font-size: .83rem; margin-top: 6px; }
+.wheel-inspector__viewer a { text-decoration: underline; text-underline-offset: 3px; }
+.wheel-inspector { margin-top: 0; }
+.model-credit-toggle { display: inline-flex; align-items: center; gap: 6px; font-weight: 500; }
+.wheel-inspector:has(iframe) { flex: 1 1 100%; }

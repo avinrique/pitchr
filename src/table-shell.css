@@ -1,0 +1,293 @@
+.shell {
+  --table-brass: #dcc184;
+  --table-line: #b89a5d55;
+  --table-shadow: #040916;
+}
+
+body .shell {
+  width: min(100% - 28px, 1264px);
+  padding-top: clamp(16px, 3vw, 37px);
+}
+
+.shell .topbar {
+  min-height: 62px;
+  padding-bottom: 17px;
+  gap: 10px;
+}
+
+.topbar .brand {
+  gap: clamp(10px, 1.6vw, 18px);
+}
+
+.topbar .brand-mark {
+  width: clamp(36px, 5vw, 55px);
+  height: clamp(36px, 5vw, 55px);
+  border-color: #a58b55;
+  border-radius: 50%;
+  color: var(--table-brass);
+  background: radial-gradient(circle at 35% 26%, #3c3550, #111b37 72%);
+  box-shadow: inset 0 0 0 3px #0b1430, 0 3px 12px #02061675;
+}
+
+.topbar .brand-mark svg {
+  width: 53%;
+  height: 53%;
+}
+
+.topbar .brand .eyebrow {
+  gap: 0;
+  font-size: clamp(.56rem, 1.4vw, .7rem);
+  letter-spacing: .15em;
+}
+
+.shell .topbar h1 {
+  margin-top: 3px;
+  font-size: clamp(1.62rem, 4.35vw, 3.58rem);
+}
+
+.shell .topbar > .button {
+  border: 1px solid #9b895f;
+  box-shadow: inset 0 0 0 2px #0d1530;
+  background: #121e3e;
+}
+
+.shell .topbar > .button:hover:not(:disabled) {
+  background: #263760;
+}
+
+.shell .stats {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0;
+  margin: 0 0 11px;
+  overflow: hidden;
+  border: 1px solid var(--table-line);
+  border-radius: 10px;
+  background: radial-gradient(ellipse at top, #263758 0%, #121e3d 64%);
+  box-shadow: inset 0 1px #75684044, 0 8px 24px #03091b44;
+}
+
+.shell .stats .stat {
+  align-items: flex-start;
+  gap: 8px;
+  min-height: 62px;
+  border: 0;
+  border-radius: 0;
+  padding: 10px 12px;
+  background: transparent;
+}
+
+.shell .stats .stat:nth-child(even) { border-inline-start: 1px solid var(--table-line); }
+.shell .stats .stat:nth-child(n+3) { border-block-start: 1px solid var(--table-line); }
+
+.shell .stats .stat svg {
+  width: clamp(15px, 1.5vw, 20px);
+  height: clamp(15px, 1.5vw, 20px);
+  color: var(--table-brass);
+}
+
+.shell .stats .stat span {
+  font-size: .68rem;
+  letter-spacing: .035em;
+}
+
+.shell .stats .stat strong {
+  font-size: clamp(.99rem, 2.15vw, 1.35rem);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  margin-block-start: 3px;
+}
+
+.shell .stats .stat .xp {
+  font-size: .65rem;
+  letter-spacing: 0;
+}
+
+.shell .stats .stat progress {
+  display: block;
+  appearance: none;
+  border: 0;
+  border-radius: 10px;
+  height: 3px;
+  max-width: 160px;
+  margin-block: 5px 4px;
+  background: #566384;
+}
+
+.shell .stats .stat progress::-webkit-progress-bar { background: #566384; border-radius: 10px; }
+.shell .stats .stat progress::-webkit-progress-value { background: var(--table-brass); border-radius: 10px; }
+.shell .stats .stat progress::-moz-progress-bar { background: var(--table-brass); border-radius: 10px; }
+
+@media (max-width:500px) {
+  /* Let balances and rank names use the full cell width on the round review and glossary. */
+  .shell .stats .stat { display:block; position:relative; }
+  .shell .stats .stat svg { position:absolute; inset-inline-start:12px; top:9px; }
+  .shell .stats .stat span:first-child { padding-inline-start:21px; }
+  .shell .stats .stat strong { font-size:1rem; }
+  .shell .stats .stat .xp { font-size:.72rem; }
+}
+
+.shell .hero {
+  isolation: isolate;
+  gap: 12px;
+  padding: 19px 17px 16px;
+  text-align: center;
+  border: 1px solid #a48555;
+  border-radius: 16px;
+  background: radial-gradient(ellipse at 68% 53%, #314982, #121f40 75%);
+  box-shadow: 0 15px 38px #0308176e;
+}
+
+.shell .hero::before {
+  z-index: -1;
+  opacity: 1;
+  background:
+    radial-gradient(ellipse at 85% 48%, #b89a5d23, transparent 59%),
+    linear-gradient(180deg, #0b1534 2%, #101d40eb 29%, #13244c9c 65%, #0d1738e8 100%),
+    center 53% / cover no-repeat url("/assets/casino/salon.webp");
+}
+
+.shell .hero::after {
+  content: "";
+  position: absolute;
+  inset: 6px;
+  z-index: -1;
+  border: 1px solid #c5a66a39;
+  border-radius: 11px;
+  pointer-events: none;
+}
+
+.shell .hero-copy .eyebrow {
+  justify-content: center;
+  color: var(--table-brass);
+  letter-spacing: .19em;
+}
+
+.shell .hero h2 {
+  margin: 9px 0 11px;
+  font-size: clamp(2.35rem, 9vw, 5.35rem);
+  letter-spacing: -.058em;
+  line-height: .98;
+  text-shadow: 0 5px 22px #060a1980;
+}
+
+.shell .hero p {
+  max-width: 38ch;
+  margin-inline: auto;
+  color: #d4ddf4;
+  font-size: clamp(.91rem, 1.4vw, 1.06rem);
+  line-height: 1.62;
+}
+
+.shell .hero .wheel-stage {
+  position: relative;
+  padding-block: 5px 3px;
+}
+
+.shell .hero .wheel-stage::before {
+  position: absolute;
+  content: "";
+  z-index: -1;
+  inset: -7% -8%;
+  pointer-events: none;
+  background: radial-gradient(ellipse at 54% 28%, #e5b16b38, transparent 59%);
+  filter: blur(14px);
+}
+
+.shell .hero .wheel-track {
+  width: min(95%, clamp(220px, 67vw, 300px));
+  padding: clamp(4px, 1vw, 8px);
+  border-color: #c7ad77;
+  background: linear-gradient(150deg, #d8bb78 0%, #716041 16%, #241e27 54%, #8a754e 88%, #1a2037);
+  box-shadow: inset 0 0 0 2px #0e142ecc, 0 0 0 4px #121a36b0, 0 16px 27px #04091bc4, 0 0 37px #7189e049;
+}
+
+.shell .hero .wheel-pin {
+  width: clamp(14px, 2vw, 26px);
+  height: clamp(19px, 2.4vw, 34px);
+  top: -7px;
+  background: linear-gradient(130deg, #fcf2cf 12%, #d5a855 62%, #846235 100%);
+}
+
+.shell .hero .pocket-number {
+  font-size: clamp(.57rem, 2.45vw, .94rem);
+  font-weight: 800;
+}
+
+.shell .hero-controls > .primary {
+  min-width: min(100%, 234px);
+  min-height: 49px;
+  justify-content: center;
+  border-color: #9caeff;
+  background: linear-gradient(150deg, #3557e2, var(--royal) 66%);
+  box-shadow: inset 0 1px #c6d3ff60, 0 7px 20px #02061587;
+}
+
+.shell .hero-controls > .primary:hover:not(:disabled) { background: #3656dd; }
+
+.shell .hero-note {
+  justify-content: center;
+  margin-top: 8px;
+  color: #ced7ed;
+}
+
+.shell .footer {
+  justify-content: flex-start;
+  gap: 5px 15px;
+  padding-block: 11px 16px;
+}
+
+.shell .footer > span {
+  flex-basis: 100%;
+  line-height: 1.5;
+}
+
+.shell .footer .wheel-inspector { margin-top: 0; }
+.shell .footer .wheel-inspector > .button {
+  padding-inline: 11px;
+  border-color: #7785ac;
+  background: #141f3d;
+  font-size: .76rem;
+}
+.shell .footer:has(.wheel-inspector__viewer) .wheel-inspector { flex: 1 0 100%; order: 3; }
+
+@media (min-width: 700px) {
+  body .shell { width: min(100% - 56px, 1264px); }
+  .shell .topbar { padding-bottom: 21px; }
+  .shell .stats {
+    grid-template-columns: 1.15fr .8fr .95fr 1.25fr;
+    margin-block-end: 13px;
+  }
+  .shell .stats .stat {
+    min-height: 75px;
+    align-items: flex-start;
+    gap: clamp(10px, 1.5vw, 18px);
+    padding: 13px clamp(13px, 2vw, 29px);
+  }
+  .shell .stats .stat + .stat { border-inline-start: 1px solid var(--table-line); border-block-start: 0; }
+  .shell .stats .stat span { font-size: .74rem; }
+  .shell .hero {
+    grid-template-columns: 1fr minmax(235px, 1.04fr);
+    grid-template-rows: minmax(0, 1.14fr) minmax(0, .86fr);
+    column-gap: clamp(19px, 5vw, 78px);
+    row-gap: 0;
+    padding: clamp(33px, 5.3vw, 74px) clamp(28px, 6vw, 82px);
+    min-height: clamp(410px, 43vw, 590px);
+    text-align: left;
+    border-radius: 20px;
+  }
+  .shell .hero::before {
+    background:
+      radial-gradient(ellipse at 75% 26%, #ce9d592d, transparent 58%),
+      linear-gradient(90deg, #0d1737 0%, #0e193cfa 24%, #101c3dc7 54%, #10204756 100%),
+      center 53% / cover no-repeat url("/assets/casino/salon.webp");
+  }
+  .shell .hero::after { inset: 8px; border-radius: 14px; }
+  .shell .hero-copy .eyebrow { justify-content: flex-start; }
+  .shell .hero h2 { font-size: clamp(2.95rem, 6.1vw, 5.35rem); margin-block: 14px 15px; }
+  .shell .hero p { margin-inline: 0; }
+  .shell .hero .wheel-track { width: min(100%, 445px); }
+  .shell .hero-controls { margin-top: 25px; }
+  .shell .hero-note { justify-content: flex-start; margin-top: 11px; }
+  .shell .footer { justify-content: flex-end; gap: 7px 20px; padding-block: 13px 18px; }
+  .shell .footer > span { flex: 1 1 220px; }
+}

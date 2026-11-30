@@ -1,0 +1,2 @@
+/* A filter on the turning sheet flattens its two faces into one image. */
+.deal-stage .dealt-target:is(:hover,:focus-visible) .paper-card {filter:none;}

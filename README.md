@@ -1,0 +1,40 @@
+# Pitch Roulette: Angel Investor Academy
+
+A single-player investing game with fictional companies and simulated money.
+
+## Run locally
+
+Use Node.js 20.19+ or 22.12+ and npm.
+
+```sh
+npm ci
+npm run dev
+```
+
+Open the URL printed by Vite. Run `npm run build` to type-check the source and create `dist/`. Run `npm run preview` to serve that production build locally.
+
+## How the game works
+
+Each ten-hand campaign starts with five founder pitches per hand. Fresh players have $1 million in virtual chips and a $1.25 million target. Tap a face-down card to turn it over, then tap again to read the pitch. You can compare the evidence, open investment terms, and answer an optional quiz before reserving your first founder. Reservation costs no chips.
+
+The remaining founders share the 37 wheel numbers according to room in their funding rounds. The displayed map covers every pocket, including zero. Call a number and optionally place chips on its founder card. If that founder opens, the chips carry into your investment ticket. If a different founder opens, the chips return to your tray. An ordinary landing opens the company assigned to that pocket. An exact call lets you choose any of the four remaining founders.
+
+For each of the two available offers, tap or drag chips onto the face-up card, enter a custom stake, or pass, and select the claim the evidence supports. Each stake can use up to 25% of the hand’s opening balance. Lock both decisions to reveal all five authored company endings. The dealer collects losses and returns investment proceeds to your tray. The journal records the stakes, proceeds, net change and reasoning for each available deal. A return multiple includes principal. Access, investment results and learning rewards are recorded separately.
+
+A new glossary term earns 3 XP, a correct optional quiz earns 8 XP, and each supported reason earns 8 XP. Your browser saves your current hand, choices, bankroll, learning and campaign journal. The game imports balances, terms and XP from the previous rules into a fresh campaign.
+
+The [interactive walkthrough](public/how-to-play/index.html) follows one worked hand and can be opened as a standalone HTML file. The PowerPoint edition is in the same directory.
+
+## Design and assets
+
+The salon, dealer and roulette wheel share the game’s navy, brass and ivory palette. Interactive card targets and an illustrated table keep the deal playable with a keyboard, on smaller screens and when WebGL is unavailable. Reduced motion skips the animated deal and spin. The wheel model’s source, license and modifications are recorded in [the model attribution](public/assets/roulette/ATTRIBUTION.txt).
+
+The salon backdrop in `public/assets/casino/salon.webp` was created with the built-in image generator. Its brief was a panoramic midnight Art Deco gaming salon with an arched city window, brass mullions, blue velvet alcoves, ribbed glass sconces, dark marble, and empty foreground for the animated scene.
+
+### Animated dealer
+
+The seated dealer uses **Confident Executive Portrait** by **XRProfXR** under CC BY 4.0. Her face, hair and clothing come from the original scan. The adapted model includes a seated lower body, tailored sleeves, and articulated wrists, thumbs and fingers. Creator credit and modifications appear in Model credits and in `public/assets/dealer/ATTRIBUTION.txt`.
+
+The intro and table use the same overhand shuffle. One hand receives cards as the other carries the remaining stock across. The hand and card transforms share a coordinate system and clock. The playable table finishes the current transfer before dealing, and reduced motion holds a still pose.
+
+Run `npm test` to check packet order, hand contact and skinning. To rebuild the model from a Y-up copy of the portrait, run `python scripts/rig-dealer.py input.glb output.glb` with NumPy, SciPy and Pillow installed. The shipped source geometry was welded and simplified to 28% with meshoptimizer before rigging. A custom intro can use `public/assets/dealer-shuffle.webm`, `.mp4` or `.json` (Lottie).

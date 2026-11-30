@@ -1,0 +1,63 @@
+import { useCallback, useEffect, useRef, useState } from 'react';
+import { ArrowLeft, BookOpen, Wallet } from 'lucide-react';
+import { BrandMark, money } from './Home';
+import { RoundTable } from './RoundTable';
+import { useInvestor } from './investorGame';
+import { InvestorTicket } from './InvestorTicket';
+import { InvestorReview } from './InvestorReview';
+import { Glossary } from './Play';
+import { Intro } from './Intro';
+import { SketchfabWheel } from './SketchfabWheel';
+import { PortfolioCard } from './PortfolioCard';
+
+const introKey = 'pitch-roulette-intro-salon-v2';
+function needsIntro() {
+  try { return sessionStorage.getItem(introKey) !== 'seen'; } catch { return true; }
+}
+
+export default function App() {
+  const { bankroll, round, learned, xp, phase, campaignStart } = useInvestor();
+  const [intro, setIntro] = useState(needsIntro);
+  const [glossary, setGlossary] = useState(false);
+  const shell = useRef<HTMLDivElement>(null);
+  const portfolio = useRef<HTMLDialogElement>(null);
+  const wallet = useRef<HTMLButtonElement>(null);
+  const main = useRef<HTMLElement>(null);
+  const spinning = phase === 'spinning';
+  const finishIntro = useCallback(() => {
+    try { sessionStorage.setItem(introKey, 'seen'); } catch { /* Continue for this visit. */ }
+    setIntro(false);
+  }, []);
+  useEffect(() => {
+    if (intro || spinning) return;
+    const title = main.current?.querySelector<HTMLElement>('h2');
+    if (title) { title.tabIndex = -1; title.focus({ preventScroll:true }); }
+    window.scrollTo({top:0, behavior:'instant'});
+  }, [phase, intro, glossary, round, spinning]);
+
+  return <>
+    <div ref={shell} className="shell shell-at-table" inert={intro}>
+      <header className="topbar">
+        <div className="brand"><BrandMark/><div><span className="eyebrow">Angel Investor Academy</span><h1>Pitch Roulette</h1></div></div>
+        <div className="header-actions">
+          <button ref={wallet} className="bank-trigger" aria-controls="table-ledger" onClick={() => portfolio.current?.showModal()}
+            aria-haspopup="dialog" aria-label={'Portfolio, bankroll '+money(bankroll)} disabled={spinning}>
+            <Wallet size={18}/>{money(bankroll)}</button>
+          <button className="button learn-trigger" disabled={spinning} onClick={() => setGlossary(!glossary)}>
+            {glossary ? <ArrowLeft size={17}/> : <BookOpen size={17}/>} {glossary ? 'Back' : 'Learn'}</button>
+        </div>
+      </header>
+      <PortfolioCard dialog={portfolio} wallet={wallet} start={campaignStart} bankroll={bankroll} round={round} learned={learned.length} xp={xp}/>
+      <main ref={main}>
+        {glossary ? <Glossary learned={learned}/> : <>
+          <RoundTable key={round} suspended={intro}/>
+          {phase === 'allocate' && <InvestorTicket/>}
+          {phase === 'review' && <InvestorReview/>}
+        </>}
+      </main>
+      <footer className="footer"><a className="text-button guide-link" href={import.meta.env.BASE_URL+"how-to-play/"}>How to play · 3D walkthrough</a><SketchfabWheel disabled={spinning}/>
+        <button className="text-button" disabled={spinning} onClick={() => setIntro(true)}>Replay intro</button></footer>
+    </div>
+    {intro && <Intro onDone={finishIntro} shell={shell}/>}
+  </>;
+}

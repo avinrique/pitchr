@@ -1,0 +1,44 @@
+.felt-board { position:relative; isolation:isolate; }
+.felt-tray {
+  display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap;
+  padding:10px clamp(14px,3vw,40px); min-height:62px; border-block:1px solid #9c8050;
+  color:#faf0d7; background:linear-gradient(105deg,#253545,#121d2a 76%);
+}
+.felt-wallet { display:grid; gap:2px; }
+.felt-wallet small,.felt-call-card small,.felt-house {
+  font:700 .65rem/1.3 system-ui,sans-serif; letter-spacing:.1em; text-transform:uppercase;
+}
+.felt-wallet small { color:#dfc89c; }
+.felt-wallet strong { font:600 clamp(1.05rem,2vw,1.6rem)/1.2 Georgia,serif; font-variant-numeric:tabular-nums; }
+.felt-denominations { display:flex; align-items:center; gap:clamp(5px,1vw,12px); }
+.felt-denominations button { display:grid; place-items:center; min-width:44px; min-height:44px; padding:4px; border:1px solid transparent; border-radius:50%; color:#f3e9d5; }
+.felt-denominations button[aria-pressed=true] { outline:2px solid #efd18b; outline-offset:1px; }
+.felt-denominations .felt-take { border-radius:5px; border-color:#778087; padding:5px 9px; font-size:.79rem; }
+.felt-denominations .felt-take[aria-pressed=true] { background:#504139; }
+.felt-call-card {
+  position:absolute; top:3%; left:2%; width:clamp(112px,17cqw,215px); padding:4px;
+  display:grid; grid-template-columns:38% 1fr; align-items:center; gap:5px;
+  border:2px solid #e2bd73; border-radius:5px; box-shadow:0 3px 8px #02060aa6;
+  background:#eee2c5; color:#19263a; text-align:left;
+}
+.felt-call-card img { display:block; width:100%; height:clamp(45px,7cqw,83px); object-fit:cover; border-radius:2px; }
+.felt-call-card small,.felt-call-card strong { display:block; }
+.felt-call-card small { color:#765927; font-size:clamp(.53rem,1cqw,.7rem); }
+.felt-call-card strong { font:650 clamp(.79rem,1.6cqw,1.2rem)/1.05 Georgia,serif; overflow-wrap:anywhere; }
+.felt-call-card .table-chip-stack { left:19%; top:50%; }
+.felt-hint { margin:0; padding:8px clamp(14px,3vw,40px); background:#182537; color:#e6d9ba; font-size:.83rem; }
+.felt-card-tag,.felt-house {
+  position:absolute; padding:3px 6px; border-radius:4px; color:#fff3d2; background:#172838f2;
+  border:1px solid #caae77; box-shadow:0 2px 6px #1119; pointer-events:none;
+}
+.felt-card-tag { bottom:0; left:50%; translate:-50% 35%; width:max-content; max-width:125%; font:650 clamp(10px,1.2cqw,14px)/1.12 system-ui,sans-serif; }
+.felt-card-tag[data-net="1"] { background:#214836; }
+.felt-card-tag[data-net="-1"] { background:#653b38; }
+.felt-house { top:4%; right:3%; }
+.dealt-target[data-investable=true] { outline:2px solid #f2ce81; outline-offset:2px; }
+.investor-desk + .investor-slip { margin-top:18px; }
+@media(max-width:520px) {
+  .felt-tray { padding:8px; gap:8px; --tray-chip-size:35px; }
+  .felt-denominations { gap:3px; }
+  .felt-denominations .felt-take { width:48px; padding:2px; }
+}

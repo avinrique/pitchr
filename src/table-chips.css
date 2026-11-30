@@ -1,0 +1,127 @@
+.table-chip-disc {
+  --chip-base: #25785d;
+  --chip-rim: #164b3c;
+  --chip-glint: #7fc7a0;
+  --chip-inlay: #fff0c8;
+  position: relative;
+  display: inline-grid;
+  place-items: center;
+  box-sizing: border-box;
+  border: 1px solid var(--chip-rim);
+  border-radius: 50%;
+  background:
+    linear-gradient(155deg, #fff4d033, transparent 42%, #0906093d),
+    repeating-conic-gradient(from 10deg, var(--chip-inlay) 0deg 13deg, var(--chip-base) 13deg 45deg);
+  box-shadow: inset 0 1px 0 #fff5ce9c, 0 2px 0 var(--chip-rim), 0 3px 2px #07101585;
+}
+
+.table-chip-disc[data-tone="claret"] {
+  --chip-base: #ad4350;
+  --chip-rim: #6d2836;
+  --chip-glint: #e09388;
+}
+
+.table-chip-disc[data-tone="sapphire"] {
+  --chip-base: #4165a8;
+  --chip-rim: #273952;
+  --chip-glint: #a5c6eb;
+}
+
+.table-chip-face {
+  box-sizing: border-box;
+  width: 74%;
+  height: 74%;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  border: 1px solid var(--chip-rim);
+  background: linear-gradient(155deg, var(--chip-base) 35%, var(--chip-rim));
+  box-shadow: inset 0 0 0 1px var(--chip-glint), 0 0 0 1px #fff0c8a6;
+}
+
+.table-chip-denomination {
+  width: var(--tray-chip-size, 46px);
+  height: var(--tray-chip-size, 46px);
+  flex: none;
+  vertical-align: middle;
+}
+
+.table-chip-denomination .table-chip-face {
+  color: #fff7e6;
+  font: 700 .74rem/1 system-ui, sans-serif;
+  font-variant-numeric: tabular-nums;
+  text-shadow: 0 1px 1px #10202b;
+  letter-spacing: -.035em;
+}
+
+.table-chip-stack {
+  --chip-size: clamp(22px, 3.4cqw, 41px);
+  --chip-height: calc(var(--chip-size) * .67);
+  --chip-edge: clamp(2.6px, .31cqw, 3.8px);
+  position: absolute;
+  z-index: 4;
+  left: 50%;
+  top: 34%;
+  transform: translate(-50%, -50%);
+  width: max-content;
+  display: grid;
+  justify-items: center;
+  gap: 2px;
+  pointer-events: none;
+}
+
+.table-chip-pile {
+  position: relative;
+  width: var(--chip-size);
+  height: calc(var(--chip-height) + (var(--layers) - 1) * var(--chip-edge));
+  filter: drop-shadow(1px 3px 2px #17201688);
+}
+
+.table-chip-pile .table-chip-disc {
+  position: absolute;
+  left: 0;
+  bottom: calc(var(--level) * var(--chip-edge));
+  width: var(--chip-size);
+  height: var(--chip-height);
+  transform: rotate(calc(mod(var(--level), 3) * 3deg - 3deg));
+}
+
+.table-chip-pile .table-chip-face::after,
+.table-chip-flight .table-chip-face::after {
+  content: '';
+  width: 23%;
+  height: 38%;
+  background: var(--chip-inlay);
+  clip-path: polygon(50% 0, 100% 50%, 50% 100%, 0 50%);
+}
+
+.table-chip-total {
+  display: block;
+  padding: 2px 5px;
+  border-radius: 4px;
+  border: 1px solid #d7be85;
+  background: linear-gradient(180deg, #273b36, #152421);
+  color: #fff6dc;
+  box-shadow: 0 2px 3px #1215106b;
+  white-space: nowrap;
+  font: 750 clamp(10px, 1.1cqw, 13px)/1.1 system-ui, sans-serif;
+  font-variant-numeric: tabular-nums;
+}
+
+.table-chip-flight {
+  position: absolute;
+  z-index: 24;
+  translate: -50% -50%;
+  width: clamp(24px, 3.5cqw, 38px);
+  aspect-ratio: 1.36;
+  opacity: 0;
+  pointer-events: none;
+  will-change: transform, opacity;
+  box-shadow: inset 0 1px 0 #fff5ce9c, 0 2px 0 var(--chip-rim), 1px 5px 4px #0d13188c;
+}
+
+.table-chip-flight[data-flight="win"] { --chip-inlay: #ffe1a1; }
+
+@media (prefers-reduced-motion: reduce) {
+  .table-chip-flight { display: none; }
+}

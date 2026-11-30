@@ -1,0 +1,73 @@
+.company-brief {
+  --brief-ink: #1c2940;
+  --brief-secondary: #514e43;
+  --brief-rule: #bdad8e;
+  min-width: 0;
+  container-type: inline-size;
+  padding: clamp(18px, 2.1vw, 32px);
+  color-scheme: light;
+  color: var(--brief-ink);
+  background: radial-gradient(ellipse at 10% 0, #fffbef 0%, transparent 62%), linear-gradient(115deg, #f3ecd9, #f8f2e4 50%, #ede4cd);
+}
+.company-brief :is(p, dt, dd) { margin: 0; }
+.company-brief .company-brief-sector {
+  display:flex; flex-wrap:wrap; align-items:baseline; gap:8px; color:#655336;
+  font-size:.69rem; font-weight:730; line-height:1.4; text-transform:uppercase; letter-spacing:.105em;
+}
+.company-brief-sector span {color:#927744;font-weight:500;}
+.company-brief h2#pitch-title {
+  color:var(--brief-ink); margin:6px 0 15px; line-height:1; font-family:Georgia,'Times New Roman',serif;
+  font-size:clamp(2.1rem,8.15cqw,3rem); font-weight:500; letter-spacing:-.052em; overflow-wrap:normal;
+}
+.company-brief-introduction {display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);align-items:center;gap:clamp(13px,4.3cqw,24px);}
+.company-brief-print {min-width:0;aspect-ratio:1.67;position:relative;background:#1c2940;overflow:hidden;}
+.company-brief-print::after {content:'';position:absolute;inset:3px;border:1px solid #d7bf896b;pointer-events:none;}
+.company-brief-print .pitch-engraving {display:block;width:100%;height:100%;object-fit:cover;}
+.company-brief .company-brief-hook {
+  font:italic 500 clamp(1.05rem,4.4cqw,1.42rem)/1.23 Georgia,'Times New Roman',serif;
+  color:var(--brief-ink);letter-spacing:-.019em;text-wrap:pretty;
+}
+.company-brief-evidence {
+  display:grid;gap:11px;margin:18px 0 0;padding:16px 0;
+  border-top:1px solid var(--brief-rule); border-bottom:1px solid var(--brief-rule);
+}
+.company-brief-evidence > div,.company-brief-facts > div {display:grid;grid-template-columns:4.1rem minmax(0,1fr);gap:10px;align-items:baseline;}
+.company-brief-evidence dt,.company-brief-facts dt {font-size:.78rem;line-height:1.4;font-weight:740;color:var(--brief-ink);}
+.company-brief-evidence dd,.company-brief-facts dd {font-size:.92rem;line-height:1.45;color:var(--brief-ink);}
+.company-brief-details {border-bottom:1px solid var(--brief-rule);}
+.company-brief-details summary {
+  display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:44px;cursor:pointer;
+  font-size:.83rem;font-weight:690;color:var(--brief-ink);list-style:none;
+}
+.company-brief-details summary::-webkit-details-marker {display:none;}
+.company-brief-details summary svg {flex:none;color:#705f40;}
+.company-brief-details[open] summary svg {transform:rotate(180deg);}
+.company-brief-facts {display:grid;gap:9px;margin:0 0 15px;}
+.company-brief-funding {display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 0 16px;}
+.company-brief-funding dt {font-size:.72rem;color:var(--brief-secondary);line-height:1.4;}
+.company-brief-funding dd {font:500 clamp(1.05rem,3.9cqw,1.35rem)/1.35 Georgia,serif;color:var(--brief-ink);font-variant-numeric:tabular-nums;}
+.company-brief-glossary {display:grid;grid-template-columns:auto minmax(0,1fr);align-items:start;column-gap:10px;margin-top:4px;}
+.company-brief-glossary > svg {margin-top:14px;color:#705f40;}
+.company-brief-terms {display:flex;flex-wrap:wrap;align-items:baseline;column-gap:13px;}
+.company-brief .company-brief-terms .term-button {
+  min-height:44px;margin:0;padding:3px 0;border:0;border-radius:0;background:transparent;
+  color:#263e77;font-size:.78rem;line-height:1.3;font-weight:600;text-decoration:underline;text-underline-offset:3px;text-decoration-color:#68789a;
+}
+.company-brief .term-button[aria-expanded="true"], .company-brief .term-button:hover {color:#182953;text-decoration-thickness:2px;}
+@media (pointer:coarse) {
+  .company-brief .company-brief-terms .term-button { min-width:44px; }
+}
+.company-brief details summary:focus-visible,.company-brief .term-button:focus-visible {outline:2px solid var(--royal);outline-offset:2px;}
+.company-brief .company-brief-definition {
+  grid-column:1 / -1;margin:2px 0 0;padding:8px 0 8px 12px;border:0;border-left:2px solid #918059;border-radius:0;background:transparent;
+  color:var(--brief-ink);font-size:.86rem;
+}
+.company-brief-definition strong {font-weight:700;}
+.company-brief .company-brief-definition p {color:var(--brief-secondary);line-height:1.4;}
+@container (max-width:360px) {
+  .company-brief-evidence > div,.company-brief-facts > div {grid-template-columns:3.75rem minmax(0,1fr);gap:7px;}
+  .company-brief-evidence {margin-top:12px;padding:12px 0;gap:8px;}
+  .company-brief-evidence dd,.company-brief-facts dd {font-size:.86rem;}
+  .company-brief-introduction {grid-template-columns:minmax(0,.91fr) minmax(0,1fr);gap:13px;}
+  .company-brief .company-brief-terms .term-button {font-size:.76rem;}
+}
