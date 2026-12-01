@@ -1,4 +1,4 @@
-import { BookOpen, CircleDollarSign, Layers3, Sparkles, Trophy } from 'lucide-react';
+import { BookOpen, CircleDollarSign, Layers3, Spade, Trophy } from 'lucide-react';
 import { startingBankroll } from './investorRanks';
 import './table-shell.css';
 
@@ -7,7 +7,7 @@ export const money = (value: number) => formatter.format(value);
 export const roundLabel = (round: number) => String(round).padStart(2, '0');
 
 export function BrandMark({ size = 26 }: { size?: number }) {
-  return <span className="brand-mark" aria-hidden="true"><Sparkles size={size} strokeWidth={1.5} /></span>;
+  return <span className="brand-mark" aria-hidden="true"><Spade size={size} strokeWidth={1.5} /></span>;
 }
 
 interface StatsProps {

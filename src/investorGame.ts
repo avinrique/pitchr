@@ -1,3 +1,4 @@
+import { interviewLimit, isQuestion, type Question } from './interviewScript.ts';
 import { create } from 'zustand';
 import { glossary, pitches, type Term } from './data.ts';
 import { caseFor, quizFor } from './investorCases.ts';
@@ -27,6 +28,7 @@ export interface InvestorState {
   round: number;
   ids: number[];
   revealed: number[];
+  interviews: Record<number, Question[]>;
   reserved: number | null;
   pick: number | null;
   callStake: number;
@@ -99,7 +101,7 @@ function newHand(round: number, start: number, journal: HandRecord[]) {
   }
   candidates.sort((a, b) => (appearances.get(a) ?? 0) - (appearances.get(b) ?? 0));
   return {
-    phase: 'scout' as const, ids: candidates.slice(0, 5), revealed: [], round, start,
+    phase: 'scout' as const, ids: candidates.slice(0, 5), revealed: [], interviews: {}, round, start,
     reserved: null, pick: null, callStake: 0, pocket: null, spinEndAt: 0, second: null, stakes: {}, reasons: {}, quizAnswer: null,
   };
 }
@@ -172,7 +174,14 @@ function savedHand(value: unknown) {
   if (Array.isArray(hand.journal)) {
     hand.journal = hand.journal.map(receipt => receipt && !Object.hasOwn(receipt, 'callStake') ? { ...receipt, callStake: 0 } : receipt);
   }
-  return playable(hand) ? hand : null;
+  if (!playable(hand)) return null;
+  const interviews = hand.interviews ?? {};
+  hand.interviews = {};
+  for (const id of hand.revealed) {
+    const asked = interviews[id];
+    if (Array.isArray(asked)) hand.interviews[id] = [...new Set(asked.filter(isQuestion))].slice(0, interviewLimit);
+  }
+  return hand;
 }
 function legacyProfile() {
   const legacy = readJson('pitch-roulette-v1');
@@ -229,6 +238,13 @@ export const investor = {
   reveal(id: number) {
     const s = state();
     if (s.phase === 'scout' && s.ids.includes(id) && !s.revealed.includes(id)) update({ revealed: [...s.revealed, id] });
+  },
+  askFounder(id: number, question: Question) {
+    const s = state();
+    if (s.phase !== 'scout' || !s.revealed.includes(id) || !isQuestion(question)) return;
+    const asked = s.interviews[id] ?? [];
+    if (asked.length >= interviewLimit || asked.includes(question)) return;
+    update({ interviews: { ...s.interviews, [id]: [...asked, question] } });
   },
   reserve(id: number) {
     const s = state();

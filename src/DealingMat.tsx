@@ -86,10 +86,10 @@ export function DealingMat({clock,reduced,compact}:{clock:DealClock|null;reduced
       map.colorSpace=SRGBColorSpace;map.anisotropy=4;map.needsUpdate=true;
       material.map=map;material.color.set('#ffffff');material.needsUpdate=true;
       invalidate();
-    }).catch(()=>{ /* The unprinted blue felt still supports all card choices. */ });
+    }).catch(()=>{ /* The unprinted green felt still supports all card choices. */ });
     return ()=>{
       mounted=false;
-      if(material){material.map=null;material.color.set('#142b47');material.needsUpdate=true;}
+      if(material){material.map=null;material.color.set('#1e553f');material.needsUpdate=true;}
       map?.dispose();
     };
   },[compact,invalidate]);
@@ -108,7 +108,7 @@ export function DealingMat({clock,reduced,compact}:{clock:DealClock|null;reduced
   return <group ref={group} name="Pitch dealing mat" visible={false} position={[centerX,0,centerZ]}>
     <mesh ref={under} name="Mat binding" geometry={geometry} material={lining} frustumCulled={false}/>
     <mesh name="Woven selection cloth" geometry={geometry} frustumCulled={false}>
-      <meshStandardMaterial ref={velvet} color="#142b47" roughness={.98} metalness={.015} side={DoubleSide}/>
+      <meshStandardMaterial ref={velvet} color="#1e553f" roughness={.98} metalness={.015} side={DoubleSide}/>
     </mesh>
   </group>;
 }

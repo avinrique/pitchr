@@ -15,7 +15,7 @@ Open the URL printed by Vite. Run `npm run build` to type-check the source and c
 
 ## How the game works
 
-Each ten-hand campaign starts with five founder pitches per hand. Fresh players have $1 million in virtual chips and a $1.25 million target. Tap a face-down card to turn it over, then tap again to read the pitch. You can compare the evidence, open investment terms, and answer an optional quiz before reserving your first founder. Reservation costs no chips.
+Each ten-hand campaign starts with five founder pitches per hand. Fresh players have $1 million in virtual chips and a $1.25 million target. Pick a face-down card to read the startup pitch in a speech bubble beneath the founder. Choose up to three investment questions per founder to see their answers in the same bubble. You can compare the evidence, open investment terms, and answer an optional quiz before reserving your first founder. Reservation costs no chips.
 
 The remaining founders share the 37 wheel numbers according to room in their funding rounds. The displayed map covers every pocket, including zero. Call a number and optionally place chips on its founder card. If that founder opens, the chips carry into your investment ticket. If a different founder opens, the chips return to your tray. An ordinary landing opens the company assigned to that pocket. An exact call lets you choose any of the four remaining founders.
 

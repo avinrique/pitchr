@@ -1,6 +1,6 @@
 import { Component, lazy, Suspense, useCallback, useEffect, useRef, useState, type ReactNode, type RefObject } from 'react';
 import { animate, useReducedMotion } from 'framer-motion';
-import { SkipForward, Sparkles } from 'lucide-react';
+import { SkipForward, Spade } from 'lucide-react';
 import './intro.css';
 
 const CasinoScene = lazy(() => import('./CasinoScene'));
@@ -80,7 +80,7 @@ export function Intro({ onDone, shell }: { onDone: () => void; shell: RefObject<
       </SceneBoundary>}
       <div className="intro-curtain" aria-hidden="true" />
       <div className="intro-lockup">
-        <span className="intro-emblem" aria-hidden="true"><Sparkles size={35} strokeWidth={1.1} /></span>
+        <span className="intro-emblem" aria-hidden="true"><Spade size={35} strokeWidth={1.1} /></span>
         <span className="intro-kicker">Angel Investor Academy</span>
         <h2>Pitch Roulette</h2>
         {!reduce && scene === 'loading' && <span className="intro-status" role="status">Loading the table…</span>}

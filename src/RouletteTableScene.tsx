@@ -42,13 +42,13 @@ function fabricAndShadow() {
   const cloth = document.createElement('canvas');
   cloth.width = cloth.height = 192;
   const ctx = cloth.getContext('2d')!;
-  ctx.fillStyle = '#182f4f';
+  ctx.fillStyle = '#1d5543';
   ctx.fillRect(0,0,192,192);
   let seed = 7531;
   const sample = () => ((seed = Math.imul(seed, 1664525) + 1013904223 >>> 0) / 4294967296);
   for (let fiber = 0; fiber < 7400; fiber++) {
     const x = sample() * 192, y = sample() * 192;
-    ctx.fillStyle = fiber % 2 ? 'rgba(115,144,176,.12)' : 'rgba(8,16,33,.25)';
+    ctx.fillStyle = fiber % 2 ? 'rgba(130,162,129,.12)' : 'rgba(8,16,33,.25)';
     ctx.fillRect(x,y,2.4,.65);
   }
   const nap = new CanvasTexture(cloth);

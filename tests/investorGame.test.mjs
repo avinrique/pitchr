@@ -450,3 +450,22 @@ test('saved reveals must be unique current offers and a saved chip amount must f
     assert.equal((await reload()).read().phase, 'scout', JSON.stringify(fields));
   }
 });
+
+test('each revealed founder takes three distinct questions per hand, including after a reload', async () => {
+  let api = await start();
+  const [first, second] = api.read().ids;
+  api.investor.askFounder(first, 'risk');
+  assert.deepEqual(api.read().interviews, {});
+  api.investor.reveal(first);
+  for (const q of ['returns', 'returns', 'invalid', 'terms']) api.investor.askFounder(first, q);
+  api = await checkReload(api.read());
+  api.investor.askFounder(first, 'risk');
+  api.investor.askFounder(first, 'demand');
+  assert.deepEqual(api.read().interviews[first], ['returns', 'terms', 'risk']);
+  api.investor.reveal(second);
+  api.investor.askFounder(second, 'risk');
+  assert.deepEqual(api.read().interviews[second], ['risk']);
+  passHand(api);
+  api.investor.next();
+  assert.deepEqual(api.read().interviews, {});
+});

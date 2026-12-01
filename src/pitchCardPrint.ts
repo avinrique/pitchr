@@ -47,12 +47,18 @@ function diamond(c: CanvasRenderingContext2D, x: number, y: number, size: number
   c.fill();
 }
 
+export function cardIndex(id: number) {
+  const ranks = ['A','2','3','4','5','6','7','8','9','10','J','Q','K'];
+  const suits = ['♠','♥','♣','♦'];
+  return ranks[id % ranks.length] + suits[id % suits.length];
+}
+
 export function backCanvas(index: number) {
   const c = cardCanvas();
   const dye = c.createLinearGradient(0, 0, W, H);
-  dye.addColorStop(0, '#304d8a');
-  dye.addColorStop(.49, '#192f59');
-  dye.addColorStop(1, '#0e1e3a');
+  dye.addColorStop(0, '#a94640');
+  dye.addColorStop(.49, '#842b30');
+  dye.addColorStop(1, '#551c24');
   c.fillStyle = dye;
   c.fillRect(0, 0, W, H);
   const foil = c.createLinearGradient(0, 0, W, H);
@@ -68,12 +74,26 @@ export function backCanvas(index: number) {
   border(c, 24, 7);
 
   c.save();
+  c.beginPath();
+  c.roundRect(28, 28, W - 56, H - 56, 5);
+  c.clip();
+  c.strokeStyle = '#f1bd843c';
+  c.lineWidth = 1.7;
+  for (let x = -H; x < W + H; x += 24) {
+    c.beginPath();
+    c.moveTo(x, 0); c.lineTo(x + H, H);
+    c.moveTo(x, 0); c.lineTo(x - H, H);
+    c.stroke();
+  }
+  c.restore();
+
+  c.save();
   c.translate(W / 2, H / 2);
   // Interwoven ellipses are engraved on the same plate as the casino seal.
   for (let i = 0; i < 24; i++) {
     c.save();
     c.rotate(i * tau / 24);
-    c.strokeStyle = i % 2 ? '#9aaccf65' : '#758fba66';
+    c.strokeStyle = i % 2 ? '#f8d5a685' : '#f0b38475';
     c.lineWidth = 1.6;
     c.beginPath();
     c.ellipse(0, -60, 35, 111, 0, 0, tau);
@@ -93,16 +113,15 @@ export function backCanvas(index: number) {
     c.lineWidth = layer % 3 ? 1.4 : 2.6;
     c.stroke();
   }
-  c.fillStyle = '#152a50';
+  c.fillStyle = '#6c2029';
   c.beginPath(); c.arc(0, 0, 78, 0, tau); c.fill();
   c.lineWidth = 3; c.stroke();
   c.beginPath(); c.arc(0, 0, 70, 0, tau); c.lineWidth = 1.4; c.stroke();
   c.fillStyle = foil;
   c.textAlign = 'center';
   c.textBaseline = 'middle';
-  c.font = 'italic 72px Georgia,serif';
-  c.fillText('P', -15, -6);
-  c.fillText('R', 16, 9);
+  c.font = '102px Georgia,serif';
+  c.fillText('♠', 0, 4);
   diamond(c, 0, -54, 5);
   diamond(c, 0, 53, 5);
   c.restore();
@@ -187,7 +206,7 @@ function decisionIcon(c: CanvasRenderingContext2D, status: PrintStatus, x: numbe
   c.stroke();
 }
 
-export function faceCanvas(pitch: Pitch, index: number, status: PrintStatus, plate?: HTMLImageElement) {
+export function faceCanvas(pitch: Pitch, _index: number, status: PrintStatus, plate?: HTMLImageElement) {
   const c = cardCanvas();
   const stock = c.createLinearGradient(0, 0, W, H);
   stock.addColorStop(0, '#fffaf0');
@@ -203,7 +222,8 @@ export function faceCanvas(pitch: Pitch, index: number, status: PrintStatus, pla
   c.font = 'bold 24px Arial,sans-serif';
   c.fillText(pitch.sector.toUpperCase(), 30, 318, W - 113);
   c.textAlign = 'right'; c.fillStyle = '#776345';
-  c.font = 'italic 28px Georgia,serif'; c.fillText(String(index + 1), W - 31, 318);
+  c.font = 'bold 33px Georgia,serif'; c.fillStyle = pitch.id % 2 ? '#9d3439' : ink;
+  c.fillText(cardIndex(pitch.id), W - 31, 318);
   companyName(c, pitch.name);
 
   if (status) {

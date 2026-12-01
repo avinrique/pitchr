@@ -1,0 +1,186 @@
+:root {
+  --poker-gold: #e1c589;
+  --poker-paper: #fff3d7;
+  --poker-rail: #222520;
+}
+body:has(.shell-at-table) {
+  background: radial-gradient(ellipse at 56% 32%,#224c82 0,transparent 72%),#09182e;
+}
+body .shell.shell-at-table {max-width:1320px;padding-top:clamp(14px,3vh,30px);}
+.shell-at-table .topbar {padding-bottom:clamp(14px,2.4vh,24px);}
+.shell-at-table .topbar .brand-mark,.intro-emblem {
+  color:var(--poker-paper);background:radial-gradient(circle,#1e4436 52%,#c4a777 53% 55%,transparent 56%),
+    repeating-conic-gradient(from 10deg,#cfb47f 0 12deg,#29372b 12deg 45deg);
+  border:1px solid #d3b882;border-radius:50%;
+}
+.shell-at-table .brand-mark svg,.intro-emblem svg {fill:currentColor;stroke-width:1;}
+.shell-at-table .topbar h1 {color:#f4e8ca;font-size:clamp(1.4rem,2.5vw,2.16rem);}
+.shell-at-table .topbar .eyebrow {color:#c6ac76;}
+.shell-at-table .header-actions button,.shell-at-table .scout-actions .button {
+  background:#183659;border:1px solid #536f8f;color:#f4e6c7;
+}
+.shell-at-table .header-actions button:hover,.shell-at-table .scout-actions .button:enabled:hover {background:#274970;}
+.shell-at-table .investor-desk,.shell-at-table .wild-desk {
+  background:#122946;border:1px solid #796c4e;border-radius:18px;
+  box-shadow:0 14px 40px #050c0870;
+}
+.shell-at-table .investor-heading {
+  padding:clamp(18px,2.8vw,38px);gap:20px;border-bottom:1px solid #ab94655c;
+  background:radial-gradient(ellipse at 76% 100%,#376caa66,transparent 68%),#142e51;
+}
+.shell-at-table .investor-heading h2 {
+  margin:7px 0;color:var(--poker-paper);font-size:clamp(2.25rem,4.1vw,3.8rem);letter-spacing:-.055em;
+}
+.shell-at-table .investor-heading p:not(.eyebrow) {color:#d2d7c9;}
+.scout-progress {display:grid;justify-items:end;gap:10px;align-self:center;white-space:nowrap;color:#d8d1ba;font-size:.78rem;}
+.hand-tally {display:flex;gap:5px;align-items:center;}
+.hand-tally i {width:14px;height:20px;display:block;border:1px solid #b29d73;border-radius:2px;transform:rotate(8deg);background:#28382e;}
+.hand-tally i[data-seen=true] {background:#e1c796;box-shadow:inset 0 0 0 2px #455a48;}
+.investor-desk .table-room.deal-stage {
+  background:radial-gradient(ellipse at 50% 39%,#367956,#224c3d 53%,#102f27 95%);
+  box-shadow:inset 0 0 30px #0b211d55;
+}
+.table-seat {pointer-events:none;position:absolute;left:clamp(14px,2vw,28px);bottom:12px;display:flex;align-items:center;gap:8px;color:#f0d9ad;text-shadow:0 1px 3px #071b13;font-size:.65rem;text-transform:uppercase;font-weight:750;letter-spacing:.13em;}
+.table-seat b {display:grid;place-items:center;border:2px dashed #725f48;outline:2px solid #e4d4ae;width:27px;height:23px;background:#f2e3c4;color:#3e3526;text-shadow:none;border-radius:50%;font:700 15px/1 Georgia,serif;box-shadow:0 3px 1px #83735b,1px 5px 4px #0007;}
+.shell-at-table .scout-actions {padding:12px clamp(16px,2.7vw,38px);justify-content:flex-end;border-top:1px solid #9c8764;background:linear-gradient(90deg,#152a44,#223d5f 45%,#14283f);}
+.shell-at-table .felt-tray,.shell-at-table .desk-rail,.shell-at-table .founder-dialog-footer {background:linear-gradient(100deg,#203b5e,#162a48);}
+.shell-at-table .pocket-map {background:#182f4c;}
+.shell-at-table .footer {border-color:#746b51;color:#bdc8b9;}
+.shell-at-table .guide-link,.shell-at-table .footer button {color:#dcca9f;}
+.intro-curtain {background:radial-gradient(ellipse at 50% 44%,#285795,#152e55 50%,#0a1830 82%);}
+.intro-emblem {box-shadow:0 0 44px #c2a06420;}
+.intro-skip {background:#192f50;border-color:#a48e64;}
+.intro-skip:hover {background:#2c486c;}
+
+dialog.founder-detail {width:min(744px,calc(100% - 24px));border:1px solid #c6a978;border-radius:16px;background:#f6eddb;}
+dialog.founder-detail::backdrop {background:#07172bd4;backdrop-filter:blur(4px);}
+.founder-detail .founder-dialog-tools {height:0;background:none;border:0;overflow:visible;align-items:flex-start;}
+.founder-detail .founder-dialog-tools button {
+  margin:10px 10px 0 0;min-height:34px;padding:5px 10px;border:1px solid #e2d0ab80;border-radius:20px;
+  background:#142b49f5;color:#fff4de;font-size:.75rem;
+}
+.founder-detail .company-brief {padding:0 clamp(16px,3vw,28px) 8px;}
+.founder-spotlight {
+  position:relative;isolation:isolate;overflow:hidden;margin-inline:calc(-1 * clamp(16px,3vw,28px));
+  display:grid;grid-template-columns:42% minmax(0,1fr);align-items:center;min-height:clamp(246px,54cqw,354px);
+  background:radial-gradient(ellipse at 23% 76%,#4674a3,#234a75 46%,#132f52 76%);border-bottom:3px solid #b69a65;
+}
+.spotlight-scenery,.spotlight-portrait {position:absolute;inset:0;pointer-events:none;}
+.spotlight-scenery {z-index:-1;overflow:hidden;}
+.spotlight-scenery .pitch-engraving {position:absolute;width:100%;height:100%;object-fit:cover;opacity:.15;mix-blend-mode:luminosity;}
+.spotlight-scenery::after {content:"";position:absolute;inset:0;background:linear-gradient(100deg,transparent 20%,#102848a6 70%);}
+.spotlight-portrait {right:58%;display:grid;place-items:center;perspective:800px;}
+.founder-playing-card {
+  position:relative;width:min(55%,136px);aspect-ratio:.76;align-self:end;margin-bottom:16px;
+  color:#273735;isolation:isolate;
+}
+.founder-playing-card[data-red=true] {color:#9d303b;}
+.portrait-card-stock,.portrait-card-corner,.founder-cutout {position:absolute;}
+.portrait-card-stock {
+  inset:0;display:grid;place-items:center;border-radius:9px;border:2px solid #fff5da;
+  background:radial-gradient(ellipse at 48% 46%,#fffdf1,#efdfbf);
+  box-shadow:inset 0 0 0 3px #eee0c3,inset 0 0 0 4px #b19868,2px 5px 0 #bba982,4px 12px 15px #04131177;
+}
+.portrait-card-stock b {font:normal clamp(38px,11cqw,86px)/1 Georgia,serif;opacity:.17;}
+.portrait-card-corner {left:8%;top:6%;display:grid;text-align:center;font:700 clamp(13px,3cqw,22px)/.95 Georgia,serif;}
+.portrait-card-corner small {font-size:.73em;}
+.portrait-card-corner.opposite {inset:auto 8% 6% auto;transform:rotate(180deg);}
+.founder-cutout {inset:-70% -42% 3%;display:flex;align-items:flex-end;transform-origin:50% 100%;}
+.founder-cutout img {transform-origin:center bottom;width:100%;height:100%;object-fit:contain;object-position:center bottom;filter:drop-shadow(-1px -1px 0 #fff0c7) drop-shadow(1px 1px 0 #fff0c7) drop-shadow(3px 5px 1px #15262150);}
+.founder-playing-card[data-in-flight=true] {visibility:hidden;}
+.flying-founder-card:popover-open {position:fixed;inset:auto;display:block;pointer-events:none;padding:0;margin:0;border:0;overflow:visible;background:transparent;}
+.flying-founder-card::backdrop {background:transparent;pointer-events:none;}
+.spotlight-copy {grid-column:2;padding:47px clamp(16px,4cqw,32px) 29px 0;position:relative;}
+.company-brief .spotlight-sector {color:#e7cb92;font-size:clamp(.62rem,1.65cqw,.75rem);font-weight:750;letter-spacing:.11em;text-transform:uppercase;}
+.spotlight-sector span {padding:0 .25em;color:#9ca788;}
+.company-brief .spotlight-copy h2#pitch-title {color:#fff1d4;margin:9px 0;font-size:clamp(1.9rem,7.4cqw,3.7rem);overflow-wrap:break-word;}
+.company-brief .spotlight-hook {color:#f3e9cd;font:italic clamp(1rem,3cqw,1.34rem)/1.28 Georgia,serif;text-wrap:pretty;}
+.spotlight-index {position:absolute;top:12px;left:14px;color:#eedbb4;font:600 1.12rem Georgia,serif;}
+.founder-detail .company-brief-evidence {margin-top:0;border-top:0;}
+.founder-detail .founder-dialog-footer {z-index:1;}
+.founder-detail .founder-dialog-footer .button {background:#1e3757;color:#f4e4c5;}
+.founder-detail .founder-dialog-footer .button.primary {background:#e2c78e;color:#26291e;border-color:#f2dca9;box-shadow:none;}
+@media (prefers-reduced-motion:no-preference) {
+  dialog.founder-detail[open] {animation:none;}
+  dialog.founder-detail[open]::backdrop {animation:founder-dim .3s ease-out both;}
+  .founder-detail[open] .founder-cutout {animation:founder-entrance 2.2s .41s cubic-bezier(.25,.8,.35,1) both;}
+  .founder-detail[open] .founder-cutout img {animation:founder-walk-bob .42s .41s ease-in-out 5.24,founder-idle 3.6s 2.61s ease-in-out infinite;}
+  .founder-detail[open] .spotlight-copy {animation:founder-pitch-in .35s .48s ease-out both;}
+  @keyframes founder-dim {from {opacity:0;}}
+  @keyframes founder-entrance {
+    from {clip-path:inset(100% 0 0);transform:translate(-120%,24%) scale(.82);}
+    to {clip-path:inset(-6% -8%);transform:none;}
+  }
+  @keyframes founder-walk-bob {0%,100% {transform:rotate(-1deg);} 50% {transform:translateY(-3%) rotate(1deg);}}
+  @keyframes founder-idle {50% {transform:scale(1.012) translateY(-.4%);}}
+  @keyframes founder-pitch-in {from {opacity:0;transform:translateY(8px);}}
+}
+@media(max-width:870px) {
+  .scout-progress {display:flex;align-self:flex-start;align-items:center;gap:10px;}
+  .hand-tally i {width:9px;height:13px;}
+  .shell-at-table .investor-heading {gap:13px;}
+}
+@media(max-width:650px) {
+  .shell-at-table .scout-actions {justify-content:space-between;gap:6px;}
+  .shell-at-table .scout-actions .button {flex:1;padding-inline:7px;font-size:.77rem;}
+  .table-seat {bottom:8px;left:11px;}
+  .table-seat span {display:none;}
+  .founder-spotlight {grid-template-columns:44% minmax(0,1fr);}
+  .spotlight-portrait {right:56%;}
+  .founder-playing-card {width:min(54%,100px);}
+  .spotlight-copy {padding:48px 12px 22px 5px;}
+  .spotlight-index {left:10px;top:9px;}
+}
+
+
+/* The five small cards mirror the hand on the felt as pitches are revealed. */
+.hand-tally {gap:0;padding:4px 4px 1px;}
+.hand-tally i {
+  display:grid;place-items:center;width:25px;height:34px;margin-left:-3px;border:2px solid #e8d8b7;
+  background:repeating-linear-gradient(45deg,#822c36 0 3px,#913d43 3px 4px);
+  box-shadow:1px 2px 3px #0c130f77;color:#f6dcaa;font:normal 12px/1 Georgia,serif;
+  transform:rotate(5deg);
+}
+.hand-tally i:first-child {transform:rotate(-12deg) translateY(2px);}
+.hand-tally i:nth-child(2) {transform:rotate(-6deg);}
+.hand-tally i:last-child {transform:rotate(12deg) translateY(2px);}
+.hand-tally i[data-seen=true] {background:#f6ebd1;color:#202f27;box-shadow:1px 2px 3px #0c130f77;}
+.hand-tally i[data-seen=true][data-red=true] {color:#992f38;}
+.investor-desk .deal-stage::after {
+  content:"";position:absolute;inset:0;pointer-events:none;border-radius:clamp(18px,4vw,58px);
+  border:clamp(4px,.6vw,8px) solid #332c26;
+  box-shadow:inset 0 0 0 1px #bd9f6b99,inset 0 3px 5px #0005,0 0 0 65px #332c26;
+}
+@media(max-width:650px) {
+  .hand-tally i {width:18px;height:25px;font-size:10px;}
+  .table-seat {left:20px;bottom:11px;}
+}
+
+.founder-interview {margin:18px 0 24px;color:#203b30;}
+.founder-speech-bubble {
+  position:relative;padding:16px 20px 19px;border:2px solid #355446;border-radius:18px;
+  background:#fffcf2;box-shadow:0 3px 0 #cfbea0;scroll-margin-block:18px;
+}
+.founder-speech-bubble::before {
+  content:"";position:absolute;left:17%;top:-10px;width:15px;height:15px;
+  border:solid #355446;border-width:2px 0 0 2px;background:#fffcf2;transform:skewX(-15deg) rotate(45deg);
+}
+.bubble-speaker {font-size:.75rem;font-weight:700;color:#635036;}
+.interview-heading {display:flex;align-items:center;justify-content:space-between;gap:10px;}
+.pitch-replay {background:transparent;border:0;color:#284d3b;cursor:pointer;}
+.company-brief p.founder-line {font:clamp(1.05rem,2.8cqw,1.32rem)/1.42 Georgia,serif;color:#23392c;margin:5px 0 0;}
+.company-brief p.spoken-question {color:#665438;font-size:.8rem;font-weight:650;margin:7px 0;}
+.interview-heading {margin:17px 0 9px;}
+.interview-heading h3 {margin:0;color:#23392c;font:700 1.12rem Georgia,serif;}
+.interview-heading span {font-size:.8rem;color:#64543c;}
+.interview-choices {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;}
+.interview-choices button {display:flex;align-items:center;gap:9px;text-align:left;border:1px solid #b7a583;border-radius:6px;background:#fff8e9;color:#2a382d;min-height:44px;padding:8px 10px;font:inherit;font-size:.85rem;line-height:1.3;cursor:pointer;}
+.interview-choices button>span {font:700 .9rem Georgia,serif;color:#8a3c39;}
+.interview-choices button>svg {flex:none;margin-left:auto;}
+.interview-choices button:enabled:hover,.interview-choices button[aria-pressed=true] {background:#e5eddf;border-color:#577361;}
+.interview-choices button:disabled {opacity:.52;cursor:default;}
+.pitch-replay {text-decoration:underline;padding:9px 0;font:inherit;font-size:.8rem;}
+@media(max-width:560px){.interview-choices{grid-template-columns:1fr;}.founder-speech-bubble{padding:13px 15px 16px;}}
+.company-brief p.founder-line {display:grid;}
+.pitch-line-space,.pitch-typing {grid-area:1 / 1;}
+.pitch-line-space {visibility:hidden;}

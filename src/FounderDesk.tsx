@@ -21,9 +21,9 @@ function DeskDialog({ titleId, close, children, kind }: {titleId:string;close:()
   </dialog>;
 }
 
-export function FounderDetail({id, close, compare}: {id:number;close:()=>void;compare:()=>void}) {
+export function FounderDetail({id, close, compare, dealtFrom}: {id:number;close:()=>void;compare:()=>void;dealtFrom?:DOMRect}) {
   return <DeskDialog titleId="pitch-title" close={close} kind="founder-detail">
-    <CompanyBrief pitch={pitches[id]}/>
+    <CompanyBrief pitch={pitches[id]} spotlight dealtFrom={dealtFrom}/>
     <div className="founder-dialog-footer">
       <button className="button" onClick={compare}><ArrowLeft size={16}/>Compare founders</button>
       <button className="button primary" onClick={() => { close(); investor.reserve(id); }}>Reserve this founder</button>

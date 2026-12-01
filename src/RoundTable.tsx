@@ -4,6 +4,7 @@ import { ArrowUpRight, BookOpen, Columns3, RotateCw } from 'lucide-react';
 import { pitches } from './data';
 import { campaignTarget, investor, pocketsFor, useInvestor } from './investorGame';
 import { FounderComparison, FounderDetail, TermQuiz } from './FounderDesk';
+import { cardIndex } from './pitchCardPrint';
 import { PrintedPitchFace } from './PrintedPitchFace';
 import { money, roundLabel } from './Home';
 import { europeanPockets, SPIN_DURATION_MS, type PlaySpin } from './wheelSpin';
@@ -67,6 +68,7 @@ export function RoundTable({suspended}: {suspended:boolean}) {
   const ready = useCallback(() => setRenderer(v => v === 'fallback' ? v : 'live'),[]);
   const unavailable = useCallback(() => setRenderer('fallback'),[]);
   const [panel,setPanel] = useState<Panel>(null);
+  const dealtFrom = useRef<DOMRect | undefined>(undefined);
   const [slots,setSlots] = useState<PitchCardSlot[]>([]);
   const [highlighted,highlight] = useState<number|null>(null);
   const [flipping,setFlipping] = useState<number|null>(null);
@@ -118,17 +120,21 @@ export function RoundTable({suspended}: {suspended:boolean}) {
   function pickCard(id:number) {
     if (!canPickCard(id)) return;
     if (allocating) { bank.place(id); return; }
+    dealtFrom.current = board.current?.querySelector<HTMLElement>(`[data-table-card="${id}"]`)?.getBoundingClientRect();
     if (revealed.includes(id)) {
       setPanel(id);
       return;
     }
     if (!reduced) {
       setFlipping(id);
-      // Let both the 580ms mesh turn and the 550ms printed turn settle before opening a pitch.
+      // Open the founder after the visible card finishes turning.
       flipTimer.current = window.setTimeout(() => {
         flipTimer.current = null;
         setFlipping(null);
+        setPanel(id);
       },620);
+    } else {
+      setPanel(id);
     }
     investor.reveal(id);
   }
@@ -146,13 +152,15 @@ export function RoundTable({suspended}: {suspended:boolean}) {
   return <section className="roulette-desk investor-desk" aria-labelledby="desk-title">
     <header className="investor-heading"><div>
       <p className="eyebrow">Hand {roundLabel(round)} of 10 <span>·</span> Target {money(campaignTarget(campaignStart))}</p>
-      <h2 id="desk-title" tabIndex={-1}>{scout ? 'Meet the five founders' : allocating ? 'Place your investment chips' : review ? 'Your investments settle' : 'Spin for your second offer'}</h2>
-      <p>{scout ? 'Turn over a card to meet a founder. Select it again to read the pitch and reserve your first offer.'
+      <h2 id="desk-title" tabIndex={-1}>{scout ? 'The founder table' : allocating ? 'Place your investment chips' : review ? 'Your investments settle' : 'Spin for your second offer'}</h2>
+      <p>{scout ? 'Pick a card to meet its founder. Reserve the pitch you want to back.'
         : allocating ? 'Choose a chip, then tap or drop it on either face-up founder. Choose Take back to remove chips. Confirm your reasons below.'
         : review ? 'See how much each investment earned or lost. The receipt below explains the company results.'
         : pitches[reserved!].name+' is reserved. Call a number to see its founder and place chips. An exact call lets you choose any second founder.'}</p>
-    </div>{scout && <div className="scout-actions">{round === 1 && <a className="guide-shortcut" href={import.meta.env.BASE_URL+"how-to-play/"}>How to play</a>}<button className="button" disabled={!revealed.length || flipping !== null} onClick={() => setPanel('compare')}><Columns3 size={16}/>Compare founders</button>
-      <button className="button" onClick={() => setPanel('quiz')}><BookOpen size={16}/>{quizAnswer === null ? 'Term quiz · 8 XP' : 'Review quiz'}</button></div>}</header>
+    </div>{scout && <div className="scout-progress">
+      <span className="hand-tally" aria-hidden="true">{ids.map(id => <i key={id} data-seen={revealed.includes(id)} data-red={id % 2 === 1}>{revealed.includes(id) ? cardIndex(id) : '♠'}</i>)}</span>
+      <span aria-live="polite">{revealed.length} of {ids.length} founders revealed</span>
+    </div>}</header>
     {wheel && <PocketMap groups={groups} pick={pick}/>}
     <div className="felt-board" ref={board}>
       <div className={'table-room'+(showDeck ? ' deal-stage' : '')} data-renderer={renderer} data-projected={projected} data-deal-prints={scout && freshDeal && !reduced && !suspended && renderer === 'fallback'} data-spinning={spinning}>
@@ -165,6 +173,7 @@ export function RoundTable({suspended}: {suspended:boolean}) {
         {renderer === 'fallback' && spinning && play && play.duration > 0 && <FallbackSpin spin={play}/>}
         {landed && spinning && <div role="status" className="landed-call"><span>Landed</span><strong>{pocket}</strong></div>}
         <div className="wheel-center" aria-hidden="true"/>
+        {scout && <div className="table-seat" aria-hidden="true"><b>D</b><span>Dealer</span></div>}
         {showDeck && (!scout || renderer !== 'live' || projected) && <div className="deck-targets" role="group" aria-label="Founder pitch cards">{ids.map((id,index) => {
           const [wide,phone] = printSlots[index];
           const faceUp = faceIds.includes(id);
@@ -180,7 +189,7 @@ export function RoundTable({suspended}: {suspended:boolean}) {
             ...(slot ? {left:slot.x*100+'%',top:slot.y*100+'%',width:slot.width*100+'%',height:slot.height*100+'%'} : {})} as CSSProperties;
           return <button type="button" className="dealt-target" key={id} style={style} data-face-up={faceUp}
             data-table-card={id} data-investable={playableOffer(id)} aria-label={playableOffer(id) ? label+', '+money(stakes[id] ?? 0)+' placed' : label} disabled={!scout && !playableOffer(id)}
-            aria-haspopup={scout && faceUp ? 'dialog' : undefined} aria-disabled={!canPickCard(id)}
+            aria-haspopup={scout ? 'dialog' : undefined} aria-disabled={!canPickCard(id)}
             onDragOver={playableOffer(id) ? bank.over : undefined} onDrop={event => { if (playableOffer(id)) bank.drop(event, id); }}
             onPointerEnter={() => highlight(id)} onPointerLeave={() => highlight(null)} onFocus={() => highlight(id)} onBlur={() => highlight(null)} onClick={() => pickCard(id)}>
             {!slot && <span className="paper-card" data-front={faceUp} aria-hidden="true">
@@ -201,6 +210,8 @@ export function RoundTable({suspended}: {suspended:boolean}) {
       </div>
       {!scout && <ChipTray bank={bank} editable={allocating || (phase === 'wheel' && pick !== null)}/>}
     </div>
+    {scout && <div className="scout-actions"><button className="button" disabled={!revealed.length || flipping !== null} onClick={() => setPanel('compare')}><Columns3 size={16}/>Compare founders</button>
+      <button className="button" disabled={flipping !== null} onClick={() => setPanel('quiz')}><BookOpen size={16}/>{quizAnswer === null ? 'Term quiz · 8 XP' : 'Review quiz'}</button></div>}
     {phase === 'wheel' && pick !== null && <p className="felt-hint">Tap a chip, then the called founder’s card. If another founder opens, your chips return to your tray.</p>}
     {allocating && callStake > 0 && bank.called !== null && <p className="felt-hint">{money(callStake)} {bank.called === second ? 'carried over to '+pitches[second!].name : 'returned to your tray when '+pitches[second!].name+' opened'}.</p>}
     {wheel && <div className="desk-rail" data-has-pick={pick !== null}>
@@ -211,8 +222,8 @@ export function RoundTable({suspended}: {suspended:boolean}) {
         <button className="desk-spin" ref={spinButton} disabled={pick === null || spinning} onClick={spin}><RotateCw size={16}/>{spinning ? 'Spinning…' : 'Spin for access'}</button></div>
     </div>}
     {picker && <NumberPicker selected={pick} groups={groups} onPick={n => {bank.call(n);closePicker(true);}} onClose={() => closePicker()}/>}
-    {scout && panel === 'compare' && <FounderComparison close={() => setPanel(null)} open={setPanel}/>}
+    {scout && panel === 'compare' && <FounderComparison close={() => setPanel(null)} open={id => { dealtFrom.current = undefined; setPanel(id); }}/>}
     {scout && panel === 'quiz' && <TermQuiz close={() => setPanel(null)}/>}
-    {scout && typeof panel === 'number' && revealed.includes(panel) && <FounderDetail key={panel} id={panel} close={() => setPanel(null)} compare={() => setPanel('compare')}/>}
+    {!suspended && scout && typeof panel === 'number' && revealed.includes(panel) && <FounderDetail key={panel} id={panel} dealtFrom={dealtFrom.current} close={() => setPanel(null)} compare={() => setPanel('compare')}/>}
   </section>;
 }
