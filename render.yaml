@@ -1,0 +1,13 @@
+# One-click deploy of Founding Sharks (client + multiplayer server) on Render.
+services:
+  - type: web
+    name: founding-sharks
+    runtime: node
+    plan: free
+    branch: founding-sharks
+    buildCommand: npm ci && npx vite build
+    startCommand: node server/index.mjs
+    healthCheckPath: /api/leaderboard?period=week
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
