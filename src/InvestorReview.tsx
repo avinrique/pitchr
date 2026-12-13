@@ -5,6 +5,10 @@ import { money, roundLabel } from './Home';
 import { caseFor } from './investorCases';
 import { campaignLength, campaignTarget, investor, perFounderCap, positionNet, useInvestor, type HandRecord } from './investorGame';
 import { PitchArt } from './PitchArt';
+import { Timeline } from './founding/Timeline';
+import { researchById } from './founding/research';
+import { startupById } from './founding/startups';
+import './founding/founding.css';
 import './investor-slip.css';
 
 const percent = new Intl.NumberFormat('en-US', { style: 'percent', maximumFractionDigits: 1 });
@@ -17,6 +21,9 @@ function CompanyOutcome({ id, hand }: { id: number; hand: HandRecord }) {
   const position = hand.positions.find(item => item.id === id);
   const cap = perFounderCap(hand.start);
   const alternativeStake = position?.stake === cap ? Math.floor(cap / 2) : cap;
+  const [timeline, setTimeline] = useState(false);
+  const research = pitch.startupId ? researchById(pitch.startupId) : undefined;
+  const startup = pitch.startupId ? startupById(pitch.startupId) : undefined;
   return <article className="slip-outcome" aria-labelledby={'outcome-company-' + id}>
     <div className="slip-outcome-top">
       <div className="slip-print"><PitchArt pitch={pitch}/></div>
@@ -25,7 +32,13 @@ function CompanyOutcome({ id, hand }: { id: number; hand: HandRecord }) {
         <h4 id={'outcome-company-' + id}>{pitch.name}</h4></div>
       <div className="slip-multiple"><strong>{Number(result.multiple.toFixed(2))}×</strong><small>Cash returned</small></div>
     </div>
+    {research && <p className="slip-story"><strong>Gold Standard: {research.goldStandard.rating} ({research.goldStandard.multiplier}×).</strong></p>}
     <p className="slip-story">{result.story}</p>
+    {research && startup && <button type="button" className="text-button" onClick={() => setTimeline(true)}>See the full timeline and sources</button>}
+    {timeline && research && startup && <div className="fs-sheet fs-sheet-fixed" role="dialog" aria-modal="true" aria-label={'What really happened to ' + pitch.name}>
+      <Timeline startup={startup} research={research} decision={position?.stake ? 'invest' : 'pass'} onDone={() => setTimeline(false)} doneLabel="Back to the review"
+        decided={!!position} />
+    </div>}
     {position && <div className="slip-call-review">
       <dl className="slip-position">
         <div><dt>Principal</dt><dd>{money(position.stake)}</dd></div>

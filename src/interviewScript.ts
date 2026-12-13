@@ -1,5 +1,6 @@
 import type { Pitch } from './data.ts';
 import { caseFor } from './investorCases.ts';
+import { realCases } from './founding/realDeck.ts';
 
 export const interviewLimit = 3;
 export const questions = {
@@ -47,12 +48,26 @@ const scripts: Record<string, [string, string]> = {
 };
 
 const dollars = new Intl.NumberFormat('en-US', {style:'currency',currency:'USD',maximumFractionDigits:0});
+function realTerms(pitch: Pitch) {
+  return pitch.equityLabel && !/not/i.test(pitch.equityLabel)
+    ? `We’re asking for ${pitch.askLabel} for ${pitch.equityLabel} equity. A smaller check buys a proportional share.`
+    : `We’re raising ${pitch.askLabel === 'Undisclosed' ? 'an amount that has not been disclosed' : pitch.askLabel}. The equity in this round has not been publicly reported.`;
+}
 export function openingPitch(pitch: Pitch) {
+  if (pitch.startupId) return 'We are the team behind ' + pitch.name + '. ' + pitch.problem + ' ' + pitch.traction + ' ' + realTerms(pitch);
   const equity = (100 * pitch.ask / (pitch.ask + pitch.valuation)).toFixed(1);
   return 'I’m the founder of ' + pitch.name + '. ' + scripts[pitch.name][0] + ' ' + pitch.traction
     + ' We’re raising ' + dollars.format(pitch.ask) + ' for ' + equity + '% of the company.';
 }
 export function founderReply(pitch: Pitch, question: Question) {
+  const real = pitch.startupId ? realCases[pitch.startupId] : undefined;
+  if (real) switch (question) {
+    case 'returns': return real.business + ' As a shareholder, you could profit if you sell your stake for more than you paid. You could also lose your investment.';
+    case 'demand': return pitch.traction;
+    case 'evidence': return real.evidence;
+    case 'risk': return 'Here’s the risk I’d want you to weigh. ' + pitch.risk;
+    case 'terms': return realTerms(pitch);
+  }
   switch (question) {
     case 'returns': return scripts[pitch.name][1] + ' As a shareholder, you could profit if you sell your stake for more than you paid. You could also lose your investment.';
     case 'demand': return pitch.traction;

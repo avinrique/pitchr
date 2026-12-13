@@ -38,7 +38,7 @@ export default function App() {
   return <>
     <div ref={shell} className="shell shell-at-table" inert={intro}>
       <header className="topbar">
-        <div className="brand"><BrandMark/><div><span className="eyebrow">Angel Investor Academy</span><h1>Pitch Roulette</h1></div></div>
+        <div className="brand"><BrandMark/><div><span className="eyebrow">Pitch Roulette · Indian startups</span><h1>Founding Sharks</h1></div></div>
         <div className="header-actions">
           <button ref={wallet} className="bank-trigger" aria-controls="table-ledger" onClick={() => portfolio.current?.showModal()}
             aria-haspopup="dialog" aria-label={'Portfolio, bankroll '+money(bankroll)} disabled={spinning}>

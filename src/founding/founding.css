@@ -177,3 +177,16 @@
 .fs-flat-card span { font-size: clamp(1.2rem, 5vw, 2.4rem); }
 .fs-flat-card strong { font-family: Georgia, serif; font-size: clamp(0.65rem, 2vw, 1rem); }
 .fs-flat-card small { font-size: clamp(0.5rem, 1.4vw, 0.72rem); color: #6b5a3c; }
+
+/* Questions after a table pitch */
+.fs-ask { text-align: left; }
+.fs-ask h3, .fs-ask .fs-eyebrow { text-align: center; }
+.fs-ask > .fs-muted { text-align: center; }
+.fs-asked { display: flex; gap: 6px; align-items: center; justify-content: center; color: var(--fs-cyan); font-weight: 700; font-size: 0.85rem; margin: 0 0 8px; }
+.fs-questions { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; margin-bottom: 12px; }
+.fs-q { text-align: left; font-size: 0.8rem; font-weight: 700; padding: 8px 10px; border-radius: 10px; border: 1px solid var(--fs-line); background: rgba(255,255,255,0.05); display: flex; justify-content: space-between; gap: 6px; align-items: center; }
+.fs-q[aria-pressed='true'] { border-color: var(--fs-gold); background: rgba(255,209,102,0.12); }
+.fs-q:disabled { opacity: 0.4; }
+@media (max-width: 640px) { .fs-questions { grid-template-columns: 1fr; } .fs-q { font-size: 0.76rem; padding: 6px 8px; } }
+
+.fs-sheet-fixed { position: fixed; z-index: 60; text-align: left; }

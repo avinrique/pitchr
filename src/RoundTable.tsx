@@ -3,7 +3,9 @@ import { useReducedMotion } from 'framer-motion';
 import { ArrowUpRight, BookOpen, Columns3, RotateCw } from 'lucide-react';
 import { pitches } from './data';
 import { campaignTarget, investor, pocketsFor, useInvestor } from './investorGame';
-import { FounderComparison, FounderDetail, TermQuiz } from './FounderDesk';
+import { FounderComparison, TermQuiz } from './FounderDesk';
+import { TablePitch } from './founding/TablePitch';
+import { unlockSpeech } from './founding/voice';
 import { cardIndex } from './pitchCardPrint';
 import { PrintedPitchFace } from './PrintedPitchFace';
 import { money, roundLabel } from './Home';
@@ -119,6 +121,7 @@ export function RoundTable({suspended}: {suspended:boolean}) {
   const canPickCard = (id:number) => !suspended && panel === null && renderer !== 'loading' && (playableOffer(id) || (scout && flipTimer.current === null));
   function pickCard(id:number) {
     if (!canPickCard(id)) return;
+    if (scout) unlockSpeech();
     if (allocating) { bank.place(id); return; }
     dealtFrom.current = board.current?.querySelector<HTMLElement>(`[data-table-card="${id}"]`)?.getBoundingClientRect();
     if (revealed.includes(id)) {
@@ -224,6 +227,6 @@ export function RoundTable({suspended}: {suspended:boolean}) {
     {picker && <NumberPicker selected={pick} groups={groups} onPick={n => {bank.call(n);closePicker(true);}} onClose={() => closePicker()}/>}
     {scout && panel === 'compare' && <FounderComparison close={() => setPanel(null)} open={id => { dealtFrom.current = undefined; setPanel(id); }}/>}
     {scout && panel === 'quiz' && <TermQuiz close={() => setPanel(null)}/>}
-    {!suspended && scout && typeof panel === 'number' && revealed.includes(panel) && <FounderDetail key={panel} id={panel} dealtFrom={dealtFrom.current} close={() => setPanel(null)} compare={() => setPanel('compare')}/>}
+    {!suspended && scout && typeof panel === 'number' && revealed.includes(panel) && <TablePitch key={panel} id={panel} close={() => setPanel(null)} compare={() => setPanel('compare')}/>}
   </section>;
 }

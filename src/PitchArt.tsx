@@ -22,7 +22,7 @@ const companyPlates = new Set([
 
 export function pitchArtUrl(pitch: Pitch) {
   const edition = pitch.name.toLowerCase().replaceAll(' ', '-');
-  const plate = companyPlates.has(edition) ? 'companies/' + edition : plateBySector[pitch.sector] ?? 'commerce';
+  const plate = companyPlates.has(edition) ? 'companies/' + edition : plateBySector[pitch.plateSector ?? pitch.sector] ?? 'commerce';
   return import.meta.env.BASE_URL + 'assets/pitches/' + plate + '.webp';
 }
 

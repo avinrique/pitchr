@@ -1,4 +1,4 @@
-import { lazy, Suspense, useEffect, useMemo, useRef, useState } from 'react';
+import { lazy, Suspense, useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import { AnimatePresence, motion } from 'framer-motion';
 import { Captions, CaptionsOff, FastForward, Pause, Play, RotateCcw, SkipForward, Sparkles, Volume2, VolumeX, X } from 'lucide-react';
 import type { StartupGame } from './types.ts';
@@ -10,17 +10,30 @@ import { useSettings, webglAvailable } from './settings.ts';
 import { panel, reactionEmoji, reactionsFor } from './scene/reactions.ts';
 import { Timeline, type Decision } from './Timeline.tsx';
 import { FlatStage } from './FlatStage.tsx';
+import './founding.css';
 
 const PitchRoomScene = lazy(() => import('./scene/PitchRoomScene.tsx').then(m => ({ default: m.PitchRoomScene })));
+
+export interface PitchEndApi {
+  /** Have the founder say a line aloud, with lip sync and subtitles. */
+  say: (text: string) => void;
+  replay: () => void;
+}
 
 interface Props {
   startup: StartupGame;
   onExit: () => void;
   /** Called after the reveal with the player's decision. */
   onDecided?: (decision: Decision) => void;
+  /** Replaces the Invest / Pass step, for example with Pitch Roulette's questions and reserve button. */
+  renderEnd?: (api: PitchEndApi) => ReactNode;
+  /** Label for the close button. */
+  exitLabel?: string;
+  /** Open with the pitch already finished, for founders the player has already heard. */
+  startFinished?: boolean;
 }
 
-export function PitchExperience({ startup, onExit, onDecided }: Props) {
+export function PitchExperience({ startup, onExit, onDecided, renderEnd, exitLabel = 'Leave the pitch room', startFinished = false }: Props) {
   const [settings, update] = useSettings();
   const player = usePitchPlayer(startup, settings.muted);
   const [stage, setStage] = useState<'enter' | 'pitch' | 'after'>(settings.reducedMotion ? 'pitch' : 'enter');
@@ -39,7 +52,11 @@ export function PitchExperience({ startup, onExit, onDecided }: Props) {
     window.setTimeout(() => player.play(), settings.reducedMotion ? 150 : 350);
   };
 
-  useEffect(() => { if (!has3d || settings.reducedMotion) begin(); /* eslint-disable-next-line react-hooks/exhaustive-deps */ }, []);
+  useEffect(() => {
+    if (startFinished) { started.current = true; setStage('pitch'); player.finish(); return; }
+    if (!has3d || settings.reducedMotion) begin();
+    /* eslint-disable-next-line react-hooks/exhaustive-deps */
+  }, []);
   useEffect(() => { update({ muted: player.muted }); }, [player.muted, update]);
   useEffect(() => { if (showTimeline) timelineRef.current?.querySelector<HTMLElement>('h2')?.focus(); }, [showTimeline]);
 
@@ -84,7 +101,7 @@ export function PitchExperience({ startup, onExit, onDecided }: Props) {
           <div><span className="fs-eyebrow">{startup.roundLabel}</span><h2>{startup.pitchName}</h2></div>
         </div>
         <span className="fs-badge" title="Stylised character and original script based on public sources">Dramatisation</span>
-        <button className="fs-icon-btn" onClick={onExit} aria-label="Leave the pitch room"><X size={20} /></button>
+        <button className="fs-icon-btn" onClick={onExit} aria-label={exitLabel}><X size={20} /></button>
       </header>
 
       {stage !== 'after' && (
@@ -127,7 +144,18 @@ export function PitchExperience({ startup, onExit, onDecided }: Props) {
           </div>
         )}
 
-        {stage === 'pitch' && player.status === 'done' && !decision && (
+        {stage === 'pitch' && player.status === 'done' && player.aside && settings.captions && (
+          <div className="fs-subtitle" aria-live="polite">
+            <span className="fs-speaker">The {startup.pitchName} team <em>· dramatised</em></span>
+            <p>{splitWords(player.aside.text).map((w, i) => (
+              <span key={i} className={i < player.aside!.word ? 'fs-said' : i === player.aside!.word ? 'fs-saying' : undefined}>{w.word} </span>
+            ))}</p>
+          </div>
+        )}
+
+        {stage === 'pitch' && player.status === 'done' && renderEnd && renderEnd({ say: player.say, replay: player.replay })}
+
+        {stage === 'pitch' && player.status === 'done' && !decision && !renderEnd && (
           <motion.div className="fs-decide" initial={{ y: 30, opacity: 0 }} animate={{ y: 0, opacity: 1 }}>
             <p className="fs-eyebrow">Your call, investor</p>
             <h3>Would you back {startup.pitchName}?</h3>

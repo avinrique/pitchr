@@ -175,7 +175,11 @@ test('legacy cash, XP, and learned terms carry into a ten-hand campaign with a f
     assert.equal(api.read().journal.length, hand);
     if (hand < 10) {
       api.investor.next();
-      assert.ok(api.read().ids.every(id => !ids.includes(id)));
+      const next = api.read().ids;
+      assert.equal(new Set(next).size, 5);
+      // With eight real startups, the next hand brings in every founder the last hand left out.
+      const left = [0, 1, 2, 3, 4, 5, 6, 7].filter(id => !ids.includes(id));
+      assert.ok(left.every(id => next.includes(id)));
     }
   }
   api = await checkReload(api.read());
@@ -215,14 +219,14 @@ test('two funded offers close at the fixed returns even with a wrong scout quiz'
   api.investor.answer(quiz.answer);
   assert.equal(api.read().xp, 0);
   assert.deepEqual(reachAllocation(api), [0, 2]);
-  api.investor.stake(0, 1000); // Docklight returns $3,400.
-  api.investor.stake(2, 100);  // Pixel Orchard returns $0.
+  api.investor.stake(0, 1000); // Ola (Strong Success, 3x) returns $3,000.
+  api.investor.stake(2, 100);  // Dazo (Failure, 0x) returns $0.
   api.investor.reason(0, 0);
   api.investor.reason(2, 1);
   api.investor.lock();
   const result = api.read();
-  assert.equal(result.bankroll, 1_002_300);
-  assert.deepEqual(result.journal[0].positions.map(p => p.net), [2400, -100]);
+  assert.equal(result.bankroll, 1_001_900);
+  assert.deepEqual(result.journal[0].positions.map(p => p.net), [2000, -100]);
   assert.equal(result.journal[0].quizCorrect, false);
   assert.equal(result.xp, 16);
 });
@@ -296,9 +300,9 @@ test('reduced-motion presentation uses its own total deadline and older spins ke
   assert.equal(restored.read().pocket, 2);
 });
 
-test('Switchyard Lens pays a whole-dollar gross of $62 for a $15 investment at 4.1×', async () => {
+test('Get-A-Whey pays a whole-dollar gross of $30 for a $15 investment at 2×', async () => {
   const api = await start();
-  assert.equal(api.positionNet(11, 15), 47);
+  assert.equal(api.positionNet(7, 15), 15);
 });
 
 test('flipping an offered founder reveals it once across visits and the next deal starts face down', async () => {
@@ -383,7 +387,7 @@ test('a different pocket for the called company pre-fills one editable position 
   api.investor.lock();
   api = await checkReload(api.read());
   api.investor.lock();
-  assert.equal(api.read().bankroll, 1_000_240);
+  assert.equal(api.read().bankroll, 1_000_200);
   assert.equal(api.read().journal.length, 1);
   assert.equal(api.read().journal[0].callStake, 500);
   assert.equal(api.read().journal[0].positions[1].stake, 100);
@@ -396,7 +400,7 @@ for (const { pocket, choice, expectedSecond, expectedStakes } of [
   { pocket: 0, choice: 0, expectedSecond: 0, expectedStakes: { 0: 30 } },
   { pocket: 0, choice: 2, expectedSecond: 2, expectedStakes: {} },
 ]) {
-  test(`a call on Docklight landing on ${pocket} with choice ${choice ?? 'automatic'} only funds the called founder`, async () => {
+  test(`a call on Ola landing on ${pocket} with choice ${choice ?? 'automatic'} only funds the called founder`, async () => {
     let api = await knownWheel();
     api.investor.call(0);
     api.investor.setCallStake(30);
@@ -430,7 +434,7 @@ test('an older settled hand restores the original receipt, cash, and XP without 
   delete saved.callStake;
   delete saved.revealed;
   delete saved.journal[0].callStake;
-  values.set('pitch-roulette-investor-v1', JSON.stringify(saved));
+  values.set('founding-sharks-investor-v1', JSON.stringify(saved));
   api = await reload();
   api.investor.lock();
   assert.deepEqual(api.read(), {
@@ -441,7 +445,7 @@ test('an older settled hand restores the original receipt, cash, and XP without 
 test('saved reveals must be unique current offers and a saved chip amount must fit a valid call', async () => {
   const api = await knownWheel();
   const base = api.read();
-  const key = 'pitch-roulette-investor-v1';
+  const key = 'founding-sharks-investor-v1';
   for (const fields of [
     { revealed: [0, 0] }, { revealed: [99] }, { revealed: null }, { callStake: 15 },
     { pick: 0, callStake: -3 }, { pick: 0, callStake: 0.5 }, { pick: 0, callStake: 250_001 },

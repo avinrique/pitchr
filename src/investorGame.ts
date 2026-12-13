@@ -43,7 +43,7 @@ export interface InvestorState {
   journal: HandRecord[];
 }
 
-const saveKey = 'pitch-roulette-investor-v1';
+const saveKey = 'founding-sharks-investor-v1';
 const initialFund = 1_000_000;
 export const campaignLength = 10;
 export const campaignTarget = (start: number) => Math.ceil(start * 1.25);
@@ -89,17 +89,25 @@ export function calledFounder(ids: number[], reserved: number | null, pick: numb
 
 function newHand(round: number, start: number, journal: HandRecord[]) {
   const previous = journal.at(-1)?.ids ?? [];
-  const candidates = pitches.map(p => p.id).filter(id => !previous.includes(id));
-  for (let i = candidates.length - 1; i > 0; i--) {
-    const j = Math.floor(Math.random() * (i + 1));
-    [candidates[i], candidates[j]] = [candidates[j], candidates[i]];
-  }
+  const shuffle = (list: number[]) => {
+    for (let i = list.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [list[i], list[j]] = [list[j], list[i]];
+    }
+    return list;
+  };
   // Prefer founders seen least this campaign. The shuffle breaks ties.
   const appearances = new Map<number, number>();
   for (const hand of journal) {
     for (const id of hand.ids) appearances.set(id, (appearances.get(id) ?? 0) + 1);
   }
-  candidates.sort((a, b) => (appearances.get(a) ?? 0) - (appearances.get(b) ?? 0));
+  const bySeen = (a: number, b: number) => (appearances.get(a) ?? 0) - (appearances.get(b) ?? 0);
+  const ids = pitches.map(p => p.id);
+  // Founders left out of the last hand come first. A small deck tops up with the least-seen of the rest.
+  const candidates = [
+    ...shuffle(ids.filter(id => !previous.includes(id))).sort(bySeen),
+    ...shuffle(ids.filter(id => previous.includes(id))).sort(bySeen),
+  ];
   return {
     phase: 'scout' as const, ids: candidates.slice(0, 5), revealed: [], interviews: {}, round, start,
     reserved: null, pick: null, callStake: 0, pocket: null, spinEndAt: 0, second: null, stakes: {}, reasons: {}, quizAnswer: null,

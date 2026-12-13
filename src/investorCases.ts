@@ -1,5 +1,6 @@
 import { pitches, type Term } from './data.ts';
 import { scenarios } from './scenarios.ts';
+import { realCases, realStory } from './founding/realDeck.ts';
 
 export interface InvestorCase {
   story: string;
@@ -249,6 +250,10 @@ const files: Record<string, CaseFile> = {
 
 export function caseFor(id: number): InvestorCase {
   const pitch = pitches[id];
+  const real = pitch?.startupId ? realCases[pitch.startupId] : undefined;
+  if (pitch?.startupId && real) {
+    return { story: realStory(pitch.startupId), multiple: pitch.multiple, evidence: real.evidence, reasons: [...real.reasons], supported: real.supported, feedback: real.feedback };
+  }
   const file = pitch && files[pitch.name];
   if (!file) throw new RangeError(`Unknown pitch ${id}`);
   const { future, closing, multiple, evidence, reasons, supported, feedback } = file;

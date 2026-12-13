@@ -3,6 +3,8 @@ import { motion } from 'framer-motion';
 import type { StartupGame } from './types.ts';
 import { formatDate, judge, publisherOf, verifiedOn, type Decision, type Research } from './research.ts';
 
+const cap = (s: string) => s.charAt(0).toUpperCase() + s.slice(1);
+
 export type { Decision } from './research.ts';
 
 const verdictText = {
@@ -15,13 +17,13 @@ const ratingClass: Record<string, string> = {
   'Strong Success': 'strong', Success: 'success', Uncertain: 'uncertain', Failure: 'failure',
 };
 
-interface Props { startup: StartupGame; research: Research; decision: Decision; onDone: () => void; doneLabel?: string }
+interface Props { startup: StartupGame; research: Research; decision: Decision; onDone: () => void; doneLabel?: string; decided?: boolean }
 
-export function Timeline({ startup, research: r, decision, onDone, doneLabel = 'Back to the table' }: Props) {
+export function Timeline({ startup, research: r, decision, onDone, doneLabel = 'Back to the table', decided = true }: Props) {
   const verdict = judge(decision, r.goldStandard.rating);
   const funding = r.roundType === 'shark-tank'
     ? { title: `Shark Tank India, Season ${r.season}`, date: r.airDate ? formatDate(r.airDate) : 'Season 1 (2021–22)', body: `${r.dealText?.replace(/\.$/, '')}.`, extra: r.dealClosedNote }
-    : { title: `${r.roundType === 'angel' ? 'Angel' : 'Seed'} round`, date: r.roundDate ?? '', body: `${r.roundAmountText?.replace(/\.$/, '')}. Investors: ${r.investors.join(', ')}.`, extra: undefined };
+    : { title: `${r.roundType === 'angel' ? 'Angel' : 'Seed'} round`, date: r.roundDate ?? '', body: `${cap(r.roundAmountText?.replace(/\.$/, '') ?? '')}. Investors: ${r.investors.join(', ')}.`, extra: undefined };
 
   return (
     <motion.section className="fs-timeline" initial={{ y: 40, opacity: 0 }} animate={{ y: 0, opacity: 1 }} transition={{ duration: 0.45 }}
@@ -29,9 +31,9 @@ export function Timeline({ startup, research: r, decision, onDone, doneLabel = '
       <header className="fs-tl-head">
         <p className="fs-eyebrow">Past to present</p>
         <h2 id="fs-timeline-title" tabIndex={-1}>What really happened to {startup.pitchName}</h2>
-        <div className={`fs-verdict fs-verdict-${verdict}`}>
+        {decided && <div className={`fs-verdict fs-verdict-${verdict}`}>
           <span>You {decision === 'invest' ? 'invested' : 'passed'}.</span> <strong>{verdictText[verdict]}</strong>
-        </div>
+        </div>}
         <div className={`fs-rating fs-rating-${ratingClass[r.goldStandard.rating]}`}>
           <span className="fs-rating-label">Gold Standard</span>
           <strong>{r.goldStandard.rating}</strong>

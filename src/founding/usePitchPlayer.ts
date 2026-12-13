@@ -25,6 +25,8 @@ export function usePitchPlayer(startup: StartupGame, initiallyMuted: boolean) {
   const [muted, setMuted] = useState(initiallyMuted);
   const [voiceName, setVoiceName] = useState<string | null>(null);
   const [voicesReady, setVoicesReady] = useState(false);
+  /** A one-off line spoken after the pitch, such as an answer to an investor's question. */
+  const [aside, setAside] = useState<{ text: string; word: number } | null>(null);
   const live = useRef<LiveSpeech>({ speaking: false, word: '', wordStartedAt: 0, rate: startup.voice.rate, seg: 0 });
   const gapTimer = useRef<number | undefined>(undefined);
   const statusRef = useRef(status);
@@ -95,6 +97,7 @@ export function usePitchPlayer(startup: StartupGame, initiallyMuted: boolean) {
   }, [narrator]);
 
   const jump = useCallback((seg: number) => {
+    setAside(null);
     narrator.stop();
     clearTimeout(gapTimer.current);
     live.current.speaking = false;
@@ -123,8 +126,25 @@ export function usePitchPlayer(startup: StartupGame, initiallyMuted: boolean) {
     if (statusRef.current === 'playing') speakFrom(posRef.current, next);
   }, [speakFrom]);
 
+  const say = useCallback((text: string) => {
+    narrator.stop();
+    clearTimeout(gapTimer.current);
+    setAside({ text, word: -1 });
+    narrator.speak(text, startup.voice, startup.id, mutedRef.current, 0, {
+      onWord: (index, at) => {
+        const w = splitWords(text)[index];
+        live.current.speaking = true;
+        live.current.word = w?.word ?? '';
+        live.current.wordStartedAt = at;
+        setAside(a => (a && a.text === text ? { text, word: index } : a));
+      },
+      onEnd: () => { window.setTimeout(() => { live.current.speaking = false; }, 200); },
+    });
+    setVoiceName(narrator.voiceName);
+  }, [narrator, startup]);
+
   return {
-    status, pos, muted, voiceName, voicesReady, live,
+    status, pos, muted, voiceName, voicesReady, live, aside, say,
     segment: segments[pos.seg]!, lineText: lineText(pos),
     play, pause, replay, skip, finish, jump, toggleMute,
   };
