@@ -10,6 +10,7 @@ import { researchById } from './founding/research';
 import { startupById } from './founding/startups';
 import './founding/founding.css';
 import './investor-slip.css';
+import { ResultBurst } from './ResultBurst';
 
 const percent = new Intl.NumberFormat('en-US', { style: 'percent', maximumFractionDigits: 1 });
 const signedMoney = (amount: number) => (amount > 0 ? '+' : '') + money(amount);
@@ -130,6 +131,8 @@ export function InvestorReview() {
           {journal.map(hand => <option key={hand.round} value={hand.round}>Round {roundLabel(hand.round)}</option>)}
         </select></label>}
     </header>
+    <ResultBurst key={'burst-' + latest.round} net={latest.end - latest.start}
+      label={finished ? (latest.end >= campaignTarget(campaignStart) ? 'Fund target reached!' : 'Campaign over') : undefined}/>
     {finished && <CampaignReport start={campaignStart} journal={journal}/>}
     <RoundReceipt key={selected.round} hand={selected}/>
     <footer className="slip-review-close">

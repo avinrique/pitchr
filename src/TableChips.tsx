@@ -1,3 +1,4 @@
+import { sfx } from './sfx';
 import type { CSSProperties } from 'react';
 import { money } from './Home';
 import './table-chips.css';
@@ -72,6 +73,7 @@ export function flyChips(board: HTMLElement, from: HTMLElement, to: HTMLElement,
   const view = board.ownerDocument.defaultView;
   if (!view || typeof board.animate !== 'function' || view.matchMedia?.('(prefers-reduced-motion: reduce)').matches
     || !Number.isFinite(amount) || amount <= 0) return noop;
+  window.setTimeout(sfx.chip, options.delay ?? 0);
 
   const room = board.getBoundingClientRect();
   if (!room.width || !room.height || !board.offsetWidth || !board.offsetHeight) return noop;

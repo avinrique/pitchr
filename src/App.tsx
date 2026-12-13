@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
-import { ArrowLeft, BookOpen, Users, Wallet } from 'lucide-react';
+import { ArrowLeft, BookOpen, Users, Wallet, Volume2, VolumeX } from 'lucide-react';
 import { BrandMark, money } from './Home';
 import { RoundTable } from './RoundTable';
 import { useInvestor } from './investorGame';
@@ -10,6 +10,7 @@ import { Intro } from './Intro';
 import { SketchfabWheel } from './SketchfabWheel';
 import { PortfolioCard } from './PortfolioCard';
 import { CoinBalance } from './CoinBalance';
+import { setSfxEnabled, useSfxEnabled } from './sfx';
 import { Multiplayer } from './multiplayer/Multiplayer';
 import { mp } from './multiplayer/api';
 
@@ -49,6 +50,7 @@ export default function App() {
             <Wallet size={18}/><CoinBalance value={bankroll} anchor={wallet}/></button>}
           <button className="button" disabled={spinning} onClick={() => { setMulti(!multi); setGlossary(false); }} aria-pressed={multi}>
             {multi ? <ArrowLeft size={17}/> : <Users size={17}/>} {multi ? 'Solo game' : 'Multiplayer'}</button>
+          <SoundToggle/>
           <button className="button learn-trigger" disabled={spinning} onClick={() => setGlossary(!glossary)}>
             {glossary ? <ArrowLeft size={17}/> : <BookOpen size={17}/>} {glossary ? 'Back' : 'Learn'}</button>
         </div>
@@ -67,4 +69,11 @@ export default function App() {
     </div>
     {intro && <Intro onDone={finishIntro} shell={shell}/>}
   </>;
+}
+
+function SoundToggle() {
+  const on = useSfxEnabled();
+  return <button className="button sound-toggle" onClick={() => setSfxEnabled(!on)} aria-pressed={on}
+    aria-label={on ? 'Sound effects on' : 'Sound effects off'} title={on ? 'Turn sound effects off' : 'Turn sound effects on'}>
+    {on ? <Volume2 size={17}/> : <VolumeX size={17}/>}</button>;
 }

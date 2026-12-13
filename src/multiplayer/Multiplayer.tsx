@@ -9,6 +9,8 @@ import { PitchPopup } from '../founding/PitchPopup.tsx';
 import { Timeline } from '../founding/Timeline.tsx';
 import { mp, useCountdown, useRoom, type RoomPlayer, type RoomView, type Seat } from './api';
 import { Leaderboard } from './Leaderboard';
+import { sfx } from '../sfx';
+import { ResultBurst } from '../ResultBurst';
 import { AvatarFace } from '../avatar/AvatarFace.tsx';
 import { AvatarEditor } from '../avatar/AvatarEditor.tsx';
 import { loadLook, randomLook, saveLook, type AvatarLook } from '../avatar/avatar.ts';
@@ -151,7 +153,8 @@ function DecidePhase({ room, seat, me, seconds }: { room: RoomView; seat: Seat; 
   const max = Math.max(MIN_STAKE, Math.floor(me.coins / STEP) * STEP);
   const [amount, setAmount] = useState(Math.min(1000, max));
   const [error, setError] = useState('');
-  const send = (invest: boolean) => mp.decide(seat, invest, amount).catch(e => setError(e.message));
+  const send = (invest: boolean) => { sfx.lock(); return mp.decide(seat, invest, amount).catch(e => setError(e.message)); };
+  useEffect(() => { if (seconds !== null && seconds > 0 && seconds <= 5 && !me.decided) sfx.tick(); }, [seconds, me.decided]);
   return <div className="mp-panel mp-decide">
     <span className="eyebrow">Your secret call · {seconds ?? 0}s left</span>
     <h3>Would you back {startup.pitchName}?</h3>
@@ -177,6 +180,7 @@ function RevealPhase({ room, seat }: { room: RoomView; seat: Seat }) {
   const mine = last.results.find(r => r.playerId === room.you);
   const isHost = room.hostId === room.you;
   return <div className="mp-panel mp-reveal">
+    {mine && <ResultBurst net={mine.net} label={mine.invest ? undefined : mine.good ? 'Smart pass!' : 'You sat this one out'} />}
     <span className="eyebrow">The Gold Standard</span>
     <h3>{startup.pitchName}: {last.rating} ({last.multiplier}×)</h3>
     {research && <p className="mp-muted">{research.goldStandard.reason}</p>}
@@ -205,7 +209,10 @@ function RevealPhase({ room, seat }: { room: RoomView; seat: Seat }) {
 
 function FinalPhase({ room, onLeave }: { room: RoomView; onLeave: () => void }) {
   const ranked = [...room.players].sort((a, b) => b.coins - a.coins || b.correct - a.correct);
+  useEffect(() => { sfx.fanfare(); }, []);
+  const mine = ranked.findIndex(p => p.id === room.you);
   return <div className="mp-panel">
+    {mine >= 0 && <ResultBurst sound={false} net={ranked[mine].coins - 10_000} label={mine === 0 ? 'You topped the table!' : `You finished #${mine + 1}`} />}
     <ol className="mp-final">{ranked.map((p, i) => <li key={p.id} data-you={p.id === room.you || undefined}>
       <span className="mp-rank">{i === 0 ? <Trophy size={18} /> : i + 1}</span><Avatar player={p} />
       <strong>{p.name}</strong>

@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { motion } from 'framer-motion';
 import { ArrowLeft, Check, MessageCircleQuestion } from 'lucide-react';
 import { pitches } from '../data';
@@ -6,6 +6,7 @@ import { investor, roomFor, useInvestor } from '../investorGame';
 import { founderReply, interviewLimit, questions, type Question } from '../interviewScript';
 import { startupById } from './startups.ts';
 import { loadLook } from '../avatar/avatar.ts';
+import { sfx } from '../sfx';
 import { PitchPopup } from './PitchPopup.tsx';
 import { pitchArtUrl } from '../PitchArt';
 import './founding.css';
@@ -27,6 +28,7 @@ export function TablePitch({ id, close, compare }: { id: number; close: () => vo
   const startup = startupById(pitch.startupId ?? '');
   const asked = useInvestor(state => state.interviews[id]) ?? empty;
   const [current, setCurrent] = useState<Question | null>(null);
+  useEffect(() => { sfx.flip(); }, []);
   if (!startup) return null;
   const remaining = interviewLimit - asked.length;
 
