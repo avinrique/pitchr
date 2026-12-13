@@ -1,7 +1,7 @@
 .mp { display: grid; gap: 16px; margin: 0 0 24px; }
 .mp-lobby { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: start; }
 @media (max-width: 860px) { .mp-lobby { grid-template-columns: minmax(0, 1fr); } }
-.mp-panel { padding: 20px; border-radius: 18px; background: rgba(10, 18, 44, 0.78); border: 1px solid rgba(201, 163, 90, 0.35); color: #f4f1e6; display: grid; gap: 12px; }
+.mp-panel { padding: 20px; border-radius: 18px; background: rgba(10, 18, 44, 0.78); border: 1px solid rgba(201, 163, 90, 0.35); color: #f4f1e6; display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; }
 .mp-panel h2 { margin: 0; font-family: Georgia, serif; font-size: 2rem; }
 .mp-panel h3 { margin: 0; font-size: 1.25rem; display: flex; align-items: center; gap: 8px; }
 .mp-panel p { margin: 0; }
@@ -55,3 +55,4 @@
 @keyframes mp-blink { 50% { opacity: 0.6; } }
 @keyframes mp-rot { to { transform: rotate(360deg); } }
 @media (prefers-reduced-motion: reduce) { .mp *, .mp-timer { animation: none !important; } }
+.lb-who { display: inline-flex; align-items: center; gap: 8px; }

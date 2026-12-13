@@ -65,3 +65,12 @@
 
 @media (prefers-reduced-motion: reduce) { .cp-layer *, .cp-layer *::before { animation: none !important; } }
 .cp-layer[data-reduced] *, .cp-layer[data-reduced] *::before { animation: none !important; }
+
+/* Investors watching from the front row of the card */
+.cp-audience { position: absolute; left: 8px; right: 8px; bottom: 6px; z-index: 2; display: flex; justify-content: flex-end; gap: 6px; margin: 0; padding: 0; list-style: none; pointer-events: none; }
+.cp-audience li { display: flex; flex-direction: column; align-items: center; gap: 1px; }
+.cp-audience span { max-width: 56px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 0.62rem; font-weight: 700; color: #fff; text-shadow: 0 1px 2px rgba(0,0,0,0.7); }
+.cp-audience .cp-react { animation: cp-nod 2.4s ease-in-out infinite; }
+@keyframes cp-nod { 0%, 70%, 100% { transform: translateY(0) rotate(0); } 78% { transform: translateY(-3px) rotate(-4deg); } 86% { transform: translateY(1px) rotate(3deg); } }
+.cp-layer[data-reduced] .cp-audience .cp-react { animation: none; }
+@media (prefers-reduced-motion: reduce) { .cp-audience .cp-react { animation: none; } }

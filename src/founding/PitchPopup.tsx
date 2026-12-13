@@ -5,6 +5,7 @@ import type { Gesture, StartupGame } from './types.ts';
 import { usePitchPlayer } from './usePitchPlayer.ts';
 import { splitWords } from './voice.ts';
 import { useSettings } from './settings.ts';
+import { AvatarFace } from '../avatar/AvatarFace.tsx';
 import './pitchPopup.css';
 
 /** Stylised presenters adapted from the Cashflow game's characters. They are not likenesses of the real founders. */
@@ -28,6 +29,8 @@ interface Props {
   sector: string;
   onClose: () => void;
   renderEnd: (api: PitchEndApi) => ReactNode;
+  /** Investors watching the pitch, shown along the bottom of the card. */
+  audience?: { id: string; name: string; look: unknown }[];
 }
 
 interface Place { left: number; top: number; width: number; height: number; fromX: number; fromY: number; fromScale: number }
@@ -43,7 +46,7 @@ function placeOver(selector: string | undefined): Place {
 }
 
 /** The opened table card becomes the pitch: the founder walks into the card and pitches aloud in one go. */
-export function PitchPopup({ startup, originSelector, art, sector, onClose, renderEnd }: Props) {
+export function PitchPopup({ startup, originSelector, art, sector, onClose, renderEnd, audience = [] }: Props) {
   const [settings, update] = useSettings();
   const reduced = settings.reducedMotion;
   const player = usePitchPlayer(startup, false);
@@ -114,6 +117,12 @@ export function PitchPopup({ startup, originSelector, art, sector, onClose, rend
             {walk === 'here' && !done && icon && <span key={`i${seg}`} className="cp-hand" aria-hidden="true">{icon}</span>}
           </div>
           {walk !== 'here' && <p className="cp-walking">Here comes the founder…</p>}
+          {audience.length > 0 && <ul className="cp-audience" aria-label="Investors watching">
+            {audience.map((a, i) => <li key={a.id} className={walk === 'here' && !done ? 'cp-react' : undefined}
+              style={{ animationDelay: `${(i * 0.37 + seg * 0.11) % 1.2}s` }}>
+              <AvatarFace look={a.look} size={38} title={a.name} /><span>{a.name}</span>
+            </li>)}
+          </ul>}
         </div>
 
         <div className="cp-body">

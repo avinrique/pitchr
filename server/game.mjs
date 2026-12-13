@@ -46,8 +46,20 @@ export function createRoom({ name, avatar, isPublic = false, now, random = Math.
   };
 }
 
+const LOOK_LIMITS = { skin: 6, hair: 7, hairColor: 4, outfit: 5, outfitColor: 6, accessory: 6, expression: 4 };
+/** Keeps only known avatar fields with in-range whole numbers, so players can't push anything else to others. */
+export function cleanAvatar(value) {
+  if (!value || typeof value !== 'object') return null;
+  const out = {};
+  for (const [key, limit] of Object.entries(LOOK_LIMITS)) {
+    const n = Number(value[key]);
+    out[key] = Number.isInteger(n) && n >= 0 && n < limit ? n : 0;
+  }
+  return out;
+}
+
 function newPlayer(name, avatar, now, random) {
-  return { id: makeToken(random).slice(0, 8), token: makeToken(random), name: cleanName(name), avatar: avatar ?? null,
+  return { id: makeToken(random).slice(0, 8), token: makeToken(random), name: cleanName(name), avatar: cleanAvatar(avatar),
     coins: START_COINS, connected: true, lastSeen: now, watched: false, decision: null, correct: 0, joinedAt: now };
 }
 

@@ -5,9 +5,18 @@ import { pitches } from '../data';
 import { investor, roomFor, useInvestor } from '../investorGame';
 import { founderReply, interviewLimit, questions, type Question } from '../interviewScript';
 import { startupById } from './startups.ts';
+import { loadLook } from '../avatar/avatar.ts';
 import { PitchPopup } from './PitchPopup.tsx';
 import { pitchArtUrl } from '../PitchArt';
 import './founding.css';
+
+/** In solo play you watch alone: show your own investor (made in the multiplayer lobby) in the front row. */
+function soloAudience() {
+  let name = 'You';
+  try { name = localStorage.getItem('founding-sharks-name') || 'You'; } catch { /* optional */ }
+  const look = loadLook();
+  return look ? [{ id: 'me', name, look }] : [];
+}
 
 const choices = Object.keys(questions) as Question[];
 const empty: Question[] = [];
@@ -21,7 +30,7 @@ export function TablePitch({ id, close, compare }: { id: number; close: () => vo
   if (!startup) return null;
   const remaining = interviewLimit - asked.length;
 
-  return <PitchPopup startup={startup} originSelector={`[data-table-card="${id}"]`} art={pitchArtUrl(pitch)} sector={pitch.plateSector ?? pitch.sector} onClose={close} renderEnd={({ say }) => (
+  return <PitchPopup startup={startup} originSelector={`[data-table-card="${id}"]`} art={pitchArtUrl(pitch)} sector={pitch.plateSector ?? pitch.sector} onClose={close} audience={soloAudience()} renderEnd={({ say }) => (
     <motion.div className="fs-decide fs-ask" initial={{ y: 30, opacity: 0 }} animate={{ y: 0, opacity: 1 }}>
       <p className="fs-eyebrow">{pitch.plateSector ?? pitch.sector} · {roomFor(id).label}</p>
       <h3>Ask the founder</h3>

@@ -9,6 +9,10 @@ import { PitchPopup } from '../founding/PitchPopup.tsx';
 import { Timeline } from '../founding/Timeline.tsx';
 import { mp, useCountdown, useRoom, type RoomPlayer, type RoomView, type Seat } from './api';
 import { Leaderboard } from './Leaderboard';
+import { AvatarFace } from '../avatar/AvatarFace.tsx';
+import { AvatarEditor } from '../avatar/AvatarEditor.tsx';
+import { loadLook, randomLook, saveLook, type AvatarLook } from '../avatar/avatar.ts';
+import '../avatar/avatar.css';
 import '../founding/founding.css';
 import './multiplayer.css';
 
@@ -16,10 +20,8 @@ const nameKey = 'founding-sharks-name';
 const MIN_STAKE = 100, STEP = 50;
 const pitchFor = (startupId: string) => pitches.find(p => p.startupId === startupId)!;
 
-function Avatar({ player, size = 36 }: { player: Pick<RoomPlayer, 'name'>; size?: number }) {
-  const initials = player.name.split(/\s+/).map(w => w[0]).join('').slice(0, 2).toUpperCase();
-  let h = 0; for (const c of player.name) h = (h * 31 + c.charCodeAt(0)) % 360;
-  return <span className="mp-avatar" style={{ width: size, height: size, background: `hsl(${h} 55% 42%)` }} aria-hidden="true">{initials}</span>;
+function Avatar({ player, size = 40 }: { player: Pick<RoomPlayer, 'name' | 'avatar'>; size?: number }) {
+  return <AvatarFace look={player.avatar} size={size} title={player.name} />;
 }
 
 /** Play with 2 to 6 people: everyone hears the same pitch, decides in secret before the timer runs out, then sees the results together. */
@@ -76,8 +78,10 @@ function PlayerStrip({ room }: { room: RoomView }) {
 function MultiplayerLobby({ onSeat }: { onSeat: (s: Seat) => void }) {
   const [name, setName] = useState(() => { try { return localStorage.getItem(nameKey) ?? ''; } catch { return ''; } });
   const [code, setCode] = useState(() => new URLSearchParams(location.search).get('room') ?? '');
+  const [look, setLook] = useState<AvatarLook>(() => loadLook() ?? randomLook());
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState('');
+  const changeLook = (l: AvatarLook) => { setLook(l); saveLook(l); };
   const run = async (fn: () => Promise<Seat>) => {
     if (!name.trim()) { setError('Enter your investor name first.'); return; }
     try { localStorage.setItem(nameKey, name.trim()); } catch { /* optional */ }
@@ -89,14 +93,14 @@ function MultiplayerLobby({ onSeat }: { onSeat: (s: Seat) => void }) {
       <span className="eyebrow">Multiplayer · 2 to 6 investors</span>
       <h2>Play with friends</h2>
       <p className="mp-muted">Everyone hears the same founder, decides in secret within 30 seconds, then sees who called it right. Gold Coins have no cash value.</p>
-      <label className="mp-field">Your investor name<input value={name} maxLength={20} onChange={e => setName(e.target.value)} placeholder="e.g. Priya" /></label>
+      <AvatarEditor look={look} name={name} onChange={changeLook} onName={setName} />
       <div className="mp-actions">
-        <button className="button button-primary" disabled={busy} onClick={() => run(() => mp.create(name, null, false))}><Users size={16} /> Create private room</button>
-        <button className="button" disabled={busy} onClick={() => run(() => mp.quick(name, null))}><Globe2 size={16} /> Quick match (public)</button>
+        <button className="button button-primary" disabled={busy} onClick={() => run(() => mp.create(name, look, false))}><Users size={16} /> Create private room</button>
+        <button className="button" disabled={busy} onClick={() => run(() => mp.quick(name, look))}><Globe2 size={16} /> Quick match (public)</button>
       </div>
       <div className="mp-join">
         <label className="mp-field">Room code<input value={code} maxLength={6} onChange={e => setCode(e.target.value.toUpperCase())} placeholder="ABC123" /></label>
-        <button className="button" disabled={busy || code.length < 6} onClick={() => run(() => mp.join(code, name, null))}>Join</button>
+        <button className="button" disabled={busy || code.length < 6} onClick={() => run(() => mp.join(code, name, look))}>Join</button>
       </div>
       {error && <p className="mp-error" role="alert">{error}</p>}
     </div>
@@ -137,6 +141,7 @@ function PitchPhase({ room, seat, me }: { room: RoomView; seat: Seat; me: RoomPl
     <p>{startup.pitchName} is pitching.</p>
     {!open && <p className="mp-muted">Waiting for the others to finish listening…</p>}
     {open && <PitchPopup startup={startup} art={pitchArtUrl(pitch)} sector={pitch.plateSector ?? pitch.sector}
+      audience={room.players.map(p => ({ id: p.id, name: p.id === room.you ? 'You' : p.name, look: p.avatar }))}
       onClose={() => { heard(); setOpen(false); }} renderEnd={() => <Heard onHeard={heard} />} />}
   </div>;
 }

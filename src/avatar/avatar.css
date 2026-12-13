@@ -1,0 +1,15 @@
+.avatar-face { display: block; flex: none; }
+.av-editor { display: grid; grid-template-columns: 190px minmax(0, 1fr); gap: 18px; align-items: start; min-width: 0; max-width: 100%; }
+.av-preview { display: grid; justify-items: center; gap: 10px; min-width: 0; position: sticky; top: 12px; }
+@media (max-width: 640px) { .av-editor { grid-template-columns: minmax(0, 1fr); } .av-preview { position: static; } }
+.av-name { display: grid; gap: 4px; width: 100%; font-size: 0.82rem; color: #c9d2ee; }
+.av-name input { font: inherit; font-size: 16px; padding: 9px 11px; border-radius: 10px; border: 1px solid rgba(201, 163, 90, 0.5); background: rgba(255, 255, 255, 0.06); color: #fff; width: 100%; min-width: 0; box-sizing: border-box; }
+.av-rows { display: grid; gap: 10px; }
+.av-row { border: 0; margin: 0; padding: 0; }
+.av-row legend { font-size: 0.78rem; font-weight: 800; color: #a9b6d6; margin-bottom: 5px; }
+.av-options { display: flex; flex-wrap: wrap; gap: 6px; }
+.av-swatch { width: 34px; height: 34px; border-radius: 50%; border: 2px solid rgba(255, 255, 255, 0.25); cursor: pointer; }
+.av-swatch[aria-pressed='true'] { border-color: #ffd166; box-shadow: 0 0 0 2px #ffd166; }
+.av-pill { font: inherit; font-size: 0.82rem; min-height: 34px; padding: 4px 11px; border-radius: 999px; border: 1px solid rgba(255, 255, 255, 0.2); background: transparent; color: #f4f1e6; cursor: pointer; }
+.av-pill[aria-pressed='true'] { background: #ffd166; color: #1b1300; border-color: #ffd166; }
+.av-swatch:focus-visible, .av-pill:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }

@@ -118,3 +118,12 @@ test('rank change compares with last week (weekly) or with a day ago (all-time)'
   const all = g.leaderboard('all', list, now);
   assert.deepEqual(all.map(e => [e.name, e.change]), [['Chitra', null], ['Bharat', -1], ['Asha', -1]]);
 });
+
+test('avatars are cleaned before other players see them', async () => {
+  const game = await import('../server/game.mjs');
+  assert.deepEqual(game.cleanAvatar({ skin: 3, hair: 99, hairColor: '1', outfit: -1, outfitColor: 2.5, accessory: 5, expression: 3, evil: '<script>' }),
+    { skin: 3, hair: 0, hairColor: 1, outfit: 0, outfitColor: 0, accessory: 5, expression: 3 });
+  assert.equal(game.cleanAvatar('nope'), null);
+  const room = game.createRoom({ name: 'Asha', avatar: { skin: 9 }, now: 0, random: () => 0.5 });
+  assert.equal(room.players[0].avatar.skin, 0);
+});

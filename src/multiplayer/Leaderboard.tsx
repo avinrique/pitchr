@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react';
+import { AvatarFace } from '../avatar/AvatarFace.tsx';
 import { ArrowDown, ArrowUp, Minus, Trophy } from 'lucide-react';
 import { money } from '../Home';
 import { mp, type BoardEntry } from './api';
@@ -25,7 +26,7 @@ export function Leaderboard() {
     {rows && rows.length > 0 && <table className="mp-results">
       <thead><tr><th>#</th><th>Investor</th><th>Net worth</th><th>Return</th><th>Right calls</th></tr></thead>
       <tbody>{rows.map(r => <tr key={r.name}>
-        <td>{r.rank} <Change value={r.change ?? null} /></td><td>{r.name}</td><td>{money(r.coins)}</td>
+        <td>{r.rank} <Change value={r.change ?? null} /></td><td><span className="lb-who"><AvatarFace look={r.avatar} size={30} title={r.name} />{r.name}</span></td><td>{money(r.coins)}</td>
         <td className={r.returnPct >= 0 ? 'mp-up' : 'mp-down'}>{r.returnPct >= 0 ? '+' : ''}{r.returnPct}%</td><td>{r.correct}/{r.rounds}</td>
       </tr>)}</tbody>
     </table>}
