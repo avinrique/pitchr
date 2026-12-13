@@ -1,0 +1,167 @@
+// Founding Sharks multiplayer server. No dependencies: Node's http module, JSON over POST,
+// and Server-Sent Events for live room updates. Run with `npm run server` (port 8787).
+import { createServer } from 'node:http';
+import { readFile, writeFile, mkdir } from 'node:fs/promises';
+import { existsSync } from 'node:fs';
+import { extname, join, normalize } from 'node:path';
+import { fileURLToPath } from 'node:url';
+import * as game from './game.mjs';
+
+const PORT = Number(process.env.PORT ?? 8787);
+const root = fileURLToPath(new URL('..', import.meta.url));
+const distDir = join(root, 'dist');
+const dataFile = process.env.RESULTS_FILE ?? join(root, 'server', 'data', 'results.json');
+
+const rooms = new Map();           // code -> room
+const streams = new Map();         // code -> Set<{ res, playerId }>
+let results = [];                  // finished games, newest last
+try { results = JSON.parse(await readFile(dataFile, 'utf8')); } catch { results = []; }
+
+async function saveResult(room) {
+  results.push({ code: room.code, finishedAt: Date.now(), isPublic: room.isPublic, standings: game.standings(room) });
+  results = results.slice(-5000);
+  await mkdir(join(dataFile, '..'), { recursive: true });
+  await writeFile(dataFile, JSON.stringify(results));
+}
+
+function broadcast(room) {
+  const now = Date.now();
+  for (const s of streams.get(room.code) ?? []) {
+    const viewer = room.players.find(p => p.id === s.playerId);
+    s.res.write(`event: room\ndata: ${JSON.stringify(game.publicView(room, viewer, now))}\n\n`);
+  }
+}
+
+const finished = new WeakSet();
+function changed(room) {
+  if (room.phase === 'final' && !finished.has(room)) { finished.add(room); saveResult(room).catch(e => console.error('save failed', e)); }
+  broadcast(room);
+}
+
+setInterval(() => {
+  const now = Date.now();
+  for (const [code, room] of rooms) {
+    if (game.tick(room, now)) changed(room);
+    // Drop rooms nobody has touched for two hours.
+    if (now - room.updatedAt > 2 * 60 * 60_000 && !(streams.get(code)?.size)) { rooms.delete(code); streams.delete(code); }
+  }
+}, 500);
+
+const json = (res, status, body) => {
+  res.writeHead(status, { 'content-type': 'application/json', 'cache-control': 'no-store' });
+  res.end(JSON.stringify(body));
+};
+async function body(req) {
+  let raw = '';
+  for await (const chunk of req) { raw += chunk; if (raw.length > 10_000) throw new game.GameError('size', 'Request too large.'); }
+  return raw ? JSON.parse(raw) : {};
+}
+function roomFor(code) {
+  const room = rooms.get(String(code).toUpperCase());
+  if (!room) throw new game.GameError('missing', 'No room with that code.');
+  return room;
+}
+function player(room, token) {
+  const p = game.playerByToken(room, token);
+  if (!p) throw new game.GameError('token', 'You are not in this room.');
+  return p;
+}
+function newRoom(input, isPublic) {
+  let room;
+  do room = game.createRoom({ name: input.name, avatar: input.avatar, isPublic, now: Date.now() }); while (rooms.has(room.code));
+  rooms.set(room.code, room);
+  return room;
+}
+const seat = (room, p) => ({ code: room.code, token: p.token, playerId: p.id });
+
+async function api(req, res, url) {
+  const parts = url.pathname.split('/').filter(Boolean); // ['api', ...]
+  const now = Date.now();
+  if (req.method === 'POST' && parts[1] === 'rooms' && parts.length === 2) {
+    const input = await body(req);
+    const room = newRoom(input, !!input.isPublic);
+    return json(res, 200, seat(room, room.players[0]));
+  }
+  if (req.method === 'POST' && parts[1] === 'quick') {
+    // Public matchmaking: the open public lobby with the most players, or a new one.
+    const input = await body(req);
+    const open = [...rooms.values()].filter(r => r.isPublic && r.phase === 'lobby' && r.players.length < game.MAX_PLAYERS)
+      .sort((a, b) => b.players.length - a.players.length)[0];
+    if (open) { const p = game.joinRoom(open, { name: input.name, avatar: input.avatar, now }); changed(open); return json(res, 200, seat(open, p)); }
+    const room = newRoom(input, true);
+    return json(res, 200, seat(room, room.players[0]));
+  }
+  if (parts[1] === 'rooms' && parts[2]) {
+    const room = roomFor(parts[2]);
+    const action = parts[3];
+    if (req.method === 'GET' && action === 'events') {
+      const p = player(room, url.searchParams.get('token'));
+      res.writeHead(200, { 'content-type': 'text/event-stream', 'cache-control': 'no-store', connection: 'keep-alive' });
+      res.write(`retry: 1500\n\n`);
+      const entry = { res, playerId: p.id };
+      if (!streams.has(room.code)) streams.set(room.code, new Set());
+      streams.get(room.code).add(entry);
+      game.setConnected(room, p, true, Date.now());
+      changed(room);
+      const ping = setInterval(() => res.write(': ping\n\n'), 20_000);
+      req.on('close', () => {
+        clearInterval(ping);
+        streams.get(room.code)?.delete(entry);
+        // A player counts as gone only if they have no other open tab on this room.
+        const still = [...(streams.get(room.code) ?? [])].some(s => s.playerId === p.id);
+        if (!still) setTimeout(() => {
+          const back = [...(streams.get(room.code) ?? [])].some(s => s.playerId === p.id);
+          if (!back && room.players.includes(p)) { game.setConnected(room, p, false, Date.now()); changed(room); }
+        }, 8000);
+      });
+      return;
+    }
+    if (req.method !== 'POST') return json(res, 405, { error: 'Use POST.' });
+    const input = await body(req);
+    if (action === 'join') { const p = game.joinRoom(room, { name: input.name, avatar: input.avatar, now }); changed(room); return json(res, 200, seat(room, p)); }
+    const p = player(room, input.token);
+    if (action === 'start') game.start(room, p, now);
+    else if (action === 'watched') game.watched(room, p, now);
+    else if (action === 'decide') game.decide(room, p, input, now);
+    else if (action === 'next') game.next(room, p, now);
+    else if (action === 'leave') { game.setConnected(room, p, false, now); }
+    else return json(res, 404, { error: 'Unknown action.' });
+    changed(room);
+    return json(res, 200, game.publicView(room, p, now));
+  }
+  if (req.method === 'GET' && parts[1] === 'leaderboard') return json(res, 200, game.leaderboard(url.searchParams.get('period') ?? 'all', results, Date.now()));
+  return json(res, 404, { error: 'Not found.' });
+}
+
+const types = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.webp': 'image/webp', '.png': 'image/png', '.jpg': 'image/jpeg', '.svg': 'image/svg+xml', '.glb': 'model/gltf-binary', '.hdr': 'application/octet-stream', '.json': 'application/json', '.txt': 'text/plain' };
+async function staticFile(res, pathname) {
+  const safe = normalize(decodeURIComponent(pathname)).replace(/^(\.\.[/\\])+/, '');
+  let file = join(distDir, safe);
+  if (!file.startsWith(distDir) || !existsSync(file) || file.endsWith('/')) file = join(distDir, 'index.html');
+  try {
+    const data = await readFile(file);
+    res.writeHead(200, { 'content-type': types[extname(file)] ?? 'application/octet-stream' });
+    res.end(data);
+  } catch { res.writeHead(404); res.end('Not found'); }
+}
+
+const server = createServer(async (req, res) => {
+  const url = new URL(req.url ?? '/', 'http://local');
+  // Allow a client hosted elsewhere (VITE_MP_SERVER) to reach the API.
+  res.setHeader('access-control-allow-origin', process.env.ALLOW_ORIGIN ?? '*');
+  res.setHeader('access-control-allow-headers', 'content-type');
+  if (req.method === 'OPTIONS') { res.writeHead(204); res.end(); return; }
+  try {
+    if (url.pathname.startsWith('/api/')) await api(req, res, url);
+    else await staticFile(res, url.pathname);
+  } catch (e) {
+    if (e instanceof game.GameError) json(res, 400, { error: e.message, code: e.code });
+    else if (e instanceof SyntaxError) json(res, 400, { error: 'Bad JSON.' });
+    else { console.error(e); json(res, 500, { error: 'Server error.' }); }
+  }
+});
+
+if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
+  server.listen(PORT, () => console.log(`Founding Sharks server on http://localhost:${PORT}`));
+}
+export { server };

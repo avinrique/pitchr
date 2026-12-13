@@ -29,3 +29,4 @@ next-env.d.ts
 
 # local proposals and exports
 /output/
+server/data/

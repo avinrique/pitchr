@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
-import { ArrowLeft, BookOpen, Wallet } from 'lucide-react';
+import { ArrowLeft, BookOpen, Users, Wallet } from 'lucide-react';
 import { BrandMark, money } from './Home';
 import { RoundTable } from './RoundTable';
 import { useInvestor } from './investorGame';
@@ -10,6 +10,8 @@ import { Intro } from './Intro';
 import { SketchfabWheel } from './SketchfabWheel';
 import { PortfolioCard } from './PortfolioCard';
 import { CoinBalance } from './CoinBalance';
+import { Multiplayer } from './multiplayer/Multiplayer';
+import { mp } from './multiplayer/api';
 
 const introKey = 'pitch-roulette-intro-salon-v2';
 function needsIntro() {
@@ -20,6 +22,7 @@ export default function App() {
   const { bankroll, round, learned, xp, phase, campaignStart } = useInvestor();
   const [intro, setIntro] = useState(needsIntro);
   const [glossary, setGlossary] = useState(false);
+  const [multi, setMulti] = useState(() => new URLSearchParams(location.search).has('room') || !!mp.savedSeat());
   const shell = useRef<HTMLDivElement>(null);
   const portfolio = useRef<HTMLDialogElement>(null);
   const wallet = useRef<HTMLButtonElement>(null);
@@ -34,23 +37,25 @@ export default function App() {
     const title = main.current?.querySelector<HTMLElement>('h2');
     if (title) { title.tabIndex = -1; title.focus({ preventScroll:true }); }
     window.scrollTo({top:0, behavior:'instant'});
-  }, [phase, intro, glossary, round, spinning]);
+  }, [phase, intro, glossary, multi, round, spinning]);
 
   return <>
     <div ref={shell} className="shell shell-at-table" inert={intro}>
       <header className="topbar">
         <div className="brand"><BrandMark/><div><span className="eyebrow">Pitch Roulette · Indian startups</span><h1>Founding Sharks</h1></div></div>
         <div className="header-actions">
-          <button ref={wallet} className="bank-trigger" aria-controls="table-ledger" onClick={() => portfolio.current?.showModal()}
+          {!multi && <button ref={wallet} className="bank-trigger" aria-controls="table-ledger" onClick={() => portfolio.current?.showModal()}
             aria-haspopup="dialog" aria-label={'Portfolio, bankroll '+money(bankroll)} disabled={spinning}>
-            <Wallet size={18}/><CoinBalance value={bankroll} anchor={wallet}/></button>
+            <Wallet size={18}/><CoinBalance value={bankroll} anchor={wallet}/></button>}
+          <button className="button" disabled={spinning} onClick={() => { setMulti(!multi); setGlossary(false); }} aria-pressed={multi}>
+            {multi ? <ArrowLeft size={17}/> : <Users size={17}/>} {multi ? 'Solo game' : 'Multiplayer'}</button>
           <button className="button learn-trigger" disabled={spinning} onClick={() => setGlossary(!glossary)}>
             {glossary ? <ArrowLeft size={17}/> : <BookOpen size={17}/>} {glossary ? 'Back' : 'Learn'}</button>
         </div>
       </header>
       <PortfolioCard dialog={portfolio} wallet={wallet} start={campaignStart} bankroll={bankroll} round={round} learned={learned.length} xp={xp}/>
       <main ref={main}>
-        {glossary ? <Glossary learned={learned}/> : <>
+        {glossary ? <Glossary learned={learned}/> : multi ? <Multiplayer/> : <>
           <RoundTable key={round} suspended={intro}/>
           {phase === 'allocate' && <InvestorTicket/>}
           {phase === 'review' && <InvestorReview/>}

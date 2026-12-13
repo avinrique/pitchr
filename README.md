@@ -38,3 +38,18 @@ The seated dealer uses **Confident Executive Portrait** by **XRProfXR** under CC
 The intro and table use the same overhand shuffle. One hand receives cards as the other carries the remaining stock across. The hand and card transforms share a coordinate system and clock. The playable table finishes the current transfer before dealing, and reduced motion holds a still pose.
 
 Run `npm test` to check packet order, hand contact and skinning. To rebuild the model from a Y-up copy of the portrait, run `python scripts/rig-dealer.py input.glb output.glb` with NumPy, SciPy and Pillow installed. The shipped source geometry was welded and simplified to 28% with meshoptimizer before rigging. A custom intro can use `public/assets/dealer-shuffle.webm`, `.mp4` or `.json` (Lottie).
+
+## Founding Sharks multiplayer
+
+Multiplayer rooms run on a small Node server in `server/` with no extra dependencies.
+
+```bash
+npm run server   # http://localhost:8787 (API, and serves dist/ after `npm run build`)
+npm run dev      # Vite proxies /api to the server
+```
+
+- Rooms hold 2 to 6 players, joined by a 6-letter code or invite link (`?room=CODE`), or by public quick match.
+- Each round everyone hears the same pitch, then decides in secret within 30 seconds. The server scores each decision with the Gold Standard rating.
+- Finished games are saved to `server/data/results.json` (set `RESULTS_FILE` to change the path). They feed the weekly and all-time leaderboards at `/api/leaderboard?period=week|all`.
+- To host the client separately from the server, set `VITE_MP_SERVER` to the server's URL when building.
+- Gold Coins are virtual and have no cash value.
