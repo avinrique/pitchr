@@ -7,7 +7,7 @@ import type { Decision } from './game';
 import { pitchArtUrl } from './PitchArt';
 import { cardPull } from './dealerGesture';
 import { cardThickness, stockWidthAtDealer, atPlayableTable, cardGripPose, openFan, readHandShuffle } from './handShuffle';
-import { clampUnit, compactDeck, dealEnd, dealTiming, deckSeats, smoothUnit, stockHeight, stockWidth, surfaceY, type CardSeat, type DealClock } from './cardChoreography';
+import { clampUnit, clockEnd, compactDeck, dealTiming, deckSeats, smoothUnit, stockHeight, stockWidth, surfaceY, type CardSeat, type DealClock } from './cardChoreography';
 
 export interface PitchCardSlot { id: number; x: number; y: number; width: number; height: number }
 export interface PitchTableProps {
@@ -23,6 +23,10 @@ export interface PitchTableProps {
   onDealComplete: () => void;
   unavailable?: () => void;
   onLayout: (slots: PitchCardSlot[]) => void;
+  /** Optional card printer for decks that are not the classic fictional pitches. */
+  printFace?: (id: number, index: number, status: '' | 'Invested' | 'Passed') => CanvasRenderingContext2D;
+  /** Decision stamps for decks that don't use classic Decision records. */
+  stamps?: Record<number, 'Invested' | 'Passed'>;
 }
 
 function printTexture(ctx: CanvasRenderingContext2D) {
@@ -72,15 +76,17 @@ function PitchCard({ id, index, cards, clock, reduced, geometry, seat, shadowMap
   const settled=useRef(false);
   const pointer=useRef(false),emphasis=useRef(0);
   const shadow=useRef<Mesh>(null),shade=useRef<MeshBasicMaterial>(null);
-  const hand=useMemo(()=>cardGripPose(openFan,index),[index]);
+  const hand=useMemo(()=>cardGripPose(openFan,index%5),[index]);
   const onFelt=useMemo(()=>new Quaternion().setFromEuler(new Euler(-Math.PI/2,seat.yaw,0,'YXZ')),[seat]);
   const flipping=cards?.flipping===id;
   const decision=cards?.decisions.find(row=>row.pitchId===id);
-  const up=!!cards && (cards.revealed.includes(id)||!!decision);
-  const back=useMemo(()=>printTexture(backCanvas(index)),[index]);
-  const pitch=pitches[id];
-  const status=decision ? (decision.stake ? 'Invested' : 'Passed') : '';
-  const face=useMemo(()=>pitch ? printTexture(faceCanvas(pitch,index,status)) : null,[pitch,index,status]);
+  const stamp=cards?.stamps?.[id];
+  const up=!!cards && (cards.revealed.includes(id)||!!decision||!!stamp);
+  const back=useMemo(()=>printTexture(backCanvas(index%5)),[index]);
+  const printFace=cards?.printFace;
+  const pitch=printFace ? undefined : pitches[id];
+  const status=stamp ?? (decision ? (decision.stake ? 'Invested' : 'Passed') : '');
+  const face=useMemo(()=>printFace ? (id>=0 ? printTexture(printFace(id,index,status)) : null) : pitch ? printTexture(faceCanvas(pitch,index,status)) : null,[printFace,pitch,id,index,status]);
   useEffect(()=>{
     if((!up&&!flipping)||!face||!pitch)return;
     let alive=true;
@@ -103,7 +109,7 @@ function PitchCard({ id, index, cards, clock, reduced, geometry, seat, shadowMap
     const slide=smoothUnit(t);
     const turn=flipping && !reduced && flipAt.current!==null ? clampUnit((now-flipAt.current)/flipMS) : up||flipping?1:0;
     const angle=smoothUnit(turn)*Math.PI;
-    settled.current=!!clock && (clock.instant || reduced || elapsed>=dealEnd);
+    settled.current=!!clock && (clock.instant || reduced || elapsed>=clockEnd(clock));
     const lift=settled.current && !flipping && cards?.canPick(id) && (cards.highlighted===id || pointer.current) ? 1:0;
     emphasis.current=reduced ? lift:emphasis.current+(lift-emphasis.current)*(1-Math.exp(-18*Math.min(dt,.12)));
     const hover=emphasis.current;
@@ -111,7 +117,7 @@ function PitchCard({ id, index, cards, clock, reduced, geometry, seat, shadowMap
     const pull=cardPull(elapsed,index);
     const heldWeight=1-slide;
     const shuffle=readHandShuffle(scene);
-    const grip=cardGripPose(shuffle,index);
+    const grip=cardGripPose(shuffle,index%5);
     const inHand=atPlayableTable(grip.position);
     anchor.current.position.set(
       inHand.x + (seat.x-inHand.x)*slide + (index-2)*.019*arc + pull.x*heldWeight,
@@ -157,7 +163,7 @@ function PitchCard({ id, index, cards, clock, reduced, geometry, seat, shadowMap
 
 function layoutSlots(camera: PerspectiveCamera, width:number, height:number, ids:number[]):PitchCardSlot[] {
   const point=new Vector3();
-  return deckSeats(compactDeck(width,height)).map((seat,i)=>{
+  return deckSeats(compactDeck(width,height),ids.length).map((seat,i)=>{
     let minX=Infinity,maxX=-Infinity,minY=Infinity,maxY=-Infinity;
     const c=Math.cos(seat.yaw),s=Math.sin(seat.yaw);
     for(const dx of [-stockWidth/2,stockWidth/2]){
@@ -182,7 +188,7 @@ export function PitchCardLayer({cards,clock,reduced}:{cards?:PitchTableProps;clo
   useEffect(()=>()=>shadowMap.dispose(),[shadowMap]);
   useFrame(({camera,size})=>{
     if(!cards||!clock||!(camera instanceof PerspectiveCamera)||size.width<1||size.height<1)return;
-    if(!reduced&&!clock.instant&&performance.now()-clock.start<dealEnd)return;
+    if(!reduced&&!clock.instant&&performance.now()-clock.start<clockEnd(clock))return;
     if(reported.current.clock===clock && reported.current.width===size.width && reported.current.height===size.height)return;
     const first=reported.current.clock!==clock;
     reported.current={clock,width:size.width,height:size.height};
@@ -190,7 +196,7 @@ export function PitchCardLayer({cards,clock,reduced}:{cards?:PitchTableProps;clo
     if(first){cards.onReady?.();cards.onDealComplete();}
   });
   return <group name="Pitch deck">
-    {deckSeats(compact).map((seat,index)=><PitchCard key={index} id={cards?.ids[index] ?? -(index+1)} index={index}
+    {deckSeats(compact,cards?.ids.length ?? 5).map((seat,index)=><PitchCard key={index} id={cards?.ids[index] ?? -(index+1)} index={index}
       cards={cards} clock={clock} reduced={reduced} geometry={geometry} seat={seat} shadowMap={shadowMap}/>)}
   </group>;
 }

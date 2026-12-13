@@ -12,7 +12,7 @@ import { boardColumns, boardRows, cellForNumber, numberAtCell, paintBettingLayou
 import type { PlaySpin } from './wheelSpin';
 import { PitchCardLayer, type PitchTableProps } from './PitchCardScene';
 import { openFan, sampleHandShuffle, settleHandShuffle, settlingTime, tableDealerPosition, tableDealerScale } from './handShuffle';
-import { clampUnit, compactDeck, dealEnd, dealTiming, smoothUnit, type DealClock } from './cardChoreography';
+import { clampUnit, clockEnd, compactDeck, dealEndFor, dealTiming, smoothUnit, type DealClock } from './cardChoreography';
 
 const flat = -Math.PI / 2;
 const board = { x: .82, z: .12, w: 2.54, h: 1.10 };
@@ -286,8 +286,9 @@ function TableCamera({ spin, reduced, briefing, clock }: {
         activeClock.current=clock;
         fromWheel.current=readShot(camera);
       }
+      const dealEnd=clockEnd(clock);
       const elapsed=reduced||clock.instant?dealEnd:now-clock.start;
-      const endShot=compactDeck(size.width,size.height)?closeDeck:wideDeck;
+      const endShot=compactDeck(size.width,size.height)||(clock.count ?? 5)>5?closeDeck:wideDeck;
       if(elapsed<395){
         // Let the rolled velvet visibly travel across the numbered layout
         // before the camera follows the dealer's first release.
@@ -416,7 +417,7 @@ export function RouletteTableScene({spin,selected,onSelect,onReady,ready,reduced
   const clock=useMemo<DealClock|null>(()=>{
     if(!cards)return null;
     const instant=reduced || (!cards.animateDeal && (!hasShownWheel.current || cards.revealed.length>0 || cards.decisions.length>0));
-    return {instant,start:performance.now()-(instant?dealEnd+1:0)};
+    return {instant,count:cards.ids.length,start:performance.now()-(instant?dealEndFor(cards.ids.length)+1:0)};
   // The deck key is the transition. Later reveal/decision changes are state on the same deal.
   // eslint-disable-next-line react-hooks/exhaustive-deps
   },[deckKey]);
