@@ -44,7 +44,7 @@ export function Timeline({ startup, research: r, decision, onDone, doneLabel = '
       <ol className="fs-tl">
         <li>
           <span className="fs-tl-icon"><Flag size={16} /></span>
-          <div><h3>The original pitch <small>{startup.era === 'past' ? startup.pitchYear : 'Season 1'}</small></h3>
+          <div><h3>The original pitch <small>{startup.pitchYear}</small></h3>
             <p>{r.product}</p>
             <p className="fs-muted">Ask in the pitch: {startup.askLabel}. Equity: {startup.equityLabel}. Real founders: {r.founders.join(', ')}.</p></div>
         </li>

@@ -5,7 +5,8 @@ import { pitches } from '../data';
 import { investor, roomFor, useInvestor } from '../investorGame';
 import { founderReply, interviewLimit, questions, type Question } from '../interviewScript';
 import { startupById } from './startups.ts';
-import { PitchExperience } from './PitchExperience.tsx';
+import { PitchPopup } from './PitchPopup.tsx';
+import './founding.css';
 
 const choices = Object.keys(questions) as Question[];
 const empty: Question[] = [];
@@ -22,9 +23,9 @@ export function TablePitch({ id, close, compare }: { id: number; close: () => vo
   heard.add(startup.id);
   const remaining = interviewLimit - asked.length;
 
-  return <PitchExperience startup={startup} startFinished={finished} onExit={close} exitLabel="Close and return to table" renderEnd={({ say, replay }) => (
+  return <PitchPopup startup={startup} startFinished={finished} originSelector={`[data-table-card="${id}"]`} onClose={close} renderEnd={({ say, replay }) => (
     <motion.div className="fs-decide fs-ask" initial={{ y: 30, opacity: 0 }} animate={{ y: 0, opacity: 1 }}>
-      <p className="fs-eyebrow">{pitch.sector} · {roomFor(id).label}</p>
+      <p className="fs-eyebrow">{pitch.plateSector ?? pitch.sector} · {roomFor(id).label}</p>
       <h3>Ask the founder</h3>
       <p className="fs-muted">Ask: {startup.askLabel} · Equity: {startup.equityLabel} · {remaining} of {interviewLimit} questions left</p>
       {current && <p className="fs-asked"><MessageCircleQuestion size={15} /> {questions[current]}</p>}
