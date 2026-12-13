@@ -2,7 +2,7 @@ import type { CSSProperties } from 'react';
 import { money } from './Home';
 import './table-chips.css';
 
-const standardChips = [10_000, 25_000, 50_000];
+const standardChips = [100, 250, 500];
 const maxLayers = 6;
 type ChipTone = 'jade' | 'claret' | 'sapphire';
 export type ChipFlight = 'place' | 'return' | 'loss' | 'win';
@@ -13,9 +13,8 @@ function toneFor(value: number): ChipTone {
 }
 
 function chipValue(value: number) {
-  if (value >= 1_000_000 && value % 1_000_000 === 0) return '$' + value / 1_000_000 + 'm';
-  if (value >= 1000 && value % 1000 === 0) return '$' + value / 1000 + 'k';
-  return money(value);
+  if (value >= 1000 && value % 1000 === 0) return value / 1000 + 'k';
+  return String(value);
 }
 
 // Try the larger chips first, exchanging one for smaller chips when needed

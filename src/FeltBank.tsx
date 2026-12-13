@@ -5,7 +5,7 @@ import { calledFounder, investor, perFounderCap, useInvestor, type InvestorState
 
 const chipDrag = 'application/x-pitch-roulette-chip';
 function denominations(cap: number) {
-  let unit = 10_000;
+  let unit = 100;
   while (unit > cap && unit > 1) unit /= 10;
   return [...new Set([unit, Math.round(unit * 2.5), unit * 5].map(n => Math.min(cap, n)))].filter(n => n > 0);
 }
@@ -14,7 +14,7 @@ export function useFeltBank(board: RefObject<HTMLDivElement | null>, state: Inve
   const { phase, start, stakes, callStake, journal, ids, reserved, pick, second } = state;
   const cap = perFounderCap(start);
   const values = denominations(cap);
-  const [chosen, select] = useState(10_000);
+  const [chosen, select] = useState(100);
   const denomination = values.includes(chosen) ? chosen : values[0] ?? 0;
   const [taking, take] = useState(false);
   const previous = useRef(phase);

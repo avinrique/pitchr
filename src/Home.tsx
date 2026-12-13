@@ -1,9 +1,10 @@
-import { BookOpen, CircleDollarSign, Layers3, Spade, Trophy } from 'lucide-react';
+import { BookOpen, Coins, Layers3, Spade, Trophy } from 'lucide-react';
 import { startingBankroll } from './investorRanks';
 import './table-shell.css';
 
-const formatter = new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD', maximumFractionDigits: 0 });
-export const money = (value: number) => formatter.format(value);
+const formatter = new Intl.NumberFormat('en-IN', { maximumFractionDigits: 0 });
+/** Gold Coins are virtual and have no cash value. */
+export const money = (value: number) => (value < 0 ? '-' : '') + formatter.format(Math.abs(Math.round(value))) + ' coins';
 export const roundLabel = (round: number) => String(round).padStart(2, '0');
 
 export function BrandMark({ size = 26 }: { size?: number }) {
@@ -27,7 +28,7 @@ export function Stats({ start = startingBankroll, bankroll, round, learned, rank
   const balance = money(bankroll);
   const change = bankroll - start;
   return <div className={portfolio ? 'portfolio-metrics' : 'stats'} role="group" aria-label="Your progress">
-    <div className="stat balance"><CircleDollarSign /><div><span>Bankroll</span><strong data-long={balance.length > 14}>{balance}</strong>
+    <div className="stat balance"><Coins /><div><span>Bankroll</span><strong data-long={balance.length > 14}>{balance}</strong>
       {portfolio && <small className="portfolio-return" data-direction={change > 0 ? 'gain' : change < 0 ? 'loss' : 'flat'}>
         {change === 0 ? 'Even with your starting bankroll' : <><b>{change > 0 ? '+' : ''}{money(change)} ({start ? percentage.format(change / start) : '—'})</b> this campaign</>}
       </small>}

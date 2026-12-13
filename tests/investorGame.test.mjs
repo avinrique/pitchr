@@ -43,7 +43,7 @@ test('the five distinct offers persist before the first interaction; a reservati
   let api = await start();
   const initial = api.read();
   assert.equal(initial.phase, 'scout');
-  assert.equal(initial.bankroll, 1_000_000);
+  assert.equal(initial.bankroll, 10_000);
   assert.equal(new Set(initial.ids).size, 5);
   api = await checkReload(initial);
   const [reserved] = initial.ids;
@@ -106,25 +106,25 @@ test('cash and XP settle exactly once, with the cap based on opening cash and re
   api.investor.stake(a, NaN);
   api.investor.reason(b, 5);
   assert.deepEqual(api.read().reasons, {});
-  api.investor.stake(a, 450_000);
-  api.investor.stake(b, 100_000);
-  assert.deepEqual(api.read().stakes, { [a]: 250_000, [b]: 100_000 });
+  api.investor.stake(a, 4_500);
+  api.investor.stake(b, 1_000);
+  assert.deepEqual(api.read().stakes, { [a]: 2_500, [b]: 1_000 });
   api.investor.stake(b, -2);
   api.investor.reason(a, caseFor(a).supported);
   api.investor.lock();
   assert.equal(api.read().phase, 'allocate');
-  assert.equal(api.read().bankroll, 1_000_000);
+  assert.equal(api.read().bankroll, 10_000);
   api.investor.reason(b, (caseFor(b).supported + 1) % 3);
   api = await checkReload(api.read());
   assert.equal(api.canLock(api.read()), true);
   api.investor.lock();
   const settled = api.read();
-  const net = Math.round(250_000 * caseFor(a).multiple) - 250_000;
+  const net = Math.round(2_500 * caseFor(a).multiple) - 2_500;
   assert.equal(settled.phase, 'review');
-  assert.equal(settled.bankroll, 1_000_000 + net);
+  assert.equal(settled.bankroll, 10_000 + net);
   assert.equal(settled.xp, 8);
   assert.deepEqual(settled.journal[0].positions, [
-    { id: a, stake: 250_000, reason: caseFor(a).supported, net, supported: true },
+    { id: a, stake: 2_500, reason: caseFor(a).supported, net, supported: true },
     { id: b, stake: 0, reason: (caseFor(b).supported + 1) % 3, net: 0, supported: false },
   ]);
   assert.equal(settled.journal[0].quizAnswer, null);
@@ -189,7 +189,7 @@ test('legacy cash, XP, and learned terms carry into a ten-hand campaign with a f
   api.investor.restart();
   assert.deepEqual(api.read().journal, []);
   assert.equal(api.read().round, 1);
-  assert.equal(api.read().bankroll, 1_000_000);
+  assert.equal(api.read().bankroll, 10_000);
   assert.equal(api.read().xp, report.xp);
   assert.deepEqual(api.read().learned, ['Moat', 'Exit']);
 });
@@ -225,7 +225,7 @@ test('two funded offers close at the fixed returns even with a wrong scout quiz'
   api.investor.reason(2, 1);
   api.investor.lock();
   const result = api.read();
-  assert.equal(result.bankroll, 1_001_900);
+  assert.equal(result.bankroll, 11_900);
   assert.deepEqual(result.journal[0].positions.map(p => p.net), [2000, -100]);
   assert.equal(result.journal[0].quizCorrect, false);
   assert.equal(result.xp, 16);
@@ -343,8 +343,8 @@ test('changing a call keeps chips on the same founder and clears chips when the 
   api.investor.setCallStake(100);
   assert.equal(api.read().callStake, 0);
   api.investor.call(0);
-  api.investor.setCallStake(1_000_000);
-  assert.equal(api.read().callStake, 250_000);
+  api.investor.setCallStake(10_000);
+  assert.equal(api.read().callStake, 2_500);
   api.investor.setCallStake(50.99);
   api.investor.setCallStake(NaN);
   api.investor.setCallStake(Infinity);
@@ -360,7 +360,7 @@ test('changing a call keeps chips on the same founder and clears chips when the 
   api.investor.setCallStake(0);
   assert.equal(api.read().callStake, 0);
   assert.deepEqual(api.read().stakes, {});
-  assert.equal(api.read().bankroll, 1_000_000);
+  assert.equal(api.read().bankroll, 10_000);
 });
 
 test('a different pocket for the called company pre-fills one editable position and settles it once', async () => {
@@ -381,13 +381,13 @@ test('a different pocket for the called company pre-fills one editable position 
   api = await checkReload(api.read());
   assert.equal(api.read().callStake, 500);
   assert.deepEqual(api.read().stakes, { 0: 100 });
-  assert.equal(api.read().bankroll, 1_000_000);
+  assert.equal(api.read().bankroll, 10_000);
   api.investor.reason(0, 0);
   api.investor.reason(1, 0);
   api.investor.lock();
   api = await checkReload(api.read());
   api.investor.lock();
-  assert.equal(api.read().bankroll, 1_000_200);
+  assert.equal(api.read().bankroll, 10_200);
   assert.equal(api.read().journal.length, 1);
   assert.equal(api.read().journal[0].callStake, 500);
   assert.equal(api.read().journal[0].positions[1].stake, 100);
@@ -417,7 +417,7 @@ for (const { pocket, choice, expectedSecond, expectedStakes } of [
     assert.equal(api.read().callStake, 30);
     assert.equal(api.read().second, expectedSecond);
     assert.deepEqual(api.read().stakes, expectedStakes);
-    assert.equal(api.read().bankroll, 1_000_000);
+    assert.equal(api.read().bankroll, 10_000);
   });
 }
 
@@ -434,7 +434,7 @@ test('an older settled hand restores the original receipt, cash, and XP without 
   delete saved.callStake;
   delete saved.revealed;
   delete saved.journal[0].callStake;
-  values.set('founding-sharks-investor-v1', JSON.stringify(saved));
+  values.set('founding-sharks-coins-v1', JSON.stringify(saved));
   api = await reload();
   api.investor.lock();
   assert.deepEqual(api.read(), {
@@ -445,7 +445,7 @@ test('an older settled hand restores the original receipt, cash, and XP without 
 test('saved reveals must be unique current offers and a saved chip amount must fit a valid call', async () => {
   const api = await knownWheel();
   const base = api.read();
-  const key = 'founding-sharks-investor-v1';
+  const key = 'founding-sharks-coins-v1';
   for (const fields of [
     { revealed: [0, 0] }, { revealed: [99] }, { revealed: null }, { callStake: 15 },
     { pick: 0, callStake: -3 }, { pick: 0, callStake: 0.5 }, { pick: 0, callStake: 250_001 },

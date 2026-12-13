@@ -1,4 +1,4 @@
-export const startingBankroll = 1_000_000;
+export const startingBankroll = 10_000;
 export const ranks = [
   { title: 'Curious Scout', threshold: 0, verdict: 'Build your thesis by comparing upside with risk.' },
   { title: 'Thesis Builder', threshold: 60, verdict: 'You’re building a repeatable way to evaluate deals.' },

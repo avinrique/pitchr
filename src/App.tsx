@@ -9,6 +9,7 @@ import { Glossary } from './Play';
 import { Intro } from './Intro';
 import { SketchfabWheel } from './SketchfabWheel';
 import { PortfolioCard } from './PortfolioCard';
+import { CoinBalance } from './CoinBalance';
 
 const introKey = 'pitch-roulette-intro-salon-v2';
 function needsIntro() {
@@ -42,7 +43,7 @@ export default function App() {
         <div className="header-actions">
           <button ref={wallet} className="bank-trigger" aria-controls="table-ledger" onClick={() => portfolio.current?.showModal()}
             aria-haspopup="dialog" aria-label={'Portfolio, bankroll '+money(bankroll)} disabled={spinning}>
-            <Wallet size={18}/>{money(bankroll)}</button>
+            <Wallet size={18}/><CoinBalance value={bankroll} anchor={wallet}/></button>
           <button className="button learn-trigger" disabled={spinning} onClick={() => setGlossary(!glossary)}>
             {glossary ? <ArrowLeft size={17}/> : <BookOpen size={17}/>} {glossary ? 'Back' : 'Learn'}</button>
         </div>
@@ -56,7 +57,8 @@ export default function App() {
         </>}
       </main>
       <footer className="footer"><a className="text-button guide-link" href={import.meta.env.BASE_URL+"how-to-play/"}>How to play · 3D walkthrough</a><SketchfabWheel disabled={spinning}/>
-        <button className="text-button" disabled={spinning} onClick={() => setIntro(true)}>Replay intro</button></footer>
+        <button className="text-button" disabled={spinning} onClick={() => setIntro(true)}>Replay intro</button>
+        <p className="coin-note">Gold Coins are virtual and have no cash value. Startup stories are dramatised from public sources.</p></footer>
     </div>
     {intro && <Intro onDone={finishIntro} shell={shell}/>}
   </>;

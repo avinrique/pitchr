@@ -43,8 +43,8 @@ export interface InvestorState {
   journal: HandRecord[];
 }
 
-const saveKey = 'founding-sharks-investor-v1';
-const initialFund = 1_000_000;
+const saveKey = 'founding-sharks-coins-v1';
+const initialFund = 10_000;
 export const campaignLength = 10;
 export const campaignTarget = (start: number) => Math.ceil(start * 1.25);
 export const perFounderCap = (start: number) => Math.floor(start / 4);

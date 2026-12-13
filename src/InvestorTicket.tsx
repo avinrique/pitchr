@@ -32,7 +32,7 @@ function Offer({ id, reserved, start, amount, reason }: {
         <legend>Investment amount</legend>
         <div className="slip-amount-row">
           <label htmlFor={amountId} className="slip-dollar-input">
-            <span aria-hidden="true">$</span><span className="sr-only">Whole-dollar investment in {pitch.name}</span>
+            <span aria-hidden="true">🪙</span><span className="sr-only">Gold Coins invested in {pitch.name}</span>
             <input id={amountId} type="number" inputMode="numeric" min={0} max={cap} step={1}
               placeholder="0" value={amount || ''} aria-describedby={limitsId}
               onChange={event => investor.stake(id, event.currentTarget.valueAsNumber || 0)}/>

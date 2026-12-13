@@ -30,9 +30,15 @@ function CompanyOutcome({ id, hand }: { id: number; hand: HandRecord }) {
       <div className="slip-outcome-name"><span className="slip-caption">{!position ? 'Unavailable this round'
         : (id === hand.reserved ? 'Reserved offer' : 'Second offer') + ' · ' + (position.stake ? 'Backed' : 'Passed')}</span>
         <h4 id={'outcome-company-' + id}>{pitch.name}</h4></div>
-      <div className="slip-multiple"><strong>{Number(result.multiple.toFixed(2))}×</strong><small>Cash returned</small></div>
+      <div className="slip-multiple"><strong>{Number(result.multiple.toFixed(2))}×</strong><small>Coins returned</small></div>
     </div>
-    {research && <p className="slip-story"><strong>Gold Standard: {research.goldStandard.rating} ({research.goldStandard.multiplier}×).</strong></p>}
+    {research && <div className="slip-score">
+      <p><strong>Gold Standard: {research.goldStandard.rating} ({research.goldStandard.multiplier}×)</strong></p>
+      {position && <p className="slip-score-math">{position.stake
+        ? <>You invested {money(position.stake)} → {money(position.stake + position.net)} back ({position.net >= 0 ? '+' : ''}{money(position.net)}).</>
+        : <>You passed, so you kept your coins.</>}</p>}
+      <p className="slip-score-why">{research.goldStandard.reason}</p>
+    </div>}
     <p className="slip-story">{result.story}</p>
     {research && startup && <button type="button" className="text-button" onClick={() => setTimeline(true)}>See the full timeline and sources</button>}
     {timeline && research && startup && <div className="fs-sheet fs-sheet-fixed" role="dialog" aria-modal="true" aria-label={'What really happened to ' + pitch.name}>
