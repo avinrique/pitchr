@@ -1,6 +1,6 @@
 import { useEffect, useLayoutEffect, useRef, useState, type ReactNode } from 'react';
 import { AnimatePresence, motion } from 'framer-motion';
-import { FastForward, Pause, Play, RotateCcw, Volume2, VolumeX, X } from 'lucide-react';
+import { X } from 'lucide-react';
 import type { Gesture, StartupGame } from './types.ts';
 import { segmentTitle } from './startups.ts';
 import { usePitchPlayer } from './usePitchPlayer.ts';
@@ -9,11 +9,7 @@ import { useSettings } from './settings.ts';
 import { panel, reactionEmoji, reactionsFor } from './scene/reactions.ts';
 import './pitchPopup.css';
 
-/** Fictional Open Peeps portraits (CC0) used as stylised presenters. They are not likenesses of the real founders. */
-const presenter: Record<string, number> = {
-  ola: 14, 'urban-company': 26, dazo: 17, biteclub: 22,
-  'skippi-ice-pops': 29, 'tagz-foods': 9, hammer: 28, 'get-a-whey': 12,
-};
+/** Stylised presenters adapted from the Cashflow game's characters. They are not likenesses of the real founders. */
 const gestureIcon: Partial<Record<Gesture, string>> = { wave: '👋', namaste: '🙏', point: '👉', count: '☝️', shrug: '🤷', chest: '✋', present: '🫴' };
 
 export interface PitchEndApi {
@@ -37,7 +33,7 @@ interface Props {
 export function PitchPopup({ startup, originSelector, onClose, renderEnd, startFinished = false }: Props) {
   const [settings, update] = useSettings();
   const reduced = settings.reducedMotion;
-  const player = usePitchPlayer(startup, settings.muted);
+  const player = usePitchPlayer(startup, false);
   const [walk, setWalk] = useState<'out' | 'in' | 'here'>(startFinished || reduced ? 'here' : 'out');
   const [origin, setOrigin] = useState<{ x: number; y: number; scale: number } | null>(null);
   const [closing, setClosing] = useState(false);
@@ -65,15 +61,12 @@ export function PitchPopup({ startup, originSelector, onClose, renderEnd, startF
     return () => window.clearTimeout(t);
     /* eslint-disable-next-line react-hooks/exhaustive-deps */
   }, []);
-  useEffect(() => { update({ muted: player.muted }); }, [player.muted, update]);
 
   const close = () => { player.pause(); if (reduced) onClose(); else setClosing(true); };
 
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
       if ((e.target as HTMLElement)?.closest('button, a, input')) return;
-      if (e.key === ' ') { e.preventDefault(); player.status === 'playing' ? player.pause() : player.play(); }
-      if (e.key.toLowerCase() === 'm') player.toggleMute();
       if (e.key === 'Escape') close();
     };
     window.addEventListener('keydown', onKey);
@@ -131,11 +124,10 @@ export function PitchPopup({ startup, originSelector, onClose, renderEnd, startF
           <div className={`pp-founder pp-walk-${walk}`} onAnimationEnd={e => { if (e.target === e.currentTarget && walk === 'in') begin(); }}>
             <div key={walk === 'here' ? `g${seg}` : 'walk'} className={`pp-gesture pp-g-${walk === 'here' && !done ? segment.gesture : 'idle'}`}>
               <img className={walk === 'in' ? 'pp-bob' : talking ? 'pp-talk' : 'pp-idle'}
-                src={asset(`founders/${presenter[startup.id] ?? 0}.webp`)} alt="" draggable={false} />
+                src={asset(`founding/founders/${startup.id}.webp`)} alt="" draggable={false} />
             </div>
             {walk === 'here' && !done && icon && <span key={`i${seg}`} className="pp-hand" aria-hidden="true">{icon}</span>}
           </div>
-          <div className="pp-podium" aria-hidden="true"><span className="pp-fin" /> Founding Sharks</div>
 
           <div className="pp-reactions" aria-hidden="true">
             <AnimatePresence>
@@ -160,14 +152,7 @@ export function PitchPopup({ startup, originSelector, onClose, renderEnd, startF
           )}
           {done && renderEnd({ say: player.say, replay: () => { player.replay(); } })}
           {!done && (
-            <div className="pp-controls" role="toolbar" aria-label="Pitch playback">
-              <button className="pp-icon" onClick={() => { if (walk !== 'here') begin(); else player.replay(); }} aria-label="Replay the pitch"><RotateCcw size={17} /></button>
-              {player.status === 'playing'
-                ? <button className="pp-icon pp-main" onClick={player.pause} aria-label="Pause"><Pause size={19} /></button>
-                : <button className="pp-icon pp-main" onClick={() => { if (walk !== 'here') begin(); else player.play(); }} aria-label="Play"><Play size={19} /></button>}
-              <button className="pp-icon" onClick={() => { started.current = true; setWalk('here'); player.finish(); }} aria-label="Skip to questions"><FastForward size={17} /></button>
-              <button className="pp-icon" onClick={player.toggleMute} aria-pressed={player.muted} aria-label={player.muted ? 'Unmute voice' : 'Mute voice'}>
-                {player.muted ? <VolumeX size={17} /> : <Volume2 size={17} />}</button>
+            <div className="pp-controls">
               <label className="pp-toggle"><input type="checkbox" checked={settings.captions} onChange={e => update({ captions: e.target.checked })} /> Subtitles</label>
               <label className="pp-toggle"><input type="checkbox" checked={reduced} onChange={e => update({ reducedMotion: e.target.checked })} /> Reduce motion</label>
             </div>

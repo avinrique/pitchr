@@ -10,7 +10,6 @@ import './founding.css';
 
 const choices = Object.keys(questions) as Question[];
 const empty: Question[] = [];
-const heard = new Set<string>();
 
 /** Opening a card at the Pitch Roulette table: the founder pitches aloud, then takes your questions. */
 export function TablePitch({ id, close, compare }: { id: number; close: () => void; compare: () => void }) {
@@ -18,12 +17,10 @@ export function TablePitch({ id, close, compare }: { id: number; close: () => vo
   const startup = startupById(pitch.startupId ?? '');
   const asked = useInvestor(state => state.interviews[id]) ?? empty;
   const [current, setCurrent] = useState<Question | null>(null);
-  const [finished] = useState(() => heard.has(pitch.startupId ?? ''));
   if (!startup) return null;
-  heard.add(startup.id);
   const remaining = interviewLimit - asked.length;
 
-  return <PitchPopup startup={startup} startFinished={finished} originSelector={`[data-table-card="${id}"]`} onClose={close} renderEnd={({ say, replay }) => (
+  return <PitchPopup startup={startup} originSelector={`[data-table-card="${id}"]`} onClose={close} renderEnd={({ say }) => (
     <motion.div className="fs-decide fs-ask" initial={{ y: 30, opacity: 0 }} animate={{ y: 0, opacity: 1 }}>
       <p className="fs-eyebrow">{pitch.plateSector ?? pitch.sector} · {roomFor(id).label}</p>
       <h3>Ask the founder</h3>
@@ -49,7 +46,6 @@ export function TablePitch({ id, close, compare }: { id: number; close: () => vo
         <button className="fs-btn fs-btn-pass" onClick={compare}><ArrowLeft size={16} /> Compare founders</button>
         <button className="fs-btn fs-btn-gold" onClick={() => { close(); investor.reserve(id); }}>Reserve this founder</button>
       </div>
-      <button className="fs-text-btn" onClick={replay}>Watch the pitch again</button>
-    </motion.div>
+          </motion.div>
   )} />;
 }

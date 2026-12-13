@@ -62,7 +62,7 @@ export const startups: StartupGame[] = [
     color: '#6fcf97',
     emoji: '🧰',
     character: { skin: '#c8956b', hair: '#2b1a12', hairStyle: 'ponytail', outfit: '#2d6a5a', outfitAccent: '#f4efe2', trousers: '#2b2f3a', accessory: 'earrings', height: 0.97 },
-    voice: { gender: 'female', pitch: 1.05, rate: 1.03 },
+    voice: { gender: 'male', pitch: 1.05, rate: 1.03 },
     segments: [
       { kind: 'greeting', gesture: 'wave', expression: 'happy', reaction: 'smile',
         lines: ['Hello, investors!', 'We are the team behind UrbanClap, from Gurgaon. We launched about six months ago.'],
