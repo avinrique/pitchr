@@ -46,6 +46,8 @@ export function spokenText(text: string): string {
     .replace(/₹\s?([\d,.]+)(\s*(?:lakh|crore))?/g, (_, n, unit) => `${n}${unit ?? ''} rupees`)
     .replace(/(\d+)%/g, '$1 percent')
     .replace(/&/g, 'and')
+    // Exclamation marks push the voice into an announcer tone; a founder talks, they don't shout.
+    .replace(/!/g, '.')
     .replace(/\s*[—–]\s*/g, ', ');
 }
 
@@ -83,8 +85,9 @@ export function gradiumAudio(text: string, profile: VoiceProfile): Promise<Gradi
     headers: { 'x-api-key': apiKey ?? '', 'Content-Type': 'application/json' },
     body: JSON.stringify({
       text: say, voice_id: voiceId, output_format: 'pcm',
-      // Natural pace (a touch slower than default) and a livelier temperature for a warm, expressive presenter.
-      json_config: JSON.stringify({ padding_bonus: 0.3, temp: 0.85, rewrite_rules: 'en' }),
+      // Gradium's default temperature (0.7): Avin found 0.85 too theatrical, like an advert rather than a founder
+      // pitching. A slightly slower pace keeps it conversational.
+      json_config: JSON.stringify({ padding_bonus: 0.3, temp: 0.7, rewrite_rules: 'en' }),
     }),
   }).then(async res => {
     if (!res.ok) {
