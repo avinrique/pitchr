@@ -95,31 +95,6 @@ test('after 5 rounds the game ends with standings by coins, return % and correct
   assert.ok(s[0].coins >= s[1].coins);
 });
 
-test('leaderboards keep each name once, with weekly limited to 7 days', () => {
-  const day = 24 * 60 * 60_000, now = 30 * day;
-  const list = [
-    { finishedAt: now - 20 * day, standings: [{ name: 'Asha', coins: 15_000, returnPct: 50, correct: 4, rounds: 5 }] },
-    { finishedAt: now - day, standings: [{ name: 'asha', coins: 12_000, returnPct: 20, correct: 3, rounds: 5 }, { name: 'Bharat', coins: 11_000, returnPct: 10, correct: 2, rounds: 5 }] },
-  ];
-  const all = g.leaderboard('all', list, now);
-  assert.equal(all.length, 2); assert.equal(all[0].coins, 15_000); assert.equal(all[0].games, 2);
-  const week = g.leaderboard('week', list, now);
-  assert.equal(week[0].coins, 12_000);
-});
-
-test('rank change compares with last week (weekly) or with a day ago (all-time)', () => {
-  const day = 24 * 60 * 60_000, now = 30 * day;
-  const list = [
-    { finishedAt: now - 10 * day, standings: [{ name: 'Asha', coins: 14_000 }, { name: 'Bharat', coins: 12_000 }] },
-    { finishedAt: now - 2 * day, standings: [{ name: 'Bharat', coins: 16_000 }, { name: 'Asha', coins: 11_000 }] },
-    { finishedAt: now - 1000, standings: [{ name: 'Chitra', coins: 20_000 }] },
-  ];
-  const week = g.leaderboard('week', list, now);
-  assert.deepEqual(week.map(e => [e.name, e.change]), [['Chitra', null], ['Bharat', 0], ['Asha', -2]]);
-  const all = g.leaderboard('all', list, now);
-  assert.deepEqual(all.map(e => [e.name, e.change]), [['Chitra', null], ['Bharat', -1], ['Asha', -1]]);
-});
-
 test('avatars are cleaned before other players see them', async () => {
   const game = await import('../server/game.mjs');
   assert.deepEqual(game.cleanAvatar({ skin: 3, hair: 99, hairColor: '1', outfit: -1, outfitColor: 2.5, accessory: 5, expression: 3, evil: '<script>' }),

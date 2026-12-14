@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
+import { playerId } from '../leaderboard/scores';
 
 /** The multiplayer server's public view of a room (see server/game.mjs publicView). */
 export interface RoomPlayer { id: string; name: string; avatar: unknown; coins: number; connected: boolean; correct: number; watched: boolean; decided: boolean; decision: { invest: boolean; amount: number } | null }
@@ -9,7 +10,6 @@ export interface RoomView {
   startupId: string | null; msLeft: number | null; hostId: string; you: string | null; players: RoomPlayer[]; history: RoundRecord[];
 }
 export interface Seat { code: string; token: string; playerId: string }
-export interface BoardEntry { rank: number; name: string; avatar: unknown; coins: number; returnPct: number; correct: number; rounds: number; games: number }
 
 const base = (import.meta.env.VITE_MP_SERVER as string | undefined)?.replace(/\/$/, '') ?? '';
 const seatKey = 'founding-sharks-seat';
@@ -22,16 +22,11 @@ async function post<T>(path: string, body: unknown): Promise<T> {
 }
 
 export const mp = {
-  create: (name: string, avatar: unknown, isPublic: boolean) => post<Seat>('/api/rooms', { name, avatar, isPublic }),
-  quick: (name: string, avatar: unknown) => post<Seat>('/api/quick', { name, avatar }),
-  join: (code: string, name: string, avatar: unknown) => post<Seat>(`/api/rooms/${encodeURIComponent(code.trim().toUpperCase())}/join`, { name, avatar }),
+  create: (name: string, avatar: unknown, isPublic: boolean) => post<Seat>('/api/rooms', { name, avatar, isPublic, pid: playerId() }),
+  quick: (name: string, avatar: unknown) => post<Seat>('/api/quick', { name, avatar, pid: playerId() }),
+  join: (code: string, name: string, avatar: unknown) => post<Seat>(`/api/rooms/${encodeURIComponent(code.trim().toUpperCase())}/join`, { name, avatar, pid: playerId() }),
   act: (seat: Seat, action: 'start' | 'watched' | 'next' | 'leave', extra: object = {}) => post<RoomView>(`/api/rooms/${seat.code}/${action}`, { token: seat.token, ...extra }),
   decide: (seat: Seat, invest: boolean, amount: number) => post<RoomView>(`/api/rooms/${seat.code}/decide`, { token: seat.token, invest, amount }),
-  leaderboard: async (period: 'week' | 'all'): Promise<BoardEntry[]> => {
-    const res = await fetch(`${base}/api/leaderboard?period=${period}`);
-    if (!res.ok) throw new Error('Leaderboard unavailable.');
-    return res.json();
-  },
   saveSeat(seat: Seat | null) { try { seat ? localStorage.setItem(seatKey, JSON.stringify(seat)) : localStorage.removeItem(seatKey); } catch { /* storage is optional */ } },
   savedSeat(): Seat | null { try { return JSON.parse(localStorage.getItem(seatKey) ?? 'null'); } catch { return null; } },
 };

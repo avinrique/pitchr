@@ -38,8 +38,8 @@ export class GameError extends Error {
   constructor(code, message) { super(message); this.code = code; }
 }
 
-export function createRoom({ name, avatar, isPublic = false, now, random = Math.random }) {
-  const host = newPlayer(name, avatar, now, random);
+export function createRoom({ name, avatar, pid, isPublic = false, now, random = Math.random }) {
+  const host = newPlayer(name, avatar, now, random, pid);
   return {
     code: makeCode(random), isPublic: !!isPublic, createdAt: now, updatedAt: now,
     phase: 'lobby', round: 0, deck: shuffle(startupIds, random).slice(0, ROUNDS),
@@ -59,15 +59,17 @@ export function cleanAvatar(value) {
   return out;
 }
 
-function newPlayer(name, avatar, now, random) {
-  return { id: makeToken(random).slice(0, 8), token: makeToken(random), name: cleanName(name), avatar: cleanAvatar(avatar),
+// pid is the player's own device id, so their multiplayer games join their solo runs on the leaderboard.
+const cleanPid = v => (typeof v === 'string' && /^[A-Za-z0-9_-]{6,64}$/.test(v) ? v : null);
+function newPlayer(name, avatar, now, random, pid) {
+  return { id: makeToken(random).slice(0, 8), token: makeToken(random), pid: cleanPid(pid), name: cleanName(name), avatar: cleanAvatar(avatar),
     coins: START_COINS, connected: true, lastSeen: now, watched: false, decision: null, correct: 0, joinedAt: now };
 }
 
-export function joinRoom(room, { name, avatar, now, random = Math.random }) {
+export function joinRoom(room, { name, avatar, pid, now, random = Math.random }) {
   if (room.phase !== 'lobby') throw new GameError('started', 'This game has already started.');
   if (room.players.length >= MAX_PLAYERS) throw new GameError('full', 'This room is full (6 players).');
-  const player = newPlayer(name, avatar, now, random);
+  const player = newPlayer(name, avatar, now, random, pid);
   room.players.push(player);
   room.updatedAt = now;
   return player;
@@ -195,32 +197,14 @@ export function publicView(room, viewer, now) {
 export function standings(room) {
   return [...room.players]
     .sort((a, b) => b.coins - a.coins || b.correct - a.correct)
-    .map((p, i) => ({ rank: i + 1, id: p.id, name: p.name, avatar: p.avatar, coins: p.coins,
+    .map((p, i) => ({ rank: i + 1, id: p.id, pid: p.pid ?? null, name: p.name, avatar: p.avatar, coins: p.coins,
       returnPct: Math.round(((p.coins - START_COINS) / START_COINS) * 1000) / 10, correct: p.correct, rounds: room.history.length }));
 }
 
-/** Weekly and all-time boards, ranked by best net worth, with return %, correct calls and rank change.
- *  Weekly change compares with last week's board; all-time change compares with the board a day ago. */
-export function leaderboard(period, list, now) {
-  const day = 24 * 60 * 60_000;
-  const board = (from, to) => {
-    const best = new Map();
-    for (const g of list) {
-      if (g.finishedAt < from || g.finishedAt >= to) continue;
-      for (const s of g.standings) {
-        const key = s.name.toLowerCase();
-        const prev = best.get(key);
-        if (!prev || s.coins > prev.coins) best.set(key, { name: s.name, avatar: s.avatar, coins: s.coins, returnPct: s.returnPct, correct: s.correct, rounds: s.rounds, games: (prev?.games ?? 0) + 1 });
-        else prev.games += 1;
-      }
-    }
-    return [...best.values()].sort((a, b) => b.coins - a.coins || b.correct - a.correct);
-  };
-  const current = period === 'week' ? board(now - 7 * day, Infinity) : board(0, Infinity);
-  const before = period === 'week' ? board(now - 14 * day, now - 7 * day) : board(0, now - day);
-  const oldRank = new Map(before.map((e, i) => [e.name.toLowerCase(), i + 1]));
-  return current.slice(0, 50).map((e, i) => {
-    const was = oldRank.get(e.name.toLowerCase());
-    return { rank: i + 1, change: was === undefined ? null : was - (i + 1), ...e };
-  });
+/** A finished room as leaderboard scores, one per player (see shared/leaderboard.mjs). */
+export function roomScores(room, now) {
+  return standings(room).map(s => ({
+    runId: `room-${room.code}-${s.id}`, playerId: s.pid ?? `name-${s.name.toLowerCase()}`, name: s.name, avatar: s.avatar,
+    coins: s.coins, correct: s.correct, decisions: s.rounds, hands: s.rounds, mode: 'room', finished: true, updatedAt: now,
+  }));
 }

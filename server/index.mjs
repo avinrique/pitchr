@@ -6,6 +6,7 @@ import { existsSync } from 'node:fs';
 import { extname, join, normalize } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import * as game from './game.mjs';
+import { cleanScore, rankBoard } from '../shared/leaderboard.mjs';
 
 const PORT = Number(process.env.PORT ?? 8787);
 const root = fileURLToPath(new URL('..', import.meta.url));
@@ -16,10 +17,30 @@ const rooms = new Map();           // code -> room
 const streams = new Map();         // code -> Set<{ res, playerId }>
 let results = [];                  // finished games, newest last
 try { results = JSON.parse(await readFile(dataFile, 'utf8')); } catch { results = []; }
+// Leaderboard scores by run id: solo campaigns posted by players and finished rooms recorded here.
+const scoresFile = process.env.SCORES_FILE ?? join(root, 'server', 'data', 'scores.json');
+const scores = new Map();
+try { for (const s of JSON.parse(await readFile(scoresFile, 'utf8'))) { const c = cleanScore(s); if (c) scores.set(c.runId, c); } } catch { /* first run */ }
+for (const r of results) for (const st of r.standings ?? []) {
+  const s = cleanScore({ runId: `room-${r.code}-${st.id}`, playerId: st.pid ?? `name-${String(st.name).toLowerCase()}`, name: st.name, avatar: st.avatar,
+    coins: st.coins, correct: st.correct, decisions: st.rounds, hands: st.rounds, mode: 'room', finished: true, updatedAt: r.finishedAt });
+  if (s && !scores.has(s.runId)) scores.set(s.runId, s);
+}
+let saving = Promise.resolve();
+function saveScores() {
+  saving = saving.then(async () => {
+    const list = [...scores.values()].sort((a, b) => a.updatedAt - b.updatedAt).slice(-20_000);
+    await mkdir(join(scoresFile, '..'), { recursive: true });
+    await writeFile(scoresFile, JSON.stringify(list));
+  }).catch(e => console.error('scores save failed', e));
+  return saving;
+}
 
 async function saveResult(room) {
   results.push({ code: room.code, finishedAt: Date.now(), isPublic: room.isPublic, standings: game.standings(room) });
   results = results.slice(-5000);
+  for (const s of game.roomScores(room, Date.now())) { const c = cleanScore(s); if (c) scores.set(c.runId, c); }
+  saveScores();
   await mkdir(join(dataFile, '..'), { recursive: true });
   await writeFile(dataFile, JSON.stringify(results));
 }
@@ -68,7 +89,7 @@ function player(room, token) {
 }
 function newRoom(input, isPublic) {
   let room;
-  do room = game.createRoom({ name: input.name, avatar: input.avatar, isPublic, now: Date.now() }); while (rooms.has(room.code));
+  do room = game.createRoom({ name: input.name, avatar: input.avatar, pid: input.pid, isPublic, now: Date.now() }); while (rooms.has(room.code));
   rooms.set(room.code, room);
   return room;
 }
@@ -87,7 +108,7 @@ async function api(req, res, url) {
     const input = await body(req);
     const open = [...rooms.values()].filter(r => r.isPublic && r.phase === 'lobby' && r.players.length < game.MAX_PLAYERS)
       .sort((a, b) => b.players.length - a.players.length)[0];
-    if (open) { const p = game.joinRoom(open, { name: input.name, avatar: input.avatar, now }); changed(open); return json(res, 200, seat(open, p)); }
+    if (open) { const p = game.joinRoom(open, { name: input.name, avatar: input.avatar, pid: input.pid, now }); changed(open); return json(res, 200, seat(open, p)); }
     const room = newRoom(input, true);
     return json(res, 200, seat(room, room.players[0]));
   }
@@ -118,7 +139,7 @@ async function api(req, res, url) {
     }
     if (req.method !== 'POST') return json(res, 405, { error: 'Use POST.' });
     const input = await body(req);
-    if (action === 'join') { const p = game.joinRoom(room, { name: input.name, avatar: input.avatar, now }); changed(room); return json(res, 200, seat(room, p)); }
+    if (action === 'join') { const p = game.joinRoom(room, { name: input.name, avatar: input.avatar, pid: input.pid, now }); changed(room); return json(res, 200, seat(room, p)); }
     const p = player(room, input.token);
     if (action === 'start') game.start(room, p, now);
     else if (action === 'watched') game.watched(room, p, now);
@@ -129,7 +150,19 @@ async function api(req, res, url) {
     changed(room);
     return json(res, 200, game.publicView(room, p, now));
   }
-  if (req.method === 'GET' && parts[1] === 'leaderboard') return json(res, 200, game.leaderboard(url.searchParams.get('period') ?? 'all', results, Date.now()));
+  if (req.method === 'GET' && parts[1] === 'leaderboard') {
+    const period = url.searchParams.get('period') === 'week' ? 'week' : 'all';
+    return json(res, 200, rankBoard([...scores.values()], period, Date.now()));
+  }
+  if (req.method === 'POST' && parts[1] === 'scores') {
+    // A solo run's latest standing. Multiplayer scores come only from the server's own rooms.
+    const s = cleanScore({ ...(await body(req)), mode: 'solo', updatedAt: Date.now() });
+    if (!s || s.runId.startsWith('room-')) return json(res, 400, { error: 'That score is not valid.' });
+    const prev = scores.get(s.runId);
+    if (prev && prev.playerId !== s.playerId) return json(res, 409, { error: 'That run belongs to someone else.' });
+    scores.set(s.runId, s); await saveScores();
+    return json(res, 200, { ok: true });
+  }
   return json(res, 404, { error: 'Not found.' });
 }
 

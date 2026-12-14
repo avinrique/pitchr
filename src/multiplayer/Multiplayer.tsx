@@ -9,7 +9,8 @@ import { researchById } from '../founding/research.ts';
 import { PitchPopup } from '../founding/PitchPopup.tsx';
 import { Timeline } from '../founding/Timeline.tsx';
 import { mp, useCountdown, useRoom, type RoomPlayer, type RoomView, type Seat } from './api';
-import { Leaderboard } from './Leaderboard';
+import { Leaderboard } from '../leaderboard/Leaderboard';
+import { submitScore } from '../leaderboard/scores';
 import { sfx } from '../sfx';
 import { ResultBurst } from '../ResultBurst';
 import { AvatarFace } from '../avatar/AvatarFace.tsx';
@@ -212,6 +213,12 @@ function FinalPhase({ room, onLeave }: { room: RoomView; onLeave: () => void }) 
   const ranked = [...room.players].sort((a, b) => b.coins - a.coins || b.correct - a.correct);
   useEffect(() => { sfx.fanfare(); }, []);
   const mine = ranked.findIndex(p => p.id === room.you);
+  // The server records this game for everyone; keep a copy on this device so it also shows offline.
+  useEffect(() => {
+    const me = room.players.find(p => p.id === room.you);
+    if (me) void submitScore({ runId: `room-${room.code}-${me.id}`, coins: me.coins, mode: 'room', hands: room.history.length,
+      decisions: room.history.length, correct: me.correct, finished: true });
+  }, [room.code, room.you]); // eslint-disable-line react-hooks/exhaustive-deps
   return <div className="mp-panel">
     {mine >= 0 && <ResultBurst sound={false} net={ranked[mine].coins - 10_000} label={mine === 0 ? 'You topped the table!' : `You finished #${mine + 1}`} />}
     <ol className="mp-final">{ranked.map((p, i) => <li key={p.id} data-you={p.id === room.you || undefined}>
