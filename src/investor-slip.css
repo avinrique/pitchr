@@ -173,3 +173,17 @@
 @media (forced-colors: active) {
   .slip-chip[aria-pressed="true"], .slip-pass[aria-pressed="true"] { outline: 3px solid Highlight; }
 }
+
+/* Readability pass: the investment question leads every offer, and body text is larger and darker. */
+.slip-question { display: grid; gap: 3px; padding: 12px 16px; background: #1d2236; color: #fff8e6; border-radius: 12px 12px 0 0; }
+.slip-question strong { font-family: Georgia, serif; font-size: 1.25rem; line-height: 1.2; color: #ffd98a; }
+.slip-question span { font-size: .92rem; font-weight: 600; line-height: 1.35; color: #f4ead3; }
+.slip-company p { font-size: .9rem; color: #3d3e33; }
+.slip-offer h4, .slip-offer legend { font-size: 1rem; color: #18222b; }
+.slip-evidence p { font-size: 1rem; line-height: 1.55; color: #262b26; }
+.slip-reasons label { font-size: .96rem; color: #262b26; padding-block: 10px; }
+.slip-amount-row > span { font-size: .86rem; color: #3a3529; }
+.slip-amount-row small { font-size: .78rem; }
+.slip-heading p { font-size: 1rem; }
+.slip-lock p { font-size: .84rem; }
+.slip-totals dt { font-size: .82rem; }

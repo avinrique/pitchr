@@ -13,7 +13,6 @@ import './founding/founding.css';
 import './investor-slip.css';
 import { ResultBurst } from './ResultBurst';
 
-const percent = new Intl.NumberFormat('en-US', { style: 'percent', maximumFractionDigits: 1 });
 const signedMoney = (amount: number) => (amount > 0 ? '+' : '') + money(amount);
 const direction = (amount: number) => amount > 0 ? 'gain' : amount < 0 ? 'loss' : undefined;
 
@@ -48,16 +47,7 @@ function CompanyOutcome({ id, hand }: { id: number; hand: HandRecord }) {
         decided={!!position} />
     </div>}
     {position && <div className="slip-call-review">
-      <dl className="slip-position">
-        <div><dt>Principal</dt><dd>{money(position.stake)}</dd></div>
-        <div><dt>Proceeds</dt><dd>{money(position.stake + position.net)}</dd></div>
-        <div><dt>Net</dt><dd data-direction={direction(position.net)}>{signedMoney(position.net)}</dd></div>
-      </dl>
-      <p className="slip-sizing">{position.stake
-        ? <>You invested {percent.format(position.stake / hand.start)} of your opening cash.</>
-        : <>You kept your cash.</>}
-        {alternativeStake !== position.stake && <> A {money(alternativeStake)} position would have returned {signedMoney(positionNet(id, alternativeStake))} net.</>}
-      </p>
+      {alternativeStake !== position.stake && <p className="slip-sizing">A {money(alternativeStake)} position would have returned {signedMoney(positionNet(id, alternativeStake, !position.supported))} net.</p>}
       <details className="slip-feedback" open>
         <summary>Decision review <span>{position.supported ? 'Evidence supported' : 'Evidence missed'}</span></summary>
         <p><strong>Your reasoning</strong> {result.reasons[position.reason]}</p>
@@ -70,7 +60,6 @@ function CompanyOutcome({ id, hand }: { id: number; hand: HandRecord }) {
 
 function RoundReceipt({ hand }: { hand: HandRecord }) {
   const committed = hand.positions.reduce((sum, position) => sum + position.stake, 0);
-  const held = hand.start - committed;
   const net = hand.end - hand.start;
   const supported = hand.positions.filter(item => item.supported).length;
   const orderedIds = [hand.reserved, hand.second, ...hand.ids.filter(id => id !== hand.reserved && id !== hand.second)];
@@ -79,17 +68,11 @@ function RoundReceipt({ hand }: { hand: HandRecord }) {
       <div><span className="slip-caption">Closing balance</span><strong>{money(hand.end)}</strong></div>
       <div><span className="slip-caption">Round net</span><strong data-direction={direction(net)}>{signedMoney(net)}</strong></div>
     </div>
-    <dl className="slip-receipt">
-      <div><dt>Opening cash</dt><dd>{money(hand.start)}</dd></div>
-      <div><dt>Principal invested</dt><dd>{money(committed)}</dd></div>
-      <div><dt>Cash held</dt><dd>{money(held)}</dd></div>
-      <div><dt>Investment proceeds</dt><dd>{money(hand.end - held)}</dd></div>
-    </dl>
     <div className="slip-review-intro">
       <div><h3>Company outcomes</h3><p>The return multiple includes the original stake and later-round dilution (35%). 1× means you broke even. A wrong thesis costs a further 20%.</p></div>
       <div className="slip-learning">
-        <strong>Decision &amp; quiz XP +{hand.xp}</strong>
-        <span>{supported}/{hand.positions.length} reasons supported · Quiz {hand.quizAnswer === null ? 'skipped' : hand.quizCorrect ? 'correct' : 'missed'}</span>
+        <strong>{supported}/{hand.positions.length} theses right</strong>
+        <span>Deal check {hand.quizAnswer === null ? 'skipped' : hand.quizCorrect ? 'correct' : 'missed'} · {money(committed)} invested</span>
       </div>
     </div>
     <div className="slip-outcomes">{orderedIds.map(id => <CompanyOutcome key={id} id={id} hand={hand}/>)}</div>
@@ -110,8 +93,7 @@ function CampaignReport({ journal, start }: { journal: HandRecord[]; start: numb
     <dl className="slip-receipt">
       <div><dt>Campaign net</dt><dd data-direction={direction(net)}>{signedMoney(net)}</dd></div>
       <div><dt>Reasons supported</dt><dd>{supported} / {positions.length}</dd></div>
-      <div><dt>Correct quizzes</dt><dd>{quizzes} / {journal.length}</dd></div>
-      <div><dt>Decision &amp; quiz XP</dt><dd>{journal.reduce((sum, hand) => sum + hand.xp, 0)}</dd></div>
+      <div><dt>Deal checks right</dt><dd>{quizzes} / {journal.length}</dd></div>
     </dl>
   </section>;
 }
@@ -125,7 +107,7 @@ export function InvestorReview() {
   const finished = round === campaignLength;
   return <section className="investor-slip investor-review" aria-labelledby="review-title">
     <header className="slip-heading">
-      <div><span className="slip-caption">Round {roundLabel(selected.round)} · Called {selected.pick} / landed {selected.pocket}</span>
+      <div><span className="slip-caption">Hand {roundLabel(selected.round)}</span>
         <h2 id="review-title" tabIndex={-1}>Investor journal</h2></div>
       {journal.length > 1 && <label className="slip-journal-select">Review a round
         <select value={selected.round} onChange={event => setSelectedRound(Number(event.target.value))}>

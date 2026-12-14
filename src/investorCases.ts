@@ -21,6 +21,8 @@ export function caseFor(id: number): InvestorCase {
 
 export interface InvestorQuiz {
   term: Term;
+  /** The startup in your hand this deal check is about. */
+  company: string;
   prompt: string;
   options: string[];
   answer: number;
@@ -28,160 +30,91 @@ export interface InvestorQuiz {
 }
 
 interface Question {
+  term: Term;
   prompt: string;
   options: [string, string, string];
   answer: 0 | 1 | 2;
   explanation: string;
 }
 
-// Independent practice examples. Each question supplies its own deal terms.
-const questions: Record<Term, Question> = {
-  Valuation: {
-    prompt: 'A startup sells 20% of its shares after the round for $1 million in new cash. What value does the deal imply for the whole company after closing?',
-    options: ['$4 million', '$5 million', '$1.2 million'], answer: 1,
-    explanation: 'If one fifth of the company costs $1 million, all five fifths are valued at $5 million.',
-  },
-  Dilution: {
-    prompt: 'An angel owns 10 shares out of 100. The company issues another 25 shares, all to someone else. What does the angel own now?',
-    options: ['8% of the company', '10% of the company', '7.5% of the company'], answer: 0,
-    explanation: 'The angel still owns 10 shares. The total has grown to 125, so the stake is 10 ÷ 125, or 8%.',
-  },
-  Runway: {
-    prompt: 'A team has $360,000 in cash and uses $45,000 of it each month after receipts. How much time does it have at that pace?',
-    options: ['Six months', 'Twelve months', 'Eight months'], answer: 2,
-    explanation: 'Divide the cash balance by monthly net burn. $360,000 divided by $45,000 gives eight months.',
-  },
-  'Burn rate': {
-    prompt: 'A startup pays out $70,000 and collects $25,000 this month. How much cash did it burn on a net basis?',
-    options: ['$70,000', '$45,000', '$95,000'], answer: 1,
-    explanation: 'Monthly cash payments minus collections give net burn. $70,000 less $25,000 is $45,000.',
-  },
-  TAM: {
-    prompt: 'Exactly 2,000 clinics fit a product’s target market. Each could spend $3,000 a year. How large is the annual market at that price?',
-    options: ['$6 million', '$60,000', '$6 billion'], answer: 0,
-    explanation: 'Serving every eligible clinic would produce 2,000 × $3,000, or $6 million a year. Actual sales depend on what share the team can win.',
-  },
-  Traction: {
-    prompt: 'Which finding gives an investor the strongest evidence that customers will keep paying?',
-    options: ['A packed launch event', 'A waitlist for free trials', 'Eight customers renewed at full price'], answer: 2,
-    explanation: 'A paid renewal shows that a customer used the product and decided it was worth buying again.',
-  },
-  'Cap table': {
-    prompt: 'Four founders disagree about how much of the company remains after employee options. What record should an angel request first?',
-    options: ['The monthly cash forecast', 'A fully diluted capitalization table', 'The annual sales forecast'], answer: 1,
-    explanation: 'A fully diluted cap table shows how shares, options and other rights contribute to ownership.',
-  },
-  'Convertible note': {
-    prompt: 'A company raises $100,000 on a note that accrues interest and converts in its next qualifying equity round. What does the angel hold before conversion?',
-    options: ['A debt claim under the note', 'A fixed percentage of voting shares', 'The right to a share of each customer payment'], answer: 0,
-    explanation: 'The note starts as debt. Its terms set when and how the amount owed turns into shares.',
-  },
-  SAFE: {
-    prompt: 'A startup issues a SAFE that converts in its next qualifying equity round. What did the investor buy today?',
-    options: ['Shares issued at today’s closing', 'A loan with monthly interest payments', 'A contractual right to future shares on the agreed terms'], answer: 2,
-    explanation: 'The SAFE specifies how the investor receives shares at conversion. The team can receive the cash before that priced round.',
-  },
-  'Term sheet': {
-    prompt: 'A founder and a lead investor have agreed on a price and board seat. The lawyers still need to draft the financing documents. Where do the agreed headlines go?',
-    options: ['The company’s sales ledger', 'The term sheet', 'The employee option register'], answer: 1,
-    explanation: 'A term sheet records the main deal terms that the lawyers use when preparing the final agreements.',
-  },
-  'Liquidation preference': {
-    prompt: 'An angel invested $1 million for 10% with a 1× non-participating preference. A sale leaves $5 million for shareholders. With no other preferred claims, what can the angel take?',
-    options: ['$1 million', '$500,000', '$1.5 million'], answer: 0,
-    explanation: 'The angel can take the $1 million preference or convert for 10% of $5 million. The preference pays more, and the non-participating terms allow only one payout.',
-  },
-  'Pro-rata': {
-    prompt: 'An angel owns 10% and has pro-rata rights. The startup issues $2 million of new shares at one price. How much must the angel invest in this round to keep 10%?',
-    options: ['$20,000', '$2 million', '$200,000'], answer: 2,
-    explanation: 'Buying 10% of the newly issued shares costs 10% of $2 million, or $200,000. Exercising the right requires new cash.',
-  },
-  MRR: {
-    prompt: 'Twenty customers each pay $100 a month. This month the company also collected a $500 setup fee. What is its monthly recurring revenue?',
-    options: ['$2,500', '$2,000', '$1,500'], answer: 1,
-    explanation: 'Twenty active subscriptions at $100 generate $2,000 per month. A one-time setup fee counts only when calculating total receipts for this month.',
-  },
-  ARR: {
-    prompt: 'A startup has $15,000 in active monthly subscription revenue. What is that amount on an annual recurring basis?',
-    options: ['$180,000', '$15,000', '$1.8 million'], answer: 0,
-    explanation: 'Annualizing the current recurring revenue gives $15,000 × 12, or $180,000. Future cancellations or new customers can change it.',
-  },
-  Churn: {
-    prompt: 'A startup began the month with 80 customers. Eight canceled and 12 new customers joined. What share of the starting customers churned?',
-    options: ['5%', '15%', '10%'], answer: 2,
-    explanation: 'Eight of the original 80 customers left, so customer churn was 10%. New sign-ups affect growth separately.',
-  },
-  CAC: {
-    prompt: 'A company spent $12,000 on sales and marketing to sign 60 new paying customers. What was its average customer acquisition cost?',
-    options: ['$20', '$200', '$720'], answer: 1,
-    explanation: 'Divide acquisition spending by the number of new customers. $12,000 divided by 60 is $200 per customer.',
-  },
-  LTV: {
-    prompt: 'A customer contributes $40 a month after direct service costs and stays for an average of 18 months. What is simple lifetime contribution before acquisition cost?',
-    options: ['$720', '$58', '$2,160'], answer: 0,
-    explanation: 'Multiplying the $40 monthly contribution by 18 months gives $720 in estimated lifetime contribution.',
-  },
-  'Unit economics': {
-    prompt: 'A courier collects $12 for a delivery and spends $14 on the rider and packaging. What does one more identical delivery contribute before fixed costs?',
-    options: ['$12', '$2', 'A $2 loss'], answer: 2,
-    explanation: 'Each delivery uses $2 more than it brings in. Adding volume on the same terms increases that loss.',
-  },
-  Moat: {
-    prompt: 'A competitor copies a startup’s dashboard. Which finding best explains why buyers might still stay?',
-    options: ['The startup announced its dashboard first', 'Switching requires months of rebuilding approved workflows', 'The startup spent more on launch advertising'], answer: 1,
-    explanation: 'The work and disruption of switching can protect a customer relationship even after a competitor copies the features.',
-  },
-  Pivot: {
-    prompt: 'A startup struggles to sell its own sensors. Which move changes its underlying business model?',
-    options: ['Licensing its software to other sensor manufacturers', 'Offering the same sensor in a new color', 'Giving buyers a launch discount'], answer: 0,
-    explanation: 'Licensing software changes what the company sells, who pays, and how it earns revenue. That is a pivot.',
-  },
-  Exit: {
-    prompt: 'Which event lets an early shareholder realize a cash return on the shares she already owns?',
-    options: ['A customer pays an annual subscription', 'The startup announces a higher valuation', 'A buyer acquires her shares for cash'], answer: 2,
-    explanation: 'A cash acquisition turns the stake into proceeds. An announced valuation still leaves the shareholder holding shares.',
-  },
-  'Due diligence': {
-    prompt: 'A founder reports 90% renewal. Which check would best verify the claim before an angel invests?',
-    options: ['Compare the founder’s slide with last month’s slide', 'Match expiring contracts to signed renewals and payments', 'Count the product’s social media followers'], answer: 1,
-    explanation: 'Start with every contract eligible to renew, then check which customers actually renewed and paid. This tests the claim against underlying records.',
-  },
-  'Pre-money': {
-    prompt: 'A priced round adds $2 million of new cash and values the company at $10 million just after closing. What valuation was agreed before the cash arrived?',
-    options: ['$8 million', '$10 million', '$12 million'], answer: 0,
-    explanation: 'Subtract the $2 million in new investment from the $10 million post-money valuation to get $8 million pre-money.',
-  },
-  'Post-money': {
-    prompt: 'Investors and founders agree on a $6 million pre-money valuation. The priced round adds $1.5 million in new cash. What is the post-money valuation?',
-    options: ['$4.5 million', '$6 million', '$7.5 million'], answer: 2,
-    explanation: 'The pre-money value plus the new investment gives $6 million + $1.5 million, or $7.5 million post-money.',
-  },
-  'Lead investor': {
-    prompt: 'An angel agrees the price with the founders, organizes diligence and invites others into the round. Which role is the angel taking?',
-    options: ['Board observer', 'Lead investor', 'Fund administrator'], answer: 1,
-    explanation: 'The lead investor helps negotiate terms and coordinate the financing. Other investors can then decide whether to join on those terms.',
-  },
-  Syndicate: {
-    prompt: 'Ten angels pool $25,000 each into one vehicle, and one angel coordinates the deal. What have they formed?',
-    options: ['A syndicate', 'An employee option pool', 'A revolving credit line'], answer: 0,
-    explanation: 'A syndicate lets investors participate together. Here their pooled checks make one $250,000 investment.',
-  },
-  Vesting: {
-    prompt: 'A founder earns 48,000 shares evenly over 48 months, with no cliff or acceleration. How many has the founder earned after 18 complete months?',
-    options: ['48,000', '30,000', '18,000'], answer: 2,
-    explanation: 'The schedule vests 1,000 shares per month. Eighteen complete months earn 18,000 shares.',
-  },
-  'Gross margin': {
-    prompt: 'A company sells a kit for $80. The direct cost of making and delivering it is $60. What is the gross margin as a share of sales?',
-    options: ['33%', '25%', '75%'], answer: 1,
-    explanation: 'The kit leaves $20 of gross profit. Dividing $20 by its $80 selling price gives a 25% gross margin.',
-  },
+/**
+ * Deal checks: the sums an angel does before investing, using each startup's own reported numbers.
+ * Where a number was never reported, the question says "suppose" and the explanation says so.
+ */
+const dealChecks: Record<string, Question[]> = {
+  ola: [
+    { term: 'Valuation', prompt: 'One early angel reportedly paid about ₹55 lakh for about 2% of Ola. Roughly what was the whole company worth at that price?',
+      options: ['About ₹1.1 crore', 'About ₹27 crore', 'About ₹270 crore'], answer: 1,
+      explanation: '₹55 lakh ÷ 2% ≈ ₹27.5 crore. Business Standard reported ₹50–60 lakh for about 2%.' },
+    { term: 'Dilution', prompt: 'You own 2% of Ola. A year later a fund buys new shares worth 25% of the enlarged company. What do you own afterwards?',
+      options: ['1.5%', '2%', '1.75%'], answer: 0,
+      explanation: 'Your shares stay the same, but they are now 75% of a bigger total: 2% × 0.75 = 1.5%. Every later round shrinks an angel’s slice.' },
+  ],
+  'urban-company': [
+    { term: 'Lead investor', prompt: 'UrbanClap’s ₹10 crore seed included ₹57 lakh from Snapdeal’s two founders. What share of the round did they put in?',
+      options: ['About 57%', 'About 5.7%', 'About 0.57%'], answer: 1,
+      explanation: '₹57 lakh ÷ ₹10 crore = 5.7%. The funds, SAIF Partners and Accel, put in most of the money.' },
+    { term: 'Traction', prompt: 'UrbanClap says it connected over ₹5 crore of jobs in six months and earns a commission on them. Suppose that commission is 15%. What revenue is that?',
+      options: ['About ₹75 lakh', 'About ₹7.5 lakh', 'About ₹5 crore'], answer: 0,
+      explanation: '15% of ₹5 crore is ₹75 lakh. The real commission rate was not reported, so the jobs value is not revenue.' },
+  ],
+  dazo: [
+    { term: 'Burn rate', prompt: 'Dazo serves about 250 meals a day at roughly ₹110 each. What order value is that in a 30-day month?',
+      options: ['About ₹8 lakh', 'About ₹80 lakh', 'About ₹80,000'], answer: 0,
+      explanation: '250 × ₹110 × 30 ≈ ₹8.25 lakh of orders, and Dazo keeps only part of it after paying restaurants.' },
+    { term: 'Unit economics', prompt: 'Suppose Dazo keeps ₹30 of each order and spends ₹40 delivering it. What happens on every order?',
+      options: ['It makes ₹70', 'It loses ₹10', 'It makes ₹10'], answer: 1,
+      explanation: '₹30 − ₹40 = −₹10. These numbers are made up for practice; Dazo’s real margins were not reported. Selling more of a loss-making order burns cash faster.' },
+  ],
+  biteclub: [
+    { term: 'Traction', prompt: 'BiteClub served about 6,000 meals in its first three months. About how many is that a day, on average?',
+      options: ['About 67', 'About 670', 'About 7'], answer: 0,
+      explanation: '6,000 ÷ 90 days ≈ 67 a day on average. It reported 250–300 a day by the seed, so it was ramping up quickly.' },
+    { term: 'Gross margin', prompt: 'Suppose a ₹200 BiteClub meal pays the chef ₹120 and costs ₹50 to deliver. What gross margin is left?',
+      options: ['40%', '25%', '15%'], answer: 2,
+      explanation: '₹200 − ₹120 − ₹50 = ₹30, and ₹30 ÷ ₹200 = 15%. These numbers are made up for practice; BiteClub’s real margins were not reported.' },
+  ],
+  'skippi-ice-pops': [
+    { term: 'Valuation', prompt: 'Skippi asks ₹45 lakh for 5% of the company. What is the whole company worth at that price?',
+      options: ['₹9 crore', '₹2.25 crore', '₹90 crore'], answer: 0,
+      explanation: '₹45 lakh ÷ 5% = ₹9 crore.' },
+    { term: 'Traction', prompt: 'Skippi sells about ₹5 lakh a month. At a ₹9 crore valuation, how many times its yearly sales are you paying?',
+      options: ['About 1.5×', 'About 15×', 'About 150×'], answer: 1,
+      explanation: '₹5 lakh × 12 = ₹60 lakh a year. ₹9 crore ÷ ₹60 lakh = 15×, a rich price for a small food brand.' },
+  ],
+  'tagz-foods': [
+    { term: 'Valuation', prompt: 'TagZ asks ₹70 lakh for 1% of the company. What is the whole company worth at that price?',
+      options: ['₹7 crore', '₹70 crore', '₹700 crore'], answer: 1,
+      explanation: '₹70 lakh ÷ 1% = ₹70 crore. On about ₹1.25 crore of 2020 sales, that is about 56× revenue.' },
+    { term: 'Pre-money', prompt: 'TagZ’s ₹70 crore is the value after your ₹70 lakh goes in. What was it worth before the money?',
+      options: ['₹70.7 crore', '₹63 crore', '₹69.3 crore'], answer: 2,
+      explanation: 'Pre-money = post-money − new cash: ₹70 crore − ₹0.7 crore = ₹69.3 crore.' },
+  ],
+  'hammer-lifestyle': [
+    { term: 'Valuation', prompt: 'Hammer asks ₹30 lakh for 3% of the company. What is the whole company worth at that price?',
+      options: ['₹1 crore', '₹10 crore', '₹90 lakh'], answer: 1,
+      explanation: '₹30 lakh ÷ 3% = ₹10 crore.' },
+    { term: 'Valuation', prompt: 'YourStory put Hammer’s FY21 sales at about ₹12 crore. If that is right, how does a ₹10 crore valuation compare?',
+      options: ['Under 1× sales', 'About 8× sales', 'About 12× sales'], answer: 0,
+      explanation: '₹10 crore ÷ ₹12 crore ≈ 0.8×, cheap. But other sources report much lower sales, so check the numbers before you trust the bargain.' },
+  ],
+  'get-a-whey': [
+    { term: 'Valuation', prompt: 'Get-A-Whey asks ₹1 crore for 8% of the company. What is the whole company worth at that price?',
+      options: ['₹8 crore', '₹12.5 crore', '₹125 crore'], answer: 1,
+      explanation: '₹1 crore ÷ 8% = ₹12.5 crore.' },
+    { term: 'Traction', prompt: 'Get-A-Whey sells about ₹20 lakh a month. At a ₹12.5 crore valuation, how many times its yearly sales are you paying?',
+      options: ['About 5×', 'About 50×', 'About 0.5×'], answer: 0,
+      explanation: '₹20 lakh × 12 = ₹2.4 crore a year. ₹12.5 crore ÷ ₹2.4 crore ≈ 5×.' },
+  ],
 };
 
+/** The deal check for this round: it rotates through every check for the startups in your hand. */
 export function quizFor(ids: number[], round: number): InvestorQuiz {
-  const terms = [...new Set(ids.flatMap(id => pitches[id].terms))];
-  if (terms.length === 0) throw new RangeError('A quiz needs a pitch in the hand.');
-  const term = terms[(Math.max(1, Math.trunc(round)) - 1) % terms.length];
-  const question = questions[term];
-  return { term, ...question, options: [...question.options] };
+  const bank = ids.flatMap(id => {
+    const pitch = pitches[id];
+    return (pitch?.startupId ? dealChecks[pitch.startupId] ?? [] : []).map(q => ({ ...q, company: pitch!.name }));
+  });
+  if (bank.length === 0) throw new RangeError('A quiz needs a pitch in the hand.');
+  const q = bank[(Math.max(1, Math.trunc(round)) - 1) % bank.length]!;
+  return { term: q.term, company: q.company, prompt: q.prompt, options: [...q.options], answer: q.answer, explanation: q.explanation };
 }

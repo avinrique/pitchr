@@ -126,7 +126,7 @@ export interface RealPitchRow {
   multiple: number; downside: number; probability: number; terms: string[]; askLabel: string; equityLabel: string;
 }
 
-const askNumber: Record<string, [number, number]> = {
+export const askNumber: Record<string, [number, number]> = {
   // [ask in rupees, pre-money in rupees] where reported; 0 when not reported.
   ola: [10_000_000, 0], 'urban-company': [100_000_000, 0], dazo: [0, 0], biteclub: [30_000_000, 0],
   'skippi-ice-pops': [4_500_000, 85_500_000], 'tagz-foods': [7_000_000, 693_000_000],

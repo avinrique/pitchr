@@ -1,9 +1,9 @@
 import { useId, useLayoutEffect, useRef, useState } from 'react';
 import { BookOpen, ChevronDown } from 'lucide-react';
 import { glossary, type Pitch, type Term } from './data';
-import { investor, roomFor } from './investorGame';
+import { investor } from './investorGame';
+import { rupees } from './founding/askLine';
 import { caseFor } from './investorCases';
-import { money } from './Home';
 import { FounderInterview } from './FounderInterview';
 import { PitchArt } from './PitchArt';
 import './company-brief.css';
@@ -97,7 +97,6 @@ export function CompanyBrief({ pitch, spotlight = false, dealtFrom }: { pitch: P
       <div><dt>Traction</dt><dd>{pitch.traction}</dd></div>
       <div><dt>Field note</dt><dd>{caseFor(pitch.id).evidence}</dd></div>
       <div><dt>Key risk</dt><dd>{pitch.risk}</dd></div>
-      <div><dt>Round access</dt><dd>{roomFor(pitch.id).label}</dd></div>
     </dl>
 
     <details className="company-brief-details">
@@ -107,8 +106,8 @@ export function CompanyBrief({ pitch, spotlight = false, dealtFrom }: { pitch: P
         <div><dt>Team</dt><dd>{pitch.team}</dd></div>
       </dl>
       <dl className="company-brief-funding">
-        <div><dt>Raising</dt><dd>{money(pitch.ask)}</dd></div>
-        <div><dt>Pre-money valuation</dt><dd>{money(pitch.valuation)}</dd></div>
+        <div><dt>Raising</dt><dd>{pitch.ask ? rupees(pitch.ask) : 'Not made public'}{pitch.equityLabel && !/not/i.test(pitch.equityLabel) ? ` for ${pitch.equityLabel}` : ''}</dd></div>
+        <div><dt>Implied valuation</dt><dd>{pitch.ask && pitch.valuation ? rupees(pitch.ask + pitch.valuation) + ' after the money' : 'Not made public'}</dd></div>
       </dl>
     </details>
 

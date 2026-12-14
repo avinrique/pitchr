@@ -47,7 +47,7 @@ export function Leaderboard() {
         <td><span className="lb-who"><AvatarFace look={r.avatar} size={30} title={r.name} />{r.name}{r.playerId === me && <em className="lb-you"> (you)</em>}</span>
           <small className="lb-meta">{r.mode === 'room' ? 'Multiplayer' : `Solo · hand ${r.hands}${r.finished ? ', finished' : ''}`}</small></td>
         <td>{money(r.coins)}</td>
-        <td className={r.returnPct >= 0 ? 'mp-up' : 'mp-down'}>{r.returnPct >= 0 ? '+' : ''}{r.returnPct}%</td>
+        <td><span className={r.returnPct >= 0 ? 'mp-up' : 'mp-down'}>{r.returnPct >= 0 ? '+' : ''}{r.returnPct}%</span></td>
         <td>{r.correct}/{r.decisions}</td>
       </tr>)}</tbody>
     </table>}

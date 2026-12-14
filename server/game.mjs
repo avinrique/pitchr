@@ -1,6 +1,6 @@
 // Founding Sharks multiplayer rooms: a pure state machine. The HTTP layer (index.mjs) feeds it
 // actions and the current time, and broadcasts each room's public view. All scoring happens here.
-import { netReturn } from '../shared/economy.mjs';
+import { effectiveMultiple, netReturn } from '../shared/economy.mjs';
 import research from '../src/founding/research.json' with { type: 'json' };
 
 export const START_COINS = 10_000;
@@ -104,15 +104,19 @@ function beginDecide(room, now) {
   room.updatedAt = now;
 }
 
+/** Decisions open as soon as the pitch starts: nobody has to wait for the voiceover to finish.
+ *  Deciding during the pitch also counts as having heard it. */
 export function decide(room, player, { invest, amount }, now) {
-  if (room.phase !== 'decide') throw new GameError('phase', 'Decisions are closed.');
+  if (room.phase !== 'decide' && room.phase !== 'pitch') throw new GameError('phase', 'Decisions are closed.');
   if (invest) {
     const stake = Math.floor(Number(amount) / STAKE_STEP) * STAKE_STEP;
     if (!Number.isFinite(stake) || stake < MIN_STAKE) throw new GameError('amount', `Invest at least ${MIN_STAKE} coins.`);
     if (stake > player.coins) throw new GameError('amount', 'You do not have that many coins.');
     player.decision = { invest: true, amount: stake };
   } else player.decision = { invest: false, amount: 0 };
+  if (room.phase === 'pitch') player.watched = true;
   if (room.players.every(p => p.decision || !p.connected)) reveal(room, now);
+  else if (room.phase === 'pitch' && room.players.every(p => p.watched || !p.connected)) beginDecide(room, now);
   room.updatedAt = now;
 }
 
@@ -124,8 +128,9 @@ function reveal(room, now) {
     const net = d.invest ? netReturn(d.amount, gold.multiplier) : 0;
     const before = p.coins;
     p.coins += net;
-    // A good call: investing in a 2x or 3x startup, or passing on a 0x one. 1x is neutral.
-    const good = d.invest ? gold.multiplier >= 2 : gold.multiplier === 0;
+    // A good call: backing a startup that pays back more than it cost after dilution (2x or 3x),
+    // or passing on one that loses money (1x or 0x).
+    const good = d.invest ? effectiveMultiple(gold.multiplier) > 1 : effectiveMultiple(gold.multiplier) < 1;
     if (good) p.correct += 1;
     return { playerId: p.id, invest: d.invest, amount: d.amount, timedOut: !!d.timedOut, net, before, after: p.coins, good };
   });

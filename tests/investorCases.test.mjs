@@ -29,36 +29,36 @@ test('every company resolves to its own fixed outcome and has a scorable thesis 
   assert.ok(multiples.reduce((a, b) => a + b, 0) / multiples.length < 1);
 });
 
-test('rounds rotate through the distinct terms in a hand, with a stable question and grade on reload', () => {
-  assert.equal(typeof casebook.quizFor, 'function');
+test('deal checks rotate through every startup in the hand, with a stable question and grade on reload', () => {
   const ids = [0, 1, 2, 3, 4];
-  const terms = new Set(ids.flatMap(id => pitches[id].terms));
-  const asked = new Set();
-  for (let round = 1; round <= terms.size; round++) {
+  const names = new Set(ids.map(id => pitches[id].name));
+  const seen = new Set();
+  for (let round = 1; round <= 10; round++) {
     const quiz = casebook.quizFor(ids, round);
-    assert.ok(terms.has(quiz.term));
+    assert.ok(names.has(quiz.company));
     assert.deepEqual(quiz, casebook.quizFor([...ids], round));
-    asked.add(quiz.term);
+    seen.add(quiz.prompt);
   }
-  assert.deepEqual(asked, terms);
+  assert.equal(seen.size, 10);
+  assert.deepEqual(new Set([...Array(10)].map((_, i) => casebook.quizFor(ids, i + 1).company)), names);
 });
 
-test('each glossary term can be practiced and has three distinct choices and an answer key', () => {
-  assert.equal(typeof casebook.quizFor, 'function');
-  const terms = new Set();
+test('every startup has two deal checks with real numbers, three distinct choices and an answer key', () => {
   const positions = new Set();
   for (const pitch of pitches) {
-    for (let round = 1; round <= pitch.terms.length; round++) {
+    for (let round = 1; round <= 2; round++) {
       const quiz = casebook.quizFor([pitch.id], round);
-      assert.ok(pitch.terms.includes(quiz.term), pitch.name);
-      assert.ok(quiz.prompt && quiz.explanation, quiz.term);
-      assert.equal(new Set(quiz.options).size, 3, quiz.term);
-      assert.ok(Number.isInteger(quiz.answer) && quiz.options[quiz.answer], quiz.term);
-      terms.add(quiz.term);
+      assert.equal(quiz.company, pitch.name);
+      assert.ok(/\d/.test(quiz.prompt), quiz.prompt);
+      assert.ok(quiz.explanation, quiz.prompt);
+      assert.equal(new Set(quiz.options).size, 3, quiz.prompt);
+      assert.ok(Number.isInteger(quiz.answer) && quiz.options[quiz.answer], quiz.prompt);
+      assert.ok(Object.hasOwn(glossary, quiz.term), quiz.term);
       positions.add(quiz.answer);
+      // A made-up number is always flagged as practice.
+      if (/^Suppose/.test(quiz.prompt)) assert.match(quiz.explanation, /made up/);
     }
+    assert.notEqual(casebook.quizFor([pitch.id], 1).prompt, casebook.quizFor([pitch.id], 2).prompt);
   }
-  for (const term of terms) assert.ok(Object.hasOwn(glossary, term), term);
-  assert.ok(terms.size >= 10);
   assert.equal(positions.size, 3);
 });

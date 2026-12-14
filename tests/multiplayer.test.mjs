@@ -103,3 +103,25 @@ test('avatars are cleaned before other players see them', async () => {
   const room = game.createRoom({ name: 'Asha', avatar: { skin: 9 }, now: 0, random: () => 0.5 });
   assert.equal(room.players[0].avatar.skin, 0);
 });
+
+test('players can decide while the pitch is still playing, without waiting for the voiceover', () => {
+  const { room, asha, bob } = room2();
+  g.start(room, asha, 0);
+  assert.equal(room.phase, 'pitch');
+  g.decide(room, asha, { invest: true, amount: 500 }, 1);
+  assert.equal(room.phase, 'pitch');
+  assert.equal(asha.watched, true);
+  // Bob is still listening; once he has heard it, the room moves to the decision timer.
+  g.watched(room, bob, 2);
+  assert.equal(room.phase, 'decide');
+  g.decide(room, bob, { invest: false }, 3);
+  assert.equal(room.phase, 'reveal');
+});
+
+test('if everyone decides during the pitch, results come straight away', () => {
+  const { room, asha, bob } = room2();
+  g.start(room, asha, 0);
+  g.decide(room, asha, { invest: false }, 1);
+  g.decide(room, bob, { invest: true, amount: 200 }, 2);
+  assert.equal(room.phase, 'reveal');
+});

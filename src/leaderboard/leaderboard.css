@@ -3,7 +3,6 @@
 .lb-me-row > div { flex: 1 1 220px; }
 .lb-me-row strong { font-size: 1.15rem; }
 .lb-table td { vertical-align: middle; }
-.lb-table tr[data-you] td { background: rgba(240, 192, 64, 0.14); }
 .lb-meta { display: block; font-size: 0.72rem; opacity: 0.7; margin-top: 2px; }
 .lb-you { font-style: normal; opacity: 0.75; }
 .lb-source { font-size: 0.78rem; margin-top: 10px; }

@@ -2,7 +2,7 @@ import { useEffect, useRef, useState, type ReactNode } from 'react';
 import { ArrowLeft, ArrowUpRight, BookOpen, Check, X } from 'lucide-react';
 import { CompanyBrief } from './CompanyBrief';
 import { pitches, glossary } from './data';
-import { investor, roomFor, useInvestor } from './investorGame';
+import { investor, useInvestor } from './investorGame';
 import { quizFor } from './investorCases';
 import { PitchArt } from './PitchArt';
 
@@ -39,7 +39,7 @@ export function FounderComparison({close, open}: {close:()=>void;open:(id:number
     <ul className="founder-list">{ids.filter(id => revealed.includes(id)).map(id => {
       const p = pitches[id];
       return <li key={id}><button type="button" onClick={() => open(id)}>
-        <PitchArt pitch={p}/><span><small>{p.sector} · {roomFor(id).label}</small><strong>{p.name}</strong>
+        <PitchArt pitch={p}/><span><small>{p.sector}</small><strong>{p.name}</strong>
         <span>{p.traction}</span><em>Risk · {p.risk}</em></span><ArrowUpRight size={16}/></button></li>;
     })}</ul>
   </DeskDialog>;
@@ -50,10 +50,10 @@ export function TermQuiz({close}: {close:()=>void}) {
   const quiz = quizFor(ids,round);
   const [definition,setDefinition] = useState(false);
   return <DeskDialog titleId="quiz-title" close={close} kind="term-quiz">
-    <div className="desk-sheet-heading"><span className="eyebrow"><BookOpen size={16}/>Term quiz · 8 XP</span>
-      <h2 id="quiz-title" tabIndex={-1}>{quiz.term}</h2>
+    <div className="desk-sheet-heading"><span className="eyebrow"><BookOpen size={16}/>Deal check · {quiz.company} · 8 XP</span>
+      <h2 id="quiz-title" tabIndex={-1}>Do the investor maths</h2>
       <button className="text-button" onClick={() => {if (!definition) investor.learn(quiz.term); setDefinition(!definition);}}
-        aria-expanded={definition}>{definition ? 'Hide definition' : 'Read definition'}</button>
+        aria-expanded={definition}>{definition ? 'Hide' : 'What is'} {quiz.term.toLowerCase()}?</button>
       {definition && <p className="quiz-definition">{glossary[quiz.term]}</p>}
       <p className="quiz-question">{quiz.prompt}</p>
       <div className="quiz-options">{quiz.options.map((opt,i) => <button key={i} disabled={quizAnswer !== null}

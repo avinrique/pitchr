@@ -132,7 +132,7 @@ function RoomLobby({ room, seat }: { room: RoomView; seat: Seat }) {
 
 function Heard({ onHeard }: { onHeard: () => void }) {
   useEffect(() => { onHeard(); /* eslint-disable-next-line react-hooks/exhaustive-deps */ }, []);
-  return <p className="mp-muted mp-center">You have heard the pitch. Decisions open when everyone has.</p>;
+  return null;
 }
 
 function PitchPhase({ room, seat, me }: { room: RoomView; seat: Seat; me: RoomPlayer }) {
@@ -146,21 +146,18 @@ function PitchPhase({ room, seat, me }: { room: RoomView; seat: Seat; me: RoomPl
     {!open && <p className="mp-muted">Waiting for the others to finish listening…</p>}
     {open && <PitchPopup startup={startup} art={pitchArtUrl(pitch)} sector={pitch.plateSector ?? pitch.sector}
       audience={room.players.map(p => ({ id: p.id, name: p.id === room.you ? 'You' : p.name, look: p.avatar }))}
-      onClose={() => { heard(); setOpen(false); }} renderEnd={() => <Heard onHeard={heard} />} />}
+      onClose={() => { heard(); setOpen(false); }}
+      actions={api => <div className="mp-inline-decide">{api.done && <Heard onHeard={heard} />}<DecideForm seat={seat} me={me} /></div>} />}
   </div>;
 }
 
-function DecidePhase({ room, seat, me, seconds }: { room: RoomView; seat: Seat; me: RoomPlayer; seconds: number | null }) {
-  const startup = startupById(room.startupId!)!;
+/** Your secret call: open from the first second of the pitch, and until the decision timer ends. */
+function DecideForm({ seat, me }: { seat: Seat; me: RoomPlayer }) {
   const max = Math.max(MIN_STAKE, Math.floor(me.coins / STEP) * STEP);
   const [amount, setAmount] = useState(Math.min(1000, max));
   const [error, setError] = useState('');
-  const send = (invest: boolean) => { sfx.lock(); return mp.decide(seat, invest, amount).catch(e => setError(e.message)); };
-  useEffect(() => { if (seconds !== null && seconds > 0 && seconds <= 5 && !me.decided) sfx.tick(); }, [seconds, me.decided]);
-  return <div className="mp-panel mp-decide">
-    <span className="eyebrow">Your secret call · {seconds ?? 0}s left</span>
-    <h3>Would you back {startup.pitchName}?</h3>
-    <p className="mp-muted">Ask: {startup.askLabel} · Equity: {startup.equityLabel}. Investing pays your coins × the Gold Standard rating after 35% dilution (0×, 0.65×, 1.3× or 1.95×), so most deals lose. Passing keeps them.</p>
+  const send = (invest: boolean) => { sfx.lock(); setError(''); return mp.decide(seat, invest, amount).catch(e => setError(e.message)); };
+  return <div className="mp-decide-form">
     {me.decision
       ? <p className="mp-locked"><Check size={16} /> Locked in: {me.decision.invest ? `invest ${money(me.decision.amount)}` : 'pass'}. You can change it until the timer ends.</p>
       : null}
@@ -171,6 +168,17 @@ function DecidePhase({ room, seat, me, seconds }: { room: RoomView; seat: Seat; 
       <button className="button button-primary" disabled={me.coins < MIN_STAKE} onClick={() => send(true)}>Invest {money(amount)}</button>
     </div>
     {error && <p className="mp-error" role="alert">{error}</p>}
+  </div>;
+}
+
+function DecidePhase({ room, seat, me, seconds }: { room: RoomView; seat: Seat; me: RoomPlayer; seconds: number | null }) {
+  const startup = startupById(room.startupId!)!;
+  useEffect(() => { if (seconds !== null && seconds > 0 && seconds <= 5 && !me.decided) sfx.tick(); }, [seconds, me.decided]);
+  return <div className="mp-panel mp-decide">
+    <span className="eyebrow">Your secret call · {seconds ?? 0}s left</span>
+    <h3>Would you back {startup.pitchName}?</h3>
+    <p className="mp-muted">Ask: {startup.askLabel} · Equity: {startup.equityLabel}. Investing pays your coins × the Gold Standard rating after 35% dilution (0×, 0.65×, 1.3× or 1.95×), so most deals lose. Passing keeps them.</p>
+    <DecideForm seat={seat} me={me} />
   </div>;
 }
 

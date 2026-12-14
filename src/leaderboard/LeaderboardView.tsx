@@ -2,20 +2,16 @@ import { useEffect, useRef, useState } from 'react';
 import { Pencil } from 'lucide-react';
 import { AvatarEditor } from '../avatar/AvatarEditor.tsx';
 import { AvatarFace } from '../avatar/AvatarFace.tsx';
-import { loadLook, randomLook, saveLook, type AvatarLook } from '../avatar/avatar.ts';
+import { saveLook, type AvatarLook } from '../avatar/avatar.ts';
 import '../avatar/avatar.css';
 import { Leaderboard } from './Leaderboard';
-import { playerName, refreshIdentity, setPlayerName } from './scores';
+import { identity, playerName, refreshIdentity, setPlayerName } from './scores';
 import './leaderboard.css';
 
 /** The leaderboard page: who you are on the board, then the rankings. */
 export function LeaderboardView() {
   const [name, setName] = useState(playerName);
-  const [look, setLook] = useState<AvatarLook>(() => {
-    const saved = loadLook();
-    if (saved) return saved;
-    const fresh = randomLook(); saveLook(fresh); return fresh;
-  });
+  const [look, setLook] = useState<AvatarLook>(() => identity().avatar);
   const [editing, setEditing] = useState(!playerName());
   const timer = useRef<number>(0);
   const changed = (n: string, l: AvatarLook) => {

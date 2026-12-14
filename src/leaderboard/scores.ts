@@ -6,7 +6,7 @@
  * Every score is also kept on this device, so your own runs never vanish.
  */
 import { cleanScore, rankBoard, type BoardRow, type Score } from '../../shared/leaderboard.mjs';
-import { loadLook } from '../avatar/avatar.ts';
+import { loadLook, randomLook, saveLook } from '../avatar/avatar.ts';
 
 export type Period = 'week' | 'all';
 export type Source = 'shared' | 'server' | 'device';
@@ -30,7 +30,12 @@ export function playerId() {
 }
 export const playerName = () => (read(nameKey) ?? '').trim();
 export function setPlayerName(name: string) { write(nameKey, name.trim().slice(0, 24)); }
-export const identity = () => ({ playerId: playerId(), name: playerName() || 'Investor ' + playerId().slice(-4).toUpperCase(), avatar: loadLook() });
+/** Who you are on the board. A first-time player gets a random avatar, saved so it stays the same. */
+export function identity() {
+  let avatar = loadLook();
+  if (!avatar) { avatar = randomLook(); saveLook(avatar); }
+  return { playerId: playerId(), name: playerName() || 'Investor ' + playerId().slice(-4).toUpperCase(), avatar };
+}
 
 function localScores(): Score[] {
   try { return (JSON.parse(read(localKey) ?? '[]') as unknown[]).map(cleanScore).filter((s): s is Score => !!s); } catch { return []; }
