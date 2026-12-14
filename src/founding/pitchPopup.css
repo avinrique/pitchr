@@ -1,45 +1,52 @@
 /* The opened table card, where the founder pitches. The table stays visible around it. */
-.cp-layer { position: fixed; inset: 0; z-index: 50; background: rgba(4, 10, 24, 0.18); perspective: 1400px; font-family: Inter, system-ui, sans-serif; }
+.cp-layer { position: fixed; inset: 0; z-index: 50; background: rgba(4, 10, 24, 0.22); font-family: Inter, system-ui, sans-serif; }
 .cp-layer button { font-family: inherit; }
 .cp-card { position: absolute; display: flex; flex-direction: column; overflow: hidden; border-radius: 18px; background: #f6efdf; color: #1d2236; border: 2px solid #c9a35a; box-shadow: 0 0 0 6px #f6efdf, 0 0 0 7px #c9a35a, 0 28px 60px rgba(0, 0, 0, 0.55); transform-style: preserve-3d; }
-
 .cp-head { display: flex; align-items: flex-start; gap: 8px; padding: 12px 14px 8px; border-bottom: 1px solid rgba(160, 125, 60, 0.35); }
 .cp-head > div { flex: 1; min-width: 0; }
 .cp-sector { display: block; font-size: 0.66rem; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; color: #6b5a36; }
 .cp-head h2 { margin: 2px 0 0; font-family: Georgia, 'Times New Roman', serif; font-size: 1.55rem; line-height: 1.05; color: #1d2236; }
-.cp-round { font-size: 0.78rem; font-style: italic; color: #6b5a36; }
 .cp-close { width: 36px; height: 36px; flex: none; border-radius: 50%; border: 1px solid rgba(29, 34, 54, 0.25); background: #fffaf0; color: #1d2236; display: inline-flex; align-items: center; justify-content: center; cursor: pointer; }
 .cp-close:hover { background: #fff; }
 .cp-close:focus-visible, .cp-options input:focus-visible { outline: 2px solid #b8862b; outline-offset: 2px; }
-
-.cp-scene { position: relative; flex: 1 1 52%; min-height: 200px; overflow: hidden; background-size: cover; background-position: center; border-bottom: 1px solid rgba(160, 125, 60, 0.35); }
-.cp-scene::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(246, 239, 223, 0) 45%, rgba(30, 24, 12, 0.35) 100%), radial-gradient(ellipse at 50% 100%, rgba(255, 230, 170, 0.35), transparent 60%); pointer-events: none; }
 .cp-badge { position: absolute; z-index: 3; top: 8px; right: 8px; font-size: 0.6rem; font-weight: 900; letter-spacing: 0.12em; text-transform: uppercase; padding: 4px 7px; border-radius: 5px; background: rgba(29, 34, 54, 0.82); color: #ffd166; }
-.cp-founder { position: absolute; z-index: 2; bottom: 2%; left: 50%; height: 94%; margin-left: -23%; }
-.cp-gesture { height: 100%; transform-origin: bottom center; }
-.cp-founder img { display: block; height: 100%; width: auto; transform-origin: bottom center; filter: drop-shadow(0 12px 10px rgba(0, 0, 0, 0.45)); }
-.cp-walk-out { transform: translateX(-260%) scale(0.85); }
-.cp-walk-in { animation: cp-walk-in 2s cubic-bezier(0.25, 0.8, 0.35, 1) both; }
-.cp-bob { animation: cp-walk-bob 0.42s ease-in-out infinite; }
-.cp-idle { animation: cp-breathe 3.6s ease-in-out infinite; }
-.cp-talk { animation: cp-talk 0.55s ease-in-out infinite; }
-.cp-g-wave, .cp-g-namaste { animation: cp-bow 1.1s ease-in-out both; }
-.cp-g-point, .cp-g-present, .cp-g-open { animation: cp-lean 1.2s ease-out both; }
-.cp-g-count, .cp-g-chest { animation: cp-hop 0.9s ease-out both; }
-.cp-g-shrug { animation: cp-shrug 1s ease-in-out both; }
-.cp-hand { position: absolute; right: -30%; top: 16%; font-size: 2rem; animation: cp-hand 1.6s ease-out both; filter: drop-shadow(0 3px 5px rgba(0, 0, 0, 0.35)); }
-.cp-walking { position: absolute; z-index: 3; left: 0; right: 0; bottom: 10px; margin: 0; text-align: center; font-weight: 800; color: #fff; text-shadow: 0 2px 6px rgba(0, 0, 0, 0.7); animation: cp-pulse 1.4s ease-in-out infinite; }
-
-.cp-body { flex: 0 1 auto; min-height: 0; overflow-y: auto; padding: 14px 12px 10px; display: grid; gap: 10px; }
-.cp-dialogue { position: relative; padding: 16px 14px 12px; border-radius: 14px; background: #fff; border: 1px solid rgba(29, 34, 54, 0.12); box-shadow: 0 6px 16px rgba(60, 40, 10, 0.15); animation: cp-pop 0.35s cubic-bezier(0.2, 0.9, 0.3, 1.2) both; }
-.cp-dialogue p { margin: 0; font-size: 0.98rem; font-weight: 600; line-height: 1.45; color: #1d2236; min-height: 2.9em; }
-.cp-dialogue p span { color: inherit; }
 .cp-unsaid { visibility: hidden; }
-.cp-speaker { position: absolute; top: -10px; left: 12px; padding: 2px 9px; border-radius: 7px; background: #b3262c; color: #fff; font-size: 0.68rem; font-weight: 900; letter-spacing: 0.05em; text-transform: uppercase; }
 .cp-hint { margin: 0; text-align: center; font-size: 0.74rem; color: #8a5a10; }
 .cp-options { display: flex; justify-content: center; gap: 14px; font-size: 0.76rem; color: #6b5a36; }
 .cp-options label { display: inline-flex; align-items: center; gap: 5px; min-height: 32px; cursor: pointer; }
 .cp-options input { width: 15px; height: 15px; accent-color: #b8862b; }
+.cp-tagline { margin: 3px 0 0; font-size: 0.8rem; font-style: italic; font-weight: 600; color: #6b5a36; line-height: 1.3; }
+
+/* The stage: Cashflow's studio, graded to the startup's colour, with the product as a prop on the back wall. */
+.cp-scene { position: relative; flex: 0 0 auto; height: clamp(220px, 40%, 300px); overflow: hidden; border-bottom: 1px solid rgba(160, 125, 60, 0.35);
+  background:
+    radial-gradient(ellipse 46% 16% at 50% 90%, color-mix(in srgb, var(--brand) 55%, transparent), transparent 70%),
+    linear-gradient(180deg, color-mix(in srgb, var(--brand) 30%, rgba(10, 16, 34, 0.35)) 0%, rgba(10, 16, 34, 0.15) 55%, rgba(10, 16, 34, 0.55) 100%),
+    var(--stage) center 38% / cover; }
+.cp-prop { position: absolute; z-index: 0; left: 50%; top: 10%; translate: -50% 0; font-size: 5.5rem; opacity: 0.22; filter: saturate(0.7) blur(0.5px); pointer-events: none; }
+.cp-hook { position: absolute; z-index: 4; left: 12px; right: 12px; top: 36px; margin: 0; padding: 10px 14px; border-radius: 14px; background: rgba(255, 250, 238, 0.95); color: #1d2236; font-family: Georgia, serif; font-size: 1.12rem; font-weight: 700; line-height: 1.25; text-align: center; box-shadow: 0 8px 22px rgba(0, 0, 0, 0.3); border: 2px solid var(--brand); }
+.cp-founder { position: absolute; z-index: 2; bottom: 3%; left: 50%; height: 88%; aspect-ratio: 1 / 2; translate: -50% 0; }
+.cp-founder img { position: relative; display: block; height: 100%; width: auto; transform-origin: 50% 100%; filter: drop-shadow(0 8px 8px rgba(0, 0, 0, 0.35)) drop-shadow(0 0 14px color-mix(in srgb, var(--brand) 35%, transparent)); }
+.cp-floor { position: absolute; left: 10%; right: 10%; bottom: -2%; height: 7%; border-radius: 50%; background: radial-gradient(closest-side, rgba(0, 0, 0, 0.45), transparent); }
+.cp-walk-out { opacity: 0; }
+.cp-walk-in { animation: cp-enter 0.6s cubic-bezier(0.2, 0.8, 0.3, 1) both; }
+/* One small lift per spoken word keeps the presenter in time with the voice without constant bouncing. */
+.cp-word { animation: cp-word 0.22s ease-out; }
+.cp-mouth { position: absolute; z-index: 5; top: 10%; width: 0; height: 0; }
+.cp-info-flying { position: absolute; left: 0; top: 0; translate: -50% -50%; width: 170px; box-shadow: 0 10px 26px rgba(0, 0, 0, 0.35); }
+.cp-caption { position: absolute; z-index: 4; left: 10px; right: 10px; bottom: 8px; margin: 0; padding: 7px 10px; border-radius: 10px; background: rgba(10, 16, 34, 0.78); color: #fff; font-size: 0.86rem; font-weight: 600; line-height: 1.35; text-align: center; }
+
+/* The info cards: each one settles into its own slot. */
+.cp-body { flex: 1 1 auto; min-height: 0; overflow-y: auto; padding: 10px 10px 8px; display: grid; align-content: start; gap: 10px; }
+.cp-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; margin: 0; padding: 0; list-style: none; }
+.cp-slot { min-height: 58px; display: grid; }
+.cp-slot-empty { display: flex; align-items: center; justify-content: center; border: 1.5px dashed rgba(29, 34, 54, 0.2); border-radius: 10px; font-size: 0.72rem; font-weight: 700; color: rgba(29, 34, 54, 0.35); }
+.cp-info { display: grid; align-content: start; gap: 2px; padding: 7px 9px; border-radius: 10px; background: #fff; border: 1px solid rgba(29, 34, 54, 0.12); border-left: 4px solid var(--brand); color: #1d2236; }
+.cp-info-label { font-size: 0.62rem; font-weight: 900; letter-spacing: 0.06em; text-transform: uppercase; color: #8a6a2c; }
+.cp-info strong { font-size: 0.82rem; line-height: 1.25; }
+.cp-info small { font-size: 0.62rem; line-height: 1.25; color: #7a6a4a; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.cp-answer { margin: 0; padding: 10px 12px; border-radius: 12px; background: #fff; border: 1px solid rgba(29, 34, 54, 0.12); font-size: 0.9rem; font-weight: 600; line-height: 1.4; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 
 /* The question panel from TablePitch, restyled for the card face. */
 .cp-body .fs-decide { width: auto; max-width: none; margin: 0; padding: 4px 0 0; background: none; border: 0; box-shadow: none; backdrop-filter: none; color: #1d2236; }
@@ -51,26 +58,14 @@
 .cp-body .fs-q[aria-pressed='true'] { border-color: #b8862b; background: #fff3d6; }
 .cp-body .fs-btn-pass { background: #fffaf0; color: #1d2236; border: 1px solid rgba(29, 34, 54, 0.25); }
 
-@keyframes cp-walk-in { from { transform: translateX(-260%) scale(0.85); } to { transform: translateX(0) scale(1); } }
-@keyframes cp-walk-bob { 0%, 100% { transform: translateY(0) rotate(-1.5deg); } 50% { transform: translateY(-4%) rotate(1.5deg); } }
-@keyframes cp-breathe { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.015) translateY(-0.5%); } }
-@keyframes cp-talk { 0%, 100% { transform: translateY(0) rotate(0); } 30% { transform: translateY(-1.2%) rotate(-0.8deg); } 65% { transform: translateY(-0.4%) rotate(0.8deg); } }
-@keyframes cp-bow { 0%, 100% { transform: rotate(0); } 40% { transform: rotate(-5deg) translateY(2%); } }
-@keyframes cp-lean { 0% { transform: rotate(0); } 45% { transform: rotate(4deg) translateX(4%); } 100% { transform: rotate(1.5deg) translateX(2%); } }
-@keyframes cp-hop { 0%, 100% { transform: translateY(0); } 35% { transform: translateY(-5%); } 65% { transform: translateY(0); } 82% { transform: translateY(-2%); } }
-@keyframes cp-shrug { 0%, 100% { transform: translateY(0) rotate(0); } 40% { transform: translateY(-3%) rotate(-3deg); } 70% { transform: translateY(-3%) rotate(3deg); } }
-@keyframes cp-hand { 0% { opacity: 0; transform: scale(0.4) rotate(-20deg); } 25% { opacity: 1; transform: scale(1.1) rotate(10deg); } 50% { transform: scale(1) rotate(-8deg); } 75% { opacity: 1; transform: rotate(6deg); } 100% { opacity: 0; transform: translateY(-20px); } }
-@keyframes cp-pop { from { opacity: 0; transform: scale(0.92) translateY(8px); } to { opacity: 1; transform: none; } }
-@keyframes cp-pulse { 50% { opacity: 0.55; } }
 
-@media (prefers-reduced-motion: reduce) { .cp-layer *, .cp-layer *::before { animation: none !important; } }
+@keyframes cp-enter { from { opacity: 0; transform: translateX(-14%); } to { opacity: 1; transform: none; } }
+@keyframes cp-word { 0% { transform: none; } 40% { transform: translateY(-0.6%) scaleY(1.008); } 100% { transform: none; } }
+
+@media (prefers-reduced-motion: reduce) { .cp-layer *, .cp-layer *::before { animation: none !important; } .cp-walk-out { opacity: 1; } }
 .cp-layer[data-reduced] *, .cp-layer[data-reduced] *::before { animation: none !important; }
 
 /* Investors watching from the front row of the card */
-.cp-audience { position: absolute; left: 8px; right: 8px; bottom: 6px; z-index: 2; display: flex; justify-content: flex-end; gap: 6px; margin: 0; padding: 0; list-style: none; pointer-events: none; }
+.cp-audience { position: absolute; right: 8px; top: 44px; z-index: 3; display: flex; flex-direction: column; gap: 4px; margin: 0; padding: 0; list-style: none; pointer-events: none; }
 .cp-audience li { display: flex; flex-direction: column; align-items: center; gap: 1px; }
-.cp-audience span { max-width: 56px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 0.62rem; font-weight: 700; color: #fff; text-shadow: 0 1px 2px rgba(0,0,0,0.7); }
-.cp-audience .cp-react { animation: cp-nod 2.4s ease-in-out infinite; }
-@keyframes cp-nod { 0%, 70%, 100% { transform: translateY(0) rotate(0); } 78% { transform: translateY(-3px) rotate(-4deg); } 86% { transform: translateY(1px) rotate(3deg); } }
-.cp-layer[data-reduced] .cp-audience .cp-react { animation: none; }
-@media (prefers-reduced-motion: reduce) { .cp-audience .cp-react { animation: none; } }
+.cp-audience span { max-width: 56px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 0.6rem; font-weight: 700; color: #fff; text-shadow: 0 1px 2px rgba(0,0,0,0.7); }

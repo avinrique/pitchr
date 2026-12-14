@@ -1,5 +1,4 @@
 import { create } from 'zustand';
-import { scenarios } from './scenarios';
 import { glossary, pitches, type Pitch, type Term } from './data';
 import { europeanPockets } from './wheelSpin';
 
@@ -185,10 +184,9 @@ export const game = {
     const sound = stake ? edge >= .15 : edge <= 0;
     const sized = stake > 0 && stake <= state.bankroll * .12 && edge > 0;
     const xp = 4 + (sound ? 8 : 0) + (sized ? 4 : 0);
-    const future = scenarios[pitch.name];
     const explanation = result === 'pass'
       ? `You kept your cash for another opportunity. The risk you avoided: ${pitch.risk}`
-      : result === 'hit' ? (future?.[0] ?? pitch.traction) : (future?.[1] ?? pitch.risk);
+      : result === 'hit' ? pitch.traction : pitch.risk;
     const lesson = edge <= 0
       ? 'The odds and potential loss outweigh the upside.'
       : edge < .15 ? 'The model shows a modest edge. A small allocation limits your exposure.'

@@ -1,10 +1,9 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import { shortPitches } from '../src/founding/shortPitches.ts';
 import { startups } from '../src/founding/startups.ts';
 import { research, researchById, ratingMultiplier, verifiedOn, formatDate, judge } from '../src/founding/research.ts';
-import { reactionsFor } from '../src/founding/scene/reactions.ts';
 
-const kinds = ['greeting', 'problem', 'product', 'model', 'traction', 'competition', 'ask', 'close'];
 
 test('every startup on the table has verified research with sources', () => {
   assert.equal(startups.length, 8);
@@ -23,20 +22,25 @@ test('every startup on the table has verified research with sources', () => {
   assert.equal(new Set(research.map(r => r.id)).size, research.length);
 });
 
-test('each pitch covers every section in order, with original, labelled scripts', () => {
+test('each pitch is a hook, eight info cards in order, and a close, with original, labelled scripts', () => {
+  const order = ['name', 'problem', 'solution', 'audience', 'model', 'market', 'usp', 'ask'];
   for (const s of startups) {
-    assert.deepEqual(s.segments.map(x => x.kind), kinds, s.id);
-    for (const seg of s.segments) {
-      assert.ok(seg.lines.length >= 1 && seg.lines.every(l => l.trim().length > 3), s.id + ' ' + seg.kind);
-      assert.ok(seg.slide.headline && seg.slide.icon, s.id + ' slide');
+    const p = shortPitches[s.id];
+    assert.deepEqual(p.cards.map(c => c.key), order, s.id);
+    assert.equal(s.segments.length, 10, s.id);
+    assert.deepEqual(s.segments.slice(1, 9).map(x => x.card), [0, 1, 2, 3, 4, 5, 6, 7], s.id);
+    for (const c of p.cards) {
+      assert.ok(c.value.length <= 48, `${s.id} ${c.key} card is short: ${c.value}`);
+      assert.ok(c.say.split(/\s+/).length <= 16, `${s.id} ${c.key} line is short: ${c.say}`);
     }
+    assert.ok(p.hook.split(/\s+/).length <= 14, s.id + ' hook is short');
     // Characters speak as the team, never as a named real founder.
     const words = s.segments.flatMap(x => x.lines).join(' ');
     for (const founder of researchById(s.id).founders) {
       const first = founder.split(' ')[0];
       assert.ok(!words.includes(first), `${s.id} script must not name founder ${founder}`);
     }
-    assert.ok(/team behind/.test(s.segments[0].lines.join(' ')), s.id + ' introduces the team');
+    assert.match(p.cards[0].say, /team behind/, s.id + ' introduces the team');
   }
 });
 
@@ -50,12 +54,12 @@ test('cards and teasers never reveal the outcome before the decision', () => {
 
 test('the asks in the pitches match the verified figures', () => {
   const expected = {
-    ola: /≈ ₹1 crore/, 'urban-company': /₹10 crore/, dazo: /Undisclosed/, biteclub: /₹3 crore/,
+    ola: /≈ ₹1 crore/, 'urban-company': /₹10 crore/, dazo: /not made public/, biteclub: /₹3 crore/,
     'skippi-ice-pops': /₹45 lakh for 5%/, 'tagz-foods': /₹70 lakh for 1%/, 'hammer-lifestyle': /₹30 lakh for 3%/, 'get-a-whey': /₹1 crore for 8%/,
   };
   for (const s of startups) {
-    const ask = s.segments.find(x => x.kind === 'ask');
-    assert.match(ask.slide.stat, expected[s.id], s.id);
+    const ask = shortPitches[s.id].cards.find(c => c.key === 'ask');
+    assert.match(ask.value, expected[s.id], s.id);
   }
   assert.match(researchById('hammer-lifestyle').dealText, /40%/);
   assert.match(researchById('get-a-whey').dealText, /15%/);
@@ -63,13 +67,6 @@ test('the asks in the pitches match the verified figures', () => {
   assert.match(researchById('tagz-foods').dealText, /2\.75%/);
 });
 
-test('investor reactions are deterministic and ignore the outcome', () => {
-  const a = reactionsFor('ola', 3, 'model', 'note');
-  assert.deepEqual(a, reactionsFor('ola', 3, 'model', 'note'));
-  assert.equal(a.length, 4);
-  assert.ok(a.some(r => r.reaction === 'note'));
-  assert.ok(a.every(r => r.delay >= 0.4 && r.delay < 1.4));
-});
 
 test('decisions are judged against the Gold Standard', () => {
   assert.equal(judge('invest', 'Strong Success'), 'right');

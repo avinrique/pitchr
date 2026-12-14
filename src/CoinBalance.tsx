@@ -23,7 +23,7 @@ export function CoinBalance({ value, anchor }: { value: number; anchor: React.Re
     if (value > from && anchor.current) {
       const r = anchor.current.getBoundingClientRect();
       const tx = r.left + r.width / 2, ty = r.top + r.height / 2;
-      const count = Math.min(18, 6 + Math.round((value - from) / 250));
+      const count = Math.min(10, 4 + Math.round((value - from) / 500));
       const sx = window.innerWidth / 2, sy = window.innerHeight * 0.55;
       setCoins(Array.from({ length: count }, (_, i) => {
         const x = sx + (Math.random() - 0.5) * 220, y = sy + (Math.random() - 0.5) * 120;

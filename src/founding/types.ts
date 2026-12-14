@@ -23,6 +23,8 @@ export interface Segment {
   gesture: Gesture;
   expression: Expression;
   reaction: Reaction;
+  /** Index of the info card this line pops out, in shortPitches. */
+  card?: number;
 }
 
 export type HairStyle = 'short' | 'side' | 'bun' | 'long' | 'curly' | 'buzz' | 'ponytail';

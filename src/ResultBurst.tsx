@@ -19,7 +19,7 @@ export function ResultBurst({ net, label, sound = true }: { net: number; label?:
     return () => window.clearTimeout(t);
   }, [mood, sound]);
   if (!show) return null;
-  const pieces = mood === 'win' && !reduced() ? Array.from({ length: 36 }, (_, i) => i) : [];
+  const pieces = mood === 'win' && !reduced() ? Array.from({ length: 16 }, (_, i) => i) : [];
   return createPortal(<div className="rb-layer" data-mood={mood} aria-hidden="true">
     {pieces.map(i => <i key={i} className="rb-confetti" style={{
       left: `${(i * 37) % 100}%`, background: colours[i % colours.length],
