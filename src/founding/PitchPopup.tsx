@@ -54,7 +54,7 @@ function placeOver(selector: string | undefined): Place {
 }
 
 /** The opened table card becomes the pitch: the founder opens with a hook, then each key fact pops out as it is said and settles into a card grid. */
-export function PitchPopup({ startup, originSelector, sector, onClose, questions, actions, audience = [] }: Props) {
+export function PitchPopup({ startup, originSelector, art, sector, onClose, questions, actions, audience = [] }: Props) {
   const [settings, update] = useSettings();
   const reduced = settings.reducedMotion;
   const player = usePitchPlayer(startup, settings.muted);
@@ -145,7 +145,9 @@ export function PitchPopup({ startup, originSelector, sector, onClose, questions
           <span>{ask.terms} · {ask.value}</span>
         </div>
 
-        <div className={`cp-scene${reduced ? '' : ' cp-enter'}`} style={{ '--stage': `url(${asset('founding/stage.webp')})` } as React.CSSProperties}>
+        {/* Once the founder has finished, the card goes back to its own printed art, still, with no animation. */}
+        <div className={`cp-scene${reduced || done ? '' : ' cp-enter'}`}
+          style={{ '--stage': `url(${done ? art : asset('founding/stage.webp')})` } as React.CSSProperties}>
           <div className="cp-room" aria-hidden="true" />
           <span className="cp-spot" aria-hidden="true" />
           <span className="cp-badge" title="Stylised character and original script based on public sources">Dramatisation</span>
@@ -185,13 +187,13 @@ export function PitchPopup({ startup, originSelector, sector, onClose, questions
         </div>
 
         <div className="cp-body">
-          <ol className="cp-grid" aria-label="Pitch summary">
+          {!done && <ol className="cp-grid" aria-label="Pitch summary">
             {pitch.cards.map((c, i) => <li key={c.key} className="cp-slot">
               {i < settled
                 ? <motion.div layoutId={`ic-${i}`} className="cp-info" transition={glide}><Info card={c} /></motion.div>
                 : <span className="cp-slot-empty">{cardMeta[c.key].icon} {cardMeta[c.key].label}</span>}
             </li>)}
-          </ol>
+          </ol>}
           {done && player.aside && <div ref={answerRef} className="cp-answer" aria-live="polite">
             <p>{player.aside.text}</p>
             {note && <small>{note}</small>}
