@@ -137,29 +137,40 @@ export class Narrator {
     this.voiceName = 'Gradium';
     const offset = words[fromWord]!.start;
     const fallback = () => { if (token === this.token) this.speakBrowser(text, words, fromWord, profile, key, false, token, h); };
-    gradiumAudio(text.slice(offset), profile).then(url => {
+    gradiumAudio(text.slice(offset), profile).then(clip => {
       if (token !== this.token) return;
-      const audio = new Audio(url);
+      const audio = new Audio(clip.url);
       this.audio = audio;
-      // Where each word starts, as a share of the clip, weighted by how long the word takes to say.
+      const count = words.length - fromWord;
+      // Fallback timing: each word's share of the clip, weighted by how long it takes to say.
       const weights = words.slice(fromWord).map(w => wordDuration(w.word, 1));
       const total = weights.reduce((a, b) => a + b, 0) || 1;
-      const starts: number[] = [];
-      weights.reduce((acc, w) => { starts.push(acc / total); return acc + w; }, 0);
+      const shares: number[] = [];
+      weights.reduce((acc, w) => { shares.push(acc / total); return acc + w; }, 0);
+      // Gradium's own word timings, matched to subtitle words by order (spoken text can split words differently).
+      const stamps = clip.words;
+      const startOf = (i: number) => stamps.length
+        ? stamps[Math.min(stamps.length - 1, Math.round(i * stamps.length / count))]!.start
+        : null;
       let last = -1;
       const tick = () => {
-        if (token !== this.token || !audio.duration || !Number.isFinite(audio.duration)) return;
-        // Gradium adds a little silence at the start and end; keep words inside the spoken part.
-        const t = Math.max(0, (audio.currentTime - 0.08) / Math.max(0.2, audio.duration - 0.25));
+        if (token !== this.token) return;
+        const now = audio.currentTime;
         let i = 0;
-        while (i + 1 < starts.length && starts[i + 1]! <= t) i++;
+        if (stamps.length) {
+          while (i + 1 < count && (startOf(i + 1) ?? Infinity) <= now + 0.03) i++;
+        } else {
+          if (!audio.duration || !Number.isFinite(audio.duration)) return;
+          const t = Math.max(0, (now - 0.08) / Math.max(0.2, audio.duration - 0.25));
+          while (i + 1 < count && shares[i + 1]! <= t) i++;
+        }
         if (i !== last) { last = i; h.onWord(fromWord + i, performance.now()); }
       };
-      audio.onplay = () => { clearInterval(this.poll); this.poll = window.setInterval(tick, 40); tick(); };
+      audio.onplay = () => { clearInterval(this.poll); this.poll = window.setInterval(tick, 30); tick(); };
       audio.onended = () => {
         if (token !== this.token) return;
         clearInterval(this.poll);
-        if (last < weights.length - 1) h.onWord(words.length - 1, performance.now());
+        if (last < count - 1) h.onWord(words.length - 1, performance.now());
         h.onEnd();
       };
       audio.onerror = fallback;
@@ -177,7 +188,8 @@ export class Narrator {
     this.voiceName = voice.name;
     const offset = words[fromWord]!.start;
     const u = new SpeechSynthesisUtterance(text.slice(offset));
-    u.voice = voice; u.lang = voice.lang; u.pitch = profile.pitch; u.rate = profile.rate;
+    // Pitch shifts make browser voices sound robotic, so keep the voice's own pitch and a calm, friendly pace.
+    u.voice = voice; u.lang = voice.lang; u.pitch = 1; u.rate = Math.min(1, Math.max(0.9, profile.rate * 0.95));
     let lastWord = fromWord - 1;
     let gotBoundary = false;
     u.onboundary = e => {

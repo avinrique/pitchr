@@ -32,7 +32,7 @@ export function usePitchPlayer(startup: StartupGame, initiallyMuted: boolean) {
   const statusRef = useRef(status);
   statusRef.current = status;
 
-  useEffect(() => { if (!initiallyMuted) narrator.prefetch(startup.segments[0]?.lines[0] ?? '', startup.voice); loadVoices().then(() => setVoicesReady(true)); return () => { narrator.stop(); clearTimeout(gapTimer.current); }; }, [narrator]);
+  useEffect(() => { if (!initiallyMuted) startup.segments.slice(0, 3).forEach(seg => narrator.prefetch(seg.lines[0] ?? '', startup.voice)); loadVoices().then(() => setVoicesReady(true)); return () => { narrator.stop(); clearTimeout(gapTimer.current); }; }, [narrator]);
 
   const segments = startup.segments;
   const lineText = (p: PlayerPosition) => segments[p.seg]?.lines[p.line] ?? '';
