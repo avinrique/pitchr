@@ -117,9 +117,6 @@
 .cp-actions .mp-actions .button { justify-content: center; }
 .cp-actions .mp-error { margin: 0; color: #a12020; }
 
-/* Once the founder is done, the card shows its own printed art, still: no zoom, no breathing, no bobbing. */
-.cp-card-done .cp-room { background-position: center; animation: none; }
-.cp-card-done .cp-scene::before, .cp-card-done .cp-spot { display: none; }
-.cp-card-done .cp-scene::after { height: 30%; background: linear-gradient(to top, rgba(30, 24, 12, 0.35), transparent); }
+/* Once the founder is done, the pitch room holds still: no zoom, no breathing, no bobbing. */
+.cp-card-done .cp-room { animation: none; }
 .cp-card-done .cp-scene *, .cp-card-done .cp-founder img { animation: none !important; transition: none !important; }
-.cp-card-done .cp-founder { bottom: 2%; height: 92%; }

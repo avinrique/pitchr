@@ -54,7 +54,7 @@ function placeOver(selector: string | undefined): Place {
 }
 
 /** The opened table card becomes the pitch: the founder opens with a hook, then each key fact pops out as it is said and settles into a card grid. */
-export function PitchPopup({ startup, originSelector, art, sector, onClose, questions, actions, audience = [] }: Props) {
+export function PitchPopup({ startup, originSelector, sector, onClose, questions, actions, audience = [] }: Props) {
   const [settings, update] = useSettings();
   const reduced = settings.reducedMotion;
   const player = usePitchPlayer(startup, settings.muted);
@@ -145,9 +145,9 @@ export function PitchPopup({ startup, originSelector, art, sector, onClose, ques
           <span>{ask.terms} · {ask.value}</span>
         </div>
 
-        {/* Once the founder has finished, the card goes back to its own printed art, still, with no animation. */}
+        {/* The pitch room stays behind the founder. Once the founder has finished, it holds still, with no animation. */}
         <div className={`cp-scene${reduced || done ? '' : ' cp-enter'}`}
-          style={{ '--stage': `url(${done ? art : asset('founding/stage.webp')})` } as React.CSSProperties}>
+          style={{ '--stage': `url(${asset('founding/stage.webp')})` } as React.CSSProperties}>
           <div className="cp-room" aria-hidden="true" />
           <span className="cp-spot" aria-hidden="true" />
           <span className="cp-badge" title="Stylised character and original script based on public sources">Dramatisation</span>
