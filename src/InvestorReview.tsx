@@ -1,3 +1,4 @@
+import { effectiveMultiple } from '../shared/economy.mjs';
 import { useState } from 'react';
 import { ArrowRight } from 'lucide-react';
 import { pitches } from './data';
@@ -34,7 +35,7 @@ function CompanyOutcome({ id, hand }: { id: number; hand: HandRecord }) {
       <div className="slip-multiple"><strong>{Number(result.multiple.toFixed(2))}×</strong><small>Coins returned</small></div>
     </div>
     {research && <div className="slip-score">
-      <p><strong>Gold Standard: {research.goldStandard.rating} ({research.goldStandard.multiplier}×)</strong></p>
+      <p><strong>Gold Standard: {research.goldStandard.rating} ({research.goldStandard.multiplier}×), paid at {effectiveMultiple(research.goldStandard.multiplier)}× after dilution{position && position.stake > 0 && !position.supported ? ' and 20% less because your thesis was off' : ''}</strong></p>
       {position && <p className="slip-score-math">{position.stake
         ? <>You invested {money(position.stake)} → {money(position.stake + position.net)} back ({position.net >= 0 ? '+' : ''}{money(position.net)}).</>
         : <>You passed, so you kept your coins.</>}</p>}
@@ -85,7 +86,7 @@ function RoundReceipt({ hand }: { hand: HandRecord }) {
       <div><dt>Investment proceeds</dt><dd>{money(hand.end - held)}</dd></div>
     </dl>
     <div className="slip-review-intro">
-      <div><h3>Company outcomes</h3><p>The return multiple includes the original stake. 1× means you broke even.</p></div>
+      <div><h3>Company outcomes</h3><p>The return multiple includes the original stake and later-round dilution (35%). 1× means you broke even. A wrong thesis costs a further 20%.</p></div>
       <div className="slip-learning">
         <strong>Decision &amp; quiz XP +{hand.xp}</strong>
         <span>{supported}/{hand.positions.length} reasons supported · Quiz {hand.quizAnswer === null ? 'skipped' : hand.quizCorrect ? 'correct' : 'missed'}</span>

@@ -1,3 +1,4 @@
+import { effectiveMultiple } from '../../shared/economy.mjs';
 import { useEffect, useRef, useState } from 'react';
 import { Check, Copy, Crown, Globe2, Loader2, LogOut, Timer, Trophy, Users, WifiOff } from 'lucide-react';
 import { pitches } from '../data';
@@ -158,7 +159,7 @@ function DecidePhase({ room, seat, me, seconds }: { room: RoomView; seat: Seat; 
   return <div className="mp-panel mp-decide">
     <span className="eyebrow">Your secret call · {seconds ?? 0}s left</span>
     <h3>Would you back {startup.pitchName}?</h3>
-    <p className="mp-muted">Ask: {startup.askLabel} · Equity: {startup.equityLabel}. Investing returns your coins × the Gold Standard rating (0×, 1×, 2× or 3×). Passing keeps them.</p>
+    <p className="mp-muted">Ask: {startup.askLabel} · Equity: {startup.equityLabel}. Investing pays your coins × the Gold Standard rating after 35% dilution (0×, 0.65×, 1.3× or 1.95×), so most deals lose. Passing keeps them.</p>
     {me.decision
       ? <p className="mp-locked"><Check size={16} /> Locked in: {me.decision.invest ? `invest ${money(me.decision.amount)}` : 'pass'}. You can change it until the timer ends.</p>
       : null}
@@ -182,7 +183,7 @@ function RevealPhase({ room, seat }: { room: RoomView; seat: Seat }) {
   return <div className="mp-panel mp-reveal">
     {mine && <ResultBurst net={mine.net} label={mine.invest ? undefined : mine.good ? 'Smart pass!' : 'You sat this one out'} />}
     <span className="eyebrow">The Gold Standard</span>
-    <h3>{startup.pitchName}: {last.rating} ({last.multiplier}×)</h3>
+    <h3>{startup.pitchName}: {last.rating} ({last.multiplier}×, paid {effectiveMultiple(last.multiplier)}× after dilution)</h3>
     {research && <p className="mp-muted">{research.goldStandard.reason}</p>}
     <table className="mp-results">
       <thead><tr><th>Investor</th><th>Call</th><th>Result</th><th>Coins</th></tr></thead>

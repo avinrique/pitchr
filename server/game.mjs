@@ -1,5 +1,6 @@
 // Founding Sharks multiplayer rooms: a pure state machine. The HTTP layer (index.mjs) feeds it
 // actions and the current time, and broadcasts each room's public view. All scoring happens here.
+import { netReturn } from '../shared/economy.mjs';
 import research from '../src/founding/research.json' with { type: 'json' };
 
 export const START_COINS = 10_000;
@@ -118,7 +119,7 @@ function reveal(room, now) {
   const gold = ratings[startupId];
   const results = room.players.map(p => {
     const d = p.decision ?? { invest: false, amount: 0, timedOut: true };
-    const net = d.invest ? Math.round(d.amount * gold.multiplier) - d.amount : 0;
+    const net = d.invest ? netReturn(d.amount, gold.multiplier) : 0;
     const before = p.coins;
     p.coins += net;
     // A good call: investing in a 2x or 3x startup, or passing on a 0x one. 1x is neutral.

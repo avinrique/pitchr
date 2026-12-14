@@ -219,14 +219,14 @@ test('two funded offers close at the fixed returns even with a wrong scout quiz'
   api.investor.answer(quiz.answer);
   assert.equal(api.read().xp, 0);
   assert.deepEqual(reachAllocation(api), [0, 2]);
-  api.investor.stake(0, 1000); // Ola (Strong Success, 3x) returns $3,000.
+  api.investor.stake(0, 1000); // Ola (Strong Success, 3x) pays 1.95x after dilution: 1,950.
   api.investor.stake(2, 100);  // Dazo (Failure, 0x) returns $0.
   api.investor.reason(0, 0);
   api.investor.reason(2, 1);
   api.investor.lock();
   const result = api.read();
-  assert.equal(result.bankroll, 11_900);
-  assert.deepEqual(result.journal[0].positions.map(p => p.net), [2000, -100]);
+  assert.equal(result.bankroll, 10_850);
+  assert.deepEqual(result.journal[0].positions.map(p => p.net), [950, -100]);
   assert.equal(result.journal[0].quizCorrect, false);
   assert.equal(result.xp, 16);
 });
@@ -300,9 +300,11 @@ test('reduced-motion presentation uses its own total deadline and older spins ke
   assert.equal(restored.read().pocket, 2);
 });
 
-test('Get-A-Whey pays a whole-dollar gross of $30 for a $15 investment at 2×', async () => {
+test('Get-A-Whey (2x Gold Standard) pays a whole-coin 1.3x after dilution, and less on a misread', async () => {
   const api = await start();
-  assert.equal(api.positionNet(7, 15), 15);
+  assert.equal(api.positionNet(7, 15), 5);
+  assert.equal(api.positionNet(7, 1000), 300);
+  assert.equal(api.positionNet(7, 1000, true), 40);
 });
 
 test('flipping an offered founder reveals it once across visits and the next deal starts face down', async () => {
@@ -387,7 +389,7 @@ test('a different pocket for the called company pre-fills one editable position 
   api.investor.lock();
   api = await checkReload(api.read());
   api.investor.lock();
-  assert.equal(api.read().bankroll, 10_200);
+  assert.equal(api.read().bankroll, 10_095);
   assert.equal(api.read().journal.length, 1);
   assert.equal(api.read().journal[0].callStake, 500);
   assert.equal(api.read().journal[0].positions[1].stake, 100);

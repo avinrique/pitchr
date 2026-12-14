@@ -1,3 +1,4 @@
+import { MISREAD_HAIRCUT } from '../shared/economy.mjs';
 import { interviewLimit, isQuestion, type Question } from './interviewScript.ts';
 import { create } from 'zustand';
 import { glossary, pitches, type Term } from './data.ts';
@@ -49,8 +50,9 @@ export const campaignLength = 10;
 export const campaignTarget = (start: number) => Math.ceil(start * 1.25);
 export const perFounderCap = (start: number) => Math.floor(start / 4);
 const stakeDollars = (start: number, amount: number) => Math.max(0, Math.min(perFounderCap(start), Math.floor(amount)));
-export function positionNet(id: number, stake: number) {
-  const returnPerHundred = Math.round(caseFor(id).multiple * 100);
+/** Net coins for a stake. A call backed by a reason the evidence doesn't support returns less (shared/economy.mjs). */
+export function positionNet(id: number, stake: number, misread = false) {
+  const returnPerHundred = Math.round(caseFor(id).multiple * (misread ? 1 - MISREAD_HAIRCUT : 1) * 100);
   return Math.round(stake * returnPerHundred / 100) - stake;
 }
 
@@ -313,7 +315,8 @@ export const investor = {
     const positions = [s.reserved, s.second].map(id => {
       const stake = s.stakes[id] ?? 0;
       const reason = s.reasons[id];
-      return { id, stake, reason, net: positionNet(id, stake), supported: reason === caseFor(id).supported };
+      const supported = reason === caseFor(id).supported;
+      return { id, stake, reason, net: positionNet(id, stake, !supported), supported };
     });
     const end = s.start + positions.reduce((sum, p) => sum + p.net, 0);
     const judgmentXP = 8 * positions.filter(p => p.supported).length;

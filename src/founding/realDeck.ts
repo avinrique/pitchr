@@ -1,5 +1,6 @@
 import { startups } from './startups.ts';
 import { researchById } from './research.ts';
+import { effectiveMultiple } from '../../shared/economy.mjs';
 
 /**
  * Pitch Roulette's table content for the real Indian startups.
@@ -141,7 +142,8 @@ export const realRows: RealPitchRow[] = startups.map((s, id) => {
     id, startupId: s.id, name: s.pitchName, sector: s.sector, plateSector: sectorPlate[s.sector] ?? 'Commerce',
     stage: s.roundLabel, hook: s.teaser, problem: c.problem, traction: c.traction,
     team: 'Founders: ' + r.founders.join(', ') + '.', ask, valuation, risk: c.risk,
-    multiple: m, downside: m === 0 ? 1 : 0, probability: m >= 1 ? 1 : 0, terms: [...c.terms],
+    // Coins back per coin after later-round dilution (see shared/economy.mjs), not the headline rating.
+    multiple: effectiveMultiple(m), downside: m === 0 ? 1 : 0, probability: m >= 1 ? 1 : 0, terms: [...c.terms],
     askLabel: s.askLabel, equityLabel: s.equityLabel,
   };
 });

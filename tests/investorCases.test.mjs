@@ -22,9 +22,11 @@ test('every company resolves to its own fixed outcome and has a scorable thesis 
     multiples.push(entry.multiple);
   }
   assert.equal(positions.size, 3);
-  // Real outcomes use the Gold Standard: 0x, 1x, 2x or 3x.
-  assert.ok(multiples.every(m => [0, 1, 2, 3].includes(m)));
-  assert.ok(multiples.some(m => m === 0) && multiples.some(m => m === 1) && multiples.some(m => m > 1));
+  // Gold Standard 0x/1x/2x/3x, paid after 35% dilution: 0, 0.65, 1.3 or 1.95.
+  assert.ok(multiples.every(m => [0, 0.65, 1.3, 1.95].includes(m)));
+  assert.ok(multiples.some(m => m === 0) && multiples.some(m => m > 0 && m < 1) && multiples.some(m => m > 1));
+  // The house edge: an even spread across the deck loses coins on average.
+  assert.ok(multiples.reduce((a, b) => a + b, 0) / multiples.length < 1);
 });
 
 test('rounds rotate through the distinct terms in a hand, with a stable question and grade on reload', () => {

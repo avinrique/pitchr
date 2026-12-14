@@ -1,4 +1,5 @@
 import test from 'node:test';
+import { netReturn } from '../shared/economy.mjs';
 import assert from 'node:assert/strict';
 import * as g from '../server/game.mjs';
 import research from '../src/founding/research.json' with { type: 'json' };
@@ -43,7 +44,7 @@ test('decisions stay secret until everyone decides, then the server scores them 
   g.decide(room, bob, { invest: false }, 4);
   assert.equal(room.phase, 'reveal');
   const m = rating(room.deck[0]).multiplier;
-  assert.equal(asha.coins, 10_000 + 1000 * m - 1000);
+  assert.equal(asha.coins, 10_000 + netReturn(1000, m));
   assert.equal(bob.coins, 10_000);
   assert.equal(room.history[0].multiplier, m);
 });
