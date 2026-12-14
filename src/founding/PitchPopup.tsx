@@ -71,7 +71,7 @@ export function PitchPopup({ startup, originSelector, sector, onClose, renderEnd
 
   useEffect(() => {
     if (reduced) { begin(); return; }
-    const t = window.setTimeout(() => setWalk('in'), 350);
+    const t = window.setTimeout(() => setWalk('in'), 700);
     return () => window.clearTimeout(t);
     /* eslint-disable-next-line react-hooks/exhaustive-deps */
   }, []);
@@ -125,8 +125,10 @@ export function PitchPopup({ startup, originSelector, sector, onClose, renderEnd
           <button className="cp-close" onClick={close} aria-label="Close and return to the table"><X size={18} /></button>
         </header>
 
-        <div className="cp-scene" style={{ '--stage': `url(${asset('founding/stage.webp')})` } as React.CSSProperties}>
-          <span className="cp-prop" aria-hidden="true">{startup.emoji}</span>
+        <div className={`cp-scene${reduced ? '' : ' cp-enter'}`} style={{ '--stage': `url(${asset('founding/stage.webp')})` } as React.CSSProperties}>
+          <div className="cp-room" aria-hidden="true" />
+          <span className="cp-spot" aria-hidden="true" />
+          {!hookOn && walk === 'here' && <span className="cp-plate">{startup.emoji} {startup.city} · {startup.pitchYear}</span>}
           <span className="cp-badge" title="Stylised character and original script based on public sources">Dramatisation</span>
           {hookOn && <motion.p layoutId="hook" className="cp-hook" transition={glide}
             initial={reduced ? false : { opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }}>“{pitch.hook}”</motion.p>}
