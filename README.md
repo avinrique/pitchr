@@ -53,3 +53,13 @@ npm run dev      # Vite proxies /api to the server
 - Finished games are saved to `server/data/results.json` (set `RESULTS_FILE` to change the path). They feed the weekly and all-time leaderboards at `/api/leaderboard?period=week|all`.
 - To host the client separately from the server, set `VITE_MP_SERVER` to the server's URL when building.
 - Gold Coins are virtual and have no cash value.
+
+## Founder voices (Gradium)
+
+Founders speak with [Gradium](https://gradium.ai) text-to-speech when a key is set, and fall back to the browser's built-in voice otherwise.
+
+1. Copy `.env.example` to `.env` (git ignores it) and set `VITE_GRADIUM_API_KEY`.
+2. Optionally set `MALE_VOICE_ID` and `FEMALE_VOICE_ID` to Gradium voice IDs. The defaults are Warren and Marlowe.
+3. Restart `npm run dev`.
+
+Requests go to `/gradium/api/speech/tts` on the game's own origin. In development Vite proxies that path to Gradium, and in production `npm run server` does. Vite builds `VITE_` variables into the JavaScript, so anyone who can load a build made with a real key can read that key. Before a public launch, leave the key out of the build and set `GRADIUM_API_KEY` on the server instead.

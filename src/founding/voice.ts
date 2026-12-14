@@ -1,4 +1,5 @@
 import type { VoiceProfile } from './types.ts';
+import { disableGradium, gradiumAudio, gradiumReady } from './gradium.ts';
 
 /**
  * Speaks one subtitle line at a time and reports word boundaries so the
@@ -107,6 +108,8 @@ export interface SpeakHandlers {
 export class Narrator {
   private timer: number | undefined;
   private utterance: SpeechSynthesisUtterance | null = null;
+  private audio: HTMLAudioElement | null = null;
+  private poll: number | undefined;
   private token = 0;
   voiceName: string | null = null;
 
@@ -120,6 +123,54 @@ export class Narrator {
     const token = ++this.token;
     const words = splitWords(text);
     if (fromWord >= words.length) { h.onEnd(); return; }
+    if (!muted && gradiumReady()) { this.speakGradium(text, words, fromWord, profile, key, token, h); return; }
+    this.speakBrowser(text, words, fromWord, profile, key, muted, token, h);
+  }
+
+  /** Warm the cache for a line that will be spoken soon, so it starts without a pause. */
+  prefetch(text: string, profile: VoiceProfile) {
+    if (gradiumReady() && text.trim()) gradiumAudio(text, profile).catch(() => {});
+  }
+
+  /** Plays Gradium audio and moves the word highlight in step with the audio clock. */
+  private speakGradium(text: string, words: WordSpan[], fromWord: number, profile: VoiceProfile, key: string, token: number, h: SpeakHandlers) {
+    this.voiceName = 'Gradium';
+    const offset = words[fromWord]!.start;
+    const fallback = () => { if (token === this.token) this.speakBrowser(text, words, fromWord, profile, key, false, token, h); };
+    gradiumAudio(text.slice(offset), profile).then(url => {
+      if (token !== this.token) return;
+      const audio = new Audio(url);
+      this.audio = audio;
+      // Where each word starts, as a share of the clip, weighted by how long the word takes to say.
+      const weights = words.slice(fromWord).map(w => wordDuration(w.word, 1));
+      const total = weights.reduce((a, b) => a + b, 0) || 1;
+      const starts: number[] = [];
+      weights.reduce((acc, w) => { starts.push(acc / total); return acc + w; }, 0);
+      let last = -1;
+      const tick = () => {
+        if (token !== this.token || !audio.duration || !Number.isFinite(audio.duration)) return;
+        // Gradium adds a little silence at the start and end; keep words inside the spoken part.
+        const t = Math.max(0, (audio.currentTime - 0.08) / Math.max(0.2, audio.duration - 0.25));
+        let i = 0;
+        while (i + 1 < starts.length && starts[i + 1]! <= t) i++;
+        if (i !== last) { last = i; h.onWord(fromWord + i, performance.now()); }
+      };
+      audio.onplay = () => { clearInterval(this.poll); this.poll = window.setInterval(tick, 40); tick(); };
+      audio.onended = () => {
+        if (token !== this.token) return;
+        clearInterval(this.poll);
+        if (last < weights.length - 1) h.onWord(words.length - 1, performance.now());
+        h.onEnd();
+      };
+      audio.onerror = fallback;
+      audio.play().catch(fallback);
+    }).catch(err => {
+      if (err instanceof TypeError) disableGradium(); // network or CORS failure: don't retry every line
+      fallback();
+    });
+  }
+
+  private speakBrowser(text: string, words: WordSpan[], fromWord: number, profile: VoiceProfile, key: string, muted: boolean, token: number, h: SpeakHandlers) {
     const voice = !muted && this.speechAvailable ? pickVoice(cachedVoices, profile, key) : null;
     if (!voice) { this.voiceName = null; this.simulate(words, fromWord, profile.rate, token, h); return; }
 
@@ -174,6 +225,8 @@ export class Narrator {
   stop() {
     this.token++;
     this.clearTimer();
+    clearInterval(this.poll);
+    if (this.audio) { this.audio.onended = null; this.audio.onerror = null; this.audio.pause(); this.audio = null; }
     if (this.utterance) { this.utterance.onend = null; this.utterance.onboundary = null; this.utterance.onerror = null; this.utterance = null; }
     if (typeof window !== 'undefined' && 'speechSynthesis' in window) window.speechSynthesis.cancel();
   }

@@ -145,14 +145,29 @@ async function staticFile(res, pathname) {
   } catch { res.writeHead(404); res.end('Not found'); }
 }
 
+/** Forwards the game's text-to-speech requests to Gradium, so the browser doesn't need Gradium to allow CORS. */
+async function gradiumProxy(req, res) {
+  if (req.method !== 'POST') { res.writeHead(405); res.end(); return; }
+  const chunks = [];
+  for await (const c of req) { chunks.push(c); if (chunks.reduce((n, x) => n + x.length, 0) > 20_000) { res.writeHead(413); res.end(); return; } }
+  const upstream = await fetch('https://api.gradium.ai/api/speech/tts', {
+    method: 'POST',
+    headers: { 'content-type': 'application/json', 'x-api-key': String(req.headers['x-api-key'] ?? process.env.GRADIUM_API_KEY ?? '') },
+    body: Buffer.concat(chunks),
+  });
+  res.writeHead(upstream.status, { 'content-type': upstream.headers.get('content-type') ?? 'application/octet-stream' });
+  res.end(Buffer.from(await upstream.arrayBuffer()));
+}
+
 const server = createServer(async (req, res) => {
   const url = new URL(req.url ?? '/', 'http://local');
   // Allow a client hosted elsewhere (VITE_MP_SERVER) to reach the API.
   res.setHeader('access-control-allow-origin', process.env.ALLOW_ORIGIN ?? '*');
-  res.setHeader('access-control-allow-headers', 'content-type');
+  res.setHeader('access-control-allow-headers', 'content-type, x-api-key');
   if (req.method === 'OPTIONS') { res.writeHead(204); res.end(); return; }
   try {
-    if (url.pathname.startsWith('/api/')) await api(req, res, url);
+    if (url.pathname === '/gradium/api/speech/tts') await gradiumProxy(req, res);
+    else if (url.pathname.startsWith('/api/')) await api(req, res, url);
     else await staticFile(res, url.pathname);
   } catch (e) {
     if (e instanceof game.GameError) json(res, 400, { error: e.message, code: e.code });

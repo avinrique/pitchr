@@ -32,7 +32,7 @@ export function usePitchPlayer(startup: StartupGame, initiallyMuted: boolean) {
   const statusRef = useRef(status);
   statusRef.current = status;
 
-  useEffect(() => { loadVoices().then(() => setVoicesReady(true)); return () => { narrator.stop(); clearTimeout(gapTimer.current); }; }, [narrator]);
+  useEffect(() => { if (!initiallyMuted) narrator.prefetch(startup.segments[0]?.lines[0] ?? '', startup.voice); loadVoices().then(() => setVoicesReady(true)); return () => { narrator.stop(); clearTimeout(gapTimer.current); }; }, [narrator]);
 
   const segments = startup.segments;
   const lineText = (p: PlayerPosition) => segments[p.seg]?.lines[p.line] ?? '';
@@ -71,6 +71,9 @@ export function usePitchPlayer(startup: StartupGame, initiallyMuted: boolean) {
       },
     });
     setVoiceName(narrator.voiceName);
+    // Fetch the next line's audio while this one plays.
+    const next = advance(p);
+    if (next && !mute) narrator.prefetch(lineText(next.next), startup.voice);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [narrator, startup, advance]);
 
