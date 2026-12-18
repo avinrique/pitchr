@@ -206,8 +206,9 @@
         "url": "https://www.screener.in/company/URBANCO/",
         "publisher": "Screener.in (market data)",
         "publishedDate": "live page, read 2026-12-18",
-        "quote": "Market Cap ₹ 34,219 Cr.",
-        "retrievedOn": "2026-12-18"
+        "quote": null,
+        "retrievedOn": "2026-12-18",
+        "quoteNote": "Live share-price page: the figure changes during the trading day, so it cannot be re-checked word for word. Value seen: Market Cap ₹ 34,219 Cr. (seen 18 Dec 2026; ₹34,185 Cr. later the same day)"
       },
       {
         "claim": "Bahl and Bansal fully exited Urban Company with Rs 111 crore, about 200x",

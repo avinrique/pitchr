@@ -1781,12 +1781,7 @@
       "checkedOn": "2026-12-18",
       "status": 200,
       "title": "Ather Energy Live Share Price, Stock Analysis and Price Estimates",
-      "quotes": [
-        {
-          "quote": "The market cap of Ather Energy is ₹87,580.97 Cr. as of Dec 18, 2026.",
-          "found": false
-        }
-      ]
+      "quotes": []
     },
     {
       "url": "https://upstox.com/stocks/fsn-e-commerce-ventures-share-price/INE388Y01029",
@@ -2367,12 +2362,7 @@
       "checkedOn": "2026-12-18",
       "status": 200,
       "title": "Urban Company Ltd share price | About Urban Company | Key Insights - Screener",
-      "quotes": [
-        {
-          "quote": "Market Cap ₹ 34,219 Cr.",
-          "found": false
-        }
-      ]
+      "quotes": []
     },
     {
       "url": "https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Razorpay%20Software%20Limited-p_p.pdf",

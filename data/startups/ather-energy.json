@@ -188,8 +188,9 @@
         "url": "https://trendlyne.com/equity/3080909/ATHERENERG/ather-energy-ltd/",
         "publisher": "Trendlyne",
         "publishedDate": "2026-12-18",
-        "quote": "The market cap of Ather Energy is ₹87,580.97 Cr. as of Dec 18, 2026.",
-        "retrievedOn": "2026-12-18"
+        "quote": null,
+        "retrievedOn": "2026-12-18",
+        "quoteNote": "Live share-price page: the figure changes during the trading day, so it cannot be re-checked word for word. Value seen: ₹87,580.97 Cr. as of Dec 18, 2026 (intraday)"
       }
     ],
     "unverified": [

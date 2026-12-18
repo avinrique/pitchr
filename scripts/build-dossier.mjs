@@ -71,7 +71,8 @@ const genCount = records.filter(r => /^generated/.test(r.game.character.artStatu
 const counts = Object.fromEntries(Object.keys(RATING_CLASS).map(k => [k, records.filter(r => r.real.goldStandard.rating === k).length]));
 // "Nigeria / USA" counts as two countries; one spelling per country.
 const COUNTRY = { USA: 'United States', US: 'United States', UK: 'United Kingdom' };
-const countries = [...new Set(records.flatMap(r => r.real.country.split('/').map(c => COUNTRY[c.trim()] ?? c.trim())))];
+const countryNames = c => c.split('/').map(x => COUNTRY[x.trim()] ?? x.trim());
+const countries = [...new Set(records.flatMap(r => countryNames(r.real.country)))];
 const sectors = [...new Set(records.map(r => r.real.sector))];
 const quotes = [...check.values()].flatMap(c => c.quotes ?? []);
 // Source-check figures over exactly the sources listed in the register (not every page ever fetched).
@@ -165,7 +166,7 @@ const catalogue = `
   <tr><th>#</th><th>Company (real)</th><th>In game</th><th>Country</th><th>Sector</th><th>Pitched round</th><th>Outcome</th><th>Status as of</th><th>Play</th></tr>
   ${records.map((r, i) => `<tr>
     <td>${i + 1}</td><td><a href="#co-${r.id}">${esc(r.real.name)}</a></td><td>${esc(r.game.fictionalName)}</td>
-    <td>${esc(r.real.country)}</td><td>${esc(r.real.sector)}</td>
+    <td>${esc(countryNames(r.real.country).join(' and '))}</td><td>${esc(r.real.sector)}</td>
     <td>${esc(r.game.roundLabel)}<br><span class="muted">${esc(r.game.askLabel)}</span></td>
     <td>${rating(r.real.goldStandard)}</td><td>${esc(r.real.currentStatusAsOf)}</td>
     <td>${r.game.inPlay ? 'Yes' : '<span class="muted">Awaiting art</span>'}</td></tr>`).join('')}
@@ -180,7 +181,7 @@ function profile(r, i) {
 <section class="profile" id="co-${r.id}">
   <div class="kicker">Profile ${i + 1} of ${records.length}</div>
   <h2>${esc(x.name)} <span class="arrow">→</span> <span class="fict">${esc(g.fictionalName)}</span></h2>
-  <div class="row">${rating(x.goldStandard)} <span class="pill">${esc(x.sector)}</span> <span class="pill">${esc(x.city)}, ${esc(x.country)}</span> <span class="pill">${g.inPlay ? 'In play' : 'Catalogued, awaiting founder art'}</span></div>
+  <div class="row">${rating(x.goldStandard)} <span class="pill">${esc(x.sector)}</span> <span class="pill">${esc(x.city)}, ${esc(countryNames(x.country).join(' and '))}</span> <span class="pill">${g.inPlay ? 'In play' : 'Catalogued, awaiting founder art'}</span></div>
   <table class="facts">
     ${x.legalName ? `<tr><th>Legal name</th><td>${esc(x.legalName)}</td></tr>` : ''}
     <tr><th>Founded</th><td>${nd(x.foundedYear)}</td></tr>
