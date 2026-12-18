@@ -1,0 +1,87 @@
+{
+  "prompt": "full body, head to shoes, Indian woman aged 58, wheat skin, black-framed glasses, maroon silk saree with gold border, matching blouse, gold sandals, silver grey hair in a neat bun, standing still, empty open hands, closed lips, photorealistic 3D render, vibrant colors, crisp detail, soft studio light, light grey background",
+  "negative": "cropped, cut off feet, cut off head, close-up, half body, hands in pockets, crossed arms, holding object, multiple people, watermark, deformed hands, extra fingers, open mouth, closed eyes, cartoon, anime, painting, blurry, dull colors, dark background, western dress, walking",
+  "seeds": [
+    2201
+  ],
+  "settings": {
+    "width": 640,
+    "height": 1536,
+    "steps": 32,
+    "guidance": 6.0,
+    "scheduler": "DPMSolverMultistep (Karras sigmas)"
+  },
+  "pose": {
+    "about": "OpenPose guide drawn from numbers, not traced from any image. headsTall and shoulderWidth are the mean of measurements of the existing founders (6.7 heads; shoulders 0.17 of height). handOut keeps the wrists clear of the hips for gestures.",
+    "top": 0.055,
+    "feet": 0.93,
+    "headsTall": 6.7,
+    "shoulderWidth": 0.175,
+    "handOut": 0.075,
+    "strength": 0.8,
+    "until": 0.85
+  },
+  "faceDetail": {
+    "cropScale": 2.4,
+    "size": 768,
+    "strength": 0.33,
+    "steps": 30,
+    "prompt": "photo-realistic face of {subject}, {hair}, calm neutral expression, closed lips, eyes open looking at camera, soft studio light, sharp detail"
+  },
+  "models": {
+    "sdxl": {
+      "repo": "stabilityai/stable-diffusion-xl-base-1.0",
+      "revision": "462165984030d82259a11f4367a4eed129e94a7b",
+      "files": "fp16 variant (unet, text_encoder, text_encoder_2); VAE replaced by the fp16 fix below",
+      "license": "CreativeML Open RAIL++-M",
+      "licenseUrl": "https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0/blob/main/LICENSE.md",
+      "use": "Base generation, face detail pass (img2img) and face states (inpainting) from the same weights",
+      "terms": "Commercial use of generated images permitted; use-based restrictions in the licence (Attachment A) apply"
+    },
+    "vae": {
+      "repo": "madebyollin/sdxl-vae-fp16-fix",
+      "revision": "207b116dae70ace3637169f1ddd2434b91b3a8cd",
+      "license": "MIT",
+      "licenseUrl": "https://huggingface.co/madebyollin/sdxl-vae-fp16-fix",
+      "use": "SDXL VAE that decodes correctly in half precision on Apple GPUs"
+    },
+    "birefnet": {
+      "repo": "ZhengPeng7/BiRefNet",
+      "revision": "e2bf8e4460fc8fa32bba5ea4d94b3233d367b0e4",
+      "license": "MIT",
+      "licenseUrl": "https://huggingface.co/ZhengPeng7/BiRefNet",
+      "use": "Background removal (cut-out mask). Ships model code (trust_remote_code); reviewed 2026-12-18: architecture only, no network or process calls"
+    },
+    "faceLandmarker": {
+      "source": "https://storage.googleapis.com/mediapipe-models/face_landmarker/face_landmarker/float16/latest/face_landmarker.task",
+      "retrieved": "2026-12-18",
+      "license": "Apache-2.0 (MediaPipe)",
+      "use": "Eye and mouth positions for face states and rig anchors"
+    },
+    "poseLandmarker": {
+      "source": "https://storage.googleapis.com/mediapipe-models/pose_landmarker/pose_landmarker_heavy/float16/latest/pose_landmarker_heavy.task",
+      "retrieved": "2026-12-18",
+      "license": "Apache-2.0 (MediaPipe)",
+      "use": "Shoulder, elbow and wrist pivots for gestures"
+    },
+    "software": {
+      "torch": "2.16.0",
+      "torchvision": "0.29.2",
+      "diffusers": "0.43.0",
+      "transformers": "5.27.1",
+      "accelerate": "1.16.0",
+      "mediapipe": "1.4.0",
+      "python": "3.13.2",
+      "hardware": "MacBook Air M2 (8-core GPU, 16 GB), PyTorch MPS"
+    },
+    "controlnetPose": {
+      "repo": "xinsir/controlnet-openpose-sdxl-1.0",
+      "revision": "23f966cd5cfdd3f7729c903e243d87152162d2b7",
+      "license": "Apache-2.0",
+      "licenseUrl": "https://huggingface.co/xinsir/controlnet-openpose-sdxl-1.0",
+      "use": "Holds the body pose (full body, arms clear of the body) from a stick-figure guide drawn by chargen.py"
+    }
+  },
+  "device": "mps",
+  "date": "2026-12-18"
+}
