@@ -452,7 +452,7 @@ def cmd_build(cid: str, seed: int, source: str | None = None, subject: str | Non
                        'device': DEVICE, 'date': dt.date.today().isoformat(),
                        'note': 'Original image generated locally. No existing game artwork was used as input.'},
     }
-    (out / 'rig.json').write_text(json.dumps(rig, indent=2))
+    (out / 'rig.json').write_text(json.dumps(rig, indent=2, default=lambda o: o.item() if hasattr(o, 'item') else str(o)))
     preview(cid, states, face)
     print('build:', out)
 

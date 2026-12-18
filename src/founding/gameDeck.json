@@ -1050,7 +1050,7 @@
     },
     "character": {
       "id": "founder-dunzo",
-      "image": "founding/founders/biteclub.webp",
+      "image": "founding/generated/founder-dunzo/body.webp",
       "look": {
         "skin": "#b07a52",
         "hair": "#16100c",
@@ -1061,7 +1061,7 @@
         "accessory": "watch",
         "height": 1
       },
-      "artStatus": "temporary: shares another founder's image until the character pipeline generates its own"
+      "artStatus": "generated: original founder made locally with tools/chargen (seed 1101), approved by the user 2026-12-18; face-state layers need a stronger pass before lip-sync"
     },
     "answers": {
       "market": {
