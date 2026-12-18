@@ -2,6 +2,14 @@
   "about": "Automatic source spot-check. found=false means the excerpt was not found in the fetched HTML (it may load by script, sit behind a block, or be paraphrased): such quotes need a manual check.",
   "results": [
     {
+      "url": "https://announcements.asx.com.au/asxpdf/20260716/pdf/071s786cb6zyrs.pdf",
+      "checkedOn": "2026-12-18",
+      "status": 200,
+      "title": null,
+      "quotes": [],
+      "note": "not HTML (application/pdf)"
+    },
+    {
       "url": "https://archive.factordaily.com/dunzo-google-investment-in-india/",
       "checkedOn": "2026-12-17",
       "status": 200,
@@ -51,6 +59,19 @@
         }
       ],
       "finalUrl": "https://bizzbucket.co/shark-tank-india-episode-21-summary-get-whey-sid-seven-design-quirky-naari/"
+    },
+    {
+      "url": "https://blackbird.vc/portfolio/canva",
+      "checkedOn": "2026-12-18",
+      "status": 200,
+      "title": "Canva | Blackbird",
+      "quotes": [
+        {
+          "quote": "Year Invested 2012",
+          "found": true
+        }
+      ],
+      "finalUrl": "https://www.blackbird.vc/portfolio/canva"
     },
     {
       "url": "https://blog.google/products/fitbit/fitbit-acquires-assets-pebble/",
@@ -108,7 +129,7 @@
     },
     {
       "url": "https://cwv.yourstory.com/2012/04/car-rental-startup-olacabs-secures-inr-40-crores-funding-from-tigerglobal",
-      "checkedOn": "2026-12-17",
+      "checkedOn": "2026-12-18",
       "status": null,
       "title": null,
       "quotes": [],
@@ -116,7 +137,7 @@
     },
     {
       "url": "https://cwv.yourstory.com/2015/12/bite-club-growx-funding",
-      "checkedOn": "2026-12-17",
+      "checkedOn": "2026-12-18",
       "status": null,
       "title": null,
       "quotes": [],
@@ -184,6 +205,26 @@
       ]
     },
     {
+      "url": "https://entrackr.com/2024/07/kunal-bahl-and-rohit-bansal-book-200x-return-from-urban-company",
+      "checkedOn": "2026-12-18",
+      "status": 200,
+      "title": "Kunal Bahl and Rohit Bansal book 200X return from Urban Company",
+      "quotes": [
+        {
+          "quote": "They had invested in Ola in 2011 and exited fully in late 2021.",
+          "found": true
+        },
+        {
+          "quote": "The aforementioned amount also includes partial exit in 2021.",
+          "found": true
+        },
+        {
+          "quote": "This investment has given them about 200X return in total as they completely exited Urban Company with Rs 111 crore",
+          "found": true
+        }
+      ]
+    },
+    {
       "url": "https://entrackr.com/fintrackr/ather-energy-turns-profitable-in-q2-fy27-revenue-surges-63-12753153",
       "checkedOn": "2026-12-17",
       "status": 200,
@@ -232,6 +273,22 @@
       ]
     },
     {
+      "url": "https://entrackr.com/news/razorpay-files-updated-ipo-papers-posts-rs-2408-cr-revenue-in-h1-fy27-12861598",
+      "checkedOn": "2026-12-18",
+      "status": 200,
+      "title": "Razorpay files updated IPO papers; posts Rs 2,408 Cr revenue in H1 FY27",
+      "quotes": [
+        {
+          "quote": "The updated filing comes after the company received SEBI's approval for its confidential IPO papers on November 3.",
+          "found": true
+        },
+        {
+          "quote": "The updated filing comes after the company received SEBI's approval for its confidential IPO papers on November 3.",
+          "found": true
+        }
+      ]
+    },
+    {
       "url": "https://entrackr.com/news/urban-company-lists-at-58-premium-in-stock-market-debut-10472107",
       "checkedOn": "2026-12-17",
       "status": 200,
@@ -239,6 +296,18 @@
       "quotes": [
         {
           "quote": "the total market capitalization of Rs 24,169.1 crore (around $2.7 billion)",
+          "found": true
+        }
+      ]
+    },
+    {
+      "url": "https://entrackr.com/news/vanguard-marks-down-olas-valuation-to-70-mn-11903535",
+      "checkedOn": "2026-12-18",
+      "status": 200,
+      "title": "Vanguard marks down Ola Consumer",
+      "quotes": [
+        {
+          "quote": "according to its latest disclosure in a filing with the U.S. Securities and Exchange Commission (SEC)",
           "found": true
         }
       ]
@@ -497,6 +566,19 @@
       "finalUrl": "https://inc42.com/flash-feed/biteclub-pauses-operations/"
     },
     {
+      "url": "https://inc42.com/?p=531849",
+      "checkedOn": "2026-12-18",
+      "status": 200,
+      "title": "Urban Company Makes Bumper Debut, Shares List At 56% Premium",
+      "quotes": [
+        {
+          "quote": "Its market capitalisation stood at INR 25,049.31 Cr ($2.85 Bn).",
+          "found": true
+        }
+      ],
+      "finalUrl": "https://inc42.com/buzz/urban-company-makes-bumper-debut-shares-list-at-56-premium/"
+    },
+    {
       "url": "https://inc42.com/?p=542461",
       "checkedOn": "2026-12-17",
       "status": 200,
@@ -562,12 +644,16 @@
     },
     {
       "url": "https://inc42.com/buzz/exclusive-reliance-to-acquire-tagz-foods-for-inr-28-cr-in-a-fire-sale",
-      "checkedOn": "2026-12-17",
-      "status": 429,
-      "title": null,
-      "quotes": [],
-      "finalUrl": "https://inc42.com/buzz/exclusive-reliance-to-acquire-tagz-foods-for-inr-28-cr-in-a-fire-sale/",
-      "note": "not checked automatically (blocked, paywalled or moved)"
+      "checkedOn": "2026-12-18",
+      "status": 200,
+      "title": "Exclusive: Reliance To Acquire TagZ Foods For INR 28 Cr In A Fire Sale",
+      "quotes": [
+        {
+          "quote": "halted production a few months ago as it was struggling to scale its business",
+          "found": true
+        }
+      ],
+      "finalUrl": "https://inc42.com/buzz/exclusive-reliance-to-acquire-tagz-foods-for-inr-28-cr-in-a-fire-sale/"
     },
     {
       "url": "https://inc42.com/buzz/food-aggregator-shutdown/",
@@ -583,12 +669,16 @@
     },
     {
       "url": "https://inc42.com/buzz/heritage-foods-acquires-majority-stake-in-dessert-brand-get-a-way",
-      "checkedOn": "2026-12-17",
-      "status": 429,
-      "title": null,
-      "quotes": [],
-      "finalUrl": "https://inc42.com/buzz/heritage-foods-acquires-majority-stake-in-dessert-brand-get-a-way/",
-      "note": "not checked automatically (blocked, paywalled or moved)"
+      "checkedOn": "2026-12-18",
+      "status": 200,
+      "title": "Heritage Foods Acquires Majority Stake In Get-A-Way",
+      "quotes": [
+        {
+          "quote": "Founded in 2018 by siblings duo of Jash and Pashmi, and their mother Jimmy Shah",
+          "found": true
+        }
+      ],
+      "finalUrl": "https://inc42.com/buzz/heritage-foods-acquires-majority-stake-in-dessert-brand-get-a-way/"
     },
     {
       "url": "https://inc42.com/buzz/housing-com-raises-rs-115-cr-helion-qualcomm-existing-investor-nexus-venture-partners/amp",
@@ -629,6 +719,23 @@
       "finalUrl": "https://inc42.com/buzz/online-real-estate-platform-housing-com-bags-90-mn-funding-softbank/"
     },
     {
+      "url": "https://inc42.com/buzz/razorpay-gets-sebi-nod-for-₹6000-cr-ipo/",
+      "checkedOn": "2026-12-18",
+      "status": 200,
+      "title": "[Update] Razorpay Gets SEBI Nod For ₹6,000 Cr IPO",
+      "quotes": [
+        {
+          "quote": "The fintech major is targeting a valuation of around $5 Bn",
+          "found": true
+        },
+        {
+          "quote": "the regulator issued its observations on Razorpay's draft IPO papers on November 3",
+          "found": true
+        }
+      ],
+      "finalUrl": "https://inc42.com/buzz/razorpay-gets-sebi-nod-for-%E2%82%B96000-cr-ipo/"
+    },
+    {
       "url": "https://inc42.com/buzz/snapdeal-cofounders-kunal-bahl-rohit-bansal-exit-urban-company-with-nearly-200x-returns",
       "checkedOn": "2026-12-17",
       "status": 200,
@@ -653,6 +760,31 @@
         }
       ],
       "finalUrl": "https://inc42.com/buzz/tiger-global-invests-12-mn-ather-energy/"
+    },
+    {
+      "url": "https://inc42.com/buzz/urban-company-raises-₹2500-cr-via-qip-draws-bids-worth-over-₹15000-cr/",
+      "checkedOn": "2026-12-18",
+      "status": 200,
+      "title": "Urban Company Raises ₹2,500 Cr Via QIP, Draws Bids Worth Over ₹15,000 Cr",
+      "quotes": [
+        {
+          "quote": "approved the allotment of 16.02 Cr equity shares at an issue price of ₹156 apiece",
+          "found": true
+        }
+      ],
+      "finalUrl": "https://inc42.com/buzz/urban-company-raises-%E2%82%B92500-cr-via-qip-draws-bids-worth-over-%E2%82%B915000-cr/"
+    },
+    {
+      "url": "https://inc42.com/buzz/vanguard-marks-down-ola-consumer-valuation-to-70-mn/",
+      "checkedOn": "2026-12-18",
+      "status": 200,
+      "title": "Vanguard Marks Down Ola Consumer Valuation To $70 Mn",
+      "quotes": [
+        {
+          "quote": "latest filing with the US Securities and Exchange Commission (SEC)",
+          "found": true
+        }
+      ]
     },
     {
       "url": "https://inc42.com/company/hammer/captable/",
@@ -775,6 +907,22 @@
       ]
     },
     {
+      "url": "https://indianstartupnews.com/news/razorpay-ipo-cleared-by-sebi-company-may-list-by-early-2027-at-5-billion-valuation-report-12782793",
+      "checkedOn": "2026-12-18",
+      "status": 200,
+      "title": "Razorpay IPO cleared by SEBI, company may list by early 2027 at $5 billion valuation: Report",
+      "quotes": [
+        {
+          "quote": "That is about a third lower than the $7.5 billion valuation the company commanded in 2021, when it raised $375 million.",
+          "found": true
+        },
+        {
+          "quote": "The IPO is expected to value Razorpay at around $5 billion.",
+          "found": true
+        }
+      ]
+    },
+    {
       "url": "https://indianstartupnews.com/news/reliance-to-acquire-shark-tank-india-featured-tagz-foods-for-rs-28-crore-report-7586262",
       "checkedOn": "2026-12-17",
       "status": 200,
@@ -836,6 +984,15 @@
         }
       ],
       "finalUrl": "https://www.medianews4u.com/get-a-whey-bags-an-investment-of-rs-1-cr-for-15-equity-on-shark-tank-india/"
+    },
+    {
+      "url": "https://modernslaveryregister.gov.au/statements/VleWSyx0xX7NpKi/pdf",
+      "checkedOn": "2026-12-18",
+      "status": 200,
+      "title": null,
+      "quotes": [],
+      "finalUrl": "https://modernslaveryregister.gov.au/statements/VleWSyx0xX7NpKi/pdf/",
+      "note": "not HTML (application/pdf)"
     },
     {
       "url": "https://nairametrics.com/2017/08/03/deal-flutterwave-raises-10-million-in-venture-capital/",
@@ -937,7 +1094,7 @@
     },
     {
       "url": "https://phys.org/news/2018-08-tv-for-phone-start-up-1bn-hollywood.html",
-      "checkedOn": "2026-12-17",
+      "checkedOn": "2026-12-18",
       "status": 403,
       "title": null,
       "quotes": [],
@@ -1004,6 +1161,19 @@
         }
       ],
       "finalUrl": "https://sharktanktalks.com/tagz-shark-tank-india-update/"
+    },
+    {
+      "url": "https://smartcompany.com.au/startupsmart/canva-wiped-11-billion-from-valuation",
+      "checkedOn": "2026-12-18",
+      "status": 200,
+      "title": "Canva just wiped another $11 billion from its valuation",
+      "quotes": [
+        {
+          "quote": "an independent valuation lopping off around 20%, to US$31 billion (AU$43.5 billion), down from US$38.9 billion",
+          "found": true
+        }
+      ],
+      "finalUrl": "https://www.smartcompany.com.au/startupsmart/canva-wiped-11-billion-from-valuation/"
     },
     {
       "url": "https://startupdaily.net/topic/business/patient-capital-canva-delays-ipo-to-2027-amid-ai-pivot/",
@@ -1546,6 +1716,18 @@
       ]
     },
     {
+      "url": "https://thenextweb.com/news/indian-uber-clone-olacabs-picks-up-funding-from-us-based-tiger-global",
+      "checkedOn": "2026-12-18",
+      "status": 200,
+      "title": "Indian Uber-clone Olacabs picks up funding from US-based Tiger Global",
+      "quotes": [
+        {
+          "quote": "the exact amount of the investment, which was concluded a couple of months ago, remains undisclosed",
+          "found": true
+        }
+      ]
+    },
+    {
       "url": "https://thenextweb.com/news/london-startup-babylon-thinks-its-ai-doctor-could-predict-your-future-health",
       "checkedOn": "2026-12-17",
       "status": 200,
@@ -1595,6 +1777,18 @@
       "finalUrl": "https://theweek.com/health/babylon-health-the-failed-ai-wonder-app-that-dazzled-politicians"
     },
     {
+      "url": "https://trendlyne.com/equity/3080909/ATHERENERG/ather-energy-ltd/",
+      "checkedOn": "2026-12-18",
+      "status": 200,
+      "title": "Ather Energy Live Share Price, Stock Analysis and Price Estimates",
+      "quotes": [
+        {
+          "quote": "The market cap of Ather Energy is ₹87,580.97 Cr. as of Dec 18, 2026.",
+          "found": false
+        }
+      ]
+    },
+    {
       "url": "https://upstox.com/stocks/fsn-e-commerce-ventures-share-price/INE388Y01029",
       "checkedOn": "2026-12-17",
       "status": 200,
@@ -1621,7 +1815,7 @@
     },
     {
       "url": "https://venturebeat.com/2012/09/17/duolingo-funding/",
-      "checkedOn": "2026-12-17",
+      "checkedOn": "2026-12-18",
       "status": 429,
       "title": null,
       "quotes": [],
@@ -1666,6 +1860,18 @@
       "quotes": [
         {
           "quote": "a fresh round of funding of Rs 180 crore, which forms the bulk of an overall Rs 205 crore investment",
+          "found": true
+        }
+      ]
+    },
+    {
+      "url": "https://www.avcj.com/avcj/news/48999/matrix-tiger-global-back-indian-cab-rental-firm-olacabs",
+      "checkedOn": "2026-12-18",
+      "status": 200,
+      "title": "Matrix, Tiger Global back Indian cab rental firm Olacabs",
+      "quotes": [
+        {
+          "quote": "The company was founded in 2010 and raised $5 million from Tiger last year.",
           "found": true
         }
       ]
@@ -1732,7 +1938,7 @@
     },
     {
       "url": "https://www.business-standard.com/article/pti-stories/urbanclap-rebrands-itself-as-urban-company-120013000832_1.html",
-      "checkedOn": "2026-12-17",
+      "checkedOn": "2026-12-18",
       "status": 500,
       "title": null,
       "quotes": [],
@@ -1764,7 +1970,7 @@
     },
     {
       "url": "https://www.businessinsider.in/business/startups/news/skippi-ice-pops-what-this-hyderabad-popsicle-brand-is-doing-after-raising-rs-1-crore-from-shark-tank-india-season-1/articleshow/96759786.cms",
-      "checkedOn": "2026-12-17",
+      "checkedOn": "2026-12-18",
       "status": null,
       "title": null,
       "quotes": [],
@@ -1809,12 +2015,32 @@
     },
     {
       "url": "https://www.businesstoday.in/latest/corporate/story/razorpay-crosses-rs16-16-lakh-crore-in-payments-in-fy26-572012-2026-12-08",
-      "checkedOn": "2026-12-17",
+      "checkedOn": "2026-12-18",
       "status": 200,
       "title": "Razorpay crosses ₹16.16 lakh crore in payments in FY26 - BusinessToday",
       "quotes": [
         {
           "quote": "The company's loss after tax narrowed to ₹392 crore in FY26, compared with ₹1,225 crore in FY25.",
+          "found": true
+        },
+        {
+          "quote": "received in-principle listing approvals from BSE and NSE in November",
+          "found": true
+        }
+      ]
+    },
+    {
+      "url": "https://www.businesstoday.in/markets/ipo-corner/story/razorpay-ipo-updated-drhp-sebi-fresh-issue-ofs-570936-2026-12-03",
+      "checkedOn": "2026-12-18",
+      "status": 200,
+      "title": "Razorpay IPO files updated DRHP with SEBI to launch IPO; check key details - BusinessToday",
+      "quotes": [
+        {
+          "quote": "Razorpay Software has filed its updated draft red herring prospectus (UDRHP) with",
+          "found": true
+        },
+        {
+          "quote": "a fresh issue worth up to Rs 2,700 crore",
           "found": true
         }
       ]
@@ -1851,6 +2077,18 @@
       "quotes": [
         {
           "quote": "Locon Solutions, incorporated under the Companies Act, 2013, owns the Housing.com brand.",
+          "found": true
+        }
+      ]
+    },
+    {
+      "url": "https://www.businesstoday.in/stocks/ather-energy-ltd-atherenerg-share-price-483644",
+      "checkedOn": "2026-12-18",
+      "status": 200,
+      "title": "Ather Energy Ltd Share Price Today,, ATHERENERG Share Price NSE, BSE",
+      "quotes": [
+        {
+          "quote": "Market Cap (₹ Cr.)*86,428.58",
           "found": true
         }
       ]
@@ -1943,6 +2181,22 @@
       ]
     },
     {
+      "url": "https://www.hcamag.com/ca/news/general/canva-job-cuts-affect-1271-roles-in-first-redundancy-round/596053",
+      "checkedOn": "2026-12-18",
+      "status": 200,
+      "title": "Canva job cuts affect 1,271 roles in first redundancy round",
+      "quotes": [
+        {
+          "quote": "Canva job cuts will affect 1,271 roles, or 22 per cent of the design company’s global workforce",
+          "found": true
+        },
+        {
+          "quote": "Canva job cuts will affect 1,271 roles, or 22 per cent of the design company's global workforce",
+          "found": true
+        }
+      ]
+    },
+    {
       "url": "https://www.indianstartuptimes.com/?p=26054",
       "checkedOn": "2026-12-17",
       "status": 200,
@@ -2006,7 +2260,7 @@
     },
     {
       "url": "https://www.newsbytesapp.com/news/business/ashneer-grover-shares-his-shark-tank-investment-details/story",
-      "checkedOn": "2026-12-17",
+      "checkedOn": "2026-12-18",
       "status": 403,
       "title": null,
       "quotes": [],
@@ -2026,7 +2280,7 @@
     },
     {
       "url": "https://www.nykaa.com/media/wysiwyg/PressImages/2-7-2014-Nykaa.com-raises-Rs.20-crores-for-expansion-in-omni-channel-retailing.pdf",
-      "checkedOn": "2026-12-17",
+      "checkedOn": "2026-12-18",
       "status": 403,
       "title": null,
       "quotes": [],
@@ -2034,7 +2288,7 @@
     },
     {
       "url": "https://www.nykaa.com/who_are_we/lp",
-      "checkedOn": "2026-12-17",
+      "checkedOn": "2026-12-18",
       "status": 403,
       "title": null,
       "quotes": [],
@@ -2052,6 +2306,18 @@
         }
       ],
       "finalUrl": "https://www.onlinemarketplaces.com/articles/rea-group-agrees-to-housing-com-divestment-to-aurum-proptech/"
+    },
+    {
+      "url": "https://www.onlinemarketplaces.com/articles/rea-group-agrees-to-housing-com-divestment-to-aurum-proptech/",
+      "checkedOn": "2026-12-18",
+      "status": 200,
+      "title": "REA Group Agrees To Housing.com Divestment To Aurum Proptech | Online Marketplaces",
+      "quotes": [
+        {
+          "quote": "circa USD $120m (of disclosed investment)",
+          "found": true
+        }
+      ]
     },
     {
       "url": "https://www.outlookbusiness.com/corporate/heritage-foods-acquires-51-stake-in-health-ice-cream-maker-get-a-way-for-9-crore",
@@ -2097,8 +2363,28 @@
       ]
     },
     {
+      "url": "https://www.screener.in/company/URBANCO/",
+      "checkedOn": "2026-12-18",
+      "status": 200,
+      "title": "Urban Company Ltd share price | About Urban Company | Key Insights - Screener",
+      "quotes": [
+        {
+          "quote": "Market Cap ₹ 34,219 Cr.",
+          "found": false
+        }
+      ]
+    },
+    {
+      "url": "https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Razorpay%20Software%20Limited-p_p.pdf",
+      "checkedOn": "2026-12-18",
+      "status": 200,
+      "title": null,
+      "quotes": [],
+      "note": "not HTML (application/pdf)"
+    },
+    {
       "url": "https://www.sec.gov/Archives/edgar/data/0001447599/000162828017008517/fitbitq2201710q.htm",
-      "checkedOn": "2026-12-17",
+      "checkedOn": "2026-12-18",
       "status": 403,
       "title": null,
       "quotes": [],
@@ -2106,7 +2392,7 @@
     },
     {
       "url": "https://www.sec.gov/Archives/edgar/data/1562088/000162828026069474/q3fy26duolingo9-30x26share.htm",
-      "checkedOn": "2026-12-17",
+      "checkedOn": "2026-12-18",
       "status": 403,
       "title": null,
       "quotes": [],
@@ -2114,7 +2400,7 @@
     },
     {
       "url": "https://www.sec.gov/Archives/edgar/data/1562088/000162828026069474/q3fy26duolingo9-30x26xpres.htm",
-      "checkedOn": "2026-12-17",
+      "checkedOn": "2026-12-18",
       "status": 403,
       "title": null,
       "quotes": [],
@@ -2122,7 +2408,7 @@
     },
     {
       "url": "https://www.sec.gov/Archives/edgar/data/1562088/000162828026069692/duol-20260930.htm",
-      "checkedOn": "2026-12-17",
+      "checkedOn": "2026-12-18",
       "status": 403,
       "title": null,
       "quotes": [],
@@ -2130,7 +2416,7 @@
     },
     {
       "url": "https://www.siliconindia.com/shownews/angel-investors-invests-in-olacabs-nid-82449-cid-100.html",
-      "checkedOn": "2026-12-17",
+      "checkedOn": "2026-12-18",
       "status": 410,
       "title": null,
       "quotes": [],
@@ -2144,6 +2430,18 @@
       "quotes": [
         {
           "quote": "more than 10% of Australian high schools",
+          "found": true
+        }
+      ]
+    },
+    {
+      "url": "https://www.startupdaily.net/advice/business-strategy/canva-wipes-10-billion-from-its-valuation-putting-ipo-plans-in-doubt/",
+      "checkedOn": "2026-12-18",
+      "status": 200,
+      "title": "Canva wipes $11 billion from its valuation, putting IPO plans in doubt",
+      "quotes": [
+        {
+          "quote": "an independent valuation lopping off around 20%, to US$31bn (A$43.5bn)",
           "found": true
         }
       ]
@@ -2381,7 +2679,7 @@
     },
     {
       "url": "https://zeenews.india.com/companies/shark-tank-india-success-story-ashneer-grover-shares-photo-with-participant-whose-startup-grew-40x-2463012.html/amp",
-      "checkedOn": "2026-12-17",
+      "checkedOn": "2026-12-18",
       "status": 403,
       "title": null,
       "quotes": [],

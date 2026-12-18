@@ -3,7 +3,7 @@
   "real": {
     "id": "razorpay",
     "name": "Razorpay",
-    "legalName": "Razorpay Software Limited (reported; formerly Razorpay Software Private Limited). Razorpay Inc. (US) merged into the Indian company in May 2025.",
+    "legalName": "Razorpay Software Limited (CIN U62099KA2013PLC097389), per its UDRHP-I filed with SEBI in Dec 2026; formerly Razorpay Software Private Limited. Razorpay Inc. (US) merged into the Indian company in May 2025.",
     "country": "India",
     "city": "Bengaluru (started in Jaipur)",
     "foundedYear": 2014,
@@ -57,19 +57,44 @@
         "sourceUrl": "https://entrackr.com/news/razorpay-completes-reverse-flip-to-india-9317267"
       },
       {
-        "date": "2026-11",
-        "event": "In-principle listing approvals from BSE and NSE for an IPO.",
+        "date": "2026-06-12",
+        "event": "Pre-filed draft IPO papers confidentially with SEBI.",
         "sourceUrl": "https://www.businesstoday.in/latest/corporate/story/razorpay-crosses-rs16-16-lakh-crore-in-payments-in-fy26-572012-2026-12-08"
+      },
+      {
+        "date": "2026-06-12",
+        "event": "Pre-filed draft IPO papers with SEBI through the confidential route.",
+        "sourceUrl": "https://www.businesstoday.in/latest/corporate/story/razorpay-crosses-rs16-16-lakh-crore-in-payments-in-fy26-572012-2026-12-08"
+      },
+      {
+        "date": "2026-11",
+        "event": "In-principle listing approvals from BSE and NSE (exact date not reported).",
+        "sourceUrl": "https://www.businesstoday.in/latest/corporate/story/razorpay-crosses-rs16-16-lakh-crore-in-payments-in-fy26-572012-2026-12-08"
+      },
+      {
+        "date": "2026-11-03",
+        "event": "SEBI issued its observations (approval) on the confidential draft IPO papers; reported target valuation about $5B, below the $7.5B of 2021.",
+        "sourceUrl": "https://inc42.com/buzz/razorpay-gets-sebi-nod-for-₹6000-cr-ipo/"
+      },
+      {
+        "date": "2026-12-03",
+        "event": "Filed the updated draft red herring prospectus (UDRHP-I): fresh issue of up to Rs 2,700 crore plus an offer for sale of up to 30.64 crore shares.",
+        "sourceUrl": "https://www.businesstoday.in/markets/ipo-corner/story/razorpay-ipo-updated-drhp-sebi-fresh-issue-ofs-570936-2026-12-03"
+      },
+      {
+        "date": "2026-12-03",
+        "event": "Filed the updated draft red herring prospectus (UDRHP-I): fresh issue up to Rs 2,700 crore plus an offer for sale of up to 30.64 crore shares.",
+        "sourceUrl": "https://entrackr.com/news/razorpay-files-updated-ipo-papers-posts-rs-2408-cr-revenue-in-h1-fy27-12861598"
       }
     ],
-    "currentStatus": "Active and preparing an IPO (in-principle BSE/NSE approvals in November 2026). FY26 revenue from operations Rs 4,401 crore with a loss after tax of Rs 392 crore.",
+    "currentStatus": "Active and preparing an IPO: SEBI approval of its confidential draft papers on 3 Nov 2026, in-principle BSE/NSE listing approvals in November 2026, and an updated draft prospectus (UDRHP-I) filed on 3 Dec 2026. Reported target valuation about $5B (vs $7.5B in 2021). FY26 revenue from operations Rs 4,401 crore with a loss after tax of Rs 392 crore.",
     "currentStatusAsOf": "2026-12-08",
     "outcome": "grew",
-    "whyGrewOrFailed": "It went from about 1,800 merchants in October 2015 to 13,000 by December 2016 and over 8 million businesses by 2021, with its valuation rising from just over $1B in 2020 to $7.5B in 2021. FY26 revenue reached Rs 4,401 crore, though it was still loss-making, and it is moving toward a public listing in India.",
+    "whyGrewOrFailed": "It went from about 1,800 merchants in October 2015 to 13,000 by December 2016 and over 8 million businesses by 2021, with its valuation rising from just over $1B in 2020 to $7.5B in 2021. FY26 revenue reached Rs 4,401 crore, though it was still loss-making. In late 2026 it won SEBI approval and filed an updated prospectus for an IPO reported to target about $5B, below its 2021 valuation.",
     "goldStandard": {
       "rating": "Strong Success",
       "multiplier": 3,
-      "reason": "From a 2015 Series A to a $7.5 billion valuation in 2021 and an IPO in preparation in 2026; still loss-making in FY26."
+      "reason": "From a 2015 Series A to a $7.5 billion valuation in 2021 and an IPO in progress in 2026 at a reported target of about $5 billion (a markdown, but still far above the Series A); still loss-making in FY26."
     },
     "sources": [
       {
@@ -148,13 +173,102 @@
         "publisher": "Entrackr",
         "publishedDate": "2025-05-29",
         "quote": "amalgamation of Razorpay Inc. with Razorpay India"
+      },
+      {
+        "claim": "SEBI approval of confidential IPO papers on 3 Nov 2026; UDRHP filed 3 Dec 2026",
+        "url": "https://entrackr.com/news/razorpay-files-updated-ipo-papers-posts-rs-2408-cr-revenue-in-h1-fy27-12861598",
+        "publisher": "Entrackr",
+        "publishedDate": "2026-12-03",
+        "quote": "The updated filing comes after the company received SEBI's approval for its confidential IPO papers on November 3.",
+        "retrievedOn": "2026-12-18"
+      },
+      {
+        "claim": "UDRHP filed; fresh issue up to Rs 2,700 crore and OFS",
+        "url": "https://www.businesstoday.in/markets/ipo-corner/story/razorpay-ipo-updated-drhp-sebi-fresh-issue-ofs-570936-2026-12-03",
+        "publisher": "Business Today",
+        "publishedDate": "2026-12-03",
+        "quote": "Razorpay Software has filed its updated draft red herring prospectus (UDRHP) with",
+        "retrievedOn": "2026-12-18"
+      },
+      {
+        "claim": "Reported IPO target valuation about $5B; SEBI observations on 3 Nov",
+        "url": "https://inc42.com/buzz/razorpay-gets-sebi-nod-for-₹6000-cr-ipo/",
+        "publisher": "Inc42",
+        "publishedDate": "2026-11-04",
+        "quote": "The fintech major is targeting a valuation of around $5 Bn",
+        "retrievedOn": "2026-12-18"
+      },
+      {
+        "claim": "$5B target is about a third below the $7.5B 2021 valuation",
+        "url": "https://indianstartupnews.com/news/razorpay-ipo-cleared-by-sebi-company-may-list-by-early-2027-at-5-billion-valuation-report-12782793",
+        "publisher": "Indian Startup News",
+        "publishedDate": "2026-11-04",
+        "quote": "That is about a third lower than the $7.5 billion valuation the company commanded in 2021, when it raised $375 million.",
+        "retrievedOn": "2026-12-18"
+      },
+      {
+        "claim": "Legal name and CIN (UDRHP-I draft abridged prospectus)",
+        "url": "https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Razorpay%20Software%20Limited-p_p.pdf",
+        "publisher": "SEBI",
+        "publishedDate": "2026-12",
+        "quote": "RAZORPAY SOFTWARE LIMITED CORPORATE IDENTITY NUMBER: U62099KA2013PLC097389",
+        "retrievedOn": "2026-12-18"
+      },
+      {
+        "claim": "SEBI observations on 3 Nov 2026; target valuation about $5B vs $7.5B in 2021",
+        "url": "https://inc42.com/buzz/razorpay-gets-sebi-nod-for-₹6000-cr-ipo/",
+        "publisher": "Inc42",
+        "publishedDate": "2026-11-04",
+        "quote": "the regulator issued its observations on Razorpay's draft IPO papers on November 3",
+        "retrievedOn": "2026-12-18"
+      },
+      {
+        "claim": "Target valuation about $5B, about a third below 2021's $7.5B",
+        "url": "https://indianstartupnews.com/news/razorpay-ipo-cleared-by-sebi-company-may-list-by-early-2027-at-5-billion-valuation-report-12782793",
+        "publisher": "Indian Startup News",
+        "publishedDate": "2026-11-04",
+        "quote": "The IPO is expected to value Razorpay at around $5 billion.",
+        "retrievedOn": "2026-12-18"
+      },
+      {
+        "claim": "UDRHP filed 3 Dec 2026 after SEBI approval on 3 Nov",
+        "url": "https://entrackr.com/news/razorpay-files-updated-ipo-papers-posts-rs-2408-cr-revenue-in-h1-fy27-12861598",
+        "publisher": "Entrackr",
+        "publishedDate": "2026-12-03",
+        "quote": "The updated filing comes after the company received SEBI's approval for its confidential IPO papers on November 3.",
+        "retrievedOn": "2026-12-18"
+      },
+      {
+        "claim": "UDRHP: fresh issue up to Rs 2,700 crore and OFS",
+        "url": "https://www.businesstoday.in/markets/ipo-corner/story/razorpay-ipo-updated-drhp-sebi-fresh-issue-ofs-570936-2026-12-03",
+        "publisher": "Business Today",
+        "publishedDate": "2026-12-03",
+        "quote": "a fresh issue worth up to Rs 2,700 crore",
+        "retrievedOn": "2026-12-18"
+      },
+      {
+        "claim": "Legal name and CIN (draft abridged prospectus with UDRHP-I)",
+        "url": "https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Razorpay%20Software%20Limited-p_p.pdf",
+        "publisher": "SEBI (Razorpay draft abridged prospectus)",
+        "publishedDate": "2026-12",
+        "quote": "RAZORPAY SOFTWARE LIMITED CORPORATE IDENTITY NUMBER: U62099KA2013PLC097389",
+        "retrievedOn": "2026-12-18"
+      },
+      {
+        "claim": "In-principle BSE/NSE approvals in November 2026; pre-filing on 12 June 2026",
+        "url": "https://www.businesstoday.in/latest/corporate/story/razorpay-crosses-rs16-16-lakh-crore-in-payments-in-fy26-572012-2026-12-08",
+        "publisher": "Business Today",
+        "publishedDate": "2026-12-08",
+        "quote": "received in-principle listing approvals from BSE and NSE in November",
+        "retrievedOn": "2026-12-18"
       }
     ],
     "unverified": [
-      "Current legal name 'Razorpay Software Limited' (search summary only).",
       "Who led the seed round.",
       "2015 pricing.",
-      "Series D investors."
+      "Series D investors.",
+      "IPO target valuation of about $5B is reported from unnamed sources, not stated by the company.",
+      "Exact date of the BSE/NSE in-principle approvals (reported only as November 2026)."
     ],
     "conflicts": [
       {
@@ -201,11 +315,11 @@
         "Analysis: thin per-transaction margins"
       ],
       "exitOptions": [
-        "Verified: IPO in preparation (2026)",
+        "Verified: IPO in progress (SEBI approval 3 Nov 2026; UDRHP-I filed 3 Dec 2026)",
         "Analysis: acquisition by a bank or payments company"
       ]
     },
-    "verifiedOn": "2026-12-17",
+    "verifiedOn": "2026-12-18",
     "sharkTankCheck": {
       "appeared": "no",
       "checkedOn": "2026-12-17",

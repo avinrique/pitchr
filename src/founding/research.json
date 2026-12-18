@@ -1,5 +1,5 @@
 {
-  "verifiedOn": "2026-12-17",
+  "verifiedOn": "2026-12-18",
   "companies": [
     {
       "id": "ola",
@@ -43,8 +43,8 @@
         },
         {
           "date": "2012-04-10",
-          "event": "Series A of INR 40 crore from Tiger Global, as reported by YourStory. Operating in Mumbai and Delhi at the time.",
-          "sourceUrl": "https://cwv.yourstory.com/2012/04/car-rental-startup-olacabs-secures-inr-40-crores-funding-from-tigerglobal"
+          "event": "Series A from Tiger Global, announced April 2012. The size is reported differently: AVCJ (Nov 2013) says Ola \"raised $5 million from Tiger last year\"; YourStory (Apr 2012) reported INR 40 crore, which does not match the dollar figure; The Next Web (Apr 2012) said the amount was undisclosed and cited an estimate of more than $3 million. Operating in Mumbai and Delhi at the time.",
+          "sourceUrl": "https://www.avcj.com/avcj/news/48999/matrix-tiger-global-back-indian-cab-rental-firm-olacabs"
         },
         {
           "date": "2014",
@@ -57,6 +57,11 @@
           "sourceUrl": "https://en.wikipedia.org/wiki/OlaCabs"
         },
         {
+          "date": "2021",
+          "event": "Kunal Bahl and Rohit Bansal (Titan Capital), reported as 2011 Ola investors, fully exited in late 2021 (Entrackr, July 2024, citing a source close to the fund; original investment about $60,000).",
+          "sourceUrl": "https://entrackr.com/2024/07/kunal-bahl-and-rohit-bansal-book-200x-return-from-urban-company"
+        },
+        {
           "date": "2024-08",
           "event": "Ola Electric, a separate company also founded by Bhavish Aggarwal, listed on Indian exchanges. It is not part of ANI Technologies' cab business.",
           "sourceUrl": "https://en.wikipedia.org/wiki/OlaCabs"
@@ -67,19 +72,19 @@
           "sourceUrl": "https://entrackr.com/news-analysis/ola-consumer-begins-ipo-process-despite-revenue-decline-and-surge-in-losses-11812352"
         },
         {
-          "date": "2026-06-04",
-          "event": "Vanguard funds marked ANI Technologies' fair value down to $70 million, nearly 99% below its $7.3 billion peak valuation.",
-          "sourceUrl": "https://ianslive.in/ola-consumer-valuation-collapses-to-70-million-after-vanguard-markdown--20260604133026"
+          "date": "2026-06-03",
+          "event": "Reported 3-4 June 2026 (Entrackr, Inc42, IANS): Vanguard's latest SEC filing values Ola Consumer (ANI Technologies) at about $70 million, nearly 99% below its $7.3 billion peak. The fetched articles do not state the valuation's as-of date.",
+          "sourceUrl": "https://entrackr.com/news/vanguard-marks-down-olas-valuation-to-70-mn-11903535"
         }
       ],
-      "currentStatus": "Ola Consumer (ANI Technologies) is still operating but struggling. FY25 consolidated revenue was Rs 1,170.9 crore, down 42% from Rs 2,011.9 crore in FY24. FY25 net loss was Rs 662.4 crore, against Rs 328.7 crore in FY24. The board has approved an IPO proposal, but no listing had been reported by the sources checked. In June 2026 Vanguard marked the company's value down to $70 million, from a $7.3 billion peak, citing competition from Rapido. A Moody's downgrade was also reported.",
+      "currentStatus": "Ola Consumer (ANI Technologies) is still operating but struggling. FY25 consolidated revenue was Rs 1,170.9 crore, down 42% from Rs 2,011.9 crore in FY24. FY25 net loss was Rs 662.4 crore, against Rs 328.7 crore in FY24. The board has approved an IPO proposal, but no listing had been reported by the sources checked. In early June 2026 Entrackr, Inc42 and IANS reported that Vanguard's latest SEC filing values the company at about $70 million, down from a $7.3 billion peak; IANS cites competition from Rapido and a Moody's downgrade.",
       "currentStatusAsOf": "2026-06",
       "outcome": "mixed",
-      "whyGrewOrFailed": "Why it grew: it entered early with an asset-light aggregator model in a market with little organised cab supply, and raised large venture rounds quickly (Tiger Global in 2012, later SoftBank). By early 2015 it was reported to be the market leader, ahead of TaxiForSure, Meru and Uber. Why it declined: by 2025-26 revenue had fallen sharply and losses had doubled. Reports blame intense competition, especially from Rapido. Its valuation fell from a $7.3 billion peak to $70 million in Vanguard's books.",
+      "whyGrewOrFailed": "Why it grew: it entered early with an asset-light aggregator model in a market with little organised cab supply, and raised large venture rounds quickly (a Tiger Global Series A in 2012, later SoftBank). By early 2015 it was reported to be the market leader, ahead of TaxiForSure, Meru and Uber. Why it declined: by 2025-26 revenue had fallen sharply and losses had doubled. Reports blame intense competition, especially from Rapido. Its valuation fell from a $7.3 billion peak to $70 million in Vanguard's books.",
       "goldStandard": {
-        "rating": "Strong Success",
-        "multiplier": 3,
-        "reason": "For a 2011 angel, Ola became one of India's biggest consumer startups. Business Standard (Nov 2014) reported that Anupam Mittal's roughly 2% stake, bought for Rs 50-60 lakh, was worth Rs 22-25 crore within three years. The company later reached a reported $7.3 billion peak valuation (IANS, 2026). The rating has a caveat: by June 2026 Vanguard valued ANI Technologies at only $70 million, and the company is loss-making with a falling top line. Angels who held on without selling in a secondary have seen most of that paper gain disappear. No exit by the 2011 angels was confirmed in the sources checked."
+        "rating": "Success",
+        "multiplier": 2,
+        "reason": "The 2011 angels made a large gain on paper, but the company is not in good shape today, so it does not meet 'Strong Success'. Business Standard (Nov 2014) reported that Anupam Mittal's roughly 2% stake, bought for Rs 50-60 lakh, was worth Rs 22-25 crore within three years, and Ola later reached a reported $7.3 billion peak valuation. Kunal Bahl and Rohit Bansal (Titan Capital), reported as 2011 Ola investors, fully exited in late 2021 (Entrackr, 2024). Exits by the other 2011 angels, including Anupam Mittal, were not confirmed. By 2026 the company is loss-making (FY25 revenue down 42%, net loss Rs 662.4 crore; Entrackr) and Vanguard's filing, reported June 2026, values it at about $70 million, nearly 99% below the peak (IANS). Angels who did not sell have lost most of the paper gain."
       },
       "sources": [
         {
@@ -125,7 +130,7 @@
           "quote": "Ola Trips quickly pivoted into a ride-hailing service when the duo realised that that was the real market."
         },
         {
-          "claim": "Series A from Tiger Global",
+          "claim": "Series A from Tiger Global: YourStory figure of INR 40 crore (conflicts with the dollar figures)",
           "url": "https://cwv.yourstory.com/2012/04/car-rental-startup-olacabs-secures-inr-40-crores-funding-from-tigerglobal",
           "publisher": "YourStory",
           "publishedDate": "2012-04-10",
@@ -151,20 +156,61 @@
           "publisher": "IANS",
           "publishedDate": "2026-06-04",
           "quote": "a decline of nearly 99 per cent from the company's peak valuation of $7.3 billion"
+        },
+        {
+          "claim": "Tiger Global Series A was about $5 million (2012)",
+          "url": "https://www.avcj.com/avcj/news/48999/matrix-tiger-global-back-indian-cab-rental-firm-olacabs",
+          "publisher": "AVCJ",
+          "publishedDate": "2013-11-15",
+          "quote": "The company was founded in 2010 and raised $5 million from Tiger last year.",
+          "retrievedOn": "2026-12-18"
+        },
+        {
+          "claim": "Tiger Global investment amount undisclosed at announcement",
+          "url": "https://thenextweb.com/news/indian-uber-clone-olacabs-picks-up-funding-from-us-based-tiger-global",
+          "publisher": "The Next Web",
+          "publishedDate": "2012-04-10",
+          "quote": "the exact amount of the investment, which was concluded a couple of months ago, remains undisclosed",
+          "retrievedOn": "2026-12-18"
+        },
+        {
+          "claim": "Kunal Bahl and Rohit Bansal invested in Ola in 2011 and fully exited in late 2021",
+          "url": "https://entrackr.com/2024/07/kunal-bahl-and-rohit-bansal-book-200x-return-from-urban-company",
+          "publisher": "Entrackr",
+          "publishedDate": "2024-07-18",
+          "quote": "They had invested in Ola in 2011 and exited fully in late 2021.",
+          "retrievedOn": "2026-12-18"
+        },
+        {
+          "claim": "Vanguard $70 million mark reported in June 2026 from its latest SEC filing",
+          "url": "https://inc42.com/buzz/vanguard-marks-down-ola-consumer-valuation-to-70-mn/",
+          "publisher": "Inc42",
+          "publishedDate": "2026-06-03",
+          "quote": "latest filing with the US Securities and Exchange Commission (SEC)",
+          "retrievedOn": "2026-12-18"
+        },
+        {
+          "claim": "Vanguard values Ola Consumer at about $70 million (reported June 2026)",
+          "url": "https://entrackr.com/news/vanguard-marks-down-olas-valuation-to-70-mn-11903535",
+          "publisher": "Entrackr",
+          "publishedDate": "2026-06-03",
+          "quote": "according to its latest disclosure in a filing with the U.S. Securities and Exchange Commission (SEC)",
+          "retrievedOn": "2026-12-18"
         }
       ],
       "unverified": [
         "The '₹1 crore' figure is approximate. Business Standard (2014) says 'approximately Rs 1 crore'. SiliconIndia in 2011 said the amount was undisclosed and estimated it at Rs 40 lakh to Rs 1 crore.",
-        "Contradictory report: YourStory (April 2012) says the founders 'raised angel funding of 2 crores in May 2011' from investors including Kunal Bahl and Rohit Bansal of Snapdeal. This conflicts with the April 2011 reports naming Mittal and Khan, and was not resolved. It may be a second angel tranche or an error.",
+        "YourStory (April 2012) says the founders 'raised angel funding of 2 crores in May 2011' from investors including Kunal Bahl and Rohit Bansal of Snapdeal. Entrackr (2024) also says Bahl and Bansal invested in Ola in 2011 (about $60,000). Whether this was a second angel tranche after the April 2011 Mittal/Khan round, and the exact amount, was not resolved.",
         "Zishaan Hayath appears in a Quartz headline as an Ola angel, but the fetched page did not confirm his participation or amount in the 2011 round.",
         "Total equity sold and valuation in the 2011 angel round were not found. Only Mittal's roughly 2% stake is reported.",
         "No 2011-era source checked here names Easy Cabs or TaxiForSure as competitors at the time of the angel pitch. TaxiForSure was founded in 2011 and became a rival later.",
-        "The exact dollar size of the Tiger Global Series A was not confirmed. YourStory reports INR 40 crore.",
-        "Whether the 2011 angels have exited, fully or partly, was not confirmed.",
-        "No completed IPO or DRHP filing date was confirmed as of the latest sources (June 2026)."
+        "No completed IPO or DRHP filing date was confirmed as of the latest sources (June 2026).",
+        "The size of the 2012 Tiger Global Series A is not settled: about $5 million (AVCJ, 2013), undisclosed (The Next Web, April 2012), INR 40 crore (YourStory, April 2012).",
+        "Exits by the 2011 angels other than Kunal Bahl and Rohit Bansal, including Anupam Mittal and Rehan Yar Khan, were not confirmed. The Bahl/Bansal exit is reported from an anonymous source close to the fund; Ola did not comment.",
+        "Some reports say the Vanguard $70 million mark is as of 28 February 2026, but none of the pages fetched (IANS, Entrackr, Inc42, StartupTalky) states an as-of date, so the date is not confirmed here."
       ],
       "country": "India",
-      "verifiedOn": "2026-12-13",
+      "verifiedOn": "2026-12-18",
       "sharkTankCheck": {
         "queries": [
           "\"Ola\" OR \"Olacabs\" cab \"Shark Tank India\" pitched episode"
@@ -172,7 +218,17 @@
         "checkedOn": "2026-12-17",
         "appeared": "no",
         "notes": "No pitch on any edition found. Indirect link only: Anupam Mittal (a Shark Tank India judge) invested in Ola in 2011, years before the show and off-screen (OfficeChai)."
-      }
+      },
+      "conflicts": [
+        {
+          "field": "Series A size (Tiger Global, 2012)",
+          "values": [
+            "About $5 million (AVCJ, Nov 2013)",
+            "INR 40 crore (YourStory, Apr 2012), which does not match the dollar figure",
+            "Undisclosed; estimated at more than $3 million (The Next Web, Apr 2012)"
+          ]
+        }
+      ]
     },
     {
       "id": "urban-company",
@@ -228,8 +284,8 @@
         },
         {
           "date": "2024-07-18",
-          "event": "Kunal Bahl and Rohit Bansal sold their stake in a secondary to Dharana Capital for INR 111 crore, 195x their INR 57 lakh 2015 investment (per ET via Inc42).",
-          "sourceUrl": "https://inc42.com/buzz/snapdeal-cofounders-kunal-bahl-rohit-bansal-exit-urban-company-with-nearly-200x-returns"
+          "event": "Reported 18 July 2024: Kunal Bahl and Rohit Bansal (Titan Capital) had exited fully, with total proceeds of INR 111 crore (aggregate, including a partial exit in 2021). That is about 195x (Inc42 citing ET; Entrackr says about 200x) their INR 57 lakh invested in early rounds from 2015.",
+          "sourceUrl": "https://entrackr.com/2024/07/kunal-bahl-and-rohit-bansal-book-200x-return-from-urban-company"
         },
         {
           "date": "2024-07-24",
@@ -243,28 +299,38 @@
         },
         {
           "date": "2025-09-17",
-          "event": "Listed on NSE and BSE. Issue price Rs 103, listing at Rs 162.25 on NSE and Rs 161 on BSE. Rs 1,900 crore IPO, subscribed 103.63 times.",
+          "event": "Listed on NSE and BSE. Issue price Rs 103, listing at Rs 162.25 on NSE and Rs 161 on BSE. Rs 1,900 crore IPO, subscribed 103.63 times. Entrackr gave a market cap of Rs 24,169.1 crore when the stock touched Rs 168.3 on listing day.",
           "sourceUrl": "https://www.business-standard.com/markets/news/urban-company-ipo-makes-solid-debut-shares-list-at-58-percent-premium-nse-bse-125091700235_1.html"
         },
         {
           "date": "2026-05-08",
-          "event": "Q4 FY26 loss of Rs 161 crore on revenue of Rs 426 crore (up 43%). Shares closed at Rs 139.55, market cap Rs 21,521 crore.",
+          "event": "Q4 FY26 loss of Rs 161 crore on revenue of Rs 426 crore (up 43%). Shares closed at Rs 139.55.",
           "sourceUrl": "https://www.businesstoday.in/markets/stocks/story/urban-company-shares-slip-5-as-q4-loss-widens-530557-2026-05-08"
         },
         {
           "date": "2026-07-31",
           "event": "Q1 FY27: total income Rs 566.17 crore (up 42.1%), net loss Rs 92.12 crore.",
           "sourceUrl": "https://www.angelone.in/news/stocks/urban-company-share-price-gains-over-13-after-q1-fy27-earnings-results-total-income-up-42-1-yoy"
+        },
+        {
+          "date": "2026-11-19",
+          "event": "Raised Rs 2,500 crore through a qualified institutional placement: 16.02 crore new shares at Rs 156 each, a 3.1% discount to the Rs 161.03 floor price. Proceeds are earmarked for growth including InstaHelp.",
+          "sourceUrl": "https://inc42.com/buzz/urban-company-raises-₹2500-cr-via-qip-draws-bids-worth-over-₹15000-cr/"
+        },
+        {
+          "date": "2026-12-18",
+          "event": "Share price about Rs 201 and market cap Rs 34,219 crore (Screener.in, 18 December 2026).",
+          "sourceUrl": "https://www.screener.in/company/URBANCO/"
         }
       ],
-      "currentStatus": "Listed on NSE and BSE since 17 September 2025 (ticker URBANCO). Revenue is growing about 40% a year, but the company returned to quarterly losses in FY26-FY27, which reports link to investment in its InstaHelp segment. Shares traded around Rs 140-147 in mid-2026, above the Rs 103 issue price but below the Rs 162 listing price. Market cap was Rs 21,521 crore on 8 May 2026.",
-      "currentStatusAsOf": "2026-08",
+      "currentStatus": "Listed on NSE and BSE since 17 September 2025 (ticker URBANCO). Revenue is growing about 40% a year, but the company returned to quarterly losses in FY26-FY27, which reports link to investment in its InstaHelp segment. In November 2026 it raised Rs 2,500 crore in a QIP (16.02 crore new shares at Rs 156). On 18 December 2026 the share price was about Rs 201 and market cap Rs 34,219 crore (Screener.in: share price x Screener's share count), about double the Rs 103 IPO price. Market caps in this record are as published by each source; they use different share counts (see 'Where sources disagree').",
+      "currentStatusAsOf": "2026-12",
       "outcome": "grew",
       "whyGrewOrFailed": "It used a managed marketplace that vets and standardises service professionals instead of only listing them like JustDial, and backed this with heavy early venture funding: SAIF and Accel seed plus a $10 million Series A within three months. It expanded into categories and cities and later abroad (UAE, Singapore, Australia by 2020). It reached first full-year profit in FY25, partly through a deferred tax credit, and listed in 2025 at a strong premium.",
       "goldStandard": {
         "rating": "Strong Success",
         "multiplier": 3,
-        "reason": "Seed investors saw a successful IPO. Urban Company listed on 17 September 2025 at Rs 162.25 on NSE, 58% above the Rs 103 issue price, after a 103x oversubscribed Rs 1,900 crore IPO (Business Standard). Its market cap was Rs 21,521 crore in May 2026 (Business Today). Kunal Bahl and Rohit Bansal exited before the IPO, in July 2024, with INR 111 crore, 195x their INR 57 lakh 2015 investment (Inc42 citing ET). This is the clearest example of a strong outcome for an early investor in this set."
+        "reason": "Seed investors saw a successful IPO. Urban Company listed on 17 September 2025 at Rs 162.25 on NSE, 58% above the Rs 103 issue price, after a 103x oversubscribed Rs 1,900 crore IPO (Business Standard). On 18 December 2026 the shares traded at about Rs 201, market cap Rs 34,219 crore (Screener.in). Kunal Bahl and Rohit Bansal (Titan Capital) exited fully before the IPO, as reported in July 2024, with total proceeds of INR 111 crore (aggregate, including a partial exit in 2021), about 195x their INR 57 lakh invested in early rounds from 2015 (Inc42 citing ET; Entrackr). This is the clearest example of a strong outcome for an early investor in this set."
       },
       "sources": [
         {
@@ -326,11 +392,12 @@
           "quote": "the total market capitalization of Rs 24,169.1 crore (around $2.7 billion)"
         },
         {
-          "claim": "Q4 FY26 loss and market cap",
+          "claim": "Q4 FY26 loss and closing share price (8 May 2026)",
           "url": "https://www.businesstoday.in/markets/stocks/story/urban-company-shares-slip-5-as-q4-loss-widens-530557-2026-05-08",
           "publisher": "Business Today",
           "publishedDate": "2026-05-08",
-          "quote": "Market cap of the firm stood at Rs 21,521 crore."
+          "quote": "Urban Company stock closed 4.84% lower at Rs 139.55.",
+          "retrievedOn": "2026-12-18"
         },
         {
           "claim": "Q1 FY27 results",
@@ -339,19 +406,60 @@
           "publishedDate": "2026-08-03",
           "quote": null,
           "quoteNote": "No verbatim excerpt recorded (was: Net loss of ₹92.12 crore in Q1 FY27 (paraphrase from fetched summary; not verbatim))"
+        },
+        {
+          "claim": "Bahl and Bansal fully exited Urban Company with Rs 111 crore in total, including a partial exit in 2021",
+          "url": "https://entrackr.com/2024/07/kunal-bahl-and-rohit-bansal-book-200x-return-from-urban-company",
+          "publisher": "Entrackr",
+          "publishedDate": "2024-07-18",
+          "quote": "The aforementioned amount also includes partial exit in 2021.",
+          "retrievedOn": "2026-12-18"
+        },
+        {
+          "claim": "Listing-day market cap at Rs 175.35 intraday on BSE",
+          "url": "https://inc42.com/?p=531849",
+          "publisher": "Inc42",
+          "publishedDate": "2025-09-17",
+          "quote": "Its market capitalisation stood at INR 25,049.31 Cr ($2.85 Bn).",
+          "retrievedOn": "2026-12-18"
+        },
+        {
+          "claim": "QIP of Rs 2,500 crore: 16.02 crore shares at Rs 156",
+          "url": "https://inc42.com/buzz/urban-company-raises-₹2500-cr-via-qip-draws-bids-worth-over-₹15000-cr/",
+          "publisher": "Inc42",
+          "publishedDate": "2026-11-20",
+          "quote": "approved the allotment of 16.02 Cr equity shares at an issue price of ₹156 apiece",
+          "retrievedOn": "2026-12-18"
+        },
+        {
+          "claim": "Market cap and share price on 18 Dec 2026; standalone equity capital (face value Rs 1) by period",
+          "url": "https://www.screener.in/company/URBANCO/",
+          "publisher": "Screener.in (market data)",
+          "publishedDate": "live page, read 2026-12-18",
+          "quote": "Market Cap ₹ 34,219 Cr.",
+          "retrievedOn": "2026-12-18"
+        },
+        {
+          "claim": "Bahl and Bansal fully exited Urban Company with Rs 111 crore, about 200x",
+          "url": "https://entrackr.com/2024/07/kunal-bahl-and-rohit-bansal-book-200x-return-from-urban-company",
+          "publisher": "Entrackr",
+          "publishedDate": "2024-07-18",
+          "quote": "This investment has given them about 200X return in total as they completely exited Urban Company with Rs 111 crore",
+          "retrievedOn": "2026-12-18"
         }
       ],
       "unverified": [
         "A '₹57 lakh seed' figure is often quoted, but it is only part of the round. INR 57 lakh is what Kunal Bahl and Rohit Bansal reportedly put in. The full seed round was Rs 10 crore, led by SAIF Partners and Accel Partners (Business Standard/PTI, 16 April 2015).",
         "No source found for a '2014, Rs 25 lakh' round. The company was founded in October 2014, and the first reported external round was April 2015.",
         "'Profitable FY24' is wrong. FY24 had a loss before tax of about INR 93 crore. The first full-year profit was FY25 (about Rs 240 crore), and roughly Rs 211 crore of that was a deferred tax credit.",
-        "The market cap at the exact listing price was not reported. Entrackr gives Rs 24,169.1 crore at Rs 168.3 intraday on listing day.",
         "Housejoy and Zimmber were not named as competitors in the April 2015 seed-time sources checked. Timesaverz was.",
         "Equity sold in the seed round and seed-round valuation were not found.",
-        "The quotes from the Business Standard 2015 seed article and the Angel One Q1 FY27 article are paraphrases from the fetch tool, not exact text."
+        "The quotes from the Business Standard 2015 seed article and the Angel One Q1 FY27 article are paraphrases from the fetch tool, not exact text.",
+        "Market-cap figures from different publishers imply different share counts and were not reconciled: about 143 crore shares on listing day (Entrackr, Inc42), about 154.2 crore in May 2026 (Business Today), about 170 crore in December 2026 (Screener, after 16.02 crore QIP shares). Screener's balance sheet shows equity capital of Rs 146 crore in March 2026 at Rs 1 face value (about 146 crore shares). No exchange filing was checked. The record therefore quotes each market cap with its source and uses Screener's figure for the current status.",
+        "The month of Bahl and Bansal's final Urban Company sale is not stated; the full exit was reported on 18 July 2024."
       ],
       "country": "India",
-      "verifiedOn": "2026-12-13",
+      "verifiedOn": "2026-12-18",
       "sharkTankCheck": {
         "queries": [
           "\"Urban Company\" OR \"UrbanClap\" \"Shark Tank\" pitched"
@@ -359,7 +467,26 @@
         "checkedOn": "2026-12-17",
         "appeared": "no",
         "notes": "No pitch on any edition found; early funding came from VCs directly (Elevation investment memo, 2014)."
-      }
+      },
+      "conflicts": [
+        {
+          "field": "Share count implied by published market caps",
+          "values": [
+            "About 143.6 crore: Rs 24,169.1 crore at Rs 168.3 (Entrackr, listing day, Sep 2025)",
+            "About 142.9 crore: Rs 25,049.31 crore at Rs 175.35 (Inc42, listing day, Sep 2025)",
+            "About 154.2 crore: Rs 21,521 crore at Rs 139.55 (Business Today, May 2026)",
+            "About 146 crore: equity capital Rs 146 crore at Rs 1 face value (Screener balance sheet, Mar 2026)",
+            "About 170 crore: Rs 34,219 crore at about Rs 201 (Screener, Dec 2026, after the 16.02 crore-share QIP)"
+          ]
+        },
+        {
+          "field": "Titan Capital's Urban Company return multiple",
+          "values": [
+            "195x (Inc42 citing ET)",
+            "About 200x (Entrackr)"
+          ]
+        }
+      ]
     },
     {
       "id": "dazo",
@@ -1082,7 +1209,7 @@
     {
       "id": "razorpay",
       "name": "Razorpay",
-      "legalName": "Razorpay Software Limited (reported; formerly Razorpay Software Private Limited). Razorpay Inc. (US) merged into the Indian company in May 2025.",
+      "legalName": "Razorpay Software Limited (CIN U62099KA2013PLC097389), per its UDRHP-I filed with SEBI in Dec 2026; formerly Razorpay Software Private Limited. Razorpay Inc. (US) merged into the Indian company in May 2025.",
       "country": "India",
       "city": "Bengaluru (started in Jaipur)",
       "foundedYear": 2014,
@@ -1136,19 +1263,44 @@
           "sourceUrl": "https://entrackr.com/news/razorpay-completes-reverse-flip-to-india-9317267"
         },
         {
-          "date": "2026-11",
-          "event": "In-principle listing approvals from BSE and NSE for an IPO.",
+          "date": "2026-06-12",
+          "event": "Pre-filed draft IPO papers confidentially with SEBI.",
           "sourceUrl": "https://www.businesstoday.in/latest/corporate/story/razorpay-crosses-rs16-16-lakh-crore-in-payments-in-fy26-572012-2026-12-08"
+        },
+        {
+          "date": "2026-06-12",
+          "event": "Pre-filed draft IPO papers with SEBI through the confidential route.",
+          "sourceUrl": "https://www.businesstoday.in/latest/corporate/story/razorpay-crosses-rs16-16-lakh-crore-in-payments-in-fy26-572012-2026-12-08"
+        },
+        {
+          "date": "2026-11",
+          "event": "In-principle listing approvals from BSE and NSE (exact date not reported).",
+          "sourceUrl": "https://www.businesstoday.in/latest/corporate/story/razorpay-crosses-rs16-16-lakh-crore-in-payments-in-fy26-572012-2026-12-08"
+        },
+        {
+          "date": "2026-11-03",
+          "event": "SEBI issued its observations (approval) on the confidential draft IPO papers; reported target valuation about $5B, below the $7.5B of 2021.",
+          "sourceUrl": "https://inc42.com/buzz/razorpay-gets-sebi-nod-for-₹6000-cr-ipo/"
+        },
+        {
+          "date": "2026-12-03",
+          "event": "Filed the updated draft red herring prospectus (UDRHP-I): fresh issue of up to Rs 2,700 crore plus an offer for sale of up to 30.64 crore shares.",
+          "sourceUrl": "https://www.businesstoday.in/markets/ipo-corner/story/razorpay-ipo-updated-drhp-sebi-fresh-issue-ofs-570936-2026-12-03"
+        },
+        {
+          "date": "2026-12-03",
+          "event": "Filed the updated draft red herring prospectus (UDRHP-I): fresh issue up to Rs 2,700 crore plus an offer for sale of up to 30.64 crore shares.",
+          "sourceUrl": "https://entrackr.com/news/razorpay-files-updated-ipo-papers-posts-rs-2408-cr-revenue-in-h1-fy27-12861598"
         }
       ],
-      "currentStatus": "Active and preparing an IPO (in-principle BSE/NSE approvals in November 2026). FY26 revenue from operations Rs 4,401 crore with a loss after tax of Rs 392 crore.",
+      "currentStatus": "Active and preparing an IPO: SEBI approval of its confidential draft papers on 3 Nov 2026, in-principle BSE/NSE listing approvals in November 2026, and an updated draft prospectus (UDRHP-I) filed on 3 Dec 2026. Reported target valuation about $5B (vs $7.5B in 2021). FY26 revenue from operations Rs 4,401 crore with a loss after tax of Rs 392 crore.",
       "currentStatusAsOf": "2026-12-08",
       "outcome": "grew",
-      "whyGrewOrFailed": "It went from about 1,800 merchants in October 2015 to 13,000 by December 2016 and over 8 million businesses by 2021, with its valuation rising from just over $1B in 2020 to $7.5B in 2021. FY26 revenue reached Rs 4,401 crore, though it was still loss-making, and it is moving toward a public listing in India.",
+      "whyGrewOrFailed": "It went from about 1,800 merchants in October 2015 to 13,000 by December 2016 and over 8 million businesses by 2021, with its valuation rising from just over $1B in 2020 to $7.5B in 2021. FY26 revenue reached Rs 4,401 crore, though it was still loss-making. In late 2026 it won SEBI approval and filed an updated prospectus for an IPO reported to target about $5B, below its 2021 valuation.",
       "goldStandard": {
         "rating": "Strong Success",
         "multiplier": 3,
-        "reason": "From a 2015 Series A to a $7.5 billion valuation in 2021 and an IPO in preparation in 2026; still loss-making in FY26."
+        "reason": "From a 2015 Series A to a $7.5 billion valuation in 2021 and an IPO in progress in 2026 at a reported target of about $5 billion (a markdown, but still far above the Series A); still loss-making in FY26."
       },
       "sources": [
         {
@@ -1227,13 +1379,102 @@
           "publisher": "Entrackr",
           "publishedDate": "2025-05-29",
           "quote": "amalgamation of Razorpay Inc. with Razorpay India"
+        },
+        {
+          "claim": "SEBI approval of confidential IPO papers on 3 Nov 2026; UDRHP filed 3 Dec 2026",
+          "url": "https://entrackr.com/news/razorpay-files-updated-ipo-papers-posts-rs-2408-cr-revenue-in-h1-fy27-12861598",
+          "publisher": "Entrackr",
+          "publishedDate": "2026-12-03",
+          "quote": "The updated filing comes after the company received SEBI's approval for its confidential IPO papers on November 3.",
+          "retrievedOn": "2026-12-18"
+        },
+        {
+          "claim": "UDRHP filed; fresh issue up to Rs 2,700 crore and OFS",
+          "url": "https://www.businesstoday.in/markets/ipo-corner/story/razorpay-ipo-updated-drhp-sebi-fresh-issue-ofs-570936-2026-12-03",
+          "publisher": "Business Today",
+          "publishedDate": "2026-12-03",
+          "quote": "Razorpay Software has filed its updated draft red herring prospectus (UDRHP) with",
+          "retrievedOn": "2026-12-18"
+        },
+        {
+          "claim": "Reported IPO target valuation about $5B; SEBI observations on 3 Nov",
+          "url": "https://inc42.com/buzz/razorpay-gets-sebi-nod-for-₹6000-cr-ipo/",
+          "publisher": "Inc42",
+          "publishedDate": "2026-11-04",
+          "quote": "The fintech major is targeting a valuation of around $5 Bn",
+          "retrievedOn": "2026-12-18"
+        },
+        {
+          "claim": "$5B target is about a third below the $7.5B 2021 valuation",
+          "url": "https://indianstartupnews.com/news/razorpay-ipo-cleared-by-sebi-company-may-list-by-early-2027-at-5-billion-valuation-report-12782793",
+          "publisher": "Indian Startup News",
+          "publishedDate": "2026-11-04",
+          "quote": "That is about a third lower than the $7.5 billion valuation the company commanded in 2021, when it raised $375 million.",
+          "retrievedOn": "2026-12-18"
+        },
+        {
+          "claim": "Legal name and CIN (UDRHP-I draft abridged prospectus)",
+          "url": "https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Razorpay%20Software%20Limited-p_p.pdf",
+          "publisher": "SEBI",
+          "publishedDate": "2026-12",
+          "quote": "RAZORPAY SOFTWARE LIMITED CORPORATE IDENTITY NUMBER: U62099KA2013PLC097389",
+          "retrievedOn": "2026-12-18"
+        },
+        {
+          "claim": "SEBI observations on 3 Nov 2026; target valuation about $5B vs $7.5B in 2021",
+          "url": "https://inc42.com/buzz/razorpay-gets-sebi-nod-for-₹6000-cr-ipo/",
+          "publisher": "Inc42",
+          "publishedDate": "2026-11-04",
+          "quote": "the regulator issued its observations on Razorpay's draft IPO papers on November 3",
+          "retrievedOn": "2026-12-18"
+        },
+        {
+          "claim": "Target valuation about $5B, about a third below 2021's $7.5B",
+          "url": "https://indianstartupnews.com/news/razorpay-ipo-cleared-by-sebi-company-may-list-by-early-2027-at-5-billion-valuation-report-12782793",
+          "publisher": "Indian Startup News",
+          "publishedDate": "2026-11-04",
+          "quote": "The IPO is expected to value Razorpay at around $5 billion.",
+          "retrievedOn": "2026-12-18"
+        },
+        {
+          "claim": "UDRHP filed 3 Dec 2026 after SEBI approval on 3 Nov",
+          "url": "https://entrackr.com/news/razorpay-files-updated-ipo-papers-posts-rs-2408-cr-revenue-in-h1-fy27-12861598",
+          "publisher": "Entrackr",
+          "publishedDate": "2026-12-03",
+          "quote": "The updated filing comes after the company received SEBI's approval for its confidential IPO papers on November 3.",
+          "retrievedOn": "2026-12-18"
+        },
+        {
+          "claim": "UDRHP: fresh issue up to Rs 2,700 crore and OFS",
+          "url": "https://www.businesstoday.in/markets/ipo-corner/story/razorpay-ipo-updated-drhp-sebi-fresh-issue-ofs-570936-2026-12-03",
+          "publisher": "Business Today",
+          "publishedDate": "2026-12-03",
+          "quote": "a fresh issue worth up to Rs 2,700 crore",
+          "retrievedOn": "2026-12-18"
+        },
+        {
+          "claim": "Legal name and CIN (draft abridged prospectus with UDRHP-I)",
+          "url": "https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Razorpay%20Software%20Limited-p_p.pdf",
+          "publisher": "SEBI (Razorpay draft abridged prospectus)",
+          "publishedDate": "2026-12",
+          "quote": "RAZORPAY SOFTWARE LIMITED CORPORATE IDENTITY NUMBER: U62099KA2013PLC097389",
+          "retrievedOn": "2026-12-18"
+        },
+        {
+          "claim": "In-principle BSE/NSE approvals in November 2026; pre-filing on 12 June 2026",
+          "url": "https://www.businesstoday.in/latest/corporate/story/razorpay-crosses-rs16-16-lakh-crore-in-payments-in-fy26-572012-2026-12-08",
+          "publisher": "Business Today",
+          "publishedDate": "2026-12-08",
+          "quote": "received in-principle listing approvals from BSE and NSE in November",
+          "retrievedOn": "2026-12-18"
         }
       ],
       "unverified": [
-        "Current legal name 'Razorpay Software Limited' (search summary only).",
         "Who led the seed round.",
         "2015 pricing.",
-        "Series D investors."
+        "Series D investors.",
+        "IPO target valuation of about $5B is reported from unnamed sources, not stated by the company.",
+        "Exact date of the BSE/NSE in-principle approvals (reported only as November 2026)."
       ],
       "conflicts": [
         {
@@ -1280,11 +1521,11 @@
           "Analysis: thin per-transaction margins"
         ],
         "exitOptions": [
-          "Verified: IPO in preparation (2026)",
+          "Verified: IPO in progress (SEBI approval 3 Nov 2026; UDRHP-I filed 3 Dec 2026)",
           "Analysis: acquisition by a bank or payments company"
         ]
       },
-      "verifiedOn": "2026-12-17",
+      "verifiedOn": "2026-12-18",
       "sharkTankCheck": {
         "appeared": "no",
         "checkedOn": "2026-12-17",
@@ -1299,7 +1540,7 @@
     {
       "id": "canva",
       "name": "Canva",
-      "legalName": "Not publicly disclosed (in fetched sources)",
+      "legalName": "Canva Pty Ltd (ACN 158 929 938), the group's primary trading entity in Australia; a wholly owned subsidiary of Canva, Inc. (Delaware, US), per Canva's FY24 anti-slavery statement",
       "country": "Australia",
       "city": "Sydney",
       "foundedYear": null,
@@ -1361,19 +1602,34 @@
           "sourceUrl": "https://techcrunch.com/2026/02/18/canva-gets-to-4b-in-revenue-as-llm-referral-traffic-rises/"
         },
         {
+          "date": "2026-08",
+          "event": "Annual employee-share valuation cut about 20% to US$31B, from US$38.9B a year earlier (independent valuation reported by Capital Brief).",
+          "sourceUrl": "https://www.startupdaily.net/advice/business-strategy/canva-wipes-10-billion-from-its-valuation-putting-ipo-plans-in-doubt/"
+        },
+        {
           "date": "2026-09",
           "event": "US fund managers marked the valuation down to between US$34.9B and US$39.3B; growth forecast cut.",
           "sourceUrl": "https://www.forbes.com.au/news/innovation/canva-valuation-marked-down-by-us-titans-t-rowe-price-and-franklin-templeton/"
+        },
+        {
+          "date": "2026-11",
+          "event": "Restructure affecting 1,271 roles (22% of global staff), its first redundancy round, after growth slowed for the first time in a decade. Some roles change or move to central hubs; the number made redundant outright was not disclosed.",
+          "sourceUrl": "https://www.hcamag.com/ca/news/general/canva-job-cuts-affect-1271-roles-in-first-redundancy-round/596053"
+        },
+        {
+          "date": "2026-11",
+          "event": "Restructure affecting 1,271 roles (about 22% of global staff): some redundancies, some role changes or moves to hubs; the CEO said growth slowed for the first time in a decade.",
+          "sourceUrl": "https://www.hcamag.com/ca/news/general/canva-job-cuts-affect-1271-roles-in-first-redundancy-round/596053"
         }
       ],
-      "currentStatus": "Private and not listed; management calls it IPO-ready but expects a listing no earlier than 2027. Valuation marked down from its 2025 peak.",
+      "currentStatus": "Private and not listed; management calls it IPO-ready but expects a listing no earlier than 2027. Valuation marked down from its 2025 peak (employee-share valuation US$31B in Aug 2026). In Nov 2026 a restructure affected 1,271 roles (about 22% of staff) as growth slowed.",
       "currentStatusAsOf": "2026-12-08",
       "outcome": "grew",
-      "whyGrewOrFailed": "A free-to-start web design tool for non-designers, it grew from 600,000 users in 2014 to 10 million users and profitability in 2017, then to about $4B in annual recurring revenue and 31M+ paid users by early 2026. In 2026 slower growth led to valuation markdowns from the $42B peak.",
+      "whyGrewOrFailed": "A free-to-start web design tool for non-designers, it grew from 600,000 users in 2014 to 10 million users and profitability in 2017, then to about $4B in annual recurring revenue and 31M+ paid users by early 2026. In 2026 growth slowed for the first time in a decade: valuations were marked down from the $42B peak (employee-share valuation US$31B, down from US$38.9B) and a November restructure affected 1,271 roles (about 22% of staff).",
       "goldStandard": {
         "rating": "Strong Success",
         "multiplier": 3,
-        "reason": "Profitable by 2017 and valued at up to $42 billion in 2025, from a $3 million seed round; 2026 markdowns lowered but did not erase the gain."
+        "reason": "Profitable by 2017 and valued at up to $42 billion in 2025, from a $3 million seed round; 2026 markdowns (to about US$31B-39B) and a restructure affecting 22% of staff lowered but did not erase the gain."
       },
       "sources": [
         {
@@ -1473,13 +1729,71 @@
           "publisher": "Startup Daily",
           "publishedDate": "2026-04-17",
           "quote": "Investors in Canva will have to wait until at least 2027"
+        },
+        {
+          "claim": "Legal entity: Canva Pty Ltd, primary trading entity, subsidiary of Canva, Inc. (Delaware); launched 2013",
+          "url": "https://modernslaveryregister.gov.au/statements/VleWSyx0xX7NpKi/pdf",
+          "publisher": "Canva Anti-Slavery Statement FY24 (Australian Modern Slavery Register)",
+          "publishedDate": "2024-12-19",
+          "quote": "Canva Pty Ltd is a wholly owned subsidiary of Canva, Inc., a company incorporated in Delaware, United States",
+          "retrievedOn": "2026-12-18"
+        },
+        {
+          "claim": "Nov 2026 restructure: 1,271 roles, 22% of workforce; growth slowed for first time in a decade",
+          "url": "https://www.hcamag.com/ca/news/general/canva-job-cuts-affect-1271-roles-in-first-redundancy-round/596053",
+          "publisher": "HRD (HCAMag)",
+          "publishedDate": "2026-11-03",
+          "quote": "Canva job cuts will affect 1,271 roles, or 22 per cent of the design company’s global workforce",
+          "retrievedOn": "2026-12-18"
+        },
+        {
+          "claim": "Legal entity: Canva Pty Ltd, subsidiary of Canva, Inc. (Delaware)",
+          "url": "https://modernslaveryregister.gov.au/statements/VleWSyx0xX7NpKi/pdf",
+          "publisher": "Canva (Anti-Slavery Statement FY24, Australian Modern Slavery Register)",
+          "publishedDate": "2024-12",
+          "quote": "Canva Pty Ltd is a wholly owned subsidiary of Canva, Inc., a company incorporated in Delaware, United States",
+          "retrievedOn": "2026-12-18"
+        },
+        {
+          "claim": "Blackbird lists 2012 as its year of investment in Canva",
+          "url": "https://blackbird.vc/portfolio/canva",
+          "publisher": "Blackbird Ventures",
+          "publishedDate": "undated",
+          "quote": "Year Invested 2012",
+          "retrievedOn": "2026-12-18"
+        },
+        {
+          "claim": "Employee-share valuation cut to US$31B from US$38.9B (Aug 2026)",
+          "url": "https://www.startupdaily.net/advice/business-strategy/canva-wipes-10-billion-from-its-valuation-putting-ipo-plans-in-doubt/",
+          "publisher": "Startup Daily",
+          "publishedDate": "2026-08-17",
+          "quote": "an independent valuation lopping off around 20%, to US$31bn (A$43.5bn)",
+          "retrievedOn": "2026-12-18"
+        },
+        {
+          "claim": "Same figures, second outlet",
+          "url": "https://smartcompany.com.au/startupsmart/canva-wiped-11-billion-from-valuation",
+          "publisher": "SmartCompany",
+          "publishedDate": "2026-08-18",
+          "quote": "an independent valuation lopping off around 20%, to US$31 billion (AU$43.5 billion), down from US$38.9 billion",
+          "retrievedOn": "2026-12-18"
+        },
+        {
+          "claim": "Nov 2026 restructure: 1,271 roles, 22% of workforce; growth slowed",
+          "url": "https://www.hcamag.com/ca/news/general/canva-job-cuts-affect-1271-roles-in-first-redundancy-round/596053",
+          "publisher": "HC Magazine",
+          "publishedDate": "2026-11-03",
+          "quote": "Canva job cuts will affect 1,271 roles, or 22 per cent of the design company's global workforce",
+          "retrievedOn": "2026-12-18"
         }
       ],
       "unverified": [
-        "Founding year and Perth origin (company newsroom returned 403).",
+        "Founding year: 2012 is supported by search snippets of the Australian Business Register (ABN 80 158 929 938 active from 12 Jun 2012) and Canva's press hub ('Founded 2012; Launched 2013'), and Blackbird lists 2012 as its investment year, but the ABR and Canva pages could not be fetched (403/404); Wikipedia gives 1 Jan 2013 in Perth. Canva's own FY24 statement says only 'Launched in 2013'.",
+        "A 2026 employee-share valuation of about $31B (vs $42B in 2025): found only on low-profile secondary sites; no Canva statement or major outlet confirming it was found.",
         "Lead investor of the seed round.",
         "Total funding to date.",
-        "Whether a '$2M revenue' figure in the founder's published pitch deck refers to the yearbook business, and for which year."
+        "Whether a '$2M revenue' figure in the founder's published pitch deck refers to the yearbook business, and for which year.",
+        "How many of the 1,271 roles in the Nov 2026 restructure are outright redundancies (Canva has not said)."
       ],
       "conflicts": [
         {
@@ -1511,6 +1825,27 @@
             "$3.3B annualised (Aug 2025, Fortune)",
             "$4B ARR (end of 2025, TechCrunch)"
           ]
+        },
+        {
+          "field": "founding year",
+          "values": [
+            "2012 (ABR registration date and Canva press hub, via search snippets; Blackbird investment year)",
+            "1 Jan 2013, Perth (Wikipedia)"
+          ]
+        },
+        {
+          "field": "2025 valuation basis",
+          "values": [
+            "US$42B (Aug 2025 employee share sale, Fortune)",
+            "US$38.9B (2025 annual employee-share issue valuation, per Startup Daily / SmartCompany)"
+          ]
+        },
+        {
+          "field": "restructure announcement date",
+          "values": [
+            "4 November 2026 (Sydney, per article text)",
+            "3 November 2026 (article dateline)"
+          ]
         }
       ],
       "dueDiligence": {
@@ -1539,7 +1874,7 @@
           "Analysis: IPO (now discussed for 2027 or later)"
         ]
       },
-      "verifiedOn": "2026-12-17",
+      "verifiedOn": "2026-12-18",
       "sharkTankCheck": {
         "appeared": "no",
         "checkedOn": "2026-12-17",

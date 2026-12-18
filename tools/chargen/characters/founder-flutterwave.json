@@ -1,0 +1,17 @@
+{
+  "id": "founder-flutterwave",
+  "startupId": "flutterwave",
+  "name": "Seun Adebanjo",
+  "fictionalCompany": "Crosstide",
+  "voice": "male",
+  "subject": "Nigerian man aged 27, dark brown skin, short neat beard",
+  "hair": "close-cropped black hair",
+  "outfit": "teal chambray shirt, rolled sleeves, sand chinos, wristwatch",
+  "shoes": "white sneakers",
+  "negativeExtra": "teenager, walking",
+  "seeds": [
+    9101,
+    9102
+  ],
+  "extra": ""
+}

@@ -1,0 +1,17 @@
+{
+  "id": "founder-nykaa",
+  "startupId": "nykaa",
+  "name": "Sunita Ramaswamy",
+  "fictionalCompany": "Rougeway",
+  "voice": "female",
+  "subject": "Indian woman aged 50, warm brown skin, gold stud earrings",
+  "hair": "shoulder-length wavy dark hair with grey strands",
+  "outfit": "plum blazer over cream silk blouse, charcoal trousers",
+  "shoes": "tan loafers",
+  "negativeExtra": "young woman, walking",
+  "seeds": [
+    6101,
+    6102
+  ],
+  "extra": ""
+}

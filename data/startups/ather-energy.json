@@ -47,23 +47,28 @@
       },
       {
         "date": "2026-07",
-        "event": "Shares hit a record Rs 1,313.65; market cap Rs 50,175 crore. Hero MotoCorp the largest shareholder at 29.48%.",
+        "event": "Shares hit a then-record Rs 1,313.65; market cap Rs 50,175 crore at that high. Hero MotoCorp the largest shareholder at 29.48%.",
         "sourceUrl": "https://www.businesstoday.in/markets/stocks/story/ather-energy-shares-rise-hit-record-high-heres-why-543008-2026-07-15"
       },
       {
         "date": "2026-10",
         "event": "First quarterly net profit (Rs 1.3 crore) in Q2 FY27 on Rs 1,464 crore revenue; 93,211 vehicles sold in the quarter.",
         "sourceUrl": "https://entrackr.com/fintrackr/ather-energy-turns-profitable-in-q2-fy27-revenue-surges-63-12753153"
+      },
+      {
+        "date": "2026-12",
+        "event": "Market cap about Rs 86,400-87,600 crore on 18 Dec 2026 (share price about Rs 2,170-2,200), well above the July 2026 high.",
+        "sourceUrl": "https://www.businesstoday.in/stocks/ather-energy-ltd-atherenerg-share-price-483644"
       }
     ],
-    "currentStatus": "Active and listed on NSE/BSE. Q2 FY27 (Jul-Sep 2026): revenue from operations Rs 1,464 crore, net profit Rs 1.3 crore, 93,211 vehicles; third in e-scooter registrations with 14.71% share in September 2026. Market cap Rs 50,175 crore at its July 2026 record high.",
-    "currentStatusAsOf": "2026-10-26",
+    "currentStatus": "Active and listed on NSE/BSE. Market cap about Rs 86,400-87,600 crore on 18 Dec 2026 (share price about Rs 2,170-2,200; Business Today last close and Trendlyne intraday). Q2 FY27 (Jul-Sep 2026): revenue from operations Rs 1,464 crore, net profit Rs 1.3 crore, 93,211 vehicles; third in e-scooter registrations with 14.71% share in September 2026. In July 2026 the then-record high was Rs 1,313.65 a share, when the market cap was Rs 50,175 crore.",
+    "currentStatusAsOf": "2026-12-18",
     "outcome": "grew",
-    "whyGrewOrFailed": "Ather was slow to reach market (the scooter promised for early 2016 launched in June 2018) and its share stalled at about 11% while Ola Electric grew in 2023-24. It kept a premium product and charging network, brought in Hero MotoCorp as a strategic backer, listed in May 2025 and by 2026 had a market cap of about Rs 50,000 crore, revenue rising over 60% a year and its first quarterly profit.",
+    "whyGrewOrFailed": "Ather was slow to reach market (the scooter promised for early 2016 launched in June 2018) and its share stalled at about 11% while Ola Electric grew in 2023-24. It kept a premium product and charging network, brought in Hero MotoCorp as a strategic backer, listed in May 2025 and by December 2026 had a market cap of about Rs 86,000-88,000 crore, revenue rising over 60% a year and its first quarterly profit.",
     "goldStandard": {
       "rating": "Strong Success",
       "multiplier": 3,
-      "reason": "A 2015 prototype-stage round in a company that listed in 2025 and reached a Rs 50,175 crore market cap in 2026; Tiger Global made about 8.3x on its partial exit at the IPO price."
+      "reason": "A 2015 prototype-stage round in a company that listed in 2025 and had a market cap of about Rs 86,400-87,600 crore in December 2026; Tiger Global made about 8.3x on its partial exit at the IPO price."
     },
     "sources": [
       {
@@ -169,12 +174,27 @@
         "publishedDate": "2026-10-26",
         "quote": "a net profit of Rs 1.3 crore in Q2 FY27, compared with a net loss of Rs 154 crore in the year-ago quarter",
         "retrievedOn": "2026-12-18"
+      },
+      {
+        "claim": "Market cap and share price on 18 Dec 2026 (last close)",
+        "url": "https://www.businesstoday.in/stocks/ather-energy-ltd-atherenerg-share-price-483644",
+        "publisher": "Business Today",
+        "publishedDate": "2026-12-18",
+        "quote": "Market Cap (₹ Cr.)*86,428.58",
+        "retrievedOn": "2026-12-18"
+      },
+      {
+        "claim": "Market cap and NSE share price on 18 Dec 2026 (intraday)",
+        "url": "https://trendlyne.com/equity/3080909/ATHERENERG/ather-energy-ltd/",
+        "publisher": "Trendlyne",
+        "publishedDate": "2026-12-18",
+        "quote": "The market cap of Ather Energy is ₹87,580.97 Cr. as of Dec 18, 2026.",
+        "retrievedOn": "2026-12-18"
       }
     ],
     "unverified": [
       "The 'Series A' label for the 2015 round (funding databases only; press does not name the series).",
       "Exact announcement date 29 May 2015 (Business Standard/PTI page could not be fetched; Inc42 dated 30 May 2015).",
-      "Market cap of about Rs 77,000-81,600 crore and share price near Rs 1,950-2,050 in Nov-Dec 2026 (search summaries and an undated quote page only).",
       "Calendar-2015 electric two-wheeler retail sales of 1,453 units (Autocar Pro table, search snippet only).",
       "Team size in 2015.",
       "Valuation of the 2015 round.",
@@ -201,6 +221,14 @@
           "26-30% (Autocar Pro body text)",
           "30% (Autocar Pro headline summary)"
         ]
+      },
+      {
+        "field": "market cap in December 2026",
+        "values": [
+          "Rs 86,428.58 crore at last close, share price Rs 2,171.80 (Business Today quote page, 18 Dec 2026)",
+          "Rs 87,580.97 crore, share price Rs 2,204 on NSE (Trendlyne, 18 Dec 2026, intraday)",
+          "A reviewer's figure of about Rs 80,000 crore at Rs 2,000-2,050 matches earlier December quotes (e.g. ICICI Direct, 8 Dec, search summary only), not 18 Dec"
+        ]
       }
     ],
     "dueDiligence": {
@@ -226,7 +254,7 @@
         "Analysis: incumbent two-wheeler makers could enter electric"
       ],
       "exitOptions": [
-        "Verified: listed on NSE/BSE in May 2025",
+        "Verified: listed on NSE/BSE in May 2025; market cap about Rs 86,000-88,000 crore in December 2026",
         "Analysis: strategic sale to an incumbent two-wheeler maker"
       ]
     },

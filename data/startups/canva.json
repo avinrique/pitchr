@@ -3,7 +3,7 @@
   "real": {
     "id": "canva",
     "name": "Canva",
-    "legalName": "Not publicly disclosed (in fetched sources)",
+    "legalName": "Canva Pty Ltd (ACN 158 929 938), the group's primary trading entity in Australia; a wholly owned subsidiary of Canva, Inc. (Delaware, US), per Canva's FY24 anti-slavery statement",
     "country": "Australia",
     "city": "Sydney",
     "foundedYear": null,
@@ -65,19 +65,34 @@
         "sourceUrl": "https://techcrunch.com/2026/02/18/canva-gets-to-4b-in-revenue-as-llm-referral-traffic-rises/"
       },
       {
+        "date": "2026-08",
+        "event": "Annual employee-share valuation cut about 20% to US$31B, from US$38.9B a year earlier (independent valuation reported by Capital Brief).",
+        "sourceUrl": "https://www.startupdaily.net/advice/business-strategy/canva-wipes-10-billion-from-its-valuation-putting-ipo-plans-in-doubt/"
+      },
+      {
         "date": "2026-09",
         "event": "US fund managers marked the valuation down to between US$34.9B and US$39.3B; growth forecast cut.",
         "sourceUrl": "https://www.forbes.com.au/news/innovation/canva-valuation-marked-down-by-us-titans-t-rowe-price-and-franklin-templeton/"
+      },
+      {
+        "date": "2026-11",
+        "event": "Restructure affecting 1,271 roles (22% of global staff), its first redundancy round, after growth slowed for the first time in a decade. Some roles change or move to central hubs; the number made redundant outright was not disclosed.",
+        "sourceUrl": "https://www.hcamag.com/ca/news/general/canva-job-cuts-affect-1271-roles-in-first-redundancy-round/596053"
+      },
+      {
+        "date": "2026-11",
+        "event": "Restructure affecting 1,271 roles (about 22% of global staff): some redundancies, some role changes or moves to hubs; the CEO said growth slowed for the first time in a decade.",
+        "sourceUrl": "https://www.hcamag.com/ca/news/general/canva-job-cuts-affect-1271-roles-in-first-redundancy-round/596053"
       }
     ],
-    "currentStatus": "Private and not listed; management calls it IPO-ready but expects a listing no earlier than 2027. Valuation marked down from its 2025 peak.",
+    "currentStatus": "Private and not listed; management calls it IPO-ready but expects a listing no earlier than 2027. Valuation marked down from its 2025 peak (employee-share valuation US$31B in Aug 2026). In Nov 2026 a restructure affected 1,271 roles (about 22% of staff) as growth slowed.",
     "currentStatusAsOf": "2026-12-08",
     "outcome": "grew",
-    "whyGrewOrFailed": "A free-to-start web design tool for non-designers, it grew from 600,000 users in 2014 to 10 million users and profitability in 2017, then to about $4B in annual recurring revenue and 31M+ paid users by early 2026. In 2026 slower growth led to valuation markdowns from the $42B peak.",
+    "whyGrewOrFailed": "A free-to-start web design tool for non-designers, it grew from 600,000 users in 2014 to 10 million users and profitability in 2017, then to about $4B in annual recurring revenue and 31M+ paid users by early 2026. In 2026 growth slowed for the first time in a decade: valuations were marked down from the $42B peak (employee-share valuation US$31B, down from US$38.9B) and a November restructure affected 1,271 roles (about 22% of staff).",
     "goldStandard": {
       "rating": "Strong Success",
       "multiplier": 3,
-      "reason": "Profitable by 2017 and valued at up to $42 billion in 2025, from a $3 million seed round; 2026 markdowns lowered but did not erase the gain."
+      "reason": "Profitable by 2017 and valued at up to $42 billion in 2025, from a $3 million seed round; 2026 markdowns (to about US$31B-39B) and a restructure affecting 22% of staff lowered but did not erase the gain."
     },
     "sources": [
       {
@@ -177,13 +192,71 @@
         "publisher": "Startup Daily",
         "publishedDate": "2026-04-17",
         "quote": "Investors in Canva will have to wait until at least 2027"
+      },
+      {
+        "claim": "Legal entity: Canva Pty Ltd, primary trading entity, subsidiary of Canva, Inc. (Delaware); launched 2013",
+        "url": "https://modernslaveryregister.gov.au/statements/VleWSyx0xX7NpKi/pdf",
+        "publisher": "Canva Anti-Slavery Statement FY24 (Australian Modern Slavery Register)",
+        "publishedDate": "2024-12-19",
+        "quote": "Canva Pty Ltd is a wholly owned subsidiary of Canva, Inc., a company incorporated in Delaware, United States",
+        "retrievedOn": "2026-12-18"
+      },
+      {
+        "claim": "Nov 2026 restructure: 1,271 roles, 22% of workforce; growth slowed for first time in a decade",
+        "url": "https://www.hcamag.com/ca/news/general/canva-job-cuts-affect-1271-roles-in-first-redundancy-round/596053",
+        "publisher": "HRD (HCAMag)",
+        "publishedDate": "2026-11-03",
+        "quote": "Canva job cuts will affect 1,271 roles, or 22 per cent of the design company’s global workforce",
+        "retrievedOn": "2026-12-18"
+      },
+      {
+        "claim": "Legal entity: Canva Pty Ltd, subsidiary of Canva, Inc. (Delaware)",
+        "url": "https://modernslaveryregister.gov.au/statements/VleWSyx0xX7NpKi/pdf",
+        "publisher": "Canva (Anti-Slavery Statement FY24, Australian Modern Slavery Register)",
+        "publishedDate": "2024-12",
+        "quote": "Canva Pty Ltd is a wholly owned subsidiary of Canva, Inc., a company incorporated in Delaware, United States",
+        "retrievedOn": "2026-12-18"
+      },
+      {
+        "claim": "Blackbird lists 2012 as its year of investment in Canva",
+        "url": "https://blackbird.vc/portfolio/canva",
+        "publisher": "Blackbird Ventures",
+        "publishedDate": "undated",
+        "quote": "Year Invested 2012",
+        "retrievedOn": "2026-12-18"
+      },
+      {
+        "claim": "Employee-share valuation cut to US$31B from US$38.9B (Aug 2026)",
+        "url": "https://www.startupdaily.net/advice/business-strategy/canva-wipes-10-billion-from-its-valuation-putting-ipo-plans-in-doubt/",
+        "publisher": "Startup Daily",
+        "publishedDate": "2026-08-17",
+        "quote": "an independent valuation lopping off around 20%, to US$31bn (A$43.5bn)",
+        "retrievedOn": "2026-12-18"
+      },
+      {
+        "claim": "Same figures, second outlet",
+        "url": "https://smartcompany.com.au/startupsmart/canva-wiped-11-billion-from-valuation",
+        "publisher": "SmartCompany",
+        "publishedDate": "2026-08-18",
+        "quote": "an independent valuation lopping off around 20%, to US$31 billion (AU$43.5 billion), down from US$38.9 billion",
+        "retrievedOn": "2026-12-18"
+      },
+      {
+        "claim": "Nov 2026 restructure: 1,271 roles, 22% of workforce; growth slowed",
+        "url": "https://www.hcamag.com/ca/news/general/canva-job-cuts-affect-1271-roles-in-first-redundancy-round/596053",
+        "publisher": "HC Magazine",
+        "publishedDate": "2026-11-03",
+        "quote": "Canva job cuts will affect 1,271 roles, or 22 per cent of the design company's global workforce",
+        "retrievedOn": "2026-12-18"
       }
     ],
     "unverified": [
-      "Founding year and Perth origin (company newsroom returned 403).",
+      "Founding year: 2012 is supported by search snippets of the Australian Business Register (ABN 80 158 929 938 active from 12 Jun 2012) and Canva's press hub ('Founded 2012; Launched 2013'), and Blackbird lists 2012 as its investment year, but the ABR and Canva pages could not be fetched (403/404); Wikipedia gives 1 Jan 2013 in Perth. Canva's own FY24 statement says only 'Launched in 2013'.",
+      "A 2026 employee-share valuation of about $31B (vs $42B in 2025): found only on low-profile secondary sites; no Canva statement or major outlet confirming it was found.",
       "Lead investor of the seed round.",
       "Total funding to date.",
-      "Whether a '$2M revenue' figure in the founder's published pitch deck refers to the yearbook business, and for which year."
+      "Whether a '$2M revenue' figure in the founder's published pitch deck refers to the yearbook business, and for which year.",
+      "How many of the 1,271 roles in the Nov 2026 restructure are outright redundancies (Canva has not said)."
     ],
     "conflicts": [
       {
@@ -215,6 +288,27 @@
           "$3.3B annualised (Aug 2025, Fortune)",
           "$4B ARR (end of 2025, TechCrunch)"
         ]
+      },
+      {
+        "field": "founding year",
+        "values": [
+          "2012 (ABR registration date and Canva press hub, via search snippets; Blackbird investment year)",
+          "1 Jan 2013, Perth (Wikipedia)"
+        ]
+      },
+      {
+        "field": "2025 valuation basis",
+        "values": [
+          "US$42B (Aug 2025 employee share sale, Fortune)",
+          "US$38.9B (2025 annual employee-share issue valuation, per Startup Daily / SmartCompany)"
+        ]
+      },
+      {
+        "field": "restructure announcement date",
+        "values": [
+          "4 November 2026 (Sydney, per article text)",
+          "3 November 2026 (article dateline)"
+        ]
       }
     ],
     "dueDiligence": {
@@ -243,7 +337,7 @@
         "Analysis: IPO (now discussed for 2027 or later)"
       ]
     },
-    "verifiedOn": "2026-12-17",
+    "verifiedOn": "2026-12-18",
     "sharkTankCheck": {
       "appeared": "no",
       "checkedOn": "2026-12-17",

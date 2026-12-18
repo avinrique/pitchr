@@ -1,0 +1,17 @@
+{
+  "id": "founder-duolingo",
+  "startupId": "duolingo",
+  "name": "Mateo Ibarra",
+  "fictionalCompany": "Wordhatch",
+  "voice": "male",
+  "subject": "Central American man aged 34, light brown skin, thin glasses",
+  "hair": "short neat black hair",
+  "outfit": "navy blazer over mustard yellow sweater, light grey chinos",
+  "shoes": "brown suede shoes",
+  "negativeExtra": "beard, walking",
+  "seeds": [
+    8101,
+    8102
+  ],
+  "extra": ""
+}

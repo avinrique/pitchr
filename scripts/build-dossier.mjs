@@ -65,10 +65,21 @@ const ref = url => `<a class="ref" href="#src-${regIndex.get(url)}">[${regIndex.
 
 // ------------------------------------------------------------------ sections
 const inPlay = records.filter(r => r.game.inPlay);
+const legacyCount = existsSync(join(root, 'public/assets/founding/founders')) ? readdirSync(join(root, 'public/assets/founding/founders')).filter(f => f.endsWith('.webp')).length : 0;
+const tempCount = records.filter(r => r.game.inPlay && /^temporary/.test(r.game.character.artStatus ?? '')).length;
+const genCount = records.filter(r => /^generated/.test(r.game.character.artStatus ?? '')).length;
 const counts = Object.fromEntries(Object.keys(RATING_CLASS).map(k => [k, records.filter(r => r.real.goldStandard.rating === k).length]));
-const countries = [...new Set(records.map(r => r.real.country))];
+// "Nigeria / USA" counts as two countries; one spelling per country.
+const COUNTRY = { USA: 'United States', US: 'United States', UK: 'United Kingdom' };
+const countries = [...new Set(records.flatMap(r => r.real.country.split('/').map(c => COUNTRY[c.trim()] ?? c.trim())))];
 const sectors = [...new Set(records.map(r => r.real.sector))];
 const quotes = [...check.values()].flatMap(c => c.quotes ?? []);
+// Source-check figures over exactly the sources listed in the register (not every page ever fetched).
+const stats = (() => {
+  const reachedUrls = register.filter(s => { const c = check.get(s.url); return c && c.status === 200 && !c.note; });
+  const qs = reachedUrls.flatMap(s => check.get(s.url).quotes ?? []);
+  return { reached: reachedUrls.length, testable: qs.length, found: qs.filter(q => q.found).length };
+})();
 
 const cover = `
 <section class="cover">
@@ -120,9 +131,9 @@ sponsorship, are recorded but do not exclude a company. Excluded companies are l
   then reputable press. Wikipedia and data aggregators are used for discovery only.</li>
   <li>Paywalls and access controls are respected: paywalled pages are not used as sources.</li>
   <li>Each source records the claim it supports, the publisher, the publication date, the retrieval date and a short
-  verbatim excerpt. An automatic check re-fetched every page: ${[...check.values()].filter(c => c.status === 200 && !c.note).length} of
-  ${check.size} pages were reachable, and ${quotes.filter(q => q.found).length} of ${quotes.length} excerpts were found
-  word-for-word in the page. Pages that block automated requests or load text by script cannot be checked this way;
+  verbatim excerpt. An automatic check re-fetched every source in the register: ${stats.reached} of ${register.length}
+  were reachable (${register.length - stats.reached} blocked, paywalled or script-rendered), and ${stats.found} of
+  ${stats.testable} testable excerpts were found word-for-word. Pages that block automated requests or load text by script cannot be checked this way;
   those are marked in the source register for a manual check.</li>
   <li>Numbers are never invented. Where a figure was not published it is shown as "Not publicly disclosed".
   Disagreements between sources are listed per company, as are claims seen in only one weak source.</li>
@@ -143,7 +154,9 @@ marks a risk or exit route confirmed by a source.</p>
 <h3>Fictional identities</h3>
 <p>The game never shows a real company or founder name. Each company has a fictional name and fictional founders.
 A build-time check fails if any real name, brand alias or founder name (full, first or last) appears in any text the
-game can display. Founder images are of fictional people.</p>
+game can display. Founder characters are fictional. ${legacyCount} legacy founder images have unverified origin and
+licence and must be replaced before public release. ${tempCount} ${tempCount === 1 ? 'company temporarily shares' : 'companies temporarily share'}
+another founder's image. ${genCount} ${genCount === 1 ? 'founder was' : 'founders were'} newly generated on the project Mac and approved.</p>
 </section>`;
 
 const catalogue = `

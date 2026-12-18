@@ -45,7 +45,7 @@
       },
       {
         "date": "2026-07",
-        "event": "REA India agreed to sell Locon Solutions (Housing.com) to Aurum PropTech in an all-share deal valued at Rs 458.06 crore; REA expected a loss on divestment of about A$110M.",
+        "event": "REA India agreed to sell Locon Solutions (Housing.com) to Aurum PropTech in an all-share deal valued at Rs 458.06 crore (Aurum shares valued by REA at about A$68M); REA expected a loss on divestment of about A$110M.",
         "sourceUrl": "https://www.businesstoday.in/real-estate/story/aurum-proptech-to-acquire-housingcom-for-rs458-crore-543469-2026-07-16"
       },
       {
@@ -56,12 +56,12 @@
     ],
     "currentStatus": "Active, owned by Aurum PropTech after a share-swap acquisition from REA India completed in September 2026 (deal value Rs 458.06 crore). Locon Solutions reported turnover of Rs 687.46 crore in FY25 and Rs 309.80 crore in FY26.",
     "currentStatusAsOf": "2026-09-30",
-    "outcome": "mixed",
-    "whyGrewOrFailed": "The product grew fast after this round and SoftBank put in $90M months later, but the company burned through its funding, removed its CEO in 2015 and was folded into PropTiger in 2017 at about $70-75M, only modestly above this round's roughly $50M post-money and after much larger later investment. It survived as a leading listings brand under REA Group, but REA sold it in 2026 for Rs 458 crore while booking a loss of about A$110M.",
+    "outcome": "failed",
+    "whyGrewOrFailed": "The product grew fast after this round and SoftBank put in $90M months later, but the company burned through its funding, removed its CEO in 2015 and was folded into PropTiger in 2017 at about $70-75M, only modestly above this round's roughly $50M post-money and after much larger later investment. It survived as a leading listings brand under REA Group, but REA sold it in 2026 for Rs 458 crore in shares (about A$68M by REA's valuation), far below the $160M+ the company had raised, while booking a loss of about A$110M.",
     "goldStandard": {
-      "rating": "Uncertain",
-      "multiplier": 1,
-      "reason": "Valued at about $50M in this round, it was sold in an all-share deal at $70-75M in 2017 and for Rs 458 crore in 2026; borderline with Failure, because the stake of this round's investors in those deals was not disclosed and was likely diluted by later rounds (analysis)."
+      "rating": "Failure",
+      "multiplier": 0,
+      "reason": "Sold in 2026 for Rs 458 crore in shares (REA valued the consideration at about A$68M; about $47.5M by a press conversion, an estimate), far below the $160M+ raised and REA's own ~US$120M invested, and below this 2014 round's ~$49.8M valuation in dollar terms (in rupees, Rs 458 crore is above the Rs 300 crore post-money). This round's investors were heavily diluted by the $90M SoftBank round and the 2017 all-share merger at $70-75M."
     },
     "sources": [
       {
@@ -151,6 +151,22 @@
         "publishedDate": "2026-09-30",
         "quote": "Aurum PropTech Limited has completed the allotment of equity shares to REA India Pte. Limited",
         "retrievedOn": "2026-12-18"
+      },
+      {
+        "claim": "REA's valuation of the Aurum consideration shares (about A$68M) and expected A$110M loss",
+        "url": "https://announcements.asx.com.au/asxpdf/20260716/pdf/071s786cb6zyrs.pdf",
+        "publisher": "REA Group (ASX announcement)",
+        "publishedDate": "2026-07-16",
+        "quote": "in Aurum valued at approximately AUD$68m, as consideration for the sale.",
+        "retrievedOn": "2026-12-18"
+      },
+      {
+        "claim": "REA Group's disclosed investment in the India business, about US$120M",
+        "url": "https://www.onlinemarketplaces.com/articles/rea-group-agrees-to-housing-com-divestment-to-aurum-proptech/",
+        "publisher": "Online Marketplaces",
+        "publishedDate": "2026-07-16",
+        "quote": "circa USD $120m (of disclosed investment)",
+        "retrievedOn": "2026-12-18"
       }
     ],
     "unverified": [
@@ -160,7 +176,8 @@
       "Other co-founders' names, e.g. Snehil Bakshi (search summary only).",
       "Whether Helion, Nexus and Qualcomm kept their Elara shares or sold them before 2026, and at what price.",
       "Housing.com's revenue in 2014.",
-      "Reason for the drop in Locon's turnover from FY25 to FY26 (one secondary report)."
+      "Reason for the drop in Locon's turnover from FY25 to FY26 (one secondary report).",
+      "A USD value of about $47.5M for the 2026 sale (TechRepublic headline in search results; page blocked, conversion rate not seen)."
     ],
     "conflicts": [
       {
@@ -196,6 +213,13 @@
         "values": [
           "$160M (TechCrunch, citing Crunchbase)",
           "$169M (Global Venturing)"
+        ]
+      },
+      {
+        "field": "2026 sale value vs this round's valuation",
+        "values": [
+          "Rs 458.06 crore, above the 2014 post-money of Rs 300 crore in rupees",
+          "About A$68M (REA) or about $47.5M (press conversion), slightly below the 2014 valuation of about $49.8M in dollars"
         ]
       }
     ],

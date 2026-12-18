@@ -42,8 +42,8 @@
       },
       {
         "date": "2012-04-10",
-        "event": "Series A of INR 40 crore from Tiger Global, as reported by YourStory. Operating in Mumbai and Delhi at the time.",
-        "sourceUrl": "https://cwv.yourstory.com/2012/04/car-rental-startup-olacabs-secures-inr-40-crores-funding-from-tigerglobal"
+        "event": "Series A from Tiger Global, announced April 2012. The size is reported differently: AVCJ (Nov 2013) says Ola \"raised $5 million from Tiger last year\"; YourStory (Apr 2012) reported INR 40 crore, which does not match the dollar figure; The Next Web (Apr 2012) said the amount was undisclosed and cited an estimate of more than $3 million. Operating in Mumbai and Delhi at the time.",
+        "sourceUrl": "https://www.avcj.com/avcj/news/48999/matrix-tiger-global-back-indian-cab-rental-firm-olacabs"
       },
       {
         "date": "2014",
@@ -56,6 +56,11 @@
         "sourceUrl": "https://en.wikipedia.org/wiki/OlaCabs"
       },
       {
+        "date": "2021",
+        "event": "Kunal Bahl and Rohit Bansal (Titan Capital), reported as 2011 Ola investors, fully exited in late 2021 (Entrackr, July 2024, citing a source close to the fund; original investment about $60,000).",
+        "sourceUrl": "https://entrackr.com/2024/07/kunal-bahl-and-rohit-bansal-book-200x-return-from-urban-company"
+      },
+      {
         "date": "2024-08",
         "event": "Ola Electric, a separate company also founded by Bhavish Aggarwal, listed on Indian exchanges. It is not part of ANI Technologies' cab business.",
         "sourceUrl": "https://en.wikipedia.org/wiki/OlaCabs"
@@ -66,19 +71,19 @@
         "sourceUrl": "https://entrackr.com/news-analysis/ola-consumer-begins-ipo-process-despite-revenue-decline-and-surge-in-losses-11812352"
       },
       {
-        "date": "2026-06-04",
-        "event": "Vanguard funds marked ANI Technologies' fair value down to $70 million, nearly 99% below its $7.3 billion peak valuation.",
-        "sourceUrl": "https://ianslive.in/ola-consumer-valuation-collapses-to-70-million-after-vanguard-markdown--20260604133026"
+        "date": "2026-06-03",
+        "event": "Reported 3-4 June 2026 (Entrackr, Inc42, IANS): Vanguard's latest SEC filing values Ola Consumer (ANI Technologies) at about $70 million, nearly 99% below its $7.3 billion peak. The fetched articles do not state the valuation's as-of date.",
+        "sourceUrl": "https://entrackr.com/news/vanguard-marks-down-olas-valuation-to-70-mn-11903535"
       }
     ],
-    "currentStatus": "Ola Consumer (ANI Technologies) is still operating but struggling. FY25 consolidated revenue was Rs 1,170.9 crore, down 42% from Rs 2,011.9 crore in FY24. FY25 net loss was Rs 662.4 crore, against Rs 328.7 crore in FY24. The board has approved an IPO proposal, but no listing had been reported by the sources checked. In June 2026 Vanguard marked the company's value down to $70 million, from a $7.3 billion peak, citing competition from Rapido. A Moody's downgrade was also reported.",
+    "currentStatus": "Ola Consumer (ANI Technologies) is still operating but struggling. FY25 consolidated revenue was Rs 1,170.9 crore, down 42% from Rs 2,011.9 crore in FY24. FY25 net loss was Rs 662.4 crore, against Rs 328.7 crore in FY24. The board has approved an IPO proposal, but no listing had been reported by the sources checked. In early June 2026 Entrackr, Inc42 and IANS reported that Vanguard's latest SEC filing values the company at about $70 million, down from a $7.3 billion peak; IANS cites competition from Rapido and a Moody's downgrade.",
     "currentStatusAsOf": "2026-06",
     "outcome": "mixed",
-    "whyGrewOrFailed": "Why it grew: it entered early with an asset-light aggregator model in a market with little organised cab supply, and raised large venture rounds quickly (Tiger Global in 2012, later SoftBank). By early 2015 it was reported to be the market leader, ahead of TaxiForSure, Meru and Uber. Why it declined: by 2025-26 revenue had fallen sharply and losses had doubled. Reports blame intense competition, especially from Rapido. Its valuation fell from a $7.3 billion peak to $70 million in Vanguard's books.",
+    "whyGrewOrFailed": "Why it grew: it entered early with an asset-light aggregator model in a market with little organised cab supply, and raised large venture rounds quickly (a Tiger Global Series A in 2012, later SoftBank). By early 2015 it was reported to be the market leader, ahead of TaxiForSure, Meru and Uber. Why it declined: by 2025-26 revenue had fallen sharply and losses had doubled. Reports blame intense competition, especially from Rapido. Its valuation fell from a $7.3 billion peak to $70 million in Vanguard's books.",
     "goldStandard": {
-      "rating": "Strong Success",
-      "multiplier": 3,
-      "reason": "For a 2011 angel, Ola became one of India's biggest consumer startups. Business Standard (Nov 2014) reported that Anupam Mittal's roughly 2% stake, bought for Rs 50-60 lakh, was worth Rs 22-25 crore within three years. The company later reached a reported $7.3 billion peak valuation (IANS, 2026). The rating has a caveat: by June 2026 Vanguard valued ANI Technologies at only $70 million, and the company is loss-making with a falling top line. Angels who held on without selling in a secondary have seen most of that paper gain disappear. No exit by the 2011 angels was confirmed in the sources checked."
+      "rating": "Success",
+      "multiplier": 2,
+      "reason": "The 2011 angels made a large gain on paper, but the company is not in good shape today, so it does not meet 'Strong Success'. Business Standard (Nov 2014) reported that Anupam Mittal's roughly 2% stake, bought for Rs 50-60 lakh, was worth Rs 22-25 crore within three years, and Ola later reached a reported $7.3 billion peak valuation. Kunal Bahl and Rohit Bansal (Titan Capital), reported as 2011 Ola investors, fully exited in late 2021 (Entrackr, 2024). Exits by the other 2011 angels, including Anupam Mittal, were not confirmed. By 2026 the company is loss-making (FY25 revenue down 42%, net loss Rs 662.4 crore; Entrackr) and Vanguard's filing, reported June 2026, values it at about $70 million, nearly 99% below the peak (IANS). Angels who did not sell have lost most of the paper gain."
     },
     "sources": [
       {
@@ -124,7 +129,7 @@
         "quote": "Ola Trips quickly pivoted into a ride-hailing service when the duo realised that that was the real market."
       },
       {
-        "claim": "Series A from Tiger Global",
+        "claim": "Series A from Tiger Global: YourStory figure of INR 40 crore (conflicts with the dollar figures)",
         "url": "https://cwv.yourstory.com/2012/04/car-rental-startup-olacabs-secures-inr-40-crores-funding-from-tigerglobal",
         "publisher": "YourStory",
         "publishedDate": "2012-04-10",
@@ -150,20 +155,61 @@
         "publisher": "IANS",
         "publishedDate": "2026-06-04",
         "quote": "a decline of nearly 99 per cent from the company's peak valuation of $7.3 billion"
+      },
+      {
+        "claim": "Tiger Global Series A was about $5 million (2012)",
+        "url": "https://www.avcj.com/avcj/news/48999/matrix-tiger-global-back-indian-cab-rental-firm-olacabs",
+        "publisher": "AVCJ",
+        "publishedDate": "2013-11-15",
+        "quote": "The company was founded in 2010 and raised $5 million from Tiger last year.",
+        "retrievedOn": "2026-12-18"
+      },
+      {
+        "claim": "Tiger Global investment amount undisclosed at announcement",
+        "url": "https://thenextweb.com/news/indian-uber-clone-olacabs-picks-up-funding-from-us-based-tiger-global",
+        "publisher": "The Next Web",
+        "publishedDate": "2012-04-10",
+        "quote": "the exact amount of the investment, which was concluded a couple of months ago, remains undisclosed",
+        "retrievedOn": "2026-12-18"
+      },
+      {
+        "claim": "Kunal Bahl and Rohit Bansal invested in Ola in 2011 and fully exited in late 2021",
+        "url": "https://entrackr.com/2024/07/kunal-bahl-and-rohit-bansal-book-200x-return-from-urban-company",
+        "publisher": "Entrackr",
+        "publishedDate": "2024-07-18",
+        "quote": "They had invested in Ola in 2011 and exited fully in late 2021.",
+        "retrievedOn": "2026-12-18"
+      },
+      {
+        "claim": "Vanguard $70 million mark reported in June 2026 from its latest SEC filing",
+        "url": "https://inc42.com/buzz/vanguard-marks-down-ola-consumer-valuation-to-70-mn/",
+        "publisher": "Inc42",
+        "publishedDate": "2026-06-03",
+        "quote": "latest filing with the US Securities and Exchange Commission (SEC)",
+        "retrievedOn": "2026-12-18"
+      },
+      {
+        "claim": "Vanguard values Ola Consumer at about $70 million (reported June 2026)",
+        "url": "https://entrackr.com/news/vanguard-marks-down-olas-valuation-to-70-mn-11903535",
+        "publisher": "Entrackr",
+        "publishedDate": "2026-06-03",
+        "quote": "according to its latest disclosure in a filing with the U.S. Securities and Exchange Commission (SEC)",
+        "retrievedOn": "2026-12-18"
       }
     ],
     "unverified": [
       "The '₹1 crore' figure is approximate. Business Standard (2014) says 'approximately Rs 1 crore'. SiliconIndia in 2011 said the amount was undisclosed and estimated it at Rs 40 lakh to Rs 1 crore.",
-      "Contradictory report: YourStory (April 2012) says the founders 'raised angel funding of 2 crores in May 2011' from investors including Kunal Bahl and Rohit Bansal of Snapdeal. This conflicts with the April 2011 reports naming Mittal and Khan, and was not resolved. It may be a second angel tranche or an error.",
+      "YourStory (April 2012) says the founders 'raised angel funding of 2 crores in May 2011' from investors including Kunal Bahl and Rohit Bansal of Snapdeal. Entrackr (2024) also says Bahl and Bansal invested in Ola in 2011 (about $60,000). Whether this was a second angel tranche after the April 2011 Mittal/Khan round, and the exact amount, was not resolved.",
       "Zishaan Hayath appears in a Quartz headline as an Ola angel, but the fetched page did not confirm his participation or amount in the 2011 round.",
       "Total equity sold and valuation in the 2011 angel round were not found. Only Mittal's roughly 2% stake is reported.",
       "No 2011-era source checked here names Easy Cabs or TaxiForSure as competitors at the time of the angel pitch. TaxiForSure was founded in 2011 and became a rival later.",
-      "The exact dollar size of the Tiger Global Series A was not confirmed. YourStory reports INR 40 crore.",
-      "Whether the 2011 angels have exited, fully or partly, was not confirmed.",
-      "No completed IPO or DRHP filing date was confirmed as of the latest sources (June 2026)."
+      "No completed IPO or DRHP filing date was confirmed as of the latest sources (June 2026).",
+      "The size of the 2012 Tiger Global Series A is not settled: about $5 million (AVCJ, 2013), undisclosed (The Next Web, April 2012), INR 40 crore (YourStory, April 2012).",
+      "Exits by the 2011 angels other than Kunal Bahl and Rohit Bansal, including Anupam Mittal and Rehan Yar Khan, were not confirmed. The Bahl/Bansal exit is reported from an anonymous source close to the fund; Ola did not comment.",
+      "Some reports say the Vanguard $70 million mark is as of 28 February 2026, but none of the pages fetched (IANS, Entrackr, Inc42, StartupTalky) states an as-of date, so the date is not confirmed here."
     ],
     "country": "India",
-    "verifiedOn": "2026-12-13",
+    "verifiedOn": "2026-12-18",
     "sharkTankCheck": {
       "queries": [
         "\"Ola\" OR \"Olacabs\" cab \"Shark Tank India\" pitched episode"
@@ -171,7 +217,17 @@
       "checkedOn": "2026-12-17",
       "appeared": "no",
       "notes": "No pitch on any edition found. Indirect link only: Anupam Mittal (a Shark Tank India judge) invested in Ola in 2011, years before the show and off-screen (OfficeChai)."
-    }
+    },
+    "conflicts": [
+      {
+        "field": "Series A size (Tiger Global, 2012)",
+        "values": [
+          "About $5 million (AVCJ, Nov 2013)",
+          "INR 40 crore (YourStory, Apr 2012), which does not match the dollar figure",
+          "Undisclosed; estimated at more than $3 million (The Next Web, Apr 2012)"
+        ]
+      }
+    ]
   },
   "game": {
     "order": 1,

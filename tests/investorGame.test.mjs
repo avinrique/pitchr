@@ -223,15 +223,15 @@ test('two funded offers close at the fixed returns even with a wrong scout quiz'
   api.investor.answer(quiz.answer);
   assert.equal(api.read().xp, 0);
   assert.deepEqual(reachAllocation(api), [0, 2]);
-  api.investor.stake(0, 1000); // Ola (Strong Success, 3x) pays 1.95x after dilution: 1,950.
+  api.investor.stake(0, 1000); // Ola (Success, 2x) pays 1.3x after dilution: 1,300.
   api.investor.stake(2, 100);  // Dazo (Failure, 0x) returns $0.
   api.investor.reason(0, 0);
   api.investor.reason(2, 1);
   api.investor.lock();
   const result = api.read();
   // The wrong deal check cost 250 coins before the hand was staked.
-  assert.equal(result.bankroll, 10_600);
-  assert.deepEqual(result.journal[0].positions.map(p => p.net), [950, -100]);
+  assert.equal(result.bankroll, 9_950);
+  assert.deepEqual(result.journal[0].positions.map(p => p.net), [300, -100]);
   assert.equal(result.journal[0].quizCorrect, false);
   assert.equal(result.xp, 16);
 });
@@ -401,7 +401,7 @@ test('a different pocket for the called company pre-fills one editable position 
   api.investor.lock();
   api = await checkReload(api.read());
   api.investor.lock();
-  assert.equal(api.read().bankroll, 10_095);
+  assert.equal(api.read().bankroll, 10_030); // 100 on Ola at 1.3x after dilution
   assert.equal(api.read().journal.length, 1);
   assert.equal(api.read().journal[0].callStake, 500);
   assert.equal(api.read().journal[0].positions[1].stake, 100);
