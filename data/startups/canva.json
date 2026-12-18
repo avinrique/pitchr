@@ -452,6 +452,43 @@
         "answer": 0,
         "explanation": "A syndicate spreads risk and brings networks for the next raise. It guarantees nothing, and later rounds still dilute you."
       }
-    ]
+    ],
+    "keyNumbers": {
+      "valuation": {
+        "value": "Not publicly disclosed",
+        "status": "not-disclosed",
+        "source": "Not in any source checked"
+      },
+      "marketSize": {
+        "value": "Not publicly disclosed",
+        "status": "not-disclosed",
+        "source": "Not in any source checked"
+      },
+      "revenue": {
+        "value": "None yet (pre-launch)",
+        "status": "reported",
+        "source": "Delimiter / SmartCompany, Mar 2013"
+      },
+      "burnRate": {
+        "value": "Not publicly disclosed",
+        "status": "not-disclosed",
+        "source": "Not in any source checked"
+      },
+      "runway": {
+        "value": "Not publicly disclosed",
+        "status": "not-disclosed",
+        "source": "Seed round funds the team of 9 to launch"
+      },
+      "traction": {
+        "value": "No users yet (pre-launch)",
+        "status": "reported",
+        "source": "SmartCompany, Mar 2013"
+      },
+      "unitEconomics": {
+        "value": "Not publicly disclosed",
+        "status": "not-disclosed",
+        "source": "Business model not disclosed at the round"
+      }
+    }
   }
 }

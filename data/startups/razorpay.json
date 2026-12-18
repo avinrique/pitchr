@@ -410,6 +410,43 @@
         "answer": 2,
         "explanation": "Inc42 reported Paytm’s Alibaba funding. Tillpoint’s case is developer experience plus six months of bank approvals, which only matters if rivals find it hard to copy."
       }
-    ]
+    ],
+    "keyNumbers": {
+      "valuation": {
+        "value": "Not publicly disclosed",
+        "status": "not-disclosed",
+        "source": "Not in any source checked"
+      },
+      "marketSize": {
+        "value": "Not publicly disclosed",
+        "status": "not-disclosed",
+        "source": "Not in any source checked"
+      },
+      "revenue": {
+        "value": "Not publicly disclosed",
+        "status": "not-disclosed",
+        "source": "Payment volume and revenue not disclosed"
+      },
+      "burnRate": {
+        "value": "Not publicly disclosed",
+        "status": "not-disclosed",
+        "source": "Not in any source checked"
+      },
+      "runway": {
+        "value": "Not publicly disclosed",
+        "status": "not-disclosed",
+        "source": "Not in any source checked"
+      },
+      "traction": {
+        "value": "1,800+ merchants in 7 months",
+        "status": "reported",
+        "source": "Inc42, Oct 2015"
+      },
+      "unitEconomics": {
+        "value": "Not publicly disclosed",
+        "status": "not-disclosed",
+        "source": "2015 pricing not disclosed"
+      }
+    }
   }
 }

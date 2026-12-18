@@ -364,6 +364,43 @@
         "answer": 0,
         "explanation": "Your shares stay the same, but they are now 75% of a bigger total: 2% × 0.75 = 1.5%. Every later round shrinks an angel’s slice."
       }
-    ]
+    ],
+    "keyNumbers": {
+      "valuation": {
+        "value": "About ₹25–30 crore (implied)",
+        "status": "estimate",
+        "source": "Business Standard, Nov 2014: an angel paid ₹50–60 lakh for about 2%. The valuation is arithmetic on those figures."
+      },
+      "marketSize": {
+        "value": "Not publicly disclosed",
+        "status": "not-disclosed",
+        "source": "Not in any source checked"
+      },
+      "revenue": {
+        "value": "Not publicly disclosed",
+        "status": "not-disclosed",
+        "source": "Not in any source checked"
+      },
+      "burnRate": {
+        "value": "Not publicly disclosed",
+        "status": "not-disclosed",
+        "source": "Not in any source checked"
+      },
+      "runway": {
+        "value": "Not publicly disclosed",
+        "status": "not-disclosed",
+        "source": "Not in any source checked"
+      },
+      "traction": {
+        "value": "About 100 cars; 3–4 regular corporate clients",
+        "status": "reported",
+        "source": "SiliconIndia, 2011"
+      },
+      "unitEconomics": {
+        "value": "Not publicly disclosed",
+        "status": "not-disclosed",
+        "source": "Not in any source checked"
+      }
+    }
   }
 }

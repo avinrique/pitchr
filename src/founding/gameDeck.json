@@ -191,7 +191,44 @@
         "answer": 0,
         "explanation": "Your shares stay the same, but they are now 75% of a bigger total: 2% × 0.75 = 1.5%. Every later round shrinks an angel’s slice."
       }
-    ]
+    ],
+    "keyNumbers": {
+      "valuation": {
+        "value": "About ₹25–30 crore (implied)",
+        "status": "estimate",
+        "source": "Business Standard, Nov 2014: an angel paid ₹50–60 lakh for about 2%. The valuation is arithmetic on those figures."
+      },
+      "marketSize": {
+        "value": "Not publicly disclosed",
+        "status": "not-disclosed",
+        "source": "Not in any source checked"
+      },
+      "revenue": {
+        "value": "Not publicly disclosed",
+        "status": "not-disclosed",
+        "source": "Not in any source checked"
+      },
+      "burnRate": {
+        "value": "Not publicly disclosed",
+        "status": "not-disclosed",
+        "source": "Not in any source checked"
+      },
+      "runway": {
+        "value": "Not publicly disclosed",
+        "status": "not-disclosed",
+        "source": "Not in any source checked"
+      },
+      "traction": {
+        "value": "About 100 cars; 3–4 regular corporate clients",
+        "status": "reported",
+        "source": "SiliconIndia, 2011"
+      },
+      "unitEconomics": {
+        "value": "Not publicly disclosed",
+        "status": "not-disclosed",
+        "source": "Not in any source checked"
+      }
+    }
   },
   {
     "id": "urban-company",
@@ -389,7 +426,44 @@
         "answer": 1,
         "explanation": "₹57 lakh ÷ ₹10 crore = 5.7%. The funds, SAIF Partners and Accel, put in most of the money."
       }
-    ]
+    ],
+    "keyNumbers": {
+      "valuation": {
+        "value": "Not publicly disclosed",
+        "status": "not-disclosed",
+        "source": "Not in any source checked"
+      },
+      "marketSize": {
+        "value": "Not publicly disclosed",
+        "status": "not-disclosed",
+        "source": "Not in any source checked"
+      },
+      "revenue": {
+        "value": "Not disclosed; over ₹5 crore of business connected",
+        "status": "reported",
+        "source": "Company claim, YourStory, Apr 2015"
+      },
+      "burnRate": {
+        "value": "Not publicly disclosed",
+        "status": "not-disclosed",
+        "source": "Not in any source checked"
+      },
+      "runway": {
+        "value": "Not publicly disclosed",
+        "status": "not-disclosed",
+        "source": "Not in any source checked"
+      },
+      "traction": {
+        "value": "10,000+ customers a month in Delhi NCR",
+        "status": "reported",
+        "source": "Company-reported, YourStory, Apr 2015"
+      },
+      "unitEconomics": {
+        "value": "Not publicly disclosed",
+        "status": "not-disclosed",
+        "source": "Acquisition cost and repeat rate not reported"
+      }
+    }
   },
   {
     "id": "dazo",
@@ -582,7 +656,44 @@
         "answer": 0,
         "explanation": "Repeat orders are strong evidence that people want the product (TechCrunch, May 2015). They say nothing about profit or market size."
       }
-    ]
+    ],
+    "keyNumbers": {
+      "valuation": {
+        "value": "Not publicly disclosed",
+        "status": "not-disclosed",
+        "source": "Round size and valuation not reported"
+      },
+      "marketSize": {
+        "value": "Not publicly disclosed",
+        "status": "not-disclosed",
+        "source": "Not in any source checked"
+      },
+      "revenue": {
+        "value": "Not publicly disclosed",
+        "status": "not-disclosed",
+        "source": "Not in any source checked"
+      },
+      "burnRate": {
+        "value": "Not publicly disclosed",
+        "status": "not-disclosed",
+        "source": "Not in any source checked"
+      },
+      "runway": {
+        "value": "Not publicly disclosed",
+        "status": "not-disclosed",
+        "source": "Not in any source checked"
+      },
+      "traction": {
+        "value": "About 250 meals a day; 2,000+ customers",
+        "status": "reported",
+        "source": "TechCrunch, May 2015"
+      },
+      "unitEconomics": {
+        "value": "₹100–120 a meal; 3 in 4 orders from returning customers",
+        "status": "reported",
+        "source": "TechCrunch, May 2015. Margin per order not reported"
+      }
+    }
   },
   {
     "id": "biteclub",
@@ -778,7 +889,44 @@
         "answer": 2,
         "explanation": "₹200 − ₹120 − ₹50 = ₹30, and ₹30 ÷ ₹200 = 15%. These numbers are made up for practice; Hearth Table’s real margins were not reported."
       }
-    ]
+    ],
+    "keyNumbers": {
+      "valuation": {
+        "value": "Not publicly disclosed",
+        "status": "not-disclosed",
+        "source": "Not in any source checked"
+      },
+      "marketSize": {
+        "value": "Not publicly disclosed",
+        "status": "not-disclosed",
+        "source": "Not in any source checked"
+      },
+      "revenue": {
+        "value": "Not publicly disclosed",
+        "status": "not-disclosed",
+        "source": "Not in any source checked"
+      },
+      "burnRate": {
+        "value": "Not publicly disclosed",
+        "status": "not-disclosed",
+        "source": "Not in any source checked"
+      },
+      "runway": {
+        "value": "Not publicly disclosed",
+        "status": "not-disclosed",
+        "source": "Not in any source checked"
+      },
+      "traction": {
+        "value": "6,000+ meals to 1,200+ customers in under 3 months",
+        "status": "reported",
+        "source": "Restaurant India, Mar 2015"
+      },
+      "unitEconomics": {
+        "value": "₹100–300 a person per meal; margins not reported",
+        "status": "reported",
+        "source": "Restaurant India / YourStory, 2015"
+      }
+    }
   },
   {
     "id": "dunzo",
@@ -983,7 +1131,44 @@
         "answer": 2,
         "explanation": "$10M ÷ $12M ≈ 83% (FactorDaily, Dec 2017). A famous lead adds credibility, but you still need the price, which was not reported."
       }
-    ]
+    ],
+    "keyNumbers": {
+      "valuation": {
+        "value": "Not publicly disclosed",
+        "status": "not-disclosed",
+        "source": "One report of a $30M post-money could not be opened, so it is not used"
+      },
+      "marketSize": {
+        "value": "Not publicly disclosed",
+        "status": "not-disclosed",
+        "source": "Sector context only: 45+ hyperlocal startups raised $270M+ in 2015 (FactorDaily, Dec 2017)"
+      },
+      "revenue": {
+        "value": "Not publicly disclosed",
+        "status": "not-disclosed",
+        "source": "Per-task fee; revenue not reported"
+      },
+      "burnRate": {
+        "value": "Not publicly disclosed",
+        "status": "not-disclosed",
+        "source": "Had raised about $2M in its first 22 months (FactorDaily, Dec 2017); monthly burn not reported"
+      },
+      "runway": {
+        "value": "Not publicly disclosed",
+        "status": "not-disclosed",
+        "source": "Not in any source checked"
+      },
+      "traction": {
+        "value": "About 1 lakh tasks a month; ~1,500 runners",
+        "status": "reported",
+        "source": "FactorDaily, Dec 2017"
+      },
+      "unitEconomics": {
+        "value": "Not publicly disclosed",
+        "status": "not-disclosed",
+        "source": "Not in any source checked"
+      }
+    }
   },
   {
     "id": "quibi",
@@ -1178,7 +1363,44 @@
         "answer": 0,
         "explanation": "Free competition sets the bar. A paid service needs a reason to pay that free platforms cannot match."
       }
-    ]
+    ],
+    "keyNumbers": {
+      "valuation": {
+        "value": "Not publicly disclosed",
+        "status": "not-disclosed",
+        "source": "Not in any source checked"
+      },
+      "marketSize": {
+        "value": "Not publicly disclosed",
+        "status": "not-disclosed",
+        "source": "Founder claim only: 2 billion people watch an hour of phone video a day (AFP, Aug 2018)"
+      },
+      "revenue": {
+        "value": "None yet (pre-launch)",
+        "status": "reported",
+        "source": "AFP, Aug 2018"
+      },
+      "burnRate": {
+        "value": "Not publicly disclosed",
+        "status": "not-disclosed",
+        "source": "Not in any source checked"
+      },
+      "runway": {
+        "value": "Not publicly disclosed",
+        "status": "not-disclosed",
+        "source": "Not in any source checked"
+      },
+      "traction": {
+        "value": "No users yet (pre-launch)",
+        "status": "reported",
+        "source": "AFP, Aug 2018"
+      },
+      "unitEconomics": {
+        "value": "Not publicly disclosed",
+        "status": "not-disclosed",
+        "source": "Prices not announced"
+      }
+    }
   },
   {
     "id": "razorpay",
@@ -1374,7 +1596,44 @@
         "answer": 2,
         "explanation": "Inc42 reported Paytm’s Alibaba funding. Tillpoint’s case is developer experience plus six months of bank approvals, which only matters if rivals find it hard to copy."
       }
-    ]
+    ],
+    "keyNumbers": {
+      "valuation": {
+        "value": "Not publicly disclosed",
+        "status": "not-disclosed",
+        "source": "Not in any source checked"
+      },
+      "marketSize": {
+        "value": "Not publicly disclosed",
+        "status": "not-disclosed",
+        "source": "Not in any source checked"
+      },
+      "revenue": {
+        "value": "Not publicly disclosed",
+        "status": "not-disclosed",
+        "source": "Payment volume and revenue not disclosed"
+      },
+      "burnRate": {
+        "value": "Not publicly disclosed",
+        "status": "not-disclosed",
+        "source": "Not in any source checked"
+      },
+      "runway": {
+        "value": "Not publicly disclosed",
+        "status": "not-disclosed",
+        "source": "Not in any source checked"
+      },
+      "traction": {
+        "value": "1,800+ merchants in 7 months",
+        "status": "reported",
+        "source": "Inc42, Oct 2015"
+      },
+      "unitEconomics": {
+        "value": "Not publicly disclosed",
+        "status": "not-disclosed",
+        "source": "2015 pricing not disclosed"
+      }
+    }
   },
   {
     "id": "canva",
@@ -1574,6 +1833,43 @@
         "answer": 0,
         "explanation": "A syndicate spreads risk and brings networks for the next raise. It guarantees nothing, and later rounds still dilute you."
       }
-    ]
+    ],
+    "keyNumbers": {
+      "valuation": {
+        "value": "Not publicly disclosed",
+        "status": "not-disclosed",
+        "source": "Not in any source checked"
+      },
+      "marketSize": {
+        "value": "Not publicly disclosed",
+        "status": "not-disclosed",
+        "source": "Not in any source checked"
+      },
+      "revenue": {
+        "value": "None yet (pre-launch)",
+        "status": "reported",
+        "source": "Delimiter / SmartCompany, Mar 2013"
+      },
+      "burnRate": {
+        "value": "Not publicly disclosed",
+        "status": "not-disclosed",
+        "source": "Not in any source checked"
+      },
+      "runway": {
+        "value": "Not publicly disclosed",
+        "status": "not-disclosed",
+        "source": "Seed round funds the team of 9 to launch"
+      },
+      "traction": {
+        "value": "No users yet (pre-launch)",
+        "status": "reported",
+        "source": "SmartCompany, Mar 2013"
+      },
+      "unitEconomics": {
+        "value": "Not publicly disclosed",
+        "status": "not-disclosed",
+        "source": "Business model not disclosed at the round"
+      }
+    }
   }
 ]

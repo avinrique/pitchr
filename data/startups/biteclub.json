@@ -333,6 +333,43 @@
         "answer": 2,
         "explanation": "₹200 − ₹120 − ₹50 = ₹30, and ₹30 ÷ ₹200 = 15%. These numbers are made up for practice; Hearth Table’s real margins were not reported."
       }
-    ]
+    ],
+    "keyNumbers": {
+      "valuation": {
+        "value": "Not publicly disclosed",
+        "status": "not-disclosed",
+        "source": "Not in any source checked"
+      },
+      "marketSize": {
+        "value": "Not publicly disclosed",
+        "status": "not-disclosed",
+        "source": "Not in any source checked"
+      },
+      "revenue": {
+        "value": "Not publicly disclosed",
+        "status": "not-disclosed",
+        "source": "Not in any source checked"
+      },
+      "burnRate": {
+        "value": "Not publicly disclosed",
+        "status": "not-disclosed",
+        "source": "Not in any source checked"
+      },
+      "runway": {
+        "value": "Not publicly disclosed",
+        "status": "not-disclosed",
+        "source": "Not in any source checked"
+      },
+      "traction": {
+        "value": "6,000+ meals to 1,200+ customers in under 3 months",
+        "status": "reported",
+        "source": "Restaurant India, Mar 2015"
+      },
+      "unitEconomics": {
+        "value": "₹100–300 a person per meal; margins not reported",
+        "status": "reported",
+        "source": "Restaurant India / YourStory, 2015"
+      }
+    }
   }
 }

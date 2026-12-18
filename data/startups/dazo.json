@@ -310,6 +310,43 @@
         "answer": 0,
         "explanation": "Repeat orders are strong evidence that people want the product (TechCrunch, May 2015). They say nothing about profit or market size."
       }
-    ]
+    ],
+    "keyNumbers": {
+      "valuation": {
+        "value": "Not publicly disclosed",
+        "status": "not-disclosed",
+        "source": "Round size and valuation not reported"
+      },
+      "marketSize": {
+        "value": "Not publicly disclosed",
+        "status": "not-disclosed",
+        "source": "Not in any source checked"
+      },
+      "revenue": {
+        "value": "Not publicly disclosed",
+        "status": "not-disclosed",
+        "source": "Not in any source checked"
+      },
+      "burnRate": {
+        "value": "Not publicly disclosed",
+        "status": "not-disclosed",
+        "source": "Not in any source checked"
+      },
+      "runway": {
+        "value": "Not publicly disclosed",
+        "status": "not-disclosed",
+        "source": "Not in any source checked"
+      },
+      "traction": {
+        "value": "About 250 meals a day; 2,000+ customers",
+        "status": "reported",
+        "source": "TechCrunch, May 2015"
+      },
+      "unitEconomics": {
+        "value": "₹100–120 a meal; 3 in 4 orders from returning customers",
+        "status": "reported",
+        "source": "TechCrunch, May 2015. Margin per order not reported"
+      }
+    }
   }
 }

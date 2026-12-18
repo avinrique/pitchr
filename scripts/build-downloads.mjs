@@ -53,10 +53,10 @@ a.dl:hover{border-color:#d9a441} a.dl b{color:#f2c35b} a.dl span{display:block;c
 </style></head><body><main>
 <h1>Research downloads</h1>
 <p>${records.length} startups (${records.filter(r => r.game.inPlay).length} in the game), ${excluded} excluded for Shark Tank appearances, ${srcRows.length} source citations. Updated ${new Date().toISOString().slice(0, 10)}.</p>
-<a class="dl" href="founding-sharks-dossier.pdf" download><b>Research dossier (PDF)</b><span>Catalogue, company profiles, due diligence, real ↔ fictional mapping, exclusion log, asset and licence registers, clickable source register.</span></a>
-<a class="dl" href="startups.csv" download><b>Startup list (CSV, opens in Excel / Sheets)</b><span>One row per startup: real and in-game names, round, outcome rating, status, founders.</span></a>
-<a class="dl" href="sources.csv" download><b>Sources (CSV)</b><span>Every citation: page title, publisher, URL, dates, the claim it supports, excerpt and automatic check result.</span></a>
-${existsSync(chars) ? '<a class="dl" href="founder-characters.pdf" download><b>Founder characters (PDF)</b><span>Which founder image each startup uses, and the new generated founders.</span></a>' : ''}
+<a class="dl" href="/downloads/founding-sharks-dossier.pdf" download><b>Research dossier (PDF)</b><span>Catalogue, company profiles, due diligence, real ↔ fictional mapping, exclusion log, asset and licence registers, clickable source register.</span></a>
+<a class="dl" href="/downloads/startups.csv" download><b>Startup list (CSV, opens in Excel / Sheets)</b><span>One row per startup: real and in-game names, round, outcome rating, status, founders.</span></a>
+<a class="dl" href="/downloads/sources.csv" download><b>Sources (CSV)</b><span>Every citation: page title, publisher, URL, dates, the claim it supports, excerpt and automatic check result.</span></a>
+${existsSync(chars) ? '<a class="dl" href="/downloads/founder-characters.pdf" download><b>Founder characters (PDF)</b><span>Which founder image each startup uses, and the new generated founders.</span></a>' : ''}
 <p>Contains real company and founder names. Not investment advice.</p>
 </main></body></html>`);
 console.log(`downloads: ${out} (${records.length} startups, ${srcRows.length} citations)`);

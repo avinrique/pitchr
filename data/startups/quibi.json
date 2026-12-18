@@ -424,6 +424,43 @@
         "answer": 0,
         "explanation": "Free competition sets the bar. A paid service needs a reason to pay that free platforms cannot match."
       }
-    ]
+    ],
+    "keyNumbers": {
+      "valuation": {
+        "value": "Not publicly disclosed",
+        "status": "not-disclosed",
+        "source": "Not in any source checked"
+      },
+      "marketSize": {
+        "value": "Not publicly disclosed",
+        "status": "not-disclosed",
+        "source": "Founder claim only: 2 billion people watch an hour of phone video a day (AFP, Aug 2018)"
+      },
+      "revenue": {
+        "value": "None yet (pre-launch)",
+        "status": "reported",
+        "source": "AFP, Aug 2018"
+      },
+      "burnRate": {
+        "value": "Not publicly disclosed",
+        "status": "not-disclosed",
+        "source": "Not in any source checked"
+      },
+      "runway": {
+        "value": "Not publicly disclosed",
+        "status": "not-disclosed",
+        "source": "Not in any source checked"
+      },
+      "traction": {
+        "value": "No users yet (pre-launch)",
+        "status": "reported",
+        "source": "AFP, Aug 2018"
+      },
+      "unitEconomics": {
+        "value": "Not publicly disclosed",
+        "status": "not-disclosed",
+        "source": "Prices not announced"
+      }
+    }
   }
 }

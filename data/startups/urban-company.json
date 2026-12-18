@@ -382,6 +382,43 @@
         "answer": 1,
         "explanation": "₹57 lakh ÷ ₹10 crore = 5.7%. The funds, SAIF Partners and Accel, put in most of the money."
       }
-    ]
+    ],
+    "keyNumbers": {
+      "valuation": {
+        "value": "Not publicly disclosed",
+        "status": "not-disclosed",
+        "source": "Not in any source checked"
+      },
+      "marketSize": {
+        "value": "Not publicly disclosed",
+        "status": "not-disclosed",
+        "source": "Not in any source checked"
+      },
+      "revenue": {
+        "value": "Not disclosed; over ₹5 crore of business connected",
+        "status": "reported",
+        "source": "Company claim, YourStory, Apr 2015"
+      },
+      "burnRate": {
+        "value": "Not publicly disclosed",
+        "status": "not-disclosed",
+        "source": "Not in any source checked"
+      },
+      "runway": {
+        "value": "Not publicly disclosed",
+        "status": "not-disclosed",
+        "source": "Not in any source checked"
+      },
+      "traction": {
+        "value": "10,000+ customers a month in Delhi NCR",
+        "status": "reported",
+        "source": "Company-reported, YourStory, Apr 2015"
+      },
+      "unitEconomics": {
+        "value": "Not publicly disclosed",
+        "status": "not-disclosed",
+        "source": "Acquisition cost and repeat rate not reported"
+      }
+    }
   }
 }

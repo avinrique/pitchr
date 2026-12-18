@@ -428,6 +428,43 @@
         "answer": 2,
         "explanation": "$10M ÷ $12M ≈ 83% (FactorDaily, Dec 2017). A famous lead adds credibility, but you still need the price, which was not reported."
       }
-    ]
+    ],
+    "keyNumbers": {
+      "valuation": {
+        "value": "Not publicly disclosed",
+        "status": "not-disclosed",
+        "source": "One report of a $30M post-money could not be opened, so it is not used"
+      },
+      "marketSize": {
+        "value": "Not publicly disclosed",
+        "status": "not-disclosed",
+        "source": "Sector context only: 45+ hyperlocal startups raised $270M+ in 2015 (FactorDaily, Dec 2017)"
+      },
+      "revenue": {
+        "value": "Not publicly disclosed",
+        "status": "not-disclosed",
+        "source": "Per-task fee; revenue not reported"
+      },
+      "burnRate": {
+        "value": "Not publicly disclosed",
+        "status": "not-disclosed",
+        "source": "Had raised about $2M in its first 22 months (FactorDaily, Dec 2017); monthly burn not reported"
+      },
+      "runway": {
+        "value": "Not publicly disclosed",
+        "status": "not-disclosed",
+        "source": "Not in any source checked"
+      },
+      "traction": {
+        "value": "About 1 lakh tasks a month; ~1,500 runners",
+        "status": "reported",
+        "source": "FactorDaily, Dec 2017"
+      },
+      "unitEconomics": {
+        "value": "Not publicly disclosed",
+        "status": "not-disclosed",
+        "source": "Not in any source checked"
+      }
+    }
   }
 }

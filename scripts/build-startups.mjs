@@ -36,7 +36,8 @@ export function gameStrings(g) {
     ...Object.values(g.table).flat().filter(v => typeof v === 'string'),
     ...g.fictionalFounders.flatMap(f => [f.name, f.role, f.background]),
     ...Object.values(g.answers ?? {}).flatMap(a => [a.say, a.note ?? '']),
-    ...(g.dealChecks ?? []).flatMap(q => [q.prompt, q.explanation, ...q.options])];
+    ...(g.dealChecks ?? []).flatMap(q => [q.prompt, q.explanation, ...q.options]),
+    ...Object.values(g.keyNumbers ?? {}).flatMap(n => [n.value, n.source])];
   return strings.filter(Boolean);
 }
 
@@ -101,6 +102,13 @@ export function validate(records) {
     if (game.dealChecks?.length !== 3 || game.dealChecks.some(q => q.options?.length !== 3 || ![0, 1, 2].includes(q.answer) || !/\?$/.test(q.prompt) || (/^Suppose/.test(q.prompt) && !/made up/.test(q.explanation))))
       err(r, 'three deal checks, each a question with three options, an answer, and "made up" flagged for Suppose prompts');
     if ((game.fictionalFounders?.length ?? 0) < (real.founders?.length ?? 0)) err(r, 'one fictional founder per real founder');
+    // The investor numbers shown during the pitch: sourced, pitch-time, and honest about gaps.
+    const KEYS = ['valuation', 'marketSize', 'revenue', 'burnRate', 'runway', 'traction', 'unitEconomics'];
+    if (game.inPlay || game.keyNumbers) for (const k of KEYS) {
+      const n = game.keyNumbers?.[k];
+      if (!n || !n.value || !['reported', 'estimate', 'not-disclosed'].includes(n.status) || !n.source) err(r, `keyNumbers.${k} needs value, status (reported/estimate/not-disclosed) and source`);
+      else if (n.status === 'not-disclosed' && n.value !== 'Not publicly disclosed') err(r, `keyNumbers.${k}: not-disclosed values must read "Not publicly disclosed"`);
+    }
     for (const f of game.fictionalFounders ?? []) {
       if (founderNames.has(f.name)) err(r, `fictional founder "${f.name}" is already used by ${founderNames.get(f.name)}`);
       founderNames.set(f.name, r.id);

@@ -9,6 +9,7 @@ import { AvatarFace } from '../avatar/AvatarFace.tsx';
 import { cardMeta, shortPitches, type InfoCard } from './shortPitches.ts';
 import { investQuestion } from './askLine.ts';
 import { dealSheet } from './dealSheet.ts';
+import { deckById, keyNumberLabels, type KeyNumber } from './deck.ts';
 import './pitchPopup.css';
 
 /** Stylised fictional presenters (see data/startups/*.json, game.character). They are not likenesses of the real founders. */
@@ -61,6 +62,7 @@ export function PitchPopup({ startup, originSelector, sector, onClose, questions
   const [note, setNote] = useState<string | undefined>();
   const ask = investQuestion(startup);
   const deal = dealSheet(startup.id);
+  const numbers = deckById(startup.id)?.keyNumbers;
   const pitch = shortPitches[startup.id]!;
   const [walk, setWalk] = useState<'out' | 'in' | 'here'>(reduced ? 'here' : 'out');
   const [origin, setOrigin] = useState<Origin | null>(null);
@@ -180,6 +182,13 @@ export function PitchPopup({ startup, originSelector, sector, onClose, questions
           </div>
           <div className="cp-lower-ask"><span>{startup.roundLabel}</span><strong>{deal.rows[1]?.value === 'Not disclosed' ? 'Amount not disclosed' : `Raising ${deal.rows[1]?.value}`}</strong></div>
         </motion.div>
+        {numbers && <motion.dl className="cp-numbers" aria-label="Investor numbers at the time of the pitch"
+          initial={reduced ? false : { opacity: 0, y: 14 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: reduced ? 0 : 1.1, duration: 0.5 }}>
+          <div className="cp-numbers-head">What an angel checks <small>hover for source</small></div>
+          {(Object.keys(keyNumberLabels) as KeyNumber[]).map(k => { const n = numbers[k];
+            return <div key={k} className={`cp-num cp-num-${n.status}`} title={n.source}>
+              <dt>{keyNumberLabels[k]}{n.status === 'estimate' ? ' (estimate)' : ''}</dt><dd>{n.value}</dd></div>; })}
+        </motion.dl>}
 
         <div className="cp-controls" role="toolbar" aria-label="Voiceover controls">
           {player.status === 'playing'
