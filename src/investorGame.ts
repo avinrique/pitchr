@@ -1,5 +1,6 @@
 import { MISREAD_HAIRCUT, QUIZ_PENALTY, QUIZ_REWARD } from '../shared/economy.mjs';
 import { stackHand } from '../shared/deal.mjs';
+import { deckById } from './founding/deck.ts';
 import { interviewLimit, isQuestion, type Question } from './interviewScript.ts';
 import { create } from 'zustand';
 import { glossary, pitches, type Term } from './data.ts';
@@ -121,7 +122,8 @@ function newHand(round: number, start: number, journal: HandRecord[]) {
   ];
   return {
     // Three of the five are bad investments: returns below 1x after dilution (shared/deal.mjs). Least-seen first.
-    phase: 'scout' as const, ids: stackHand(candidates, id => pitches[id].multiple < 1), revealed: [], interviews: {}, round, start,
+    phase: 'scout' as const, ids: stackHand(candidates, id => pitches[id].multiple < 1,
+      { look: id => { const s = pitches[id].startupId; return s ? deckById(s)?.character.image : undefined; } }), revealed: [], interviews: {}, round, start,
     reserved: null, pick: null, callStake: 0, pocket: null, spinEndAt: 0, second: null, stakes: {}, reasons: {}, quizAnswer: null, quizCoins: 0,
   };
 }

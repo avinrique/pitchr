@@ -12,7 +12,10 @@ export const isBadMultiple = multiple => multiple < 2;
  * `bad` items for which isBad is true and the rest from the others. If either group runs short, the hand is
  * topped up from the other group so it is always full. Order within the hand is shuffled by `random`.
  */
-export function stackHand(ordered, isBad, { size = HAND_SIZE, bad = BAD_PER_HAND, random = Math.random } = {}) {
+export function stackHand(ordered, isBad, { size = HAND_SIZE, bad = BAD_PER_HAND, random = Math.random, look } = {}) {
+  // Characters are reused across startups, so no two cards in a hand may share one: `look(item)` names the
+  // character, and only the first item (in preference order) of each character is eligible.
+  if (look) { const seen = new Set(); ordered = ordered.filter(x => { const k = look(x); if (k == null) return true; if (seen.has(k)) return false; seen.add(k); return true; }); }
   const bads = ordered.filter(isBad), goods = ordered.filter(x => !isBad(x));
   const nBad = Math.min(bad, bads.length, size);
   const nGood = Math.min(size - nBad, goods.length);

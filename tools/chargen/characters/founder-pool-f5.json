@@ -1,0 +1,17 @@
+{
+  "id": "founder-pool-f5",
+  "startupId": null,
+  "name": "Amara Okafor",
+  "fictionalCompany": "Unassigned (reusable)",
+  "voice": "female",
+  "subject": "Nigerian woman aged 40, dark brown skin, warm smile",
+  "hair": "short natural curly afro hair",
+  "outfit": "mustard yellow blouse, olive wide-leg trousers",
+  "shoes": "tan ankle boots",
+  "negativeExtra": "dress, walking",
+  "seeds": [
+    11101,
+    11102
+  ],
+  "extra": ""
+}

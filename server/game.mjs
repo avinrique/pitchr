@@ -3,6 +3,8 @@
 import { effectiveMultiple, netReturn } from '../shared/economy.mjs';
 import research from '../src/founding/research.json' with { type: 'json' };
 import { isBadMultiple, stackHand } from '../shared/deal.mjs';
+import gameDeck from '../src/founding/gameDeck.json' with { type: 'json' };
+const lookOf = Object.fromEntries(gameDeck.map(d => [d.id, d.character.image]));
 
 export const START_COINS = 10_000;
 export const MIN_PLAYERS = 2;
@@ -43,7 +45,7 @@ export function createRoom({ name, avatar, pid, isPublic = false, now, random = 
   const host = newPlayer(name, avatar, now, random, pid);
   return {
     code: makeCode(random), isPublic: !!isPublic, createdAt: now, updatedAt: now,
-    phase: 'lobby', round: 0, deck: stackHand(shuffle(startupIds, random), id => isBadMultiple(ratings[id].multiplier), { size: ROUNDS, random }),
+    phase: 'lobby', round: 0, deck: stackHand(shuffle(startupIds, random), id => isBadMultiple(ratings[id].multiplier), { size: ROUNDS, random, look: id => lookOf[id] }),
     deadline: null, hostId: host.id, players: [host], history: [],
   };
 }

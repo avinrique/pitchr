@@ -1,0 +1,17 @@
+{
+  "id": "founder-pool-f4",
+  "startupId": null,
+  "name": "Kavya Rao",
+  "fictionalCompany": "Unassigned (reusable)",
+  "voice": "female",
+  "subject": "Indian woman aged 28, wheat skin, small nose stud",
+  "hair": "long black hair in a high ponytail",
+  "outfit": "lavender hoodie over white t-shirt, black joggers",
+  "shoes": "white sneakers",
+  "negativeExtra": "saree, walking",
+  "seeds": [
+    10101,
+    10102
+  ],
+  "extra": ""
+}

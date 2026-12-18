@@ -115,3 +115,13 @@ test('every hand deals more bad investments than good ones, without changing any
   // Short on bad items: the hand is still full.
   assert.equal(stackHand([1, 2, 3, 4, 5, 6], x => x === 1).length, 5);
 });
+
+test('a hand never shows the same founder character twice', async () => {
+  const { stackHand } = await import('../shared/deal.mjs');
+  const items = ['a', 'b', 'c', 'd', 'e', 'f', 'g', 'h'];
+  const look = { a: 'x', b: 'x', c: 'y', d: 'z', e: 'y', f: 'w', g: 'v', h: 'u' };
+  for (let i = 0; i < 200; i++) {
+    const hand = stackHand([...items].sort(() => Math.random() - 0.5), x => 'abcd'.includes(x), { look: x => look[x] });
+    assert.equal(new Set(hand.map(x => look[x])).size, hand.length);
+  }
+});
