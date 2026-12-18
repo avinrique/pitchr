@@ -1,0 +1,442 @@
+{
+  "id": "duolingo",
+  "real": {
+    "id": "duolingo",
+    "name": "Duolingo",
+    "legalName": "Duolingo, Inc. (SEC registrant, CIK 1562088)",
+    "country": "USA",
+    "city": "Pittsburgh",
+    "foundedYear": 2011,
+    "founders": [
+      "Luis von Ahn",
+      "Severin Hacker"
+    ],
+    "sector": "Language learning (edtech)",
+    "roundType": "venture",
+    "roundTitle": "Series B",
+    "roundDate": "2012-09-17",
+    "roundAmountText": "$15 million Series B led by New Enterprise Associates (NEA)",
+    "investors": [
+      "New Enterprise Associates (lead)",
+      "Union Square Ventures (existing investor)",
+      "Angel investors including Ashton Kutcher (per VentureBeat)"
+    ],
+    "problem": "Learning a language was expensive (packaged software cost hundreds of dollars), and translating web content at scale was costly.",
+    "product": "A free website that teaches a new language while learners translate real web content; in Sept 2012 it offered English, Spanish, French, German and Portuguese.",
+    "businessModel": "Free for learners; planned to charge clients for crowd-sourced translations produced by learners. Revenue not disclosed in Sept 2012.",
+    "tractionAtPitch": "About 250,000 active users per week (Sept 2012); 15 employees, up from 12 in June; $3.3M Series A led by Union Square Ventures in Oct 2011.",
+    "competitionAtPitch": "Rosetta Stone in language learning (the company claimed learning outcomes about as good); Google Translate and others in translation.",
+    "milestones": [
+      {
+        "date": "2014-02-18",
+        "event": "$20M Series C led by Kleiner Perkins; about 25M registered and 12.5M active users; CNN and BuzzFeed translation contracts renewed.",
+        "sourceUrl": "https://techcrunch.com/2014/02/18/duolingo-raises-20m-series-c-round-led-by-kleiner-perkins-wants-to-dominate-online-language-learning"
+      },
+      {
+        "date": "2015-06-10",
+        "event": "$45M Series D led by Google Capital at about $470M valuation; over 100M users; total funding $83.3M.",
+        "sourceUrl": "https://techcrunch.com/2015/06/10/duolingo-raises-45-million-series-d-round-led-by-google-ventures-now-valued-at-470m"
+      },
+      {
+        "date": "2020-11",
+        "event": "Private round valuing it at $2.4B (after $700M in 2017 and $1.5B in late 2019).",
+        "sourceUrl": "https://globalventuring.com/university/duolingo-brings-in-521m-ipo/"
+      },
+      {
+        "date": "2021-07-28",
+        "event": "Nasdaq IPO raising $521M at $102 a share; closed at $139.01 on day one.",
+        "sourceUrl": "https://globalventuring.com/university/duolingo-brings-in-521m-ipo/"
+      },
+      {
+        "date": "2026-11-03",
+        "event": "Q3 2026: 64.9M daily active users, 13.1M paid subscribers, $309.0M revenue, $27.2M net income.",
+        "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1562088/000162828026069474/q3fy26duolingo9-30x26share.htm"
+      },
+      {
+        "date": "2026-12-17",
+        "event": "Market capitalisation reported at $8.12 billion.",
+        "sourceUrl": "https://stockanalysis.com/stocks/duol/market-cap/"
+      }
+    ],
+    "currentStatus": "Public on Nasdaq (DUOL) and profitable. Q3 2026: revenue $309.0M (+14% YoY), 64.9M daily active users (+29%), 13.1M paid subscribers. Market cap about $8.1B (17 Dec 2026).",
+    "currentStatusAsOf": "2026-12-17",
+    "outcome": "public company",
+    "whyGrewOrFailed": "The free, game-like learning product spread far faster than the translation business that was meant to pay for it, so the company closed translation services and later monetised through subscriptions, ads and a paid English test. It went from 250,000 weekly active users in 2012 to over 100M users by 2015, listed on Nasdaq in 2021 and was profitable in 2026.",
+    "goldStandard": {
+      "rating": "Strong Success",
+      "multiplier": 3,
+      "reason": "Valued at about $470M less than three years after this undisclosed-price $15M round and about $8.1B in Dec 2026 as a profitable listed category leader, far beyond 10x for a 2012 investor."
+    },
+    "sources": [
+      {
+        "claim": "Series B $15M led by NEA with USV; ~250,000 weekly active users; monetise via paid translations; $3.3M Series A Oct 2011; plans for mobile and 20-30 languages; Rosetta Stone comparison",
+        "url": "https://techcrunch.com/2012/09/17/duolingo-raises-15m-series-b-round-lead-by-nea-will-expand-to-more-languages-and-to-mobile-soon/",
+        "publisher": "TechCrunch",
+        "publishedDate": "2012-09-17",
+        "quote": "Currently, von Ahn told me, the service gets about 250,000 active users per week.",
+        "retrievedOn": "2026-12-18"
+      },
+      {
+        "claim": "Team of 15 (12 in June); Kutcher among angels; translation accuracy vs Google Translate",
+        "url": "https://venturebeat.com/2012/09/17/duolingo-funding/",
+        "publisher": "VentureBeat",
+        "publishedDate": "2012-09-17",
+        "quote": "The Pittsburgh-based company has grown to 15 employees -- a bump from 12 back in June.",
+        "retrievedOn": "2026-12-18"
+      },
+      {
+        "claim": "Company release: amount, lead, 250,000+ active learners, five languages, 1.2B learners, NEA's $30B translation market claim, founders, free service",
+        "url": "https://prnewswire.com/news-releases/duolingo-raises-15-million-for-dual-language-learning-platform-and-crowd-sourced-translation-service-170036506.html",
+        "publisher": "Duolingo via PR Newswire",
+        "publishedDate": "2012-09-17",
+        "quote": "Duolingo's user community has grown to more than 250,000 active language learners",
+        "retrievedOn": "2026-12-18"
+      },
+      {
+        "claim": "Founded 2011 by von Ahn and Hacker; NSF research funding; 80 employees by 2016",
+        "url": "https://www.nsf.gov/science-matters/nsf-gave-duolingo-its-wings",
+        "publisher": "U.S. National Science Foundation",
+        "publishedDate": null,
+        "quote": "Duolingo was founded in 2011 by von Ahn, and Duolingo Chief Technology Officer Severin Hacker",
+        "retrievedOn": "2026-12-18"
+      },
+      {
+        "claim": "Origin story: reCAPTCHA sale to Google, VC scepticism about edtech, translation business shut by end of 2013, Rosetta Stone pricing",
+        "url": "https://techcrunch.com/2021/05/03/duolingo-ec1-origin/",
+        "publisher": "TechCrunch",
+        "publishedDate": "2021-05-03",
+        "quote": "The accidental app success led Duolingo to shut down its translation services business by the end of 2013.",
+        "retrievedOn": "2026-12-18"
+      },
+      {
+        "claim": "Series C $20M led by Kleiner Perkins; 25M registered, 12.5M active users; CNN and BuzzFeed contracts renewed",
+        "url": "https://techcrunch.com/2014/02/18/duolingo-raises-20m-series-c-round-led-by-kleiner-perkins-wants-to-dominate-online-language-learning",
+        "publisher": "TechCrunch",
+        "publishedDate": "2014-02-18",
+        "quote": "Von Ahn told me Duolingo now has about 25 million registered and 12.5 million active users.",
+        "retrievedOn": "2026-12-18"
+      },
+      {
+        "claim": "Series D $45M led by Google Capital at ~$470M valuation; 100M users; $83.3M total funding",
+        "url": "https://techcrunch.com/2015/06/10/duolingo-raises-45-million-series-d-round-led-by-google-ventures-now-valued-at-470m",
+        "publisher": "TechCrunch",
+        "publishedDate": "2015-06-10",
+        "quote": "the company says its valuation is now around $470 million.",
+        "retrievedOn": "2026-12-18"
+      },
+      {
+        "claim": "IPO July 2021: $521M raised at $102 a share; earlier valuations $700M (2017), $1.5B (2019), $2.4B (2020); NewView/NEA, USV stakes",
+        "url": "https://globalventuring.com/university/duolingo-brings-in-521m-ipo/",
+        "publisher": "Global Venturing",
+        "publishedDate": "2021-07-29",
+        "quote": "They were priced at $102.00 each, above a $95 to $100 range already increased from $85 to $95.",
+        "retrievedOn": "2026-12-18"
+      },
+      {
+        "claim": "Q3 2026 results press release; company description",
+        "url": "https://www.sec.gov/Archives/edgar/data/1562088/000162828026069474/q3fy26duolingo9-30x26xpres.htm",
+        "publisher": "Duolingo, Inc. (SEC Form 8-K, Exhibit 99.1)",
+        "publishedDate": "2026-11-03",
+        "quote": "We had a great Q3, with DAU growth accelerating to 29% year over year",
+        "retrievedOn": "2026-12-18"
+      },
+      {
+        "claim": "Q3 2026 shareholder letter: DAUs, paid subscribers, revenue, net income, bookings",
+        "url": "https://www.sec.gov/Archives/edgar/data/1562088/000162828026069474/q3fy26duolingo9-30x26share.htm",
+        "publisher": "Duolingo, Inc. (SEC Form 8-K, Exhibit 99.2)",
+        "publishedDate": "2026-11-03",
+        "quote": "Daily Active Users 50.5M 64.9M 29% YoY Paid Subscribers 11.5M 13.1M",
+        "retrievedOn": "2026-12-18"
+      },
+      {
+        "claim": "Shares outstanding as of Nov 3, 2026",
+        "url": "https://www.sec.gov/Archives/edgar/data/1562088/000162828026069692/duol-20260930.htm",
+        "publisher": "Duolingo, Inc. (SEC Form 10-Q)",
+        "publishedDate": "2026-11-04",
+        "quote": "40,779,003 shares of the registrant's Class A common stock were outstanding, and 6,399,257 shares of the registrant's Class B common stock",
+        "retrievedOn": "2026-12-18"
+      },
+      {
+        "claim": "Market capitalisation, Dec 2026",
+        "url": "https://stockanalysis.com/stocks/duol/market-cap/",
+        "publisher": "StockAnalysis",
+        "publishedDate": null,
+        "quote": "Duolingo has a market cap or net worth of $8.12 billion as of December 17, 2026.",
+        "retrievedOn": "2026-12-18"
+      }
+    ],
+    "unverified": [
+      "Public launch date of 19 June 2012 and private beta from Nov 2011 (Wikipedia and search snippets only; VentureBeat only implies a June milestone).",
+      "Private-beta waiting list size (100,000+ per Wikipedia; 300,000+ per a course blog; 125,000 beta users per TechCrunch 2021).",
+      "Dec 2026 share price around $166-172 (search snippets and an intraday quote); the $8.12B market cap is from a single data site. Estimate: 47.18M shares (10-Q) x ~$170 ≈ $8.0B, consistent.",
+      "Series B valuation: not found in any source; not publicly disclosed."
+    ],
+    "conflicts": [
+      {
+        "field": "translation business end",
+        "values": [
+          "Shut down by the end of 2013 (TechCrunch, 2021-05-03)",
+          "CNN and BuzzFeed renewed their translation contracts (TechCrunch, 2014-02-18)"
+        ]
+      },
+      {
+        "field": "Ashton Kutcher participation",
+        "values": [
+          "Among angel investors in the Series B (VentureBeat, 2012-09-17)",
+          "Participated in the Series A (TechCrunch, 2012-09-17)"
+        ]
+      },
+      {
+        "field": "users in 2012",
+        "values": [
+          "About 250,000 weekly active users / 250,000+ active learners (TechCrunch and company release, Sept 2012)",
+          "Over 300,000 users within a year of launch (TechCrunch retrospective, 2021)"
+        ]
+      }
+    ],
+    "dueDiligence": {
+      "ask": "$15M (verified)",
+      "equityOffered": "Not publicly disclosed",
+      "preMoney": "Not publicly disclosed",
+      "postMoney": "Not publicly disclosed",
+      "capTable": "Not publicly disclosed at the round; at the 2021 IPO NEA spinoff NewView was the largest Class B holder (21.3%), USV 12% (verified)",
+      "cac": "Not publicly disclosed",
+      "ltv": "Not publicly disclosed",
+      "grossMargin": "Not publicly disclosed in 2012; 72.9% in Q3 2026 (verified)",
+      "burnRate": "Not publicly disclosed",
+      "runway": "Not publicly disclosed",
+      "tam": "Company release cited 1.2 billion people learning a language; NEA called translation a $30 billion market (claims, Sept 2012)",
+      "sam": "Not publicly disclosed",
+      "som": "Not publicly disclosed",
+      "retention": "Not publicly disclosed",
+      "risks": [
+        "Unproven revenue model: crowd-sourced translation had no disclosed paying customers at the round (verified: plan only)",
+        "Incumbent paid software (Rosetta Stone) and free machine translation (Google Translate) (verified)",
+        "Analysis: investors were sceptical of education startups and of companies outside Silicon Valley"
+      ],
+      "exitOptions": [
+        "Analysis: at the time, IPO or sale to a large tech or education company",
+        "Now: listed on Nasdaq since July 2021"
+      ]
+    },
+    "verifiedOn": "2026-12-18",
+    "sharkTankCheck": {
+      "appeared": "no",
+      "checkedOn": "2026-12-18",
+      "queries": [
+        "Duolingo \"Shark Tank\"",
+        "Duolingo \"Dragons' Den\" OR \"Lions' Den\" Luis von Ahn pitch",
+        "\"Duolingo\" \"Shark Tank India\" OR \"Dragons' Den\" OR \"Die Höhle der Löwen\" episode",
+        "\"Luis von Ahn\" \"Shark Tank\" OR \"Mark Cuban\" Duolingo investor"
+      ],
+      "notes": "No result links Duolingo or its founders to any Shark Tank, Dragons' Den or similar show, as a pitch or as an off-show investment by a Shark. Celebrity angels (Ashton Kutcher, Tim Ferriss) are not show investors."
+    }
+  },
+  "game": {
+    "order": 14,
+    "inPlay": false,
+    "fictionalName": "Wordhatch",
+    "fictionalFounders": [
+      {
+        "name": "Mateo Ibarra",
+        "role": "Co-founder and CEO",
+        "background": "Computer science professor from Central America whose earlier research project was bought by a big tech firm."
+      },
+      {
+        "name": "Jonas Weibel",
+        "role": "Co-founder and CTO",
+        "background": "His former PhD student, a European engineer who builds the learning system."
+      }
+    ],
+    "aliases": [
+      "Duolingo",
+      "Duolingo English Test",
+      "Duolingo Max",
+      "Duolingo ABC",
+      "Duolingo Math",
+      "Duo the Owl",
+      "reCAPTCHA",
+      "DUOL"
+    ],
+    "era": "past",
+    "pitchYear": 2012,
+    "city": "Pittsburgh",
+    "sector": "Language learning",
+    "plateSector": "Edtech",
+    "teaser": "Learn a language for free while translating the web.",
+    "roundLabel": "Series B · 2012",
+    "askLabel": "$15 million",
+    "equityLabel": "Not publicly reported",
+    "color": "#7a4cc2",
+    "emoji": "🗣️",
+    "voice": {
+      "gender": "male",
+      "pitch": 1,
+      "rate": 1.02
+    },
+    "ask": [
+      0,
+      0
+    ],
+    "pitch": {
+      "hook": "Learn a language for free. Translate the web while you practise.",
+      "cards": [
+        {
+          "key": "name",
+          "value": "Wordhatch · Pittsburgh, 2012",
+          "say": "We’re the team behind Wordhatch, from Pittsburgh."
+        },
+        {
+          "key": "problem",
+          "value": "Language courses cost hundreds of dollars",
+          "say": "Learning a language means pricey software or classes most people can’t afford.",
+          "note": "Packaged software then cost $600-700 (TechCrunch retrospective, 2021)."
+        },
+        {
+          "key": "solution",
+          "value": "Free lessons that translate real web text",
+          "say": "Free lessons where learners practise by translating real web content."
+        },
+        {
+          "key": "audience",
+          "value": "Anyone learning a language, worldwide",
+          "say": "For anyone learning a language, anywhere in the world."
+        },
+        {
+          "key": "model",
+          "value": "Businesses pay for crowd translations",
+          "say": "Learning stays free. Businesses will pay us for the translations learners produce.",
+          "note": "A plan in Sept 2012; no paying clients or revenue were reported."
+        },
+        {
+          "key": "market",
+          "value": "1.2 billion people learning a language",
+          "say": "Over a billion people are learning a language right now.",
+          "note": "Company release, Sept 2012."
+        },
+        {
+          "key": "usp",
+          "value": "~250,000 active users a week",
+          "say": "About a quarter of a million people use us every week.",
+          "note": "TechCrunch and company release, Sept 2012."
+        },
+        {
+          "key": "ask",
+          "value": "$15 million · Series B",
+          "say": "We’re raising a fifteen million dollar Series B.",
+          "note": "Valuation and stake were not reported."
+        }
+      ],
+      "close": "Let’s make learning a language free for everyone on Earth. Thank you!"
+    },
+    "table": {
+      "problem": "Learning a language was expensive, and translating web content at scale was costly.",
+      "traction": "About 250,000 active users a week, five languages offered and a team of 15 (Sept 2012); $3.3M raised in Oct 2011.",
+      "risk": "The product is free, and the plan to earn money by selling learners' translations had no reported paying customers yet.",
+      "terms": [
+        "Traction",
+        "Business model",
+        "Market size"
+      ],
+      "evidence": "About 250,000 weekly active users a few months after leaving private beta (TechCrunch, Sept 2012). The founders claimed learning results about as good as expensive packaged software. Revenue was not reported.",
+      "reasons": [
+        "Paying translation clients already covered its costs.",
+        "Usage was growing fast, but how a free product would make money was unproven.",
+        "It held exclusive rights to teach in schools."
+      ],
+      "supported": 1,
+      "feedback": "Fast growth for a free product was a strong signal, but the translation revenue plan was untested.",
+      "business": "Learning is free; we plan to charge businesses for the translations our learners produce."
+    },
+    "character": {
+      "id": "founder-duolingo",
+      "image": null,
+      "look": {
+        "skin": "#b5835a",
+        "hair": "#1a1410",
+        "hairStyle": "short",
+        "outfit": "#2f4f7a",
+        "outfitAccent": "#f2efe8",
+        "trousers": "#5a5a62",
+        "accessory": "glasses",
+        "height": 1
+      },
+      "artStatus": "pending: not in play until its founder character is generated and approved",
+      "brief": {
+        "gender": "male",
+        "age": 34,
+        "appearance": "Central American man in his mid-thirties, light-brown skin, short neat black hair, clean-shaven, thin rectangular glasses",
+        "outfit": "navy blazer over a plain mustard-yellow crew-neck sweater, light grey chinos, brown suede shoes"
+      }
+    },
+    "answers": {
+      "market": {
+        "say": "More than a billion people are learning a language today. Our lead investor calls translation a thirty-billion-dollar market.",
+        "note": "Company release, Sept 2012. Both figures are claims, not independent market sizing."
+      },
+      "revenue": {
+        "say": "Learning stays free. Businesses will pay us for the translations our learners produce while they practise.",
+        "note": "TechCrunch, Sept 2012. No revenue or paying clients were reported at this point."
+      },
+      "customers": {
+        "say": "About two hundred and fifty thousand people use us every week, across five languages.",
+        "note": "TechCrunch and company release, Sept 2012. Retention and acquisition cost were not reported."
+      },
+      "moat": {
+        "say": "Learners create value while they study, and they learn about as well as with expensive packaged software.",
+        "note": "The learning-outcome comparison was the company’s own claim (TechCrunch, Sept 2012). Free machine translation tools competed on the translation side."
+      },
+      "team": {
+        "say": "I’m a computer science professor; a big tech firm bought my last research project. My co-founder was my PhD student. We’re fifteen people.",
+        "note": "Team size from VentureBeat, Sept 2012; founders’ backgrounds from TechCrunch (2021) and the company release (2012)."
+      },
+      "runway": {
+        "say": "We raised three point three million dollars last year. This round grows our engineering team, adds languages and brings us to mobile.",
+        "note": "TechCrunch, Sept 2012. Burn rate and runway were not reported. Treat them as unknown, and price that risk in."
+      },
+      "valuation": {
+        "say": "We’re raising a fifteen million dollar Series B.",
+        "note": "Valuation and stake were not reported. A 10× return needs the company to grow many times over through later rounds."
+      },
+      "exit": {
+        "say": "The biggest risk is proving businesses will pay for translations from learners.",
+        "note": "No exit route was promised. Consumer tech companies usually exit through a stock market listing or a sale to a larger tech firm."
+      }
+    },
+    "dealChecks": [
+      {
+        "term": "Traction",
+        "prompt": "Wordhatch raised $3.3 million in its first round and is now raising $15 million. About how much bigger is this round?",
+        "options": [
+          "About 2×",
+          "About 4.5×",
+          "About 10×"
+        ],
+        "answer": 1,
+        "explanation": "$15M ÷ $3.3M ≈ 4.5× (TechCrunch, Sept 2012). Bigger rounds usually mean a higher price, so the traction has to justify it."
+      },
+      {
+        "term": "Business model",
+        "prompt": "Suppose a client pays $0.05 a word and learners translate 1 million words a month for paying clients. What is the monthly revenue?",
+        "options": [
+          "$5,000",
+          "$50,000",
+          "$500,000"
+        ],
+        "answer": 1,
+        "explanation": "1,000,000 × $0.05 = $50,000 a month. These numbers are made up for practice; real translation prices and volumes were not reported. Revenue depends on finding enough paying clients, not just learners."
+      },
+      {
+        "term": "Market size",
+        "prompt": "Wordhatch has about 250,000 weekly users out of 1.2 billion people learning a language. Roughly what share is that?",
+        "options": [
+          "About 0.02%",
+          "About 2%",
+          "About 20%"
+        ],
+        "answer": 0,
+        "explanation": "250,000 ÷ 1,200,000,000 ≈ 0.02% (company figures, Sept 2012). A huge market with a tiny share means lots of room, but only if growth continues."
+      }
+    ]
+  }
+}

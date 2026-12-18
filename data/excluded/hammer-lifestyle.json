@@ -1,0 +1,267 @@
+{
+  "id": "hammer-lifestyle",
+  "real": {
+    "id": "hammer-lifestyle",
+    "name": "Hammer (Hammer Lifestyle)",
+    "legalName": null,
+    "city": "Panipat, Haryana",
+    "foundedYear": 2019,
+    "founders": [
+      "Rohit Nandwani"
+    ],
+    "sector": "Consumer electronics / D2C audio and wearables",
+    "roundType": "shark-tank",
+    "season": 1,
+    "episode": 15,
+    "airDate": "2022-01-07",
+    "askText": "Rs 30 lakh for 3% equity (implied valuation Rs 10 crore)",
+    "askAmountINR": 3000000,
+    "askEquityPct": 3,
+    "dealText": "Rs 1 crore for 40% equity from Aman Gupta (implied post-money Rs 2.5 crore)",
+    "dealAmountINR": 10000000,
+    "dealEquityPct": 40,
+    "dealStructureNote": "Pure equity on air; no debt or royalty reported. Aman Gupta first asked about a buyout, then offered Rs 1 crore for 75%, 50% and finally 40%. Ashneer Grover and Anupam Mittal jointly offered Rs 1 crore for 25% (Grover later countered at 20%; one summary says he offered Rs 1.5 crore). Peyush Bansal and Namita Thapar declined. The founder took Aman Gupta's offer.",
+    "investors": [
+      "Aman Gupta"
+    ],
+    "dealClosedAfterShow": null,
+    "dealClosedNote": "Unconfirmed, with signs it may not have closed as aired. Inc42's cap-table page (data as of 31 March 2023) lists only Rohit, Rupa and Balram Nandwani as named shareholders, with Rohit at 83.8% and 'investors' at 16.2%. A 40% stake for Aman Gupta does not appear, and Aman Gupta is not named. No report confirming or denying closure was found. PrivateCircle data says Aman Gupta fulfilled only 43% of his S1 commitments, but without naming companies.",
+    "problem": "Affordable, comfortable audio and fitness gadgets for India's mass market, positioned as a made-in-India 'athleisure tech' brand at a time when the market depended heavily on Chinese imports.",
+    "product": "Wireless earbuds, neckbands, headphones, home audio, fitness bands and smartwatches.",
+    "businessModel": "D2C via own website and marketplaces (Flipkart at the time; later Amazon, Myntra, Nykaa, Tata CLiQ, Swiggy Instamart), plus offline partnership with Reliance Retail. Partly in-house manufacturing (Manesar and Panipat units, about 20% of production in 2021), the rest contract-made abroad.",
+    "tractionAtPitch": "Figures conflict. Company press: about 1.5 lakh customers in around two years. YourStory (Jan 2021): FY20 turnover Rs 6 crore, Rs 12 crore so far in FY21, expected Rs 16-18 crore. Inc42 (Nov 2021): FY21 about Rs 12 crore. The Better India: Rs 70 lakh a month before the show. An episode summary (Bizzbucket, secondary) gives lower numbers (Rs 2.5 crore 2020, Rs 5 crore 2021), which conflict with YourStory and Inc42. Margins: not found.",
+    "competitionAtPitch": "boAt (Aman Gupta's own company) and other budget audio brands. On the show Peyush Bansal compared boAt as 'cool' against Hammer as 'comfort'.",
+    "milestones": [
+      {
+        "date": "FY21",
+        "event": "Turnover about Rs 12 crore, double FY20's Rs 6 crore",
+        "sourceUrl": "https://inc42.com/startups/how-d2c-brand-hammer-is-carving-a-niche-in-the-wearable-tech-market"
+      },
+      {
+        "date": "2022-01-07",
+        "event": "Shark Tank India S1 Ep 15: Rs 1 crore for 40% from Aman Gupta",
+        "sourceUrl": "https://www.medianews4u.com/panipat-based-tech-start-up-hammer-grabs-an-investment-of-1-crore-on-shark-tank-india"
+      },
+      {
+        "date": "2023-02-18",
+        "event": "Reported monthly sales of Rs 2 crore (vs Rs 70 lakh before the show)",
+        "sourceUrl": "https://www.thebetterindia.com/311178/shark-tank-india-startups-where-are-they-now-hammer-skippi-get-a-whey/"
+      },
+      {
+        "date": "FY23",
+        "event": "Revenue about Rs 24.3 crore",
+        "sourceUrl": "https://inc42.com/startups/can-hammers-affordable-smart-tech-shake-up-indias-wearables-market/"
+      },
+      {
+        "date": "FY24",
+        "event": "Revenue about Rs 37 crore",
+        "sourceUrl": "https://inc42.com/startups/can-hammers-affordable-smart-tech-shake-up-indias-wearables-market/"
+      },
+      {
+        "date": "2025-09-23",
+        "event": "Actor Rannvijay Singha joins as strategic investor (amount undisclosed)",
+        "sourceUrl": "https://indiantelevision.com/mam/hammer-ropes-in-rannvijay-singha-as-investor-unveils-fresh-product-lineup/"
+      },
+      {
+        "date": "FY25",
+        "event": "Revenue Rs 38.8 crore, PAT Rs 53.6 lakh (secondary aggregator)",
+        "sourceUrl": "https://www.indianstartuptimes.com/?p=26054"
+      }
+    ],
+    "currentStatus": "Operating and growing modestly. Revenue rose from about Rs 12 crore (FY21) to about Rs 37 crore (FY24, Inc42) and a reported Rs 38.8 crore (FY25, with a small profit, per a secondary aggregator). Rannvijay Singha invested in September 2025. Whether Aman Gupta holds equity is unverified.",
+    "currentStatusAsOf": "2025-09-23",
+    "outcome": "grew",
+    "whyGrewOrFailed": "Low-price, made-in-India positioning across audio and wearables, with expansion from Flipkart onto most major marketplaces, quick commerce and Reliance Retail. Growth slowed sharply in FY25 (about +3.5%) in a crowded budget-wearables market.",
+    "goldStandard": {
+      "rating": "Uncertain",
+      "multiplier": 1,
+      "reason": "The on-air deal valued Hammer at just Rs 2.5 crore post-money (Rs 1 crore for 40%; MediaNews4U, Hammer's own blog, Jan 2022). Revenue has since roughly tripled to about Rs 37-39 crore with a small profit (Inc42 Mar 2025; Indian Startup Times 2026), so an equity holder's stake would very likely be worth well over 2x. But there is no confirmation the Aman Gupta deal closed: Inc42's cap-table data as of March 2023 names only Nandwani family shareholders, with investors at 16.2%, not 40%. There has also been no priced funding round or exit. Until closure is confirmed, the conservative rating is Uncertain. If closure is confirmed, the business evidence would support Success (2x) or better."
+    },
+    "sources": [
+      {
+        "claim": "Rs 1 crore for 40% from Aman Gupta; Panipat; founded 2019; 1.5 lakh customers",
+        "url": "https://www.medianews4u.com/panipat-based-tech-start-up-hammer-grabs-an-investment-of-1-crore-on-shark-tank-india",
+        "publisher": "MediaNews4U (company press release)",
+        "publishedDate": "2022-01-07",
+        "quote": "a whopping investment of 1 crore for 40% equity from Shark Aman Gupta"
+      },
+      {
+        "claim": "Ask Rs 30 lakh for 3%; Episode 15; offers from each shark",
+        "url": "https://hammeronline.in/blogs/news/shark-tank-india-episode-15-hammer-lifestyle-boat-and-a-lot-more-in-debate",
+        "publisher": "Hammer (company blog)",
+        "publishedDate": "2022-01-07",
+        "quote": "Rs. 30 lakh for 3% Equity"
+      },
+      {
+        "claim": "Episode 15 summary, offers and revenue claims",
+        "url": "https://bizzbucket.co/shark-tank-india-episode-15-summary",
+        "publisher": "Bizzbucket (secondary)",
+        "publishedDate": "unknown",
+        "quote": "I think I need to take 50% of the company for 5 crores but I know you'll not agree to that"
+      },
+      {
+        "claim": "FY20 Rs 6 crore turnover; FY21 Rs 12 crore so far; manufacturing",
+        "url": "https://yourstory.com/smbstory/wireless-earphones-audio-devices-hammer-haryana-technology/amp",
+        "publisher": "YourStory",
+        "publishedDate": "2021-01-20",
+        "quote": "Before the pandemic, the electronics market was heavily dependent on China."
+      },
+      {
+        "claim": "FY21 Rs 12 crore; sole founder Rohit Nandwani",
+        "url": "https://inc42.com/startups/how-d2c-brand-hammer-is-carving-a-niche-in-the-wearable-tech-market",
+        "publisher": "Inc42",
+        "publishedDate": "2021-11-09",
+        "quote": null,
+        "quoteNote": "No verbatim excerpt recorded (was: (paraphrase) FY21 revenue about INR 12 Cr, 100% YoY growth)"
+      },
+      {
+        "claim": "Monthly sales Rs 70 lakh before, Rs 2 crore after (equity misreported as 15%)",
+        "url": "https://www.thebetterindia.com/311178/shark-tank-india-startups-where-are-they-now-hammer-skippi-get-a-whey/",
+        "publisher": "The Better India",
+        "publishedDate": "2023-02-18",
+        "quote": "a whopping monthly sale of Rs 2 crore"
+      },
+      {
+        "claim": "FY23 Rs 24.3 crore, FY24 Rs 37 crore",
+        "url": "https://inc42.com/startups/can-hammers-affordable-smart-tech-shake-up-indias-wearables-market/",
+        "publisher": "Inc42",
+        "publishedDate": "2025-03-21",
+        "quote": "Hammer has grown by leveraging both ecommerce and offline retail networks."
+      },
+      {
+        "claim": "Cap table: Rohit Nandwani 83.8%, investors 16.2% (31 Mar 2023)",
+        "url": "https://inc42.com/company/hammer/captable/",
+        "publisher": "Inc42 (company database)",
+        "publishedDate": "data as of 2023-03-31",
+        "quote": null,
+        "quoteNote": "No verbatim excerpt recorded (was: (paraphrase) Rohit Nandwani 83.8%; investors 16.2%)"
+      },
+      {
+        "claim": "Rannvijay Singha invests",
+        "url": "https://indiantelevision.com/mam/hammer-ropes-in-rannvijay-singha-as-investor-unveils-fresh-product-lineup/",
+        "publisher": "IndianTelevision.com",
+        "publishedDate": "2025-09-23",
+        "quote": "Rannvijay's investment not only strengthens the brand's connect with India's youth"
+      },
+      {
+        "claim": "FY25 revenue Rs 38.8 crore, PAT Rs 53.6 lakh",
+        "url": "https://www.indianstartuptimes.com/?p=26054",
+        "publisher": "Indian Startup Times (secondary aggregator)",
+        "publishedDate": "2026-08-01",
+        "quote": "FY25 revenue Rs 38.8 crore with profit after tax of Rs 53.6 lakh"
+      }
+    ],
+    "unverified": [
+      "No source supports 'founders Rohit and Pulkit'. Inc42 and the company press release name Rohit Nandwani as sole founder. Hammer's own blog also mentions Chand Bhatia and Rohit Singla. No 'Pulkit' was found.",
+      "Confirmed: Rs 1 crore for 40% equity from Aman Gupta, Season 1 Episode 15, no debt reported. The Better India (2023) says 15%, which contradicts the company's own press release and blog and looks like an error.",
+      "Whether the deal closed after the show: unconfirmed. Inc42's cap-table data (Mar 2023) does not show a 40% investor.",
+      "Sales at pitch: sources conflict (see tractionAtPitch).",
+      "FY25 revenue and profit come from a secondary aggregator, not a filing seen directly.",
+      "Legal entity name not confirmed. Founding year 2019 per company and Inc42 2021; one aggregator cites 2018."
+    ],
+    "country": "India"
+  },
+  "game": {
+    "pitchName": "Hammer",
+    "era": "current",
+    "pitchYear": 2022,
+    "city": "Panipat",
+    "sector": "Audio and wearables",
+    "teaser": "Affordable earbuds and smartwatches, partly made in India.",
+    "roundLabel": "Investor pitch · 2022",
+    "askLabel": "₹30 lakh",
+    "equityLabel": "3%",
+    "color": "#56ccf2",
+    "emoji": "🎧",
+    "character": {
+      "skin": "#b07a52",
+      "hair": "#1a1411",
+      "hairStyle": "buzz",
+      "outfit": "#1b1f2a",
+      "outfitAccent": "#56ccf2",
+      "trousers": "#3a3f4a",
+      "accessory": "watch",
+      "height": 1.05
+    },
+    "voice": {
+      "gender": "male",
+      "pitch": 1,
+      "rate": 1.08
+    },
+    "plateSector": "Hardware",
+    "ask": [
+      3000000,
+      97000000
+    ],
+    "pitch": {
+      "hook": "Made-in-India earbuds. Comfort first, at prices you’ll love.",
+      "cards": [
+        {
+          "key": "name",
+          "value": "Hammer · Panipat",
+          "say": "We’re the team behind Hammer, from Panipat."
+        },
+        {
+          "key": "problem",
+          "value": "Budget audio is mostly imported",
+          "say": "Most budget audio in India is imported."
+        },
+        {
+          "key": "solution",
+          "value": "Earbuds, neckbands, smartwatches",
+          "say": "We make earbuds, neckbands and smartwatches, partly in our own factories."
+        },
+        {
+          "key": "audience",
+          "value": "India’s value-seeking mass market",
+          "say": "Built for everyday buyers who want value."
+        },
+        {
+          "key": "model",
+          "value": "Own site, marketplaces and retail",
+          "say": "We sell on our site, on Flipkart, and in Reliance stores."
+        },
+        {
+          "key": "market",
+          "value": "A busy market led by brands like boAt",
+          "say": "It’s a busy market, led by brands like boAt."
+        },
+        {
+          "key": "usp",
+          "value": "Comfort-first, made in India",
+          "say": "Our edge is comfort, and making it here.",
+          "note": "Sales at pitch time are reported inconsistently, so none are shown."
+        },
+        {
+          "key": "ask",
+          "value": "₹30 lakh for 3%",
+          "say": "We’re asking thirty lakh rupees for three percent."
+        }
+      ],
+      "close": "Comfort you can hear, made in India. Thank you!"
+    },
+    "table": {
+      "problem": "People want affordable, comfortable earbuds and wearables, and the market relies on imports.",
+      "traction": "Turnover about ₹12 crore in FY21, double FY20 (sources disagree on sales at the time of the pitch).",
+      "risk": "Budget audio is crowded with bigger brands, and reported sales figures conflict.",
+      "terms": [
+        "Moat",
+        "Gross margin",
+        "Valuation"
+      ],
+      "evidence": "Turnover of about ₹12 crore in FY21, double the year before (Inc42, YourStory). About 20% of production was in its own Indian units. Larger brands such as boAt compete for the same buyers.",
+      "reasons": [
+        "It had not made any sales yet.",
+        "It owned most of India’s audio market.",
+        "Sales were growing, but in a market dominated by bigger brands."
+      ],
+      "supported": 2,
+      "feedback": "Doubling sales was a good sign, but a crowded market and conflicting figures made the outcome hard to call.",
+      "business": "We sell direct, on our own website and on Flipkart, and part of our range is made in our own units in India."
+    }
+  },
+  "exclusion": {
+    "reason": "Appeared on Shark Tank India Season 1",
+    "checkedOn": "2026-12-17"
+  }
+}

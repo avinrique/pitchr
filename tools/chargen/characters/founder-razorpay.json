@@ -1,0 +1,19 @@
+{
+  "id": "founder-razorpay",
+  "startupId": "razorpay",
+  "name": "Nikhil Arora",
+  "fictionalCompany": "Tillpoint",
+  "voice": "male",
+  "subject": "Indian man in his mid twenties, slim, wheat skin, round glasses",
+  "hair": "short wavy black hair",
+  "outfit": "royal blue quarter-zip sweater over white collar, charcoal trousers",
+  "shoes": "brown sneakers",
+  "negativeExtra": "beard, teenager, walking",
+  "seeds": [
+    3101,
+    3102,
+    3103,
+    3104
+  ],
+  "extra": ""
+}

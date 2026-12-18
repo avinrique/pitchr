@@ -60,7 +60,8 @@ function CompanyOutcome({ id, hand }: { id: number; hand: HandRecord }) {
 
 function RoundReceipt({ hand }: { hand: HandRecord }) {
   const committed = hand.positions.reduce((sum, position) => sum + position.stake, 0);
-  const net = hand.end - hand.start;
+  // The deal check's coins are already in hand.start, so add them back to show the whole round.
+  const net = hand.end - hand.start + hand.quizCoins;
   const supported = hand.positions.filter(item => item.supported).length;
   const orderedIds = [hand.reserved, hand.second, ...hand.ids.filter(id => id !== hand.reserved && id !== hand.second)];
   return <>
@@ -72,7 +73,7 @@ function RoundReceipt({ hand }: { hand: HandRecord }) {
       <div><h3>Company outcomes</h3><p>The return multiple includes the original stake and later-round dilution (35%). 1× means you broke even. A wrong thesis costs a further 20%.</p></div>
       <div className="slip-learning">
         <strong>{supported}/{hand.positions.length} theses right</strong>
-        <span>Deal check {hand.quizAnswer === null ? 'skipped' : hand.quizCorrect ? 'correct' : 'missed'} · {money(committed)} invested</span>
+        <span>Deal check {hand.quizAnswer === null ? 'skipped' : `${hand.quizCorrect ? 'correct' : 'missed'} (${signedMoney(hand.quizCoins)})`} · {money(committed)} invested</span>
       </div>
     </div>
     <div className="slip-outcomes">{orderedIds.map(id => <CompanyOutcome key={id} id={id} hand={hand}/>)}</div>

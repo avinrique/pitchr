@@ -1,0 +1,315 @@
+{
+  "id": "dazo",
+  "real": {
+    "id": "dazo",
+    "name": "Dazo (formerly TapCibo)",
+    "legalName": "Tapcibo Online Solutions (per CB Insights; exact corporate suffix not verified)",
+    "city": "Bengaluru",
+    "foundedYear": 2014,
+    "founders": [
+      "Shashaank Shekhar Singhal",
+      "Monica Rastogi"
+    ],
+    "sector": "Food tech / food delivery",
+    "roundType": "angel",
+    "roundDate": "April 2015",
+    "roundAmountText": "undisclosed amount",
+    "roundAmountINR": null,
+    "equity": {
+      "value": null,
+      "note": "Not reported."
+    },
+    "investors": [
+      "Rajan Anandan (Google India)",
+      "Amit Agarwal (Amazon India)",
+      "Sumit Jain (CommonFloor)",
+      "Aprameya Radhakrishna (TaxiForSure)",
+      "Alok Goel (ex-FreeCharge)",
+      "Vinay Goel (Google)",
+      "Gaurav Munjal (Flatchat)",
+      "Ashish Dev Kapur (listed by CB Insights)"
+    ],
+    "problem": "Ordering food was inconvenient for Bengaluru office workers: too many choices and inconsistent delivery times from existing services.",
+    "product": "A mobile-only, curated food ordering app. About 20 partner restaurants each offered just two dishes for lunch, afternoon snacks and dinner, with Dazo handling last-mile delivery. It began as an online, internet-based kitchen and pivoted to aggregating select restaurants.",
+    "businessModel": "Restaurants received a percentage of the order value, and Dazo kept the remainder for curation and delivery. Most meals cost about $1.50-$1.90. Founders also pitched it as an analytics company sharing customer feedback with partners.",
+    "tractionAtPitch": "About 250 meals a day, more than 2,000 customers in Bengaluru, and 75% of orders from repeat users who ordered about two meals a week (TechCrunch, May 2015).",
+    "competitionAtPitch": "FoodPanda, Just Eat and Zomato (TechCrunch, May 2015). Later coverage also names TinyOwl and Swiggy, which had 'considerably deeper pockets'. Holachef was not named in the sources checked.",
+    "milestones": [
+      {
+        "date": "2014-10",
+        "event": "Founded as TapCibo by Shashaank Shekhar Singhal and Monica Rastogi.",
+        "sourceUrl": "https://techcrunch.com/2015/05/14/dazo"
+      },
+      {
+        "date": "2015-04",
+        "event": "Raised an undisclosed angel round from Rajan Anandan and other tech executives.",
+        "sourceUrl": "https://business-standard.com/article/companies/bengaluru-based-food-tech-startup-dazo-shuts-down-due-to-lack-of-funding-115100700721_1.html"
+      },
+      {
+        "date": "2015-05-14",
+        "event": "TechCrunch profile: about 250 meals a day and 2,000+ customers; plans to launch in seven more cities.",
+        "sourceUrl": "https://techcrunch.com/2015/05/14/dazo"
+      },
+      {
+        "date": "2015-10-07",
+        "event": "Announced it was winding up operations, less than a year after launch.",
+        "sourceUrl": "https://inc42.com/flash-feed/dazo-to-shutdown-operations"
+      }
+    ],
+    "currentStatus": "Shut down in October 2015. The founders said the team would work on a new product.",
+    "currentStatusAsOf": "2015-10",
+    "outcome": "failed",
+    "whyGrewOrFailed": "The CEO told Business Standard it was 'short on capital' while trying to expand to more cities, and said early food-tech players were 'forced to invest on building logistics'. Coverage also points to well-funded competitors (Swiggy, TinyOwl, FoodPanda) with 'more cash to burn', in a capital-intensive, discount-driven market during the 2015 food-tech funding slowdown.",
+    "goldStandard": {
+      "rating": "Failure",
+      "multiplier": 0,
+      "reason": "Dazo shut down in October 2015, about six months after its angel round and less than a year after launch (Business Standard, Inc42, OfficeChai, 7 October 2015). No acquisition or asset sale was reported, so angels most likely got no return."
+    },
+    "sources": [
+      {
+        "claim": "Founders, founding date and traction",
+        "url": "https://techcrunch.com/2015/05/14/dazo",
+        "publisher": "TechCrunch",
+        "publishedDate": "2015-05-14",
+        "quote": "Dazo was founded in October 2014 by Shashaank Shekhar Singhal and Monica Rastogi"
+      },
+      {
+        "claim": "Undisclosed funding in April; shutdown for lack of capital",
+        "url": "https://business-standard.com/article/companies/bengaluru-based-food-tech-startup-dazo-shuts-down-due-to-lack-of-funding-115100700721_1.html",
+        "publisher": "Business Standard",
+        "publishedDate": "2015-10-08",
+        "quote": "We were scaling up and were looking to get into more cities, but were short on capital."
+      },
+      {
+        "claim": "Pivot from internet kitchen to curated aggregator",
+        "url": "https://business-standard.com/article/companies/bengaluru-based-food-tech-startup-dazo-shuts-down-due-to-lack-of-funding-115100700721_1.html",
+        "publisher": "Business Standard",
+        "publishedDate": "2015-10-08",
+        "quote": "started as an online restaurant or internet-based kitchen and pivoted to an aggregator of select restaurants"
+      },
+      {
+        "claim": "Shutdown and investors",
+        "url": "https://inc42.com/flash-feed/dazo-to-shutdown-operations",
+        "publisher": "Inc42",
+        "publishedDate": "2015-10-07",
+        "quote": "As a team we've decided to move over this business and we'll be working on a new product."
+      },
+      {
+        "claim": "Competitors with deeper pockets",
+        "url": "https://officechai.com/news/dazo-shuts-down/",
+        "publisher": "OfficeChai",
+        "publishedDate": "2015-10-07",
+        "quote": "considerably deeper pockets and more cash to burn"
+      }
+    ],
+    "unverified": [
+      "Founder names are sometimes misreported. Dazo was founded by Shashaank Shekhar Singhal and Monica Rastogi, not Ananth Raghuraman (TechCrunch, May 2015).",
+      "'Raised over $235,000' was not found in any source checked. Business Standard, Inc42 and OfficeChai all call the amount undisclosed, and Crunchbase hides it. Treat the figure as unverified.",
+      "Founding year: TechCrunch says October 2014, not 2015. The public launch as Dazo was in 2015. Failory and Indie Hackers say 2015-2016, but 2015 news coverage dates the shutdown to October 2015.",
+      "No founder blog post titled 'why we shut down' was found. The only founder statements located are quotes given to Business Standard and Inc42.",
+      "The investor list is assembled from several articles. The individual amounts invested are not known."
+    ],
+    "country": "India",
+    "verifiedOn": "2026-12-13",
+    "sharkTankCheck": {
+      "queries": [
+        "\"Dazo\" OR \"Bite Club\" food delivery Bengaluru Gurgaon \"Shark Tank\""
+      ],
+      "checkedOn": "2026-12-17",
+      "appeared": "no",
+      "notes": "No result links Dazo (formerly Tapcibo) to any Shark Tank edition."
+    }
+  },
+  "game": {
+    "order": 3,
+    "inPlay": true,
+    "fictionalName": "Duo Dishes",
+    "fictionalFounders": [
+      {
+        "name": "Meera Iyer",
+        "role": "Co-founder and CEO",
+        "background": "Product manager who was tired of scrolling endless menus at lunch."
+      },
+      {
+        "name": "Tara Khanna",
+        "role": "Co-founder",
+        "background": "Runs restaurant partnerships and the curated menu."
+      }
+    ],
+    "aliases": [
+      "Dazo",
+      "Tapcibo"
+    ],
+    "era": "past",
+    "pitchYear": 2015,
+    "city": "Bengaluru",
+    "sector": "Food delivery",
+    "teaser": "A mobile-only food app with a deliberately short menu.",
+    "roundLabel": "Angel round · 2015",
+    "askLabel": "Undisclosed",
+    "equityLabel": "Not publicly reported",
+    "color": "#eb5757",
+    "emoji": "🍱",
+    "voice": {
+      "gender": "female",
+      "pitch": 1.15,
+      "rate": 1.06
+    },
+    "plateSector": "Commerce",
+    "ask": [
+      0,
+      0
+    ],
+    "pitch": {
+      "hook": "Lunch in two taps. Only the best two dishes, every time.",
+      "cards": [
+        {
+          "key": "name",
+          "value": "Duo Dishes · Bengaluru, 2015",
+          "say": "Hi! We’re the team behind Duo Dishes, from Bengaluru."
+        },
+        {
+          "key": "problem",
+          "value": "Endless menus, late deliveries",
+          "say": "Office lunch means endless menus and late deliveries."
+        },
+        {
+          "key": "solution",
+          "value": "Curated: two dishes per restaurant",
+          "say": "We pick top restaurants, just two dishes each, and deliver ourselves."
+        },
+        {
+          "key": "audience",
+          "value": "Bengaluru office workers",
+          "say": "Made for busy office workers in Bengaluru."
+        },
+        {
+          "key": "model",
+          "value": "Share of every order",
+          "say": "Restaurants get a share of each order. We keep the rest."
+        },
+        {
+          "key": "market",
+          "value": "Big apps sell choice, we sell a quick pick",
+          "say": "Big apps offer endless choice. We offer the best few."
+        },
+        {
+          "key": "usp",
+          "value": "75% of orders from repeat users",
+          "say": "Three in four orders come from people who come back.",
+          "note": "TechCrunch, May 2015: about 250 meals a day."
+        },
+        {
+          "key": "ask",
+          "value": "Angel round · amount not made public",
+          "say": "We’re raising an angel round to grow.",
+          "note": "The amount was never made public. A $235,000 figure could not be confirmed."
+        }
+      ],
+      "close": "Lunch should be the easiest decision of your day. Thank you!"
+    },
+    "table": {
+      "problem": "Office workers face too many food choices and unreliable delivery times.",
+      "traction": "About 250 meals a day and 2,000+ customers in Bengaluru; 75% of orders from repeat users (May 2015).",
+      "risk": "Food delivery is crowded with better-funded rivals, and running last-mile delivery uses a lot of cash.",
+      "terms": [
+        "Burn rate",
+        "Unit economics",
+        "Runway"
+      ],
+      "evidence": "About 250 meals a day, 2,000+ customers and 75% of orders from repeat users (TechCrunch, May 2015). Duo Dishes handled its own last-mile delivery. FoodPanda and Zomato were competing for the same customers.",
+      "reasons": [
+        "Restaurants handled delivery, so Duo Dishes had almost no delivery costs.",
+        "Repeat users showed demand, but volume was small against well-funded rivals.",
+        "It listed more restaurants than any competitor."
+      ],
+      "supported": 1,
+      "feedback": "Repeat use was real, but 250 meals a day is small next to rivals with far more capital, and Duo Dishes paid for its own delivery.",
+      "business": "The restaurant gets a share of every order. We keep the rest for curation and delivery."
+    },
+    "character": {
+      "id": "founder-dazo",
+      "image": "founding/founders/dazo.webp",
+      "look": {
+        "skin": "#a8704a",
+        "hair": "#120c0a",
+        "hairStyle": "long",
+        "outfit": "#7a2e3a",
+        "outfitAccent": "#f6e7c8",
+        "trousers": "#262a33",
+        "accessory": "roundGlasses",
+        "height": 0.96
+      },
+      "artStatus": "legacy: licence unverified, to be replaced"
+    },
+    "answers": {
+      "market": {
+        "say": "Bengaluru’s office workers order lunch every day, and they are tired of scrolling through endless menus.",
+        "note": "Not publicly reported for this pitch: a market-size figure. Treat it as unknown, and price that risk in."
+      },
+      "revenue": {
+        "say": "Restaurants get a share of each order, and we keep the rest for curation and delivery. Most meals cost about a hundred to a hundred and twenty rupees.",
+        "note": "About $1.50–1.90 a meal (TechCrunch). Revenue and margin per order were not reported."
+      },
+      "customers": {
+        "say": "We serve about two hundred and fifty meals a day to over two thousand customers, and three in four orders come from people who come back.",
+        "note": "TechCrunch, May 2015."
+      },
+      "moat": {
+        "say": "Big apps sell choice. We sell a quick, curated pick, two dishes per restaurant.",
+        "note": "Rivals included FoodPanda, Just Eat and Zomato, all with far more funding."
+      },
+      "team": {
+        "say": "We are Meera Iyer and Tara Khanna. We started as an online kitchen and moved to curating restaurants.",
+        "note": "Prior track record was not in the sources checked."
+      },
+      "runway": {
+        "say": "We run our own last-mile delivery and want to launch in seven more cities.",
+        "note": "Not publicly reported for this pitch: burn rate and runway. Treat it as unknown, and price that risk in. Running delivery in eight cities is costly."
+      },
+      "valuation": {
+        "say": "We raised an angel round from tech leaders including Rajan Anandan of Google India.",
+        "note": "Not publicly reported for this pitch: round size and valuation. Treat it as unknown, and price that risk in."
+      },
+      "exit": {
+        "say": "The risk is that food delivery is crowded with rivals who have deeper pockets, and our own delivery uses a lot of cash.",
+        "note": "No exit route was promised."
+      }
+    },
+    "dealChecks": [
+      {
+        "term": "Unit economics",
+        "prompt": "Suppose Duo Dishes keeps ₹30 of each order and spends ₹40 delivering it. What happens on every order?",
+        "options": [
+          "It makes ₹70",
+          "It loses ₹10",
+          "It makes ₹10"
+        ],
+        "answer": 1,
+        "explanation": "₹30 − ₹40 = −₹10. These numbers are made up for practice; Duo Dishes’s real margins were not reported. Selling more of a loss-making order burns cash faster."
+      },
+      {
+        "term": "Runway",
+        "prompt": "Duo Dishes runs its own delivery riders and wants to open in 7 more cities. Which number must an angel ask for first?",
+        "options": [
+          "The price of a meal",
+          "Monthly burn and months of runway",
+          "Dishes per restaurant"
+        ],
+        "answer": 1,
+        "explanation": "Running delivery in eight cities is costly, and Duo Dishes’s burn and runway were never reported. Without them you can’t tell whether this round lasts six months or two years."
+      },
+      {
+        "term": "Traction",
+        "prompt": "Duo Dishes says 3 in 4 of its orders come from customers who come back. Why does an angel care?",
+        "options": [
+          "Repeat buyers show real demand and cost less to win again",
+          "It proves Duo Dishes is profitable",
+          "It shows the market is huge"
+        ],
+        "answer": 0,
+        "explanation": "Repeat orders are strong evidence that people want the product (TechCrunch, May 2015). They say nothing about profit or market size."
+      }
+    ]
+  }
+}

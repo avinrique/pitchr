@@ -1,0 +1,263 @@
+{
+  "id": "tagz-foods",
+  "real": {
+    "id": "tagz-foods",
+    "name": "TagZ Foods",
+    "legalName": null,
+    "city": "Bengaluru",
+    "foundedYear": 2019,
+    "founders": [
+      "Anish Basu Roy",
+      "Sagar Bhalotia"
+    ],
+    "sector": "FMCG / better-for-you snacks (popped potato chips)",
+    "roundType": "shark-tank",
+    "season": 1,
+    "episode": 2,
+    "airDate": null,
+    "askText": "Rs 70 lakh for 1% equity (implied valuation Rs 70 crore)",
+    "askAmountINR": 7000000,
+    "askEquityPct": 1,
+    "dealText": "Rs 70 lakh for 2.75% equity from Ashneer Grover (implied post-money about Rs 25.5 crore)",
+    "dealAmountINR": 7000000,
+    "dealEquityPct": 2.75,
+    "dealStructureNote": "Pure equity; no debt or royalty reported. Other offers on air reportedly included Namita Thapar (with Aman Gupta, per one source) at Rs 70 lakh for 4%; Koimoi reports a Grover offer of Rs 70 lakh for 3.5% before the final terms. Namita Thapar invested separately after the show (amount undisclosed). One secondary site (ScoopWhoop) says Rs 75 lakh, which conflicts with the other sources.",
+    "investors": [
+      "Ashneer Grover",
+      "Namita Thapar (post-show, separate investment, amount undisclosed)"
+    ],
+    "dealClosedAfterShow": true,
+    "dealClosedNote": "Ashneer Grover listed TagZ as his largest Shark Tank S1 investment when disclosing Rs 2.95 crore across 11 deals (NewsBytes, July 2023). Business Today (Jan 2022) reported that Grover wrote a cheque and Namita Thapar invested after the show.",
+    "problem": "Founder Anish Basu Roy saw that Indian snacking offered 'limited options except for a few brands selling drab products at premium prices', and that mainstream chips are fried and high in fat.",
+    "product": "Popped (not fried or baked) potato chips with about 50% less fat, pitched as the first such brand made in India; also gourmet dips and bar snacks. Later added cookies, corn puffs and bhujia.",
+    "businessModel": "Omnichannel D2C snack brand. At pitch, about 60% of sales came from online (own site, Amazon) plus about 2,000 stores, mostly in Bengaluru. By 2024 about 70% of sales came from offline general trade, plus quick commerce and DMart.",
+    "tractionAtPitch": "Per Startup Hyderabad (secondary): about 35 lakh packets sold in 2019-2021, 2020 revenue Rs 1.25 crore, 60% online, 2,000+ stores. Business Today (Jan 2022): '40 lakh units' sold to date. A Substack newsletter claims 'northwards of Rs 7 crores' annual revenue before the deal, which conflicts and is unverified. Margins: not found.",
+    "competitionAtPitch": "Large incumbent chip brands and premium imported snacks; no specific competitor discussion from the pitch was found in reliable sources.",
+    "milestones": [
+      {
+        "date": "2020",
+        "event": "USD 1.2 million seed from angel investors",
+        "sourceUrl": "https://www.businesstoday.in/amp/entrepreneurship/news/story/shark-tank-fame-start-up-tagz-foods-raises-funds-again-380888-2023-05-11"
+      },
+      {
+        "date": "2021-12 / 2022-01",
+        "event": "Shark Tank India S1 deal with Ashneer Grover; Namita Thapar invests after the show",
+        "sourceUrl": "https://www.businesstoday.in/latest/corporate/story/namita-thapar-ashneer-grover-invest-in-this-snacking-brand-320583-2022-01-27"
+      },
+      {
+        "date": "2023-05-11",
+        "event": "USD 2 million pre-Series A led by 9 Unicorns, with Dexter Angels, Agility Ventures, Venture Catalysts, Klub, Indifi and Rannvijay Singha",
+        "sourceUrl": "https://www.businesstoday.in/amp/entrepreneurship/news/story/shark-tank-fame-start-up-tagz-foods-raises-funds-again-380888-2023-05-11"
+      },
+      {
+        "date": "2023",
+        "event": "Shikhar Dhawan invests (undisclosed) and becomes brand ambassador",
+        "sourceUrl": "https://inc42.com/startups/tagz-foods-offers-better-snacking-without-compromising-taste/"
+      },
+      {
+        "date": "FY23",
+        "event": "Operating revenue Rs 9.6 crore, net loss Rs 10.7 crore",
+        "sourceUrl": "https://inc42.com/buzz/exclusive-reliance-to-acquire-tagz-foods-for-inr-28-cr-in-a-fire-sale"
+      },
+      {
+        "date": "2024 (mid)",
+        "event": "Production reportedly halted; products off e-commerce and retail shelves; employees left",
+        "sourceUrl": "https://inc42.com/buzz/exclusive-reliance-to-acquire-tagz-foods-for-inr-28-cr-in-a-fire-sale"
+      },
+      {
+        "date": "2024-11-13",
+        "event": "Reliance Consumer Products (Reliance Retail) to acquire TagZ for about Rs 28 crore in a reported distress sale, per a regulatory filing",
+        "sourceUrl": "https://inc42.com/buzz/exclusive-reliance-to-acquire-tagz-foods-for-inr-28-cr-in-a-fire-sale"
+      }
+    ],
+    "currentStatus": "Acquired by Reliance Consumer Products (Reliance Retail subsidiary) for about Rs 28 crore in a reported distress or fire sale, announced November 2024. Before the sale, production had reportedly halted and products had left shelves. No independent post-acquisition report on the brand's status was found.",
+    "currentStatusAsOf": "2024-11-18",
+    "outcome": "failed",
+    "whyGrewOrFailed": "Strong early buzz and funding (about USD 3.2 million in total) but the business struggled to scale profitably: FY23 net loss (Rs 10.7 crore) exceeded operating revenue (Rs 9.6 crore). Unnamed sources told Inc42 the company 'halted production a few months ago as it was struggling to scale its business', leading to a distress sale to Reliance.",
+    "goldStandard": {
+      "rating": "Uncertain",
+      "multiplier": 1,
+      "reason": "Ashneer Grover's deal valued TagZ at about Rs 25.5 crore post-money (Rs 70 lakh for 2.75%; Startup Hyderabad, SharkTankTalks; deal closure supported by Grover's own disclosure via NewsBytes). Reliance agreed to buy the company for about Rs 28 crore in what Inc42 called a distress sale (Nov 2024), after a USD 2 million round that diluted earlier holders at an undisclosed valuation. The headline price is close to the Shark Tank valuation, so after dilution the shark most likely recovered about his money or a little less. Payout terms are not public. The operating business failed, but a total loss (0x) is not supported by the evidence, so the conservative rating is Uncertain (about 1x at best)."
+    },
+    "sources": [
+      {
+        "claim": "Founders Anish Basu Roy and Sagar Bhalotia; Bengaluru; 2019; Grover and Thapar invested",
+        "url": "https://www.businesstoday.in/latest/corporate/story/namita-thapar-ashneer-grover-invest-in-this-snacking-brand-320583-2022-01-27",
+        "publisher": "Business Today",
+        "publishedDate": "2022-01-27",
+        "quote": "the first brand in India to manufacture popped potato chips with 50 per cent less fat"
+      },
+      {
+        "claim": "Ask Rs 70 lakh for 1%; deal Rs 70 lakh for 2.75% with Ashneer Grover; 2020 revenue Rs 1.25 crore",
+        "url": "https://startuphyderabad.com/?p=29599",
+        "publisher": "Startup Hyderabad (secondary blog)",
+        "publishedDate": "2022-04-03",
+        "quote": "wanted the money to expand into more international territories"
+      },
+      {
+        "claim": "Episode S1 E2; deal 2.75% for Rs 70 lakh",
+        "url": "https://sharktanktalks.com/?p=217",
+        "publisher": "SharkTankTalks (secondary fan site)",
+        "publishedDate": "2024-09-02",
+        "quote": "Ashneer Grover ultimately closed the deal, investing ₹70 lakhs for a 2.75% equity stake in the company."
+      },
+      {
+        "claim": "Namita invested after the show; Grover offered 3.5% at one stage",
+        "url": "https://koimoi.com/television/shark-tank-indias-namitha-thapar-reveals-losing-investment-opportunity-in-a-brand-due-to-ashneer-grover-i-lost-out-but",
+        "publisher": "Koimoi",
+        "publishedDate": "2022-04-03",
+        "quote": "got in touch with them and invested in them"
+      },
+      {
+        "claim": "Grover's S1 investments; TagZ his largest",
+        "url": "https://www.newsbytesapp.com/news/business/ashneer-grover-shares-his-shark-tank-investment-details/story",
+        "publisher": "NewsBytes",
+        "publishedDate": "2023-07-19",
+        "quote": "I, Ashneer Grover, invested ₹2.95 crores | 11 deals in Shark Tank Season 1"
+      },
+      {
+        "claim": "USD 2M pre-Series A, May 2023",
+        "url": "https://www.businesstoday.in/amp/entrepreneurship/news/story/shark-tank-fame-start-up-tagz-foods-raises-funds-again-380888-2023-05-11",
+        "publisher": "Business Today",
+        "publishedDate": "2023-05-11",
+        "quote": "I love the fact that TagZ as a snack brand revolves around travel, sports and outdoors."
+      },
+      {
+        "claim": "Problem statement; 70% offline; 2x revenue growth FY23",
+        "url": "https://inc42.com/startups/tagz-foods-offers-better-snacking-without-compromising-taste/",
+        "publisher": "Inc42",
+        "publishedDate": "2024-02-29",
+        "quote": "limited options except for a few brands selling drab products at premium prices"
+      },
+      {
+        "claim": "Reliance acquisition Rs 28 crore; FY23 revenue Rs 9.6 crore, loss Rs 10.7 crore; production halted",
+        "url": "https://inc42.com/buzz/exclusive-reliance-to-acquire-tagz-foods-for-inr-28-cr-in-a-fire-sale",
+        "publisher": "Inc42",
+        "publishedDate": "2024-11-13",
+        "quote": "halted production a few months ago as it was struggling to scale its business"
+      },
+      {
+        "claim": "Acquisition reported; distress sale",
+        "url": "https://indianstartupnews.com/news/reliance-to-acquire-shark-tank-india-featured-tagz-foods-for-rs-28-crore-report-7586262",
+        "publisher": "Indian Startup News",
+        "publishedDate": "2024-11-16",
+        "quote": "could alter post due diligence"
+      }
+    ],
+    "unverified": [
+      "Sometimes reported as 'founders Anish Basu Roy and Saurabh Bhatia'. Correction: the co-founder is Sagar Bhalotia, not Saurabh Bhatia.",
+      "The terms 'Rs 70 lakh for 2.75%, Season 1, Ashneer Grover' match the secondary sources (Startup Hyderabad, SharkTankTalks, a Substack newsletter). Tier-1 outlets (Business Today) confirm Grover invested but did not state the terms. ScoopWhoop says Rs 75 lakh.",
+      "Episode number (2) comes only from a fan site; air date not found (if it is Episode 2, it would be 21 Dec 2021 by schedule, but that is inference).",
+      "Sales at pitch conflict: Rs 1.25 crore in 2020 (Startup Hyderabad) vs 'northwards of Rs 7 crores' annual (Substack). Neither is a tier-1 source.",
+      "Legal entity name not confirmed.",
+      "Whether the Reliance deal closed at exactly Rs 28 crore, and what earlier shareholders received, are not public.",
+      "Status of the TagZ brand after the acquisition (2025-2026): no reliable report found."
+    ],
+    "country": "India"
+  },
+  "game": {
+    "pitchName": "TagZ Foods",
+    "era": "current",
+    "pitchYear": 2021,
+    "city": "Bengaluru",
+    "sector": "Snacks",
+    "teaser": "Chips that are popped, not fried.",
+    "roundLabel": "Investor pitch · 2021",
+    "askLabel": "₹70 lakh",
+    "equityLabel": "1%",
+    "color": "#2d9cdb",
+    "emoji": "🥔",
+    "character": {
+      "skin": "#9a6645",
+      "hair": "#0f0b09",
+      "hairStyle": "short",
+      "outfit": "#1f6f9f",
+      "outfitAccent": "#ffffff",
+      "trousers": "#2b2b2b",
+      "accessory": "glasses",
+      "height": 1
+    },
+    "voice": {
+      "gender": "male",
+      "pitch": 0.85,
+      "rate": 1
+    },
+    "plateSector": "Food",
+    "ask": [
+      7000000,
+      693000000
+    ],
+    "pitch": {
+      "hook": "Chips that are popped, not fried. Same crunch, half the fat!",
+      "cards": [
+        {
+          "key": "name",
+          "value": "TagZ Foods · Bengaluru",
+          "say": "We’re the team behind TagZ Foods, from Bengaluru."
+        },
+        {
+          "key": "problem",
+          "value": "Chips are fried and full of fat",
+          "say": "Most chips are fried and full of fat."
+        },
+        {
+          "key": "solution",
+          "value": "Popped potato chips",
+          "say": "We pop our chips, with about half the fat."
+        },
+        {
+          "key": "audience",
+          "value": "Health-aware snackers",
+          "say": "For snackers who care what they eat."
+        },
+        {
+          "key": "model",
+          "value": "Online plus ~2,000 stores",
+          "say": "We sell online and in about two thousand stores.",
+          "note": "From a secondary source (Startup Hyderabad)."
+        },
+        {
+          "key": "market",
+          "value": "Few good snack brands at fair prices",
+          "say": "Snacking has few good brands at fair prices."
+        },
+        {
+          "key": "usp",
+          "value": "India’s first popped chips",
+          "say": "We believe we’re India’s first popped chips brand.",
+          "note": "Company’s own claim."
+        },
+        {
+          "key": "ask",
+          "value": "₹70 lakh for 1%",
+          "say": "We’re asking seventy lakh rupees for one percent.",
+          "note": "Ask terms come from secondary sources only."
+        }
+      ],
+      "close": "Snack better, without giving up the crunch. Thank you!"
+    },
+    "table": {
+      "problem": "Indian snacking offers few options beyond fried, high-fat chips at premium prices.",
+      "traction": "Around 40 lakh units sold; about 60% of sales online and roughly 2,000 stores, mostly in Bengaluru.",
+      "risk": "The ask implies a ₹70 crore valuation, high for a young snack brand up against large incumbents.",
+      "terms": [
+        "Valuation",
+        "Pre-money",
+        "Dilution"
+      ],
+      "evidence": "Around 40 lakh units sold (Business Today, Jan 2022), with about 60% of sales online. The ask of ₹70 lakh for 1% values the company at ₹70 crore.",
+      "reasons": [
+        "It was already the market leader in chips.",
+        "The ₹70 crore valuation asked for was ahead of what sales had shown.",
+        "It had no online sales yet."
+      ],
+      "supported": 1,
+      "feedback": "Units sold showed interest, but the valuation in the ask was far ahead of the evidence, which is why the final deal priced it much lower.",
+      "business": "About sixty percent of our sales are online, through our website and Amazon, and we are in about two thousand stores."
+    }
+  },
+  "exclusion": {
+    "reason": "Appeared on Shark Tank India Season 1",
+    "checkedOn": "2026-12-17"
+  }
+}

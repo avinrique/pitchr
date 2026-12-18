@@ -1,0 +1,429 @@
+{
+  "id": "quibi",
+  "real": {
+    "id": "quibi",
+    "name": "Quibi",
+    "legalName": "Not publicly disclosed (operated as NewTV before October 2018)",
+    "country": "United States",
+    "city": "Not verified (Wikipedia: Los Angeles)",
+    "foundedYear": 2018,
+    "founders": [
+      "Jeffrey Katzenberg",
+      "Meg Whitman"
+    ],
+    "sector": "Mobile video streaming",
+    "roundType": "seed",
+    "roundTitle": "First funding round (as NewTV)",
+    "roundDate": "2018-08-07",
+    "roundAmountText": "$1 billion",
+    "investors": [
+      "21st Century Fox",
+      "Disney",
+      "Entertainment One",
+      "ITV",
+      "Lionsgate",
+      "MGM",
+      "NBCUniversal",
+      "Sony Pictures",
+      "Viacom",
+      "WarnerMedia",
+      "Alibaba",
+      "Goldman Sachs",
+      "JPMorgan Chase",
+      "Liberty Global",
+      "Madrone Capital"
+    ],
+    "problem": "Billions of people watch short video on phones, but no platform had made premium short-form shows pay other than through advertising.",
+    "product": "A mobile-first service of premium original short series, episodes of 10 minutes or less, designed for phones.",
+    "businessModel": "Planned ad-supported and ad-free subscription tiers; prices not announced in August 2018. Launched in April 2020 at $4.99 a month with ads.",
+    "tractionAtPitch": "Pre-launch: no users or revenue. Launch targeted for late 2019.",
+    "competitionAtPitch": "Facebook and YouTube (free short video); Netflix, HBO and Hulu (paid streaming).",
+    "milestones": [
+      {
+        "date": "2018-10-10",
+        "event": "NewTV renamed Quibi ('quick bites').",
+        "sourceUrl": "https://fortune.com/2018/10/10/quibi-newtv-katzenberg-whitman/"
+      },
+      {
+        "date": "2020-03-04",
+        "event": "Closed a $750M second round; $1.75B raised in total; valuation not disclosed.",
+        "sourceUrl": "https://techcrunch.com/2020/03/04/quibi-closes-on-750-million-as-its-date-with-destiny-approaches"
+      },
+      {
+        "date": "2020-04-06",
+        "event": "Launched at $4.99 a month with ads after a 90-day free trial.",
+        "sourceUrl": "https://techcrunch.com/2020/10/23/the-short-strange-life-of-quibi"
+      },
+      {
+        "date": "2020-10-21",
+        "event": "Founders' open letter announced the business was winding down.",
+        "sourceUrl": "https://www.yahoo.com/news/quibi-reveals-why-failed-somber-222124437.html"
+      },
+      {
+        "date": "2020-12-01",
+        "event": "Streaming ended ('on or about December 1, 2020').",
+        "sourceUrl": "https://techcrunch.com/2020/10/23/the-short-strange-life-of-quibi"
+      },
+      {
+        "date": "2021-01-08",
+        "event": "Roku acquired exclusive distribution rights to Quibi's programmes; terms undisclosed.",
+        "sourceUrl": "https://www.pbs.org/newshour/arts/roku-buys-library-of-the-short-lived-streaming-service-quibi"
+      }
+    ],
+    "currentStatus": "Shut down: streaming ended around 1 December 2020 and the content library was sold to Roku in January 2021.",
+    "currentStatusAsOf": "2021-01-08",
+    "outcome": "failed",
+    "whyGrewOrFailed": "It launched in April 2020 and announced its wind-down six months later. The founders wrote that either the idea was not strong enough for a standalone service or the timing was wrong, and suspected both; one founder blamed the pandemic. Reported factors include a mobile-only launch, no free tier and weak conversion: about 500,000 paying subscribers against a 7 million first-year projection.",
+    "goldStandard": {
+      "rating": "Failure",
+      "multiplier": 0,
+      "reason": "Shut down about six months after launch, having raised $1.75 billion; about $350 million was reportedly left to return to shareholders."
+    },
+    "sources": [
+      {
+        "claim": "$1B first round as NewTV, investor list, mobile-first short series",
+        "url": "https://techcrunch.com/2018/08/08/jeffrey-katzenbergs-mobile-video-startup-newtv-closes-on-1-billion/",
+        "publisher": "TechCrunch",
+        "publishedDate": "2018-08-08",
+        "quote": "has closed on a billion in new funding"
+      },
+      {
+        "claim": "2018 product, problem framing, competitors, launch target, team backgrounds",
+        "url": "https://phys.org/news/2018-08-tv-for-phone-start-up-1bn-hollywood.html",
+        "publisher": "AFP via phys.org",
+        "publishedDate": "2018-08-07",
+        "quote": "'bite-sized' formats of 10 minutes or less"
+      },
+      {
+        "claim": "2018 competition and launch timing",
+        "url": "https://www.engadget.com/2018-08-09-media-giants-invest-1-billion-newtv.html",
+        "publisher": "Engadget",
+        "publishedDate": "2018-08-09",
+        "quote": "premium lineup of original short-form series of 10-minute-long episodes"
+      },
+      {
+        "claim": "Rename to Quibi; licensing model",
+        "url": "https://fortune.com/2018/10/10/quibi-newtv-katzenberg-whitman/",
+        "publisher": "Fortune",
+        "publishedDate": "2018-10-10",
+        "quote": "Episodes will run around 10 minutes."
+      },
+      {
+        "claim": "$750M second round; $1.75B total; valuation not disclosed",
+        "url": "https://techcrunch.com/2020/03/04/quibi-closes-on-750-million-as-its-date-with-destiny-approaches",
+        "publisher": "TechCrunch",
+        "publishedDate": "2020-03-04",
+        "quote": "To date, Quibi has raised $1.75 billion."
+      },
+      {
+        "claim": "Wind-down open letter",
+        "url": "https://www.yahoo.com/news/quibi-reveals-why-failed-somber-222124437.html",
+        "publisher": "Business Insider (via Yahoo News)",
+        "publishedDate": "2020-10-21",
+        "quote": "winding down the business and looking to sell its content and technology assets"
+      },
+      {
+        "claim": "$350M to return; failed sale attempts; 7M/$250M projection",
+        "url": "https://techcrunch.com/2020/10/21/quibi-is-dead",
+        "publisher": "TechCrunch",
+        "publishedDate": "2020-10-21",
+        "quote": "Quibi will have $350 million left to return to shareholders"
+      },
+      {
+        "claim": "Reasons for failure; ~500K subscribers",
+        "url": "https://www.nbcnews.com/business/business-news/look-why-quibi-failed-so-soon-after-launching-n1244312",
+        "publisher": "NBC News",
+        "publishedDate": "2020-10-22",
+        "quote": "product market fit was wrong"
+      },
+      {
+        "claim": "Founders' reasons quoted",
+        "url": "https://www.cbsnews.com/news/quibi-shutting-down",
+        "publisher": "CBS News",
+        "publishedDate": "2020-10-22",
+        "quote": "we suspect it's been a combination of the two"
+      },
+      {
+        "claim": "Launch date, pricing, end of streaming",
+        "url": "https://techcrunch.com/2020/10/23/the-short-strange-life-of-quibi",
+        "publisher": "TechCrunch",
+        "publishedDate": "2020-10-23",
+        "quote": "We anticipate that the service will end streaming on or about December 1, 2020."
+      },
+      {
+        "claim": "Roku deal, terms undisclosed",
+        "url": "https://www.pbs.org/newshour/arts/roku-buys-library-of-the-short-lived-streaming-service-quibi",
+        "publisher": "PBS NewsHour (AP)",
+        "publishedDate": "2021-01-08",
+        "quote": "Financial terms were undisclosed Friday."
+      }
+    ],
+    "unverified": [
+      "Founding month (August 2018) and Los Angeles headquarters (Wikipedia only).",
+      "Roku price under $100M (Wikipedia citing WSJ; not read).",
+      "Founders' open letter read via Business Insider and CBS, not the original (Medium returned 403)."
+    ],
+    "conflicts": [
+      {
+        "field": "totalFunding",
+        "values": [
+          "$1.75B (TechCrunch 2020-03-04, PBS, NBC)",
+          "'nearly $2 billion' (TechCrunch 2020-10-21)"
+        ]
+      },
+      {
+        "field": "2018 round leads",
+        "values": [
+          "'led by strategic partners' Goldman Sachs, JPMorgan, Liberty Global, Madrone (TechCrunch)",
+          "Disney, 21st Century Fox and Warner Bros 'led' (Engadget)"
+        ]
+      },
+      {
+        "field": "active users",
+        "values": [
+          "1.3M (NBC; TechCrunch 2020-10-23)",
+          "1.5M (TechCrunch 2020-10-21)"
+        ]
+      },
+      {
+        "field": "third-party installs",
+        "values": [
+          "2.6M first month (NBC citing Sensor Tower)",
+          "2.9M (TechCrunch citing Sensor Tower)",
+          "9.6M (CBS citing Sensor Tower)"
+        ]
+      }
+    ],
+    "dueDiligence": {
+      "ask": "$1B (verified)",
+      "equityOffered": "Not publicly disclosed",
+      "preMoney": "Not publicly disclosed",
+      "postMoney": "Not publicly disclosed",
+      "capTable": "Investor names verified; stakes not disclosed",
+      "cac": "Not publicly disclosed",
+      "ltv": "Not publicly disclosed",
+      "grossMargin": "Not publicly disclosed",
+      "burnRate": "Not publicly disclosed (about $1B reportedly spent by late 2020; not company-confirmed)",
+      "runway": "Not publicly disclosed",
+      "tam": "Not publicly disclosed (founder cited 2 billion people watching an hour of phone video a day)",
+      "sam": "Not publicly disclosed",
+      "som": "Not publicly disclosed",
+      "retention": "Not publicly disclosed",
+      "risks": [
+        "Analysis: free short video already widely available",
+        "Analysis: crowded paid streaming market",
+        "Analysis: no product to test demand before spending",
+        "Verified (later): patent litigation over its rotating-video technology"
+      ],
+      "exitOptions": [
+        "Verified (later): sale attempts to Apple, Facebook and WarnerMedia failed",
+        "Verified (later): library sold to Roku; cash returned to shareholders"
+      ]
+    },
+    "verifiedOn": "2026-12-17",
+    "sharkTankCheck": {
+      "appeared": "no",
+      "checkedOn": "2026-12-17",
+      "queries": [
+        "Quibi Shark Tank",
+        "\"Quibi\" \"Shark Tank\" Mark Cuban OR Kevin O'Leary investor",
+        "Quibi \"Dragons' Den\" OR \"Lions' Den\" OR \"Die Höhle der Löwen\" pitch"
+      ],
+      "notes": "No pitch on any Shark Tank, Dragons' Den or Die Höhle der Löwen edition found. Indirect links only: a Shark appeared on a 2020 conference panel discussing Quibi (commentary, not investment)."
+    }
+  },
+  "game": {
+    "order": 6,
+    "inPlay": true,
+    "fictionalName": "Shortcut TV",
+    "fictionalFounders": [
+      {
+        "name": "Martin Greer",
+        "role": "Founder and head of content",
+        "background": "Veteran film-studio chief who has run major animation and movie studios."
+      },
+      {
+        "name": "Diane Holloway",
+        "role": "CEO",
+        "background": "Former CEO of two large technology companies."
+      }
+    ],
+    "aliases": [
+      "Quibi",
+      "NewTV",
+      "WndrCo"
+    ],
+    "era": "past",
+    "pitchYear": 2018,
+    "city": "United States",
+    "sector": "Mobile video streaming",
+    "plateSector": "Creator tools",
+    "teaser": "Studio-quality shows in short episodes, made only for phones.",
+    "roundLabel": "First round · 2018",
+    "askLabel": "$1 billion",
+    "equityLabel": "Not publicly reported",
+    "color": "#7c4dff",
+    "emoji": "📱",
+    "voice": {
+      "gender": "female",
+      "pitch": 1.05,
+      "rate": 1.02
+    },
+    "ask": [
+      0,
+      0
+    ],
+    "pitch": {
+      "hook": "Hollywood-quality shows, made for your phone, ten minutes or less.",
+      "cards": [
+        {
+          "key": "name",
+          "value": "Shortcut TV · USA, 2018",
+          "say": "We’re the team behind Shortcut TV."
+        },
+        {
+          "key": "problem",
+          "value": "Short phone video only earns from ads",
+          "say": "Phone video is huge, but short shows only make money from ads."
+        },
+        {
+          "key": "solution",
+          "value": "Premium short series, built for mobile",
+          "say": "Studio-quality series, in episodes of ten minutes or less."
+        },
+        {
+          "key": "audience",
+          "value": "People who watch video on their phones",
+          "say": "Two billion people watch an hour of phone video a day.",
+          "note": "Founder’s claim, 2018."
+        },
+        {
+          "key": "model",
+          "value": "Subscription, with or without ads",
+          "say": "Subscribe with ads, or pay a little more to skip them.",
+          "note": "Prices were not announced in 2018."
+        },
+        {
+          "key": "market",
+          "value": "Up against YouTube, Facebook, Netflix",
+          "say": "We compete with YouTube, Facebook and Netflix for every spare minute."
+        },
+        {
+          "key": "usp",
+          "value": "Top studio talent and studio backers",
+          "say": "We bring top studio talent, and the big studios are backing us."
+        },
+        {
+          "key": "ask",
+          "value": "$1 billion · first round",
+          "say": "We’re raising one billion dollars before we launch.",
+          "note": "Valuation and stake were not reported."
+        }
+      ],
+      "close": "Let’s make the best ten minutes of everyone’s day. Thank you!"
+    },
+    "table": {
+      "problem": "Short phone video is enormously popular, but premium short-form shows had no paid home; free platforms earn only from ads.",
+      "traction": "Pre-launch: no product, users or revenue yet. Launch planned for late 2019. Backed by major studios, Alibaba and large banks.",
+      "risk": "Free short video already exists on YouTube and Facebook, and paid streaming is crowded. People must pay for a format they already get free.",
+      "terms": [
+        "Valuation",
+        "Traction",
+        "Moat"
+      ],
+      "evidence": "In August 2018 the company had no product or users, and launch was planned for late 2019. It raised $1 billion from studios including Disney, NBCUniversal and Sony, plus Alibaba and major banks.",
+      "reasons": [
+        "It already had millions of paying subscribers.",
+        "Big backers and talent, but no evidence yet that people would pay for short phone shows.",
+        "It had no competitors in mobile video."
+      ],
+      "supported": 1,
+      "feedback": "Money and talent were never the question. The untested part was whether viewers would pay for short shows when free video was everywhere.",
+      "business": "Viewers subscribe, with a cheaper tier that carries ads."
+    },
+    "character": {
+      "id": "founder-quibi",
+      "image": "founding/founders/get-a-whey.webp",
+      "look": {
+        "skin": "#e0b48c",
+        "hair": "#2a1d14",
+        "hairStyle": "bun",
+        "outfit": "#4a2d7a",
+        "outfitAccent": "#f2efe8",
+        "trousers": "#e8e2d0",
+        "accessory": "earrings",
+        "height": 0.98
+      },
+      "artStatus": "temporary: shares another founder's image until the character pipeline generates its own"
+    },
+    "answers": {
+      "market": {
+        "say": "Two billion people spend an hour a day watching video on their phones. Nobody has made premium short shows pay except through ads.",
+        "note": "Founder’s claim (AFP, Aug 2018). Not publicly reported for this pitch: a market-size figure. Treat it as unknown, and price that risk in."
+      },
+      "revenue": {
+        "say": "We have no revenue yet. We will launch next year with an ad-supported tier and an ad-free tier.",
+        "note": "Pre-launch in Aug 2018. Prices were not announced."
+      },
+      "customers": {
+        "say": "We will win viewers with stars and studio-quality shows built for the phone.",
+        "note": "Pre-launch: no users, retention or acquisition-cost data existed."
+      },
+      "moat": {
+        "say": "Our backers are the biggest studios in the world, and our shows are made only for phones.",
+        "note": "YouTube and Facebook already offered free short video; Netflix, HBO and Hulu competed for paid viewers."
+      },
+      "team": {
+        "say": "Our founder ran some of the biggest film studios in the world. Our CEO ran two of the largest technology companies.",
+        "note": "AFP, Aug 2018. Strong track records, though neither had built a mobile subscription service."
+      },
+      "runway": {
+        "say": "This billion dollars funds our shows and our launch.",
+        "note": "Not publicly reported for this pitch: burn rate and runway. Treat it as unknown, and price that risk in."
+      },
+      "valuation": {
+        "say": "We are raising one billion dollars.",
+        "note": "Valuation and stake were not reported. On a round this size, a 10× return needs a company worth many tens of billions."
+      },
+      "exit": {
+        "say": "The risk is that viewers will not pay for short shows when free video is everywhere.",
+        "note": "No exit route was promised. The analysis is ours, not the company’s."
+      }
+    },
+    "dealChecks": [
+      {
+        "term": "Valuation",
+        "prompt": "Suppose investors got 50% of Shortcut TV for its $1 billion. What would the company be worth after the money?",
+        "options": [
+          "$2 billion",
+          "$500 million",
+          "$1 billion"
+        ],
+        "answer": 0,
+        "explanation": "$1B ÷ 50% = $2B after the money. These numbers are made up for practice; the real valuation and stake were not reported."
+      },
+      {
+        "term": "Traction",
+        "prompt": "Shortcut TV has no product and no users yet. What is the main thing an angel cannot check?",
+        "options": [
+          "Whether studios will make shows",
+          "Whether viewers will pay for short phone shows",
+          "Whether phones can play video"
+        ],
+        "answer": 1,
+        "explanation": "Before launch there was no evidence of demand. The backers and talent were real; whether people would pay was untested."
+      },
+      {
+        "term": "Moat",
+        "prompt": "YouTube and Facebook already offer short video for free. What must Shortcut TV prove?",
+        "options": [
+          "That people will pay for what they watch free elsewhere",
+          "That it can buy enough servers",
+          "That studios like the idea"
+        ],
+        "answer": 0,
+        "explanation": "Free competition sets the bar. A paid service needs a reason to pay that free platforms cannot match."
+      }
+    ]
+  }
+}

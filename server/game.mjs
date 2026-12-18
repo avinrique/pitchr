@@ -2,6 +2,7 @@
 // actions and the current time, and broadcasts each room's public view. All scoring happens here.
 import { effectiveMultiple, netReturn } from '../shared/economy.mjs';
 import research from '../src/founding/research.json' with { type: 'json' };
+import { isBadMultiple, stackHand } from '../shared/deal.mjs';
 
 export const START_COINS = 10_000;
 export const MIN_PLAYERS = 2;
@@ -42,12 +43,16 @@ export function createRoom({ name, avatar, pid, isPublic = false, now, random = 
   const host = newPlayer(name, avatar, now, random, pid);
   return {
     code: makeCode(random), isPublic: !!isPublic, createdAt: now, updatedAt: now,
-    phase: 'lobby', round: 0, deck: shuffle(startupIds, random).slice(0, ROUNDS),
+    phase: 'lobby', round: 0, deck: stackHand(shuffle(startupIds, random), id => isBadMultiple(ratings[id].multiplier), { size: ROUNDS, random }),
     deadline: null, hostId: host.id, players: [host], history: [],
   };
 }
 
-const LOOK_LIMITS = { skin: 6, hair: 7, hairColor: 4, outfit: 5, outfitColor: 6, accessory: 6, expression: 4 };
+// The number of options for each avatar field. Must match lookLimits in src/avatar/avatar.ts (a test checks).
+export const LOOK_LIMITS = {
+  skin: 8, hair: 11, hairColor: 7, outfit: 8, outfitColor: 10, accessory: 6, expression: 4,
+  faceShape: 4, eyeColor: 6, brows: 4, facialHair: 5, lipstick: 6, blush: 3, backdrop: 6,
+};
 /** Keeps only known avatar fields with in-range whole numbers, so players can't push anything else to others. */
 export function cleanAvatar(value) {
   if (!value || typeof value !== 'object') return null;

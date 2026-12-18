@@ -1,0 +1,2391 @@
+{
+  "about": "Automatic source spot-check. found=false means the excerpt was not found in the fetched HTML (it may load by script, sit behind a block, or be paraphrased): such quotes need a manual check.",
+  "results": [
+    {
+      "url": "https://archive.factordaily.com/dunzo-google-investment-in-india/",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "With Dunzo funding, Google signals appetite for data-rich Indian startups | FactorDaily",
+      "quotes": [
+        {
+          "quote": "With about 1,500 runners, Dunzo services nearly 100,000 transactions a month in the city.",
+          "found": true
+        }
+      ]
+    },
+    {
+      "url": "https://bikewale.com/news/20000-electric-twowheelers-sold-in-fy-20152016",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "20,000 electric two-wheelers sold in FY 2015-2016",
+      "quotes": [
+        {
+          "quote": "A total of 22,000 units were sold in the last financial year, where majority of them came from two-wheelers at 20,000.",
+          "found": true
+        }
+      ],
+      "finalUrl": "https://www.bikewale.com/news/20000-electric-twowheelers-sold-in-fy-20152016/"
+    },
+    {
+      "url": "https://bizzbucket.co/shark-tank-india-episode-15-summary",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Shark Tank India Episode 15: What Happened in the Show? | BizzBucket",
+      "quotes": [
+        {
+          "quote": "I think I need to take 50% of the company for 5 crores but I know you'll not agree to that",
+          "found": true
+        }
+      ],
+      "finalUrl": "https://bizzbucket.co/shark-tank-india-episode-15-summary/"
+    },
+    {
+      "url": "https://bizzbucket.co/shark-tank-india-episode-21-summary-get-whey-sid-seven-design-quirky-naari",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Shark Tank India Episode 21: What Happened in the Show? | BizzBucket",
+      "quotes": [
+        {
+          "quote": "Jimmy and Jash locked the deal at 1 crore for 15% equity, the company valuation is 6.67 crore",
+          "found": true
+        }
+      ],
+      "finalUrl": "https://bizzbucket.co/shark-tank-india-episode-21-summary-get-whey-sid-seven-design-quirky-naari/"
+    },
+    {
+      "url": "https://blog.google/products/fitbit/fitbit-acquires-assets-pebble/",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Fitbit acquires assets from Pebble",
+      "quotes": [
+        {
+          "quote": "The acquisition excludes the company's hardware products",
+          "found": true
+        }
+      ],
+      "finalUrl": "https://blog.google/products-and-platforms/devices/fitbit/fitbit-acquires-assets-pebble/"
+    },
+    {
+      "url": "https://business-standard.com/article/companies/bengaluru-based-food-tech-startup-dazo-shuts-down-due-to-lack-of-funding-115100700721_1.html",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Bengaluru-based food-tech startup Dazo shuts down due to lack of funding",
+      "quotes": [
+        {
+          "quote": "We were scaling up and were looking to get into more cities, but were short on capital.",
+          "found": true
+        },
+        {
+          "quote": "started as an online restaurant or internet-based kitchen and pivoted to an aggregator of select restaurants",
+          "found": true
+        }
+      ],
+      "finalUrl": "https://www.business-standard.com/article/companies/bengaluru-based-food-tech-startup-dazo-shuts-down-due-to-lack-of-funding-115100700721_1.html"
+    },
+    {
+      "url": "https://business.gov.au/Grants-and-Programs/Early-Stage-Venture-Capital-Limited-Partnerships/Customer-stories/Blackbird-Ventures",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Blackbird Ventures – supercharging Australia’s most ambitious founders | business.gov.au",
+      "quotes": [
+        {
+          "quote": "This first investment of $250,000 has since grown to more than $650 million.",
+          "found": true
+        }
+      ]
+    },
+    {
+      "url": "https://chargedevs.com/newswire/indian-electric-scooter-builder-receives-12-million-in-funding/",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Indian electric scooter builder receives $12 million in funding",
+      "quotes": [
+        {
+          "quote": "aims to build smart, connected electric vehicles of the future",
+          "found": true
+        }
+      ]
+    },
+    {
+      "url": "https://cwv.yourstory.com/2012/04/car-rental-startup-olacabs-secures-inr-40-crores-funding-from-tigerglobal",
+      "checkedOn": "2026-12-17",
+      "status": null,
+      "title": null,
+      "quotes": [],
+      "note": "not checked automatically (fetch failed)"
+    },
+    {
+      "url": "https://cwv.yourstory.com/2015/12/bite-club-growx-funding",
+      "checkedOn": "2026-12-17",
+      "status": null,
+      "title": null,
+      "quotes": [],
+      "note": "not checked automatically (fetch failed)"
+    },
+    {
+      "url": "https://dealroom.co/news/134902-ripple-backs-flutterwaves-series-e-at-a-3-2b-valuation/",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Ripple backs Flutterwave's Series E at a $3.2B valuation | Dealroom News",
+      "quotes": [
+        {
+          "quote": "values the business at $3.2 billion",
+          "found": true
+        }
+      ],
+      "finalUrl": "https://dealroom.co/news/134902-ripple-backs-flutterwave-s-series-e-at-a-3-2b-valuation/"
+    },
+    {
+      "url": "https://delimiter.com.au/2013/03/20/pre-launch-web-startup-canva-raises-3m/",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Pre-launch web startup Canva raises $3m | Delimiter",
+      "quotes": [
+        {
+          "quote": "Commercialisation Australia contributed through its Early Stage Commercialisation program.",
+          "found": true
+        }
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/OlaCabs",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Ola Consumer - Wikipedia",
+      "quotes": [
+        {
+          "quote": "Bhavish Aggarwal established Olatrip.com, a trip planning company operating in the Delhi region.",
+          "found": true
+        }
+      ]
+    },
+    {
+      "url": "https://entrackr.com/2023/04/reliance-backed-dunzo-lays-off-30-of-workforce/",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Reliance-backed Dunzo lays off 30% of workforce",
+      "quotes": [
+        {
+          "quote": "laying off 30% of its workforces, affecting nearly 300 people",
+          "found": true
+        }
+      ]
+    },
+    {
+      "url": "https://entrackr.com/2023/11/dunzo-posts-rs-1800-cr-loss-rs-226-cr-revenue-in-fy23",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Dunzo posts Rs 1,800 Cr loss, Rs 226 Cr revenue in FY23",
+      "quotes": [
+        {
+          "quote": "caused the company's losses to rise 3.8X to Rs 1801 crore in FY23 from Rs 464 crore in FY22",
+          "found": true
+        }
+      ]
+    },
+    {
+      "url": "https://entrackr.com/fintrackr/ather-energy-turns-profitable-in-q2-fy27-revenue-surges-63-12753153",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Ather Energy turns profitable in Q2 FY27; revenue surges 63%",
+      "quotes": [
+        {
+          "quote": "a net profit of Rs 1.3 crore in Q2 FY27, compared with a net loss of Rs 154 crore in the year-ago quarter",
+          "found": true
+        }
+      ]
+    },
+    {
+      "url": "https://entrackr.com/fintrackr/razorpay-revenue-soars-65-in-fy25-gross-profit-crosses-rs-1200-cr-10567344",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Razorpay revenue soars 65% in FY25; gross profit crosses Rs 1,200 Cr",
+      "quotes": [
+        {
+          "quote": "consolidated revenue to Rs 3,783 crore, compared to Rs 2,296 crore in FY24",
+          "found": true
+        }
+      ]
+    },
+    {
+      "url": "https://entrackr.com/news-analysis/ola-consumer-begins-ipo-process-despite-revenue-decline-and-surge-in-losses-11812352",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Ola Consumer begins IPO process despite revenue decline and surge in losses",
+      "quotes": [
+        {
+          "quote": "its board has approved the IPO proposal and commenced necessary steps toward the proposed listing",
+          "found": true
+        }
+      ]
+    },
+    {
+      "url": "https://entrackr.com/news/razorpay-completes-reverse-flip-to-india-9317267",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Razorpay completes reverse flip to India",
+      "quotes": [
+        {
+          "quote": "amalgamation of Razorpay Inc. with Razorpay India",
+          "found": true
+        }
+      ]
+    },
+    {
+      "url": "https://entrackr.com/news/urban-company-lists-at-58-premium-in-stock-market-debut-10472107",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Urban Company lists at 58% premium in stock market debut",
+      "quotes": [
+        {
+          "quote": "the total market capitalization of Rs 24,169.1 crore (around $2.7 billion)",
+          "found": true
+        }
+      ]
+    },
+    {
+      "url": "https://entrackr.com/snippets/ice-popsicle-brand-skippi-raises-rs-12-cr-in-extended-pre-series-a-round-9396900",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Ice popsicle brand Skippi raises Rs 12 Cr in extended pre-Series A round",
+      "quotes": [
+        {
+          "quote": "Ice popsicle brand Skippi has raised Rs 12 crore ($1.4 million) in an extended pre-Series A funding round",
+          "found": true
+        }
+      ]
+    },
+    {
+      "url": "https://fortune.com/2013/03/13/forget-the-iwatch-with-pebble-wearable-computing-is-already-here/",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Forget the iWatch. With Pebble, wearable computing is already here | Fortune",
+      "quotes": [
+        {
+          "quote": "The firm’s 11 full-time employees have shipped 25,000 watches to date",
+          "found": true
+        }
+      ]
+    },
+    {
+      "url": "https://fortune.com/2018/10/10/quibi-newtv-katzenberg-whitman/",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Jeffrey Katzenberg and Meg Whitman Reveal the Name of Their 'NewTV' Platform | Fortune",
+      "quotes": [
+        {
+          "quote": "Episodes will run around 10 minutes.",
+          "found": true
+        }
+      ]
+    },
+    {
+      "url": "https://fortune.com/2025/08/22/canva-billionaire-founders-minting-overnight-millionaires-employee-share-sale/",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Canva’s billionaire founders are minting overnight millionaires with employee share sale | Fortune",
+      "quotes": [
+        {
+          "quote": "$3.3 billion in annualized revenue",
+          "found": true
+        }
+      ]
+    },
+    {
+      "url": "https://fortune.com/2026/12/08/canva-jumped-the-gun-ai-cora-relaunch/",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Canva admits it ‘jumped the gun’ on AI, as it rebuilds its strategy around Cora, a single AI agent, and human-created templates | Fortune",
+      "quotes": [
+        {
+          "quote": "fully IPO ready",
+          "found": true
+        }
+      ]
+    },
+    {
+      "url": "https://franchiseindia.com/entrepreneur/news/Food-startup-Bite-Club-raises-500K-from-Powai-Lake-Ventures-6125",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Food startup Bite Club raises $500K from Powai Lake Ventures",
+      "quotes": [],
+      "finalUrl": "https://www.franchiseindia.com/entrepreneur/news/Food-startup-Bite-Club-raises-500K-from-Powai-Lake-Ventures-6125"
+    },
+    {
+      "url": "https://globalventuring.com/blog/2015/09/03/tvs-graces-9m-nykaa-series-c/",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "TVS graces $9m Nykaa series C - Global Venturing",
+      "quotes": [
+        {
+          "quote": "The round values the company at $75.5m, a fivefold increase since its previous round in July 2014.",
+          "found": true
+        }
+      ]
+    },
+    {
+      "url": "https://globalventuring.com/blog/2015/10/28/razorpay-cuts-to-9m-series-a/",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Razorpay cuts to $9m series A - Global Venturing",
+      "quotes": [
+        {
+          "quote": "GMO Venture Partners, Matrix Partners, Y Combinator and a total of 33 angel investors",
+          "found": true
+        }
+      ]
+    },
+    {
+      "url": "https://globalventuring.com/blog/2016/09/14/nykaa-plays-nice-with-12m-round/",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Nykaa plays nice with $12m round - Global Venturing",
+      "quotes": [
+        {
+          "quote": "TVS Capital Funds reinvested as part of a round that doubled the beauty e-commerce platform's funding to more than $24.5m.",
+          "found": true
+        }
+      ]
+    },
+    {
+      "url": "https://globalventuring.com/blog/2017/01/11/housing-com-changes-owners-with-55m-round/",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Housing.com changes owners with $55m round - Global Venturing",
+      "quotes": [
+        {
+          "quote": "Housing.com was valued at $70m to $75m in the deal while PropTiger was valued at $200m to $210m",
+          "found": true
+        }
+      ]
+    },
+    {
+      "url": "https://globalventuring.com/blog/2019/06/19/razorpay-rakes-in-series-c-cash/",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Razorpay rakes in series C cash - Global Venturing",
+      "quotes": [
+        {
+          "quote": "co-led by Tiger Global and Y Combinator's Continuity Fund",
+          "found": true
+        }
+      ]
+    },
+    {
+      "url": "https://globalventuring.com/qualcomm-logs-on-to-housing-com",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Qualcomm logs on to Housing.com - Global Venturing",
+      "quotes": [
+        {
+          "quote": "The latest investment valued the company at approximately Rs 3bn ($49.8m).",
+          "found": true
+        }
+      ],
+      "finalUrl": "https://globalventuring.com/blog/2014/06/25/qualcomm-logs-on-to-housing-com/"
+    },
+    {
+      "url": "https://globalventuring.com/university/duolingo-brings-in-521m-ipo/",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Duolingo brings in $521m IPO - Global Venturing",
+      "quotes": [
+        {
+          "quote": "They were priced at $102.00 each, above a $95 to $100 range already increased from $85 to $95.",
+          "found": true
+        }
+      ]
+    },
+    {
+      "url": "https://gulfnews.com/business/health-care-app-set-for-a-leap-into-artificial-intelligence-1.1654128",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Health care app set for a leap into artificial intelligence",
+      "quotes": [
+        {
+          "quote": "150,000 registered users",
+          "found": true
+        }
+      ]
+    },
+    {
+      "url": "https://hammeronline.in/blogs/news/shark-tank-india-episode-15-hammer-lifestyle-boat-and-a-lot-more-in-debate",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Shark Tank India Episode 15: Hammer Lifestyle, boAt and a Lot more in Debate",
+      "quotes": [
+        {
+          "quote": "Rs. 30 lakh for 3% Equity",
+          "found": true
+        }
+      ]
+    },
+    {
+      "url": "https://ianslive.in/ola-consumer-valuation-collapses-to-70-million-after-vanguard-markdown--20260604133026",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Ola Consumer valuation collapses to $70 million after Vanguard markdown",
+      "quotes": [
+        {
+          "quote": "a decline of nearly 99 per cent from the company's peak valuation of $7.3 billion",
+          "found": true
+        }
+      ]
+    },
+    {
+      "url": "https://ibbi.gov.in/claims/rp-process/U74900KA2014PTC075256",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Insolvency and Bankruptcy Board of India",
+      "quotes": [
+        {
+          "quote": "Fresh Form G is issued on 17/09/2026.",
+          "found": true
+        }
+      ]
+    },
+    {
+      "url": "https://inc42.com/?p=30615",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Tiger Global Leads $9 Mn In Online Payment Gateway Firm Razorpay",
+      "quotes": [
+        {
+          "quote": "Since its launch in March this year, it has seen over 1,800 merchants use its platform.",
+          "found": true
+        }
+      ],
+      "finalUrl": "https://inc42.com/flash-feed/tiger-global-leads-9-mn-in-online-payment-gateway-firm-razorpay/"
+    },
+    {
+      "url": "https://inc42.com/?p=469547",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Urban Company’s FY24 Loss Narrows To INR 93 Cr, Revenue Jumps 30% YoY",
+      "quotes": [
+        {
+          "quote": "loss before tax of INR 93 Cr",
+          "found": true
+        }
+      ],
+      "finalUrl": "https://inc42.com/buzz/urban-companys-fy24-loss-narrows-to-inr-93-cr-revenue-jumps-30-yoy/"
+    },
+    {
+      "url": "https://inc42.com/?p=469607",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "How Skippi Is Tapping India's Appetite For 'Chuskis' And Confectionery With A Modern Twist",
+      "quotes": [
+        {
+          "quote": "Skippi was able to secure a deal from all five judges on the show for INR 1.2 Cr in exchange for a 5% equity.",
+          "found": true
+        }
+      ],
+      "finalUrl": "https://inc42.com/startups/skippi-india-brand-modern-chuskis-confectionery/"
+    },
+    {
+      "url": "https://inc42.com/?p=52161",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Gurgaon Based Food Delivery Startup BiteClub Stops Operations",
+      "quotes": [
+        {
+          "quote": "We are on a temporary halt. While scaling up we faced certain problems repeatedly.",
+          "found": true
+        }
+      ],
+      "finalUrl": "https://inc42.com/flash-feed/biteclub-pauses-operations/"
+    },
+    {
+      "url": "https://inc42.com/?p=542461",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Skippi Hits Rough Patch After Shark Tank Boom",
+      "quotes": [
+        {
+          "quote": "I've been trying to contact the company for the last one year. No one is picking up the calls.",
+          "found": true
+        }
+      ],
+      "finalUrl": "https://inc42.com/features/ice-popsicle-brand-skippi-hits-rough-patch-after-shark-tank-boom/"
+    },
+    {
+      "url": "https://inc42.com/?p=579242",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Nykaa’s Q2 Profit More Than Triples To ₹101 Cr, Revenue Up 28% YoY",
+      "quotes": [
+        {
+          "quote": "Operating revenue rose 28.1% to ₹3,006 Cr from ₹2,346 Cr in Q2 FY26.",
+          "found": true
+        }
+      ],
+      "finalUrl": "https://inc42.com/buzz/nykaas-q2-profit-more-than-triples-to-%e2%82%b9101-cr-revenue-up-28-yoy/"
+    },
+    {
+      "url": "https://inc42.com/buzz/ather-energy-shares-list-at-2-premium-over-ipo-price",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Ather Energy Shares List At 2% Premium Over IPO Price",
+      "quotes": [
+        {
+          "quote": "a fresh issue of INR 2,626 Cr and an offer-for-sale (OFS) of INR 355 Cr",
+          "found": true
+        }
+      ],
+      "finalUrl": "https://inc42.com/buzz/ather-energy-shares-list-at-2-premium-over-ipo-price/"
+    },
+    {
+      "url": "https://inc42.com/buzz/dunzo-cofounder-dalvir-suri-to-exit-financially-stressed-startup/",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Dunzo Cofounder Dalvir Suri To Exit Financially Stressed Startup",
+      "quotes": [
+        {
+          "quote": "He has been meaning to take a break for sometime now",
+          "found": true
+        }
+      ]
+    },
+    {
+      "url": "https://inc42.com/buzz/dunzo-hyperlocal-google-funding",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Google Backs Hyperlocal Services App Dunzo With $12 Mn Funding",
+      "quotes": [
+        {
+          "quote": "has raised $12 Mn funding from Google against a minority stake in the startup",
+          "found": true
+        }
+      ],
+      "finalUrl": "https://inc42.com/buzz/dunzo-hyperlocal-google-funding/"
+    },
+    {
+      "url": "https://inc42.com/buzz/exclusive-reliance-to-acquire-tagz-foods-for-inr-28-cr-in-a-fire-sale",
+      "checkedOn": "2026-12-17",
+      "status": 429,
+      "title": null,
+      "quotes": [],
+      "finalUrl": "https://inc42.com/buzz/exclusive-reliance-to-acquire-tagz-foods-for-inr-28-cr-in-a-fire-sale/",
+      "note": "not checked automatically (blocked, paywalled or moved)"
+    },
+    {
+      "url": "https://inc42.com/buzz/food-aggregator-shutdown/",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Gurugram's Food Aggregator Business Hits A New Low; Four Startups Shutdown",
+      "quotes": [
+        {
+          "quote": "their failure to raise another round",
+          "found": true
+        }
+      ]
+    },
+    {
+      "url": "https://inc42.com/buzz/heritage-foods-acquires-majority-stake-in-dessert-brand-get-a-way",
+      "checkedOn": "2026-12-17",
+      "status": 429,
+      "title": null,
+      "quotes": [],
+      "finalUrl": "https://inc42.com/buzz/heritage-foods-acquires-majority-stake-in-dessert-brand-get-a-way/",
+      "note": "not checked automatically (blocked, paywalled or moved)"
+    },
+    {
+      "url": "https://inc42.com/buzz/housing-com-raises-rs-115-cr-helion-qualcomm-existing-investor-nexus-venture-partners/amp",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Housing.com Raises Rs 115 Cr From Helion, Qualcomm & Existing Investor Nexus Venture Partners",
+      "quotes": [
+        {
+          "quote": "Housing is now valued at Rs 300 Cr.",
+          "found": true
+        }
+      ],
+      "finalUrl": "https://inc42.com/buzz/housing-com-raises-rs-115-cr-helion-qualcomm-existing-investor-nexus-venture-partners/"
+    },
+    {
+      "url": "https://inc42.com/buzz/nykaa-surges-to-52-week-high-as-investors-cheer-fy30-roadmap/",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Nykaa Surges To 52-Week High As Investors Cheer FY30 Roadma",
+      "quotes": [
+        {
+          "quote": "Shares of Nykaa climbed 7.1% to touch a 52-week high of ₹301.30 on the BSE during the intraday trading",
+          "found": true
+        }
+      ]
+    },
+    {
+      "url": "https://inc42.com/buzz/online-real-estate-platform-housing-com-bags-90-mn-funding-softbank",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Online Real Estate Platform Housing.com Bags $90 Mn Funding From SoftBank",
+      "quotes": [
+        {
+          "quote": "formally announced through release that it has invested $90 Mn in the company.",
+          "found": true
+        }
+      ],
+      "finalUrl": "https://inc42.com/buzz/online-real-estate-platform-housing-com-bags-90-mn-funding-softbank/"
+    },
+    {
+      "url": "https://inc42.com/buzz/snapdeal-cofounders-kunal-bahl-rohit-bansal-exit-urban-company-with-nearly-200x-returns",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Snapdeal Cofounders Kunal Bahl & Rohit Bansal Exit Urban Company With Nearly 200X Returns",
+      "quotes": [
+        {
+          "quote": "the duo exited the hyperlocal services startup with INR 111 Cr, 195X of their INR 57 Lakh investment in 2015",
+          "found": true
+        }
+      ],
+      "finalUrl": "https://inc42.com/buzz/snapdeal-cofounders-kunal-bahl-rohit-bansal-exit-urban-company-with-nearly-200x-returns/"
+    },
+    {
+      "url": "https://inc42.com/buzz/tiger-global-invests-12-mn-ather-energy",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Tiger Global Invests $12 Mn in Bangalore Based Startup Ather Energy; To Launch Electric Scooter",
+      "quotes": [
+        {
+          "quote": "the AtherS340 is planned for launch in Bangalore, Chennai and Delhi by early 2016",
+          "found": true
+        }
+      ],
+      "finalUrl": "https://inc42.com/buzz/tiger-global-invests-12-mn-ather-energy/"
+    },
+    {
+      "url": "https://inc42.com/company/hammer/captable/",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Hammer Captable 2026 – Shareholders & Equity Distribution",
+      "quotes": []
+    },
+    {
+      "url": "https://inc42.com/features/ather-energy-stagnation-what-stalled-indias-og-ev-startup/",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Ather Energy's Stagnation: What Stalled India's OG EV Startup?",
+      "quotes": [
+        {
+          "quote": "Ather's market share has remained stagnant at 11% during this time",
+          "found": true
+        }
+      ]
+    },
+    {
+      "url": "https://inc42.com/features/dunzo-kabeer-biswas-downfall-reliance/",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "How Dunzo Lost Its Edge",
+      "quotes": [
+        {
+          "quote": "surged to a staggering INR 1,801 Cr, but operating revenue only increased to INR 226.6 Cr",
+          "found": true
+        }
+      ]
+    },
+    {
+      "url": "https://inc42.com/flash-feed/dazo-to-shutdown-operations",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Food Tech Startup Dazo Shuts Down Operations",
+      "quotes": [
+        {
+          "quote": "As a team we've decided to move over this business and we'll be working on a new product.",
+          "found": true
+        }
+      ],
+      "finalUrl": "https://inc42.com/flash-feed/dazo-to-shutdown-operations/"
+    },
+    {
+      "url": "https://inc42.com/flash-feed/nykaa-secures-9-5-mn/",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Nykaa Secures $9.5 Mn In Series B From HNIs",
+      "quotes": [
+        {
+          "quote": "It has over 350 brands on board and over 4 Mn visitors on its site every month.",
+          "found": true
+        },
+        {
+          "quote": "Today, Nykaa ships to more than 900 cities across the country, serving more than 170,000 customers.",
+          "found": true
+        },
+        {
+          "quote": "Till date, Nykaa has sold 1.25 Mn products at a gross margin of 25- 40% with the average ticket size being INR 1400.",
+          "found": true
+        }
+      ]
+    },
+    {
+      "url": "https://inc42.com/startups/can-hammers-affordable-smart-tech-shake-up-indias-wearables-market/",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Can Hammer’s Affordable Smart Tech Shake Up India’s Wearables Market?",
+      "quotes": [
+        {
+          "quote": "Hammer has grown by leveraging both ecommerce and offline retail networks.",
+          "found": true
+        }
+      ]
+    },
+    {
+      "url": "https://inc42.com/startups/how-d2c-brand-hammer-is-carving-a-niche-in-the-wearable-tech-market",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "How D2C Brand Hammer’s Wireless Gadgets Are Carving A Niche In $116.2 Bn Wearable Tech Market",
+      "quotes": [],
+      "finalUrl": "https://inc42.com/startups/how-d2c-brand-hammer-is-carving-a-niche-in-the-wearable-tech-market/"
+    },
+    {
+      "url": "https://inc42.com/startups/interviews/razorpay-fintech-harshil/",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Razorpay Co-founder Harshil Mathur On Funding, Accelerators, Fending Off 'Me Too' Startups, And More",
+      "quotes": [
+        {
+          "quote": "all our time was devoted towards procuring the required regulatory approvals from banks",
+          "found": true
+        }
+      ]
+    },
+    {
+      "url": "https://inc42.com/startups/tagz-foods-offers-better-snacking-without-compromising-taste/",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "TagZ Foods Offers ‘Better Snacking’ Without Compromising Taste",
+      "quotes": [
+        {
+          "quote": "limited options except for a few brands selling drab products at premium prices",
+          "found": true
+        }
+      ]
+    },
+    {
+      "url": "https://india.entrepreneur.com/news-and-trends/skippi-raises-inr-12-cr-in-extended-pre-series-a-to-boost/493721",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Skippi Raises INR 12 Cr in Extended Pre-Series A to Boost Expansion and Innovation",
+      "quotes": [
+        {
+          "quote": "This funding is a big step for Skippi as we work to become a top FMCG brand in India.",
+          "found": true
+        }
+      ]
+    },
+    {
+      "url": "https://indianstartupnews.com/news/reliance-to-acquire-shark-tank-india-featured-tagz-foods-for-rs-28-crore-report-7586262",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Ambani",
+      "quotes": [
+        {
+          "quote": "could alter post due diligence",
+          "found": true
+        }
+      ]
+    },
+    {
+      "url": "https://indiantelevision.com/mam/hammer-ropes-in-rannvijay-singha-as-investor-unveils-fresh-product-lineup/",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Hammer ropes in Rannvijay Singha as investor, unveils fresh product lineup",
+      "quotes": [
+        {
+          "quote": "Rannvijay's investment not only strengthens the brand's connect with India's youth",
+          "found": true
+        }
+      ],
+      "finalUrl": "https://indiantelevision.com/mam/hammer-ropes-in-rannvijay-singha-as-investor-unveils-fresh-product-lineup-250923/"
+    },
+    {
+      "url": "https://koimoi.com/television/shark-tank-indias-namitha-thapar-reveals-losing-investment-opportunity-in-a-brand-due-to-ashneer-grover-i-lost-out-but",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Shark Tank India's Namitha Thapar Reveals Losing Investment Opportunity In A Brand Due To Ashneer Grover: \"I Lost Out But...\"",
+      "quotes": [
+        {
+          "quote": "got in touch with them and invested in them",
+          "found": true
+        }
+      ],
+      "finalUrl": "https://www.koimoi.com/television/shark-tank-indias-namitha-thapar-reveals-losing-investment-opportunity-in-a-brand-due-to-ashneer-grover-i-lost-out-but/"
+    },
+    {
+      "url": "https://law.asia/stratage-law-partners-advised-sky-gate/",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Stratage counsels Sky Gate on sweet buy Get-A-Whey",
+      "quotes": [
+        {
+          "quote": "acquisition of a majority stake in healthy dessert startup Get-A-Whey for INR166 million (USD2 million)",
+          "found": true
+        }
+      ]
+    },
+    {
+      "url": "https://medianews4u.com/get-a-whey-bags-an-investment-of-rs-1-cr-for-15-equity-on-shark-tank-india",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Get-A-Whey bags an investment of Rs. 1 Cr for 15% equity on Shark Tank India",
+      "quotes": [
+        {
+          "quote": "Our ice creams have 10g of protein per scoop and just 4g of fat per scoop",
+          "found": true
+        }
+      ],
+      "finalUrl": "https://www.medianews4u.com/get-a-whey-bags-an-investment-of-rs-1-cr-for-15-equity-on-shark-tank-india/"
+    },
+    {
+      "url": "https://nairametrics.com/2017/08/03/deal-flutterwave-raises-10-million-in-venture-capital/",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Deal: Flutterwave raises $10 million in venture capital",
+      "quotes": [
+        {
+          "quote": "Greycroft Partners, Green Visor, Y Combinator and Glynn Capital",
+          "found": true
+        }
+      ]
+    },
+    {
+      "url": "https://nairametrics.com/2021/04/02/olugbenga-agboola-the-making-of-a-unicorn-founder",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Olugbenga Agboola: The making of the Co-founder of Flutterwave - Nigeria's $1bn Startup",
+      "quotes": [
+        {
+          "quote": "Together with Iyinoluwa Aboyeji",
+          "found": true
+        }
+      ],
+      "finalUrl": "https://nairametrics.com/2021/04/02/olugbenga-agboola-the-making-of-a-unicorn-founder/"
+    },
+    {
+      "url": "https://nairametrics.com/2026/01/09/flutterwave-ties-mono-acquisition-to-profitability-push-ipo-plans/",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Flutterwave ties Mono acquisition to profitability push, IPO plans",
+      "quotes": [
+        {
+          "quote": "Right now, our focus is profitability, resilience and better infrastructure, and that is why we acquired Mono",
+          "found": true
+        }
+      ]
+    },
+    {
+      "url": "https://news.ventureintelligence.com/ma/biryani-by-kilo-picks-up-majority-stake-in-healthy-dessert-brand-get-a-way-for-$2-m",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Biryani By Kilo picks up majority stake in healthy dessert brand Get-A-Way for $2-M",
+      "quotes": [
+        {
+          "quote": "Get-A-Way had appeared in Shark Tank India Season 1 and raised INR 1 crore from Aman Gupta, Ashneer Grover and Vineeta Singh",
+          "found": true
+        }
+      ]
+    },
+    {
+      "url": "https://news.ventureintelligence.com/private-equity/ice-cream-brand-get-a-whey-raises-rs.1-cr-via-shark-tank-india-how",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Ice cream brand Get-A-Whey raises Rs.1-Cr via Shark Tank India how",
+      "quotes": [
+        {
+          "quote": "raised INR 1 crore for 15% equity via the Shark Tank India TV show",
+          "found": true
+        }
+      ]
+    },
+    {
+      "url": "https://officechai.com/news/dazo-shuts-down/",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Food Tech Startup Dazo Shuts Down",
+      "quotes": [
+        {
+          "quote": "considerably deeper pockets and more cash to burn",
+          "found": true
+        }
+      ]
+    },
+    {
+      "url": "https://old.disruptafrica.com/2017/08/flutterwave-raises-10m-series-a-funding/",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Flutterwave raises $10m Series A funding – Old Disrupt Africa",
+      "quotes": [
+        {
+          "quote": "processed payments to the value of US$1.5 billion",
+          "found": true
+        }
+      ],
+      "finalUrl": "https://old.disruptafrica.com/2017/08/01/flutterwave-raises-10m-series-a-funding/"
+    },
+    {
+      "url": "https://pharmaphorum.com/news/two-babylon-health-divisions-have-been-sold-emed",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Two Babylon Health divisions have been sold to eMed",
+      "quotes": [
+        {
+          "quote": "bid to merge the group with Swiss tech firm MindMaze fell through",
+          "found": true
+        }
+      ]
+    },
+    {
+      "url": "https://phys.org/news/2018-08-tv-for-phone-start-up-1bn-hollywood.html",
+      "checkedOn": "2026-12-17",
+      "status": 403,
+      "title": null,
+      "quotes": [],
+      "note": "not checked automatically (blocked, paywalled or moved)"
+    },
+    {
+      "url": "https://prnewswire.com/news-releases/duolingo-raises-15-million-for-dual-language-learning-platform-and-crowd-sourced-translation-service-170036506.html",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Duolingo Raises $15 Million For Dual Language Learning Platform And Crowd-Sourced Translation Service",
+      "quotes": [
+        {
+          "quote": "Duolingo's user community has grown to more than 250,000 active language learners",
+          "found": true
+        }
+      ],
+      "finalUrl": "https://www.prnewswire.com/news-releases/duolingo-raises-15-million-for-dual-language-learning-platform-and-crowd-sourced-translation-service-170036506.html"
+    },
+    {
+      "url": "https://razorpay.com/blog/series-a-funding-2/",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Funding Announcement 💰 - Razorpay Business",
+      "quotes": [
+        {
+          "quote": "Our Series A was led by Tiger Global with participation from Matrix Partners",
+          "found": true
+        }
+      ]
+    },
+    {
+      "url": "https://respark.iitm.ac.in/Ather-Energy",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Ather Energy | IITM Research Park",
+      "quotes": [
+        {
+          "quote": "IIT Madras Engineering Design alumnus leading Ather Energy's strategy, fundraising and overall business",
+          "found": true
+        }
+      ]
+    },
+    {
+      "url": "https://restofworld.org/2025/dunzo-shutdown-india-quick-commerce/",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Screaming customers, unpaid workers: Inside the chaotic demise of Indian online delivery pioneer Dunzo",
+      "quotes": [
+        {
+          "quote": "did not pay the government taxes that the company had deducted from workers' salaries starting mid-2023",
+          "found": true
+        }
+      ]
+    },
+    {
+      "url": "https://sharktanktalks.com/?p=217",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Tagz Shark Tank India Update",
+      "quotes": [
+        {
+          "quote": "Ashneer Grover ultimately closed the deal, investing ₹70 lakhs for a 2.75% equity stake in the company.",
+          "found": true
+        }
+      ],
+      "finalUrl": "https://sharktanktalks.com/tagz-shark-tank-india-update/"
+    },
+    {
+      "url": "https://startupdaily.net/topic/business/patient-capital-canva-delays-ipo-to-2027-amid-ai-pivot/",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Patient capital: Canva delays IPO to 2027 amid AI pivot",
+      "quotes": [
+        {
+          "quote": "Investors in Canva will have to wait until at least 2027",
+          "found": true
+        }
+      ],
+      "finalUrl": "https://www.startupdaily.net/topic/business/patient-capital-canva-delays-ipo-to-2027-amid-ai-pivot/"
+    },
+    {
+      "url": "https://startuphyderabad.com/?p=29599",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Popped Chips by Tagz in Shark Tank India. - Start-Up Hyderabad",
+      "quotes": [
+        {
+          "quote": "wanted the money to expand into more international territories",
+          "found": true
+        }
+      ],
+      "finalUrl": "https://startuphyderabad.com/popped-chips-by-tagz-in-shark-tank-india/"
+    },
+    {
+      "url": "https://stockanalysis.com/stocks/duol/market-cap/",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Duolingo (DUOL) Market Cap & Net Worth",
+      "quotes": [
+        {
+          "quote": "Duolingo has a market cap or net worth of $8.12 billion as of December 17, 2026.",
+          "found": false
+        }
+      ]
+    },
+    {
+      "url": "https://techcrunch.com/?p=2593011",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "The fall of Babylon: Failed telehealth startup once valued at $2B goes bankrupt, sold for parts | TechCrunch",
+      "quotes": [
+        {
+          "quote": "put the U.S. business in Chapter 7 insolvency",
+          "found": true
+        }
+      ],
+      "finalUrl": "https://techcrunch.com/2023/08/31/the-fall-of-babylon-failed-tele-health-startup-once-valued-at-nearly-2b-goes-bankrupt-and-sold-for-parts/"
+    },
+    {
+      "url": "https://techcrunch.com/2012/09/17/duolingo-raises-15m-series-b-round-lead-by-nea-will-expand-to-more-languages-and-to-mobile-soon/",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Duolingo Raises $15M Series B Round Led By NEA, Will Expand To More Languages And To Mobile Soon | TechCrunch",
+      "quotes": [
+        {
+          "quote": "Currently, von Ahn told me, the service gets about 250,000 active users per week.",
+          "found": true
+        }
+      ]
+    },
+    {
+      "url": "https://techcrunch.com/2013/03/19/canva-raises-3-million-to-make-design-accessible-to-everyone/",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Canva Raises $3 Million To Make Design Accessible To Everyone | TechCrunch",
+      "quotes": [
+        {
+          "quote": "it raised $3 million in seed funding",
+          "found": true
+        }
+      ]
+    },
+    {
+      "url": "https://techcrunch.com/2013/05/16/pebble-nabs-15m-in-funding-outs-pebblekit-sdk-and-pebble-sports-api-to-spur-smartwatch-app-development",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Pebble Nabs $15M In Funding, Outs PebbleKit SDK And Pebble Sports API To Spur Smartwatch App Development | TechCrunch",
+      "quotes": [
+        {
+          "quote": "This round of funding joins the $375k the company previously received from four angel investors",
+          "found": true
+        }
+      ],
+      "finalUrl": "https://techcrunch.com/2013/05/16/pebble-nabs-15m-in-funding-outs-pebblekit-sdk-and-pebble-sports-api-to-spur-smartwatch-app-development/"
+    },
+    {
+      "url": "https://techcrunch.com/2013/06/06/with-2-5m-injection-from-nexus-indian-housing-marketplace-launches-in-bangalore",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "With $2.5M Injection From Nexus, Indian Housing Marketplace Launches In Bangalore | TechCrunch",
+      "quotes": [
+        {
+          "quote": "In spite of its age, Housing.co.in has already crossed 200 employees.",
+          "found": true
+        }
+      ],
+      "finalUrl": "https://techcrunch.com/2013/06/06/with-2-5m-injection-from-nexus-indian-housing-marketplace-launches-in-bangalore/"
+    },
+    {
+      "url": "https://techcrunch.com/2013/07/11/pebble-sold-275k-units-through-kickstarter-and-pre-orders-tops-1m-watch-apps-downloaded",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Pebble Sold 275K Units Through Kickstarter And Pre-Orders, Tops 1M Watch Apps Downloaded | TechCrunch",
+      "quotes": [
+        {
+          "quote": "That means it amassed around 275,000 pre-orders total for the smartwatch",
+          "found": true
+        }
+      ],
+      "finalUrl": "https://techcrunch.com/2013/07/11/pebble-sold-275k-units-through-kickstarter-and-pre-orders-tops-1m-watch-apps-downloaded/"
+    },
+    {
+      "url": "https://techcrunch.com/2013/08/26/backed-by-3-million-in-funding-canva-launches-a-graphic-design-platform-anyone-can-use",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Backed By $3 Million In Funding, Canva Launches A Graphic Design Platform Anyone Can Use | TechCrunch",
+      "quotes": [
+        {
+          "quote": "Canva is completely free to use.",
+          "found": true
+        }
+      ],
+      "finalUrl": "https://techcrunch.com/2013/08/26/backed-by-3-million-in-funding-canva-launches-a-graphic-design-platform-anyone-can-use/"
+    },
+    {
+      "url": "https://techcrunch.com/2014/02/18/duolingo-raises-20m-series-c-round-led-by-kleiner-perkins-wants-to-dominate-online-language-learning",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Duolingo Raises $20M Series C Led By Kleiner Perkins To Dominate Online Language Learning | TechCrunch",
+      "quotes": [
+        {
+          "quote": "Von Ahn told me Duolingo now has about 25 million registered and 12.5 million active users.",
+          "found": true
+        }
+      ],
+      "finalUrl": "https://techcrunch.com/2014/02/18/duolingo-raises-20m-series-c-round-led-by-kleiner-perkins-wants-to-dominate-online-language-learning/"
+    },
+    {
+      "url": "https://techcrunch.com/2015/05/04/design-platform-canva-raises-6-million-expands-to-businesses-with-canva-for-work",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Design Platform Canva Raises $6 Million, Expands To Businesses With \"Canva For Work\" | TechCrunch",
+      "quotes": [
+        {
+          "quote": "2.3 million users",
+          "found": true
+        }
+      ],
+      "finalUrl": "https://techcrunch.com/2015/05/04/design-platform-canva-raises-6-million-expands-to-businesses-with-canva-for-work/"
+    },
+    {
+      "url": "https://techcrunch.com/2015/05/14/dazo",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Bengaluru Food Delivery Startup Dazo Helps Hungry Customers Figure Out What To Order Fast | TechCrunch",
+      "quotes": [
+        {
+          "quote": "Dazo was founded in October 2014 by Shashaank Shekhar Singhal and Monica Rastogi",
+          "found": true
+        }
+      ],
+      "finalUrl": "https://techcrunch.com/2015/05/14/dazo/"
+    },
+    {
+      "url": "https://techcrunch.com/2015/06/10/duolingo-raises-45-million-series-d-round-led-by-google-ventures-now-valued-at-470m",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Duolingo Raises $45 Million Series D Round Led By Google Capital, Now Valued At $470M | TechCrunch",
+      "quotes": [
+        {
+          "quote": "the company says its valuation is now around $470 million.",
+          "found": true
+        }
+      ],
+      "finalUrl": "https://techcrunch.com/2015/06/10/duolingo-raises-45-million-series-d-round-led-by-google-ventures-now-valued-at-470m/"
+    },
+    {
+      "url": "https://techcrunch.com/2015/06/29/urbanclap-seriesa",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Local Services Marketplace UrbanClap Gets $10M Series A To Expand Throughout India | TechCrunch",
+      "quotes": [],
+      "finalUrl": "https://techcrunch.com/2015/06/29/urbanclap-seriesa/"
+    },
+    {
+      "url": "https://techcrunch.com/2015/07/01/rahul-yadav-fired-as-housing-com-ceo",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "India's Housing.com Fires Its Maverick CEO Who Gave Away His Shares | TechCrunch",
+      "quotes": [
+        {
+          "quote": "unanimously agreed… with reference to his behavior towards investors, ecosystem and the media",
+          "found": true
+        }
+      ],
+      "finalUrl": "https://techcrunch.com/2015/07/01/rahul-yadav-fired-as-housing-com-ceo/"
+    },
+    {
+      "url": "https://techcrunch.com/2016/01/13/babylon-health/",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Babylon, The U.K. Digital Doctor App, Scores $25M To Develop AI-Driven Health Advice | TechCrunch",
+      "quotes": [
+        {
+          "quote": "has raised a $25 million Series A round led by Investment AB Kinnevik",
+          "found": true
+        }
+      ]
+    },
+    {
+      "url": "https://techcrunch.com/2016/03/23/smartwatch-firm-pebble-lays-off-25-of-its-staff",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Smartwatch firm Pebble lays off 25% of its staff | TechCrunch",
+      "quotes": [
+        {
+          "quote": "Migicovsky also confirmed that his company had raised $28 million in debt and venture financing over the past eight months",
+          "found": true
+        }
+      ],
+      "finalUrl": "https://techcrunch.com/2016/03/23/smartwatch-firm-pebble-lays-off-25-of-its-staff/"
+    },
+    {
+      "url": "https://techcrunch.com/2016/12/07/pebble-confirms-its-shutting-down-devs-and-software-going-to-fitbit",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Pebble confirms it's shutting down, devs and software going to Fitbit | TechCrunch",
+      "quotes": [
+        {
+          "quote": "We have made the tough decision to shut down the company and no longer manufacture Pebble devices",
+          "found": true
+        }
+      ],
+      "finalUrl": "https://techcrunch.com/2016/12/07/pebble-confirms-its-shutting-down-devs-and-software-going-to-fitbit/"
+    },
+    {
+      "url": "https://techcrunch.com/2017/01/10/proptiger-buys-up-troubled-rival-housing-com-in-consolidation-of-indias-top-real-estate-startups/",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "PropTiger buys up troubled rival Housing.com in consolidation of India's top real estate startups | TechCrunch",
+      "quotes": [
+        {
+          "quote": "the deal values Housing.com at around $75 million",
+          "found": true
+        }
+      ]
+    },
+    {
+      "url": "https://techcrunch.com/2017/02/22/fitbit-pebble-acquisition",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Fitbit reveals it paid $23 million to acquire Pebble’s assets | TechCrunch",
+      "quotes": [
+        {
+          "quote": "the amount Fitbit paid for the smartwatch pioneer's assets and intellectual property is actually $23 million",
+          "found": true
+        }
+      ],
+      "finalUrl": "https://techcrunch.com/2017/02/22/fitbit-pebble-acquisition/"
+    },
+    {
+      "url": "https://techcrunch.com/2017/04/25/babylon-health-raises-further-60m-to-continue-building-out-ai-doctor-app",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Babylon Health raises further $60M to continue building out AI doctor app | TechCrunch",
+      "quotes": [
+        {
+          "quote": "has raised $60 million in new funding.",
+          "found": true
+        }
+      ],
+      "finalUrl": "https://techcrunch.com/2017/04/25/babylon-health-raises-further-60m-to-continue-building-out-ai-doctor-app/"
+    },
+    {
+      "url": "https://techcrunch.com/2018/01/08/new-sequoia-china-investment-values-australian-design-company-canva-at-1-billion/",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "New Sequoia China investment values Australian design company Canva at $1 billion | TechCrunch",
+      "quotes": [
+        {
+          "quote": "notched 294,000 paying customers",
+          "found": true
+        }
+      ]
+    },
+    {
+      "url": "https://techcrunch.com/2018/08/08/jeffrey-katzenbergs-mobile-video-startup-newtv-closes-on-1-billion/",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Jeffrey Katzenberg’s mobile video startup NewTV closes on $1 billion | TechCrunch",
+      "quotes": [
+        {
+          "quote": "has closed on a billion in new funding",
+          "found": true
+        }
+      ]
+    },
+    {
+      "url": "https://techcrunch.com/2019/08/02/babylon-health-confirms-550m-raise-to-expand-its-ai-based-health-services-to-the-us-and-asia",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Babylon Health confirms $550M raise at $2B+ valuation to expand its AI-based health services | TechCrunch",
+      "quotes": [
+        {
+          "quote": "It has closed a $550 million round of funding, valuing Babylon Health at more than $2 billion, it announced today.",
+          "found": true
+        }
+      ],
+      "finalUrl": "https://techcrunch.com/2019/08/02/babylon-health-confirms-550m-raise-to-expand-its-ai-based-health-services-to-the-us-and-asia/"
+    },
+    {
+      "url": "https://techcrunch.com/2020/03/04/quibi-closes-on-750-million-as-its-date-with-destiny-approaches",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Quibi closes on $750 million as its date with destiny approaches | TechCrunch",
+      "quotes": [
+        {
+          "quote": "To date, Quibi has raised $1.75 billion.",
+          "found": true
+        }
+      ],
+      "finalUrl": "https://techcrunch.com/2020/03/04/quibi-closes-on-750-million-as-its-date-with-destiny-approaches/"
+    },
+    {
+      "url": "https://techcrunch.com/2020/10/21/quibi-is-dead",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Quibi is dead | TechCrunch",
+      "quotes": [
+        {
+          "quote": "Quibi will have $350 million left to return to shareholders",
+          "found": true
+        }
+      ],
+      "finalUrl": "https://techcrunch.com/2020/10/21/quibi-is-dead/"
+    },
+    {
+      "url": "https://techcrunch.com/2020/10/23/the-short-strange-life-of-quibi",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "The short, strange life of Quibi | TechCrunch",
+      "quotes": [
+        {
+          "quote": "We anticipate that the service will end streaming on or about December 1, 2020.",
+          "found": true
+        }
+      ],
+      "finalUrl": "https://techcrunch.com/2020/10/23/the-short-strange-life-of-quibi/"
+    },
+    {
+      "url": "https://techcrunch.com/2021/03/09/african-payments-company-flutterwave-raises-170m-now-valued-at-over-1b/",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "African payments company Flutterwave raises $170M, now valued at over $1B | TechCrunch",
+      "quotes": [
+        {
+          "quote": "more than 290,000 businesses use its platform to carry out payments",
+          "found": true
+        }
+      ]
+    },
+    {
+      "url": "https://techcrunch.com/2021/04/18/razorpay-160-million-raise-valuation-hits-3-billion/",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "India's Razorpay raises funds at $3 billion valuation ahead of Southeast Asia launch | TechCrunch",
+      "quotes": [
+        {
+          "quote": "raised $160 million in its Series E financing round",
+          "found": true
+        }
+      ]
+    },
+    {
+      "url": "https://techcrunch.com/2021/05/03/duolingo-ec1-origin/",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "How a bot-fighting test turned into edtech’s most iconic brand, Duolingo | TechCrunch",
+      "quotes": [
+        {
+          "quote": "The accidental app success led Duolingo to shut down its translation services business by the end of 2013.",
+          "found": true
+        }
+      ]
+    },
+    {
+      "url": "https://techcrunch.com/2021/11/09/indian-fashion-e-commerce-nykaa-makes-stellar-market-debut",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Indian fashion e-commerce Nykaa makes stellar market debut | TechCrunch",
+      "quotes": [
+        {
+          "quote": "I started Nykaa at the age of 50 with no experience.",
+          "found": true
+        }
+      ],
+      "finalUrl": "https://techcrunch.com/2021/11/09/indian-fashion-e-commerce-nykaa-makes-stellar-market-debut/"
+    },
+    {
+      "url": "https://techcrunch.com/2021/12/19/indian-fintech-giant-razorpay-valued-at-7-5-billion-in-375-million-funding",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Indian fintech giant Razorpay valued at $7.5 billion in $375 million funding | TechCrunch",
+      "quotes": [
+        {
+          "quote": "has raised $375 million in its Series F financing round",
+          "found": true
+        }
+      ],
+      "finalUrl": "https://techcrunch.com/2021/12/19/indian-fintech-giant-razorpay-valued-at-7-5-billion-in-375-million-funding/"
+    },
+    {
+      "url": "https://techcrunch.com/2022/01/06/reliance-retail-backs-dunzo-in-240-million-funding",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Reliance Retail backs Dunzo in $240 million funding | TechCrunch",
+      "quotes": [
+        {
+          "quote": "Reliance Retail is investing $200 million in the round for a 25.8% stake",
+          "found": true
+        }
+      ],
+      "finalUrl": "https://techcrunch.com/2022/01/06/reliance-retail-backs-dunzo-in-240-million-funding/"
+    },
+    {
+      "url": "https://techcrunch.com/2022/02/16/african-fintech-flutterwave-triples-valuation-to-over-3b-after-250m-series-d",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "African fintech Flutterwave triples valuation to over $3B after $250M Series D | TechCrunch",
+      "quotes": [
+        {
+          "quote": "900,000 businesses globally use Flutterwave",
+          "found": true
+        }
+      ],
+      "finalUrl": "https://techcrunch.com/2022/02/16/african-fintech-flutterwave-triples-valuation-to-over-3b-after-250m-series-d/"
+    },
+    {
+      "url": "https://techcrunch.com/2026/01/12/pebble-founder-says-his-new-company-is-not-a-startup",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Pebble founder says his new company is 'not a startup' | TechCrunch",
+      "quotes": [
+        {
+          "quote": "This is an old idea. We're just bringing it back.",
+          "found": true
+        }
+      ],
+      "finalUrl": "https://techcrunch.com/2026/01/12/pebble-founder-says-his-new-company-is-not-a-startup/"
+    },
+    {
+      "url": "https://techcrunch.com/2026/02/18/canva-gets-to-4b-in-revenue-as-llm-referral-traffic-rises/",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Canva gets to $4B in revenue as LLM referral traffic rises | TechCrunch",
+      "quotes": [
+        {
+          "quote": "over 31 million paid users",
+          "found": true
+        }
+      ]
+    },
+    {
+      "url": "https://techeconomy.ng/flutterwave-hits-3-2bn-valuation-after-ripple-backed-series-e-round/",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Flutterwave Hits $3.2bn Valuation after Ripple-Backed Series E Round",
+      "quotes": [
+        {
+          "quote": "values the company at $3.2 billion",
+          "found": true
+        }
+      ],
+      "finalUrl": "https://techeconomy.ng/flutterwave-hits-3-2bn-valuation-after-ripple-backed-series-e-round"
+    },
+    {
+      "url": "https://technuter.blogspot.com/2014/06/housingcom-raises-rs115-crore-funding.html",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Housing.com raises Rs.115 crore funding from Helion Venture Partners, Nexus Venture Partners and Qualcomm Ventures - Technuter",
+      "quotes": [
+        {
+          "quote": "While Helion has pumped in Rs.48 crore, Nexus has invested Rs.43 crore, and Qualcomm, Rs.24 crore.",
+          "found": true
+        }
+      ]
+    },
+    {
+      "url": "https://techpoint.africa/2017/08/01/flutterwave-raises-10-million-dollars/",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Flutterwave raises $10 million in Series A funding round",
+      "quotes": [
+        {
+          "quote": "has just raised over $10 million in a series A funding round",
+          "found": true
+        }
+      ],
+      "finalUrl": "https://techpoint.africa/general/flutterwave-raises-10-million-dollars/"
+    },
+    {
+      "url": "https://techpoint.africa/2023/02/28/kenyan-court-releases-frozen-flutterwave-funds/",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Kenyan court releases frozen Flutterwave funds",
+      "quotes": [
+        {
+          "quote": "withdrew its case against the startup",
+          "found": true
+        }
+      ],
+      "finalUrl": "https://techpoint.africa/news/kenyan-court-releases-frozen-flutterwave-funds/"
+    },
+    {
+      "url": "https://telanganatoday.com/hyderabad-based-skippi-ice-pops-gets-rs-1-crore-from-shark-tank-india",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Hyderabad-based Skippi Ice Pops gets Rs 1 crore from Shark Tank India",
+      "quotes": [
+        {
+          "quote": "The Hyderabad brand received backing from all five sharks (investors)",
+          "found": true
+        }
+      ]
+    },
+    {
+      "url": "https://thebridge.jp/2013/04/aussie-startup-canva-raises-usd-3m-seed-round-to-build-collaborative-design-platform",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "オーストラリアのスタートアップCanvaがシードラウンドで300万米ドルを獲得、コラボ可能なデザインプラットフォームの構築を目指す",
+      "quotes": [
+        {
+          "quote": "300万米ドル",
+          "found": true
+        }
+      ]
+    },
+    {
+      "url": "https://thenextweb.com/news/london-startup-babylon-thinks-its-ai-doctor-could-predict-your-future-health",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "London startup ‘Babylon’ thinks its AI doctor could predict your future health",
+      "quotes": [
+        {
+          "quote": "the largest series A round in European digital healthcare to date",
+          "found": true
+        }
+      ]
+    },
+    {
+      "url": "https://thenextweb.com/news/pebble-grabs-15m-and-launches-pebblekit-for-two-way-communication-with-ios-and-android-apps",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Pebble grabs $15m funding and opens its smartwatch for 2-way communications with mobile apps",
+      "quotes": [
+        {
+          "quote": "It's been rumored that Apple, Microsoft and Google are all working on their own respective smart watch designs.",
+          "found": true
+        }
+      ]
+    },
+    {
+      "url": "https://theprint.in/ani-press-releases/skippi-ice-pops-gets-10-million-inr-investment-from-shark-tank-india/790027",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Just a moment…",
+      "quotes": [
+        {
+          "quote": "received funding of a whopping 10 million INR for 15 per cent equity",
+          "found": false
+        }
+      ]
+    },
+    {
+      "url": "https://theweek.com/uk/health/babylon-health-the-failed-ai-wonder-app-that-dazzled-politicians",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Babylon Health: the failed AI wonder app that",
+      "quotes": [
+        {
+          "quote": "Its UK assets have since been sold off for £500,000",
+          "found": true
+        }
+      ],
+      "finalUrl": "https://theweek.com/health/babylon-health-the-failed-ai-wonder-app-that-dazzled-politicians"
+    },
+    {
+      "url": "https://upstox.com/stocks/fsn-e-commerce-ventures-share-price/INE388Y01029",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Nykaa Share Price - Live NSE: NYKAA Stock Price & Chart - Upstox",
+      "quotes": [
+        {
+          "quote": "The market capitalisation of Nykaa is ₹1,07,961.69 Crores as on 17 Dec, 2026.",
+          "found": true
+        }
+      ],
+      "finalUrl": "https://upstox.com/stocks/fsn-e-commerce-ventures-share-price/"
+    },
+    {
+      "url": "https://uwaterloo.ca/news/1m-49-minutes-waterloo-grad-sets-kickstarter-record",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "$1M in 49 minutes: Waterloo grad sets Kickstarter record | Waterloo News | University of Waterloo",
+      "quotes": [
+        {
+          "quote": "raising $10.3 million",
+          "found": true
+        }
+      ]
+    },
+    {
+      "url": "https://venturebeat.com/2012/09/17/duolingo-funding/",
+      "checkedOn": "2026-12-17",
+      "status": 429,
+      "title": null,
+      "quotes": [],
+      "note": "not checked automatically (blocked, paywalled or moved)"
+    },
+    {
+      "url": "https://www.angelone.in/news/stocks/urban-company-share-price-gains-over-13-after-q1-fy27-earnings-results-total-income-up-42-1-yoy",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Urban Company Share Price Gains Over 13% After Q1 FY27 Earnings Results: Total Income Up 42.1% YoY",
+      "quotes": []
+    },
+    {
+      "url": "https://www.autocarpro.in/analysis-sales/india-sales-analysis-cy2015-wheelers-10312",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "INDIA SALES ANALYSIS CY2015: Two-Wheelers | Autocar Professional",
+      "quotes": [
+        {
+          "quote": "the scooter segment has consolidated its share",
+          "found": true
+        }
+      ]
+    },
+    {
+      "url": "https://www.autocarpro.in/news-national/ather-energy-launches-340-450-electric-scooters-29784",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Ather Energy launches premium, feature-laden 340, 450 e-scooters | Autocar Professional",
+      "quotes": [
+        {
+          "quote": "These prices are on-road, inclusive of Rs 22,000 subsidy",
+          "found": true
+        }
+      ]
+    },
+    {
+      "url": "https://www.autocarpro.in/news-national/ather-energy-raises-rs-180-crore-investment-hero-motocorp-22314",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Ather Energy gets a new charge with Hero MotoCorp’s strategic investment | Autocar Professional",
+      "quotes": [
+        {
+          "quote": "a fresh round of funding of Rs 180 crore, which forms the bulk of an overall Rs 205 crore investment",
+          "found": true
+        }
+      ]
+    },
+    {
+      "url": "https://www.avcj.com/avcj/news/51039/founders-fund-shasta-ventures-back-australias-canva",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Founders Fund, Shasta Ventures back Australia",
+      "quotes": [
+        {
+          "quote": "Existing investors Matrix Partners, Blackbird Ventures, and Square Peg Capital also participated.",
+          "found": true
+        }
+      ]
+    },
+    {
+      "url": "https://www.business-standard.com/article/companies/anupam-mittal-the-fund-man-behind-ola-shaadi-many-more-114112600287_1.html",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Anupam Mittal: The fund man behind Ola, Shaadi & many more",
+      "quotes": [
+        {
+          "quote": "Ola Cabs had raised approximately Rs 1 crore from Anupam Mittal and Rehan Yar Khan",
+          "found": true
+        },
+        {
+          "quote": "Mittal's stake in Ola, acquired for Rs 50-60 lakh, has risen in value to Rs 22-25 crore in three years.",
+          "found": true
+        }
+      ]
+    },
+    {
+      "url": "https://www.business-standard.com/article/companies/bite-club-raises-pre-series-a-fund-from-growx-ventures-115120100251_1.html",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Chef-made meals provider Bite Club raises pre-Series A fund",
+      "quotes": [
+        {
+          "quote": "The firm has already served over 1,00,000 meals within one year of its inception",
+          "found": true
+        }
+      ],
+      "finalUrl": "https://www.business-standard.com/article/companies/chef-made-meals-provider-bite-club-raises-pre-series-a-fund-115120100251_1.html"
+    },
+    {
+      "url": "https://www.business-standard.com/article/companies/taxi-dreams-a-tale-of-two-friends-116042600343_1.html",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Taxi dreams: A tale of two friends",
+      "quotes": [
+        {
+          "quote": "Ola's model looked similar to the very successful Meru, which, at the time, was an expensive option",
+          "found": true
+        }
+      ]
+    },
+    {
+      "url": "https://www.business-standard.com/article/pti-stories/snapdeal-founders-invest-in-urbanclap-115041600974_1.html",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Snapdeal founders invest in UrbanClap",
+      "quotes": []
+    },
+    {
+      "url": "https://www.business-standard.com/article/pti-stories/urbanclap-rebrands-itself-as-urban-company-120013000832_1.html",
+      "checkedOn": "2026-12-17",
+      "status": 500,
+      "title": null,
+      "quotes": [],
+      "note": "not checked automatically (blocked, paywalled or moved)"
+    },
+    {
+      "url": "https://www.business-standard.com/industry/news/heritage-foods-acquires-majority-stake-get-a-way-protein-ice-cream-125102701115_1.html",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Heritage Foods buys 51% stake in protein ice cream brand Get-A-Way",
+      "quotes": [
+        {
+          "quote": "Joining the Heritage Foods family is a transformative milestone for us.",
+          "found": true
+        }
+      ]
+    },
+    {
+      "url": "https://www.business-standard.com/markets/news/urban-company-ipo-makes-solid-debut-shares-list-at-58-percent-premium-nse-bse-125091700235_1.html",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Urban Company Share Price: IPO makes solid debut; shares list at 57% premium on bourses",
+      "quotes": [
+        {
+          "quote": "the IPO issue price of ₹103 per share",
+          "found": true
+        }
+      ]
+    },
+    {
+      "url": "https://www.businessinsider.in/business/startups/news/skippi-ice-pops-what-this-hyderabad-popsicle-brand-is-doing-after-raising-rs-1-crore-from-shark-tank-india-season-1/articleshow/96759786.cms",
+      "checkedOn": "2026-12-17",
+      "status": null,
+      "title": null,
+      "quotes": [],
+      "note": "not checked automatically (fetch failed)"
+    },
+    {
+      "url": "https://www.businessoutreach.in/?p=47284",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "The success of Get-A-Way, a guilt-free dessert brand, begins with Shark Tank | Business Outreach",
+      "quotes": [
+        {
+          "quote": "Aman Gupta assisted us in connecting with several restaurants",
+          "found": true
+        }
+      ],
+      "finalUrl": "https://www.businessoutreach.in/web-stories/get-a-way-a-guilt-free-dessert-brand/"
+    },
+    {
+      "url": "https://www.businesstoday.in/amp/entrepreneurship/news/story/shark-tank-fame-start-up-tagz-foods-raises-funds-again-380888-2023-05-11",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Shark Tank fame start up TagZ Foods raises funds again - BusinessToday",
+      "quotes": [
+        {
+          "quote": "I love the fact that TagZ as a snack brand revolves around travel, sports and outdoors.",
+          "found": true
+        }
+      ]
+    },
+    {
+      "url": "https://www.businesstoday.in/latest/corporate/story/namita-thapar-ashneer-grover-invest-in-this-snacking-brand-320583-2022-01-27",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Namita Thapar, Ashneer Grover invest in this snacking brand - BusinessToday",
+      "quotes": [
+        {
+          "quote": "the first brand in India to manufacture popped potato chips with 50 per cent less fat",
+          "found": true
+        }
+      ]
+    },
+    {
+      "url": "https://www.businesstoday.in/latest/corporate/story/razorpay-crosses-rs16-16-lakh-crore-in-payments-in-fy26-572012-2026-12-08",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Razorpay crosses ₹16.16 lakh crore in payments in FY26 - BusinessToday",
+      "quotes": [
+        {
+          "quote": "The company's loss after tax narrowed to ₹392 crore in FY26, compared with ₹1,225 crore in FY25.",
+          "found": true
+        }
+      ]
+    },
+    {
+      "url": "https://www.businesstoday.in/markets/stocks/story/ather-energy-shares-rise-hit-record-high-heres-why-543008-2026-07-15",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Ather Energy shares rise 9%, hit record high; here's why - BusinessToday",
+      "quotes": [
+        {
+          "quote": "Market cap of the firm stood at Rs 50,175 crore.",
+          "found": true
+        }
+      ]
+    },
+    {
+      "url": "https://www.businesstoday.in/markets/stocks/story/urban-company-shares-slip-5-as-q4-loss-widens-530557-2026-05-08",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Urban Company shares slip 5% as Q4 loss widens - BusinessToday",
+      "quotes": [
+        {
+          "quote": "Market cap of the firm stood at Rs 21,521 crore.",
+          "found": true
+        }
+      ]
+    },
+    {
+      "url": "https://www.businesstoday.in/real-estate/story/aurum-proptech-to-acquire-housingcom-for-rs458-crore-543469-2026-07-16",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Aurum PropTech to acquire Housing.com for ₹458 crore - BusinessToday",
+      "quotes": [
+        {
+          "quote": "Locon Solutions, incorporated under the Companies Act, 2013, owns the Housing.com brand.",
+          "found": true
+        }
+      ]
+    },
+    {
+      "url": "https://www.cbsnews.com/news/quibi-shutting-down",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Quibi is shutting down 6 months after the $2 billion video service",
+      "quotes": [
+        {
+          "quote": "we suspect it's been a combination of the two",
+          "found": true
+        }
+      ],
+      "finalUrl": "https://www.cbsnews.com/news/quibi-shutting-down/"
+    },
+    {
+      "url": "https://www.cityam.com/?p=352650",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "UK digital healthcare firm Babylon raises $25m in series A round from investors including Innocent Drinks and DeepMind",
+      "quotes": [
+        {
+          "quote": "covers 250,000 patients",
+          "found": true
+        }
+      ],
+      "finalUrl": "https://www.cityam.com/uk-digital-healthcare-firm-babylon-raises-25m-in-series-a-round-from-investors-including-innocent-drinks-and-deepmind/"
+    },
+    {
+      "url": "https://www.cnbc.com/2015/02/02/pebble-rolls-with-more-than-1m-smartwatch-shipments-report.html",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Pebble rolls with more than 1M smartwatch shipments: Report",
+      "quotes": [
+        {
+          "quote": "has sold more than 1 million smartwatches, up from 400,000 as of last March",
+          "found": true
+        }
+      ]
+    },
+    {
+      "url": "https://www.electrive.com/2015/06/12/ather-energy",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Ather Energy. - electrive.com",
+      "quotes": [
+        {
+          "quote": "12-million dollar investment",
+          "found": true
+        }
+      ],
+      "finalUrl": "https://www.electrive.com/2015/06/12/ather-energy/"
+    },
+    {
+      "url": "https://www.engadget.com/2018-08-09-media-giants-invest-1-billion-newtv.html",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Media giants invest $1 billion in former Dreamworks exec’s ‘NewTV’ - Engadget",
+      "quotes": [
+        {
+          "quote": "premium lineup of original short-form series of 10-minute-long episodes",
+          "found": true
+        }
+      ]
+    },
+    {
+      "url": "https://www.forbes.com.au/news/innovation/canva-valuation-marked-down-by-us-titans-t-rowe-price-and-franklin-templeton/",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Canva valuation marked down by US titans T. Rowe Price and Franklin Templeton",
+      "quotes": [
+        {
+          "quote": "from US$42 billion to US$34.9 billion",
+          "found": true
+        }
+      ]
+    },
+    {
+      "url": "https://www.franchiseindia.com/entrepreneur/news/Tiger-Global-invests-12M-in-electric-vehicle-start-up-Ather-Energy-6482",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Tiger Global invests $12M in electric vehicle start-up Ather Energy",
+      "quotes": [
+        {
+          "quote": "We see great potential in Ather's product offering and the technology",
+          "found": true
+        }
+      ]
+    },
+    {
+      "url": "https://www.indianstartuptimes.com/?p=26054",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Hammer Lifestyle Startup Deep Dive: Funding, Model, Risks",
+      "quotes": [
+        {
+          "quote": "FY25 revenue Rs 38.8 crore with profit after tax of Rs 53.6 lakh",
+          "found": true
+        }
+      ],
+      "finalUrl": "https://www.indianstartuptimes.com/startup-deep-dive/hammer-lifestyle-deep-dive/"
+    },
+    {
+      "url": "https://www.kinnevik.com/investor-relations/press-releases/2023/kinneviks-interim-report-1-january-30-june-2023/",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Kinnevik’s Interim Report 1 January – 30 June 2023 | Kinnevik",
+      "quotes": [
+        {
+          "quote": "Babylon Health announced it had agreed to be taken private in a transaction supported by the company's main creditor",
+          "found": true
+        }
+      ]
+    },
+    {
+      "url": "https://www.livelaw.in/ibc-cases/nclt-bengaluru-admits-insolvency-petition-against-dunzo-digital-private-limited-for-debt-of-rs-191-crore-304593",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "NCLT Bengaluru Admits Insolvency Petition Against Dunzo Digital Private Limited For Debt Of ₹1.91 Crore",
+      "quotes": [
+        {
+          "quote": "The section 9 IBC petition was filed by the Velvin Packaging Solutions",
+          "found": true
+        }
+      ]
+    },
+    {
+      "url": "https://www.medianews4u.com/panipat-based-tech-start-up-hammer-grabs-an-investment-of-1-crore-on-shark-tank-india",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Panipat-based tech start-up ‘Hammer’ grabs an investment of 1 crore on Shark Tank India",
+      "quotes": [
+        {
+          "quote": "a whopping investment of 1 crore for 40% equity from Shark Aman Gupta",
+          "found": true
+        }
+      ],
+      "finalUrl": "https://www.medianews4u.com/panipat-based-tech-start-up-hammer-grabs-an-investment-of-1-crore-on-shark-tank-india/"
+    },
+    {
+      "url": "https://www.nbcnews.com/business/business-news/look-why-quibi-failed-so-soon-after-launching-n1244312",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "A look at why Quibi failed so soon after launching",
+      "quotes": [
+        {
+          "quote": "product market fit was wrong",
+          "found": true
+        }
+      ]
+    },
+    {
+      "url": "https://www.newsbytesapp.com/news/business/ashneer-grover-shares-his-shark-tank-investment-details/story",
+      "checkedOn": "2026-12-17",
+      "status": 403,
+      "title": null,
+      "quotes": [],
+      "note": "not checked automatically (blocked, paywalled or moved)"
+    },
+    {
+      "url": "https://www.nsf.gov/science-matters/nsf-gave-duolingo-its-wings",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "NSF gave Duolingo its wings!",
+      "quotes": [
+        {
+          "quote": "Duolingo was founded in 2011 by von Ahn, and Duolingo Chief Technology Officer Severin Hacker",
+          "found": true
+        }
+      ]
+    },
+    {
+      "url": "https://www.nykaa.com/media/wysiwyg/PressImages/2-7-2014-Nykaa.com-raises-Rs.20-crores-for-expansion-in-omni-channel-retailing.pdf",
+      "checkedOn": "2026-12-17",
+      "status": 403,
+      "title": null,
+      "quotes": [],
+      "note": "not checked automatically (blocked, paywalled or moved)"
+    },
+    {
+      "url": "https://www.nykaa.com/who_are_we/lp",
+      "checkedOn": "2026-12-17",
+      "status": 403,
+      "title": null,
+      "quotes": [],
+      "note": "not checked automatically (blocked, paywalled or moved)"
+    },
+    {
+      "url": "https://www.onlinemarketplaces.com/?p=105503",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "REA Group Agrees To Housing.com Divestment To Aurum Proptech | Online Marketplaces",
+      "quotes": [
+        {
+          "quote": "expected to result in an overall loss on divestment of approximately A$110m",
+          "found": true
+        }
+      ],
+      "finalUrl": "https://www.onlinemarketplaces.com/articles/rea-group-agrees-to-housing-com-divestment-to-aurum-proptech/"
+    },
+    {
+      "url": "https://www.outlookbusiness.com/corporate/heritage-foods-acquires-51-stake-in-health-ice-cream-maker-get-a-way-for-9-crore",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Heritage Foods Buys 51% Stake in Get-A-Way for ₹9 Cr – Outlook Business",
+      "quotes": [
+        {
+          "quote": "has acquired a 51 per cent stake... for Rs 9 crore",
+          "found": true
+        }
+      ]
+    },
+    {
+      "url": "https://www.pbs.org/newshour/arts/roku-buys-library-of-the-short-lived-streaming-service-quibi",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Roku buys library of the short-lived streaming service Quibi",
+      "quotes": [
+        {
+          "quote": "Financial terms were undisclosed Friday.",
+          "found": true
+        }
+      ]
+    },
+    {
+      "url": "https://www.restaurantindia.in/news/bite-club-raises-rs-3-crore-funding-from-powai-lake-ventures.n8963",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Bite Club raises Rs 3 crore funding from Powai Lake Ventures",
+      "quotes": []
+    },
+    {
+      "url": "https://www.sahi.com/news/aurum-proptech-allocates-458-06-crore-shares-to-rea-india-for-locon-solutions-acquisition",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Aurum PropTech Allocates ₹458.06 Crore Shares To REA India For Locon Solutions Acquisition",
+      "quotes": [
+        {
+          "quote": "Aurum PropTech Limited has completed the allotment of equity shares to REA India Pte. Limited",
+          "found": true
+        }
+      ]
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/0001447599/000162828017008517/fitbitq2201710q.htm",
+      "checkedOn": "2026-12-17",
+      "status": 403,
+      "title": null,
+      "quotes": [],
+      "note": "not checked automatically (blocked, paywalled or moved)"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1562088/000162828026069474/q3fy26duolingo9-30x26share.htm",
+      "checkedOn": "2026-12-17",
+      "status": 403,
+      "title": null,
+      "quotes": [],
+      "note": "not checked automatically (blocked, paywalled or moved)"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1562088/000162828026069474/q3fy26duolingo9-30x26xpres.htm",
+      "checkedOn": "2026-12-17",
+      "status": 403,
+      "title": null,
+      "quotes": [],
+      "note": "not checked automatically (blocked, paywalled or moved)"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1562088/000162828026069692/duol-20260930.htm",
+      "checkedOn": "2026-12-17",
+      "status": 403,
+      "title": null,
+      "quotes": [],
+      "note": "not checked automatically (blocked, paywalled or moved)"
+    },
+    {
+      "url": "https://www.siliconindia.com/shownews/angel-investors-invests-in-olacabs-nid-82449-cid-100.html",
+      "checkedOn": "2026-12-17",
+      "status": 410,
+      "title": null,
+      "quotes": [],
+      "note": "not checked automatically (blocked, paywalled or moved)"
+    },
+    {
+      "url": "https://www.smartcompany.com.au/growth/how-to-raise-3-million-while-kitesurfing-in-hawaii-sydney-start-up-canva-s-exotic-capital-boost/",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "How to raise $3 million while kitesurfing in Hawaii: Sydney start-up Canva’s exotic capital boost",
+      "quotes": [
+        {
+          "quote": "more than 10% of Australian high schools",
+          "found": true
+        }
+      ]
+    },
+    {
+      "url": "https://www.storyboard18.com/brand-marketing/dunzo-app-and-website-shut-down-after-cofounder-kabeer-biswas-joins-flipkart-53316.htm",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Dunzo app and website shut down after cofounder Kabeer Biswas joins Flipkart",
+      "quotes": [
+        {
+          "quote": "Dunzo abruptly took its website and mobile app offline on Monday.",
+          "found": true
+        }
+      ]
+    },
+    {
+      "url": "https://www.technologyreview.com/2013/01/09/114370/a-smart-watch-created-by-the-crowd-debuts-in-vegas/",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "A Smart Watch, Created by the Crowd, Debuts in Vegas",
+      "quotes": [
+        {
+          "quote": "hacked together his first smart watch in his dorm room at the University of Waterloo",
+          "found": true
+        }
+      ]
+    },
+    {
+      "url": "https://www.thebetterindia.com/273408/skippi-ice-popsicles-ravi-anuja-kabra-win-million-shark-tank/",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Rs 11 Lakh Loss To Rs 10 Million Deal on Shark Tank: Story of Skippi Ice Pops",
+      "quotes": [
+        {
+          "quote": "We are offering a product that has no competitors as of now",
+          "found": true
+        }
+      ],
+      "finalUrl": "https://thebetterindia.com/273408/skippi-ice-popsicles-ravi-anuja-kabra-win-million-shark-tank/"
+    },
+    {
+      "url": "https://www.thebetterindia.com/311178/shark-tank-india-startups-where-are-they-now-hammer-skippi-get-a-whey/",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "3 Startups That Won Big on Shark Tank India Season 1; Where Are They Now?",
+      "quotes": [
+        {
+          "quote": "India's very first healthy ice cream",
+          "found": true
+        },
+        {
+          "quote": "a whopping monthly sale of Rs 2 crore",
+          "found": true
+        },
+        {
+          "quote": "the first business to get an all-shark deal",
+          "found": true
+        }
+      ],
+      "finalUrl": "https://thebetterindia.com/311178/shark-tank-india-startups-where-are-they-now-hammer-skippi-get-a-whey/"
+    },
+    {
+      "url": "https://www.thequint.com/news/business/nykaa-shares-listed-stock-exchanges-bse-nse-market-capitalisation",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Nykaa Makes Roaring Debut on Stock Exchanges as Shares List at Premium of 79%",
+      "quotes": [
+        {
+          "quote": "According to reports, on Wednesday, Nykaa achieved a market capitalisation of Rs 94,632.74 crore.",
+          "found": true
+        }
+      ]
+    },
+    {
+      "url": "https://www.thisdaylive.com/2026/04/03/flutterwave-secures-banking-licence-hits-40bn-payments",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Flutterwave secures banking licence, hits $40bn payments – THISDAYLIVE",
+      "quotes": [
+        {
+          "quote": "has secured regulatory approval from the Central Bank of Nigeria (CBN) to operate banking services in Nigeria",
+          "found": true
+        }
+      ],
+      "finalUrl": "https://www.thisdaylive.com/2026/04/03/flutterwave-secures-banking-licence-hits-40bn-payments/"
+    },
+    {
+      "url": "https://www.uktech.news/2016/01/14/digital-healthcare-provider-babylon-closes-25m-series-a-round/",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Digital healthcare provider Babylon closes $25m Series A round",
+      "quotes": [
+        {
+          "quote": "Dr Ali Parsa, founder and CEO of",
+          "found": true
+        }
+      ],
+      "finalUrl": "https://www.uktech.news/news/digital-healthcare-provider-babylon-closes-25m-series-a-round-20160114"
+    },
+    {
+      "url": "https://www.uktech.news/medtech/babylon-health-administration-20230831",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Digital health firm Babylon puts two divisions into administration",
+      "quotes": [
+        {
+          "quote": "Alvarez & Marsal were confirmed last night as the administrator for Babylon.",
+          "found": true
+        }
+      ]
+    },
+    {
+      "url": "https://www.yahoo.com/news/quibi-reveals-why-failed-somber-222124437.html",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Quibi reveals why it failed in a somber letter offering 'a profound apology' to employees and investors",
+      "quotes": [
+        {
+          "quote": "winding down the business and looking to sell its content and technology assets",
+          "found": true
+        }
+      ]
+    },
+    {
+      "url": "https://www.ycombinator.com/blog/flutterwave",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Flutterwave is Building Digital Payment Infrastructure for Africa | Y Combinator",
+      "quotes": [
+        {
+          "quote": "Flutterwave is an API that lets you process credit card and local alternative payments, like mobile money and ACH",
+          "found": true
+        }
+      ]
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/flutterwave",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Flutterwave: Helping businesses make and accept payments from anywhere in Africa. | Y Combinator",
+      "quotes": [
+        {
+          "quote": "Helping businesses make and accept payments from anywhere in Africa.",
+          "found": true
+        }
+      ]
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/pebble",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Pebble: Watch that helps you get shit done and limit the mayhem of… | Y Combinator",
+      "quotes": [
+        {
+          "quote": "Pebble Technology builds smart watches.",
+          "found": true
+        }
+      ]
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/razorpay",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Razorpay: India's only full-stack financial solutions company for businesses. | Y Combinator",
+      "quotes": [
+        {
+          "quote": "India's only full-stack financial solutions company for businesses.",
+          "found": true
+        }
+      ]
+    },
+    {
+      "url": "https://yourstory.com/2011/04/car-rental-portal-olacabs-com-receives-first-round-of-angel-funding-from-anupam-mittal-a-rehan-yar-khan",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Car rental portal Olacabs.com receives first round of angel funding from Anupam Mittal & Rehan yar Khan",
+      "quotes": [
+        {
+          "quote": "Olacabs.com collaborates with private taxi owners and brings them onto an online platform for efficient distribution.",
+          "found": true
+        }
+      ]
+    },
+    {
+      "url": "https://yourstory.com/2015/04/urbanclap/",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Backed by Snapdeal founders and others, UrbanClap builds m-commerce for services",
+      "quotes": [
+        {
+          "quote": "The business model is to charge professionals for the business UrbanClap would generate for them",
+          "found": true
+        }
+      ],
+      "finalUrl": "https://yourstory.com/2015/04/urbanclap"
+    },
+    {
+      "url": "https://yourstory.com/2015/06/bite-club/",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Powai Lake Ventures-backed Bite Club is a marketplace for guilt-free home cooked food",
+      "quotes": [
+        {
+          "quote": "a managed marketplace connecting people who cook with consumers",
+          "found": true
+        }
+      ],
+      "finalUrl": "https://yourstory.com/2015/06/bite-club"
+    },
+    {
+      "url": "https://yourstory.com/2019/10/turning-point-ola-unicorn-bhavish-aggarwal-ankit-bhati",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "[The Turning Point] Ola’s ride from a tour and travel operator to a ride-hailing unicorn",
+      "quotes": [
+        {
+          "quote": "Ola Trips quickly pivoted into a ride-hailing service when the duo realised that that was the real market.",
+          "found": true
+        }
+      ]
+    },
+    {
+      "url": "https://yourstory.com/smbstory/wireless-earphones-audio-devices-hammer-haryana-technology/amp",
+      "checkedOn": "2026-12-17",
+      "status": 200,
+      "title": "Sound strategy: How this athleisure brand selling wireless audio devices has doubled turnover to Rs 12 crore",
+      "quotes": [
+        {
+          "quote": "Before the pandemic, the electronics market was heavily dependent on China.",
+          "found": true
+        }
+      ],
+      "finalUrl": "https://yourstory.com/smbstory/wireless-earphones-audio-devices-hammer-haryana-technology"
+    },
+    {
+      "url": "https://zeenews.india.com/companies/shark-tank-india-success-story-ashneer-grover-shares-photo-with-participant-whose-startup-grew-40x-2463012.html/amp",
+      "checkedOn": "2026-12-17",
+      "status": 403,
+      "title": null,
+      "quotes": [],
+      "note": "not checked automatically (blocked, paywalled or moved)"
+    }
+  ]
+}

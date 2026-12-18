@@ -214,7 +214,7 @@ export function RoundTable({suspended}: {suspended:boolean}) {
       {!scout && <ChipTray bank={bank} editable={allocating || (phase === 'wheel' && pick !== null)}/>}
     </div>
     {scout && <div className="scout-actions"><button className="button" disabled={!revealed.length || flipping !== null} onClick={() => setPanel('compare')}><Columns3 size={16}/>Compare founders</button>
-      <button className="button" disabled={flipping !== null} onClick={() => setPanel('quiz')}><BookOpen size={16}/>{quizAnswer === null ? 'Deal check · 8 XP' : 'Review deal check'}</button></div>}
+      <button className="button" disabled={flipping !== null} onClick={() => setPanel('quiz')}><BookOpen size={16}/>{quizAnswer === null ? 'Deal check · win or lose coins' : 'Review deal check'}</button></div>}
     {phase === 'wheel' && pick !== null && <p className="felt-hint">Tap a chip, then the called founder’s card. If another founder opens, your chips return to your tray.</p>}
     {allocating && callStake > 0 && bank.called !== null && <p className="felt-hint">{money(callStake)} {bank.called === second ? 'carried over to '+pitches[second!].name : 'returned to your tray when '+pitches[second!].name+' opened'}.</p>}
     {wheel && <div className="desk-rail" data-has-pick={pick !== null}>

@@ -1,0 +1,446 @@
+{
+  "id": "nykaa",
+  "real": {
+    "id": "nykaa",
+    "name": "Nykaa",
+    "legalName": "FSN E-Commerce Ventures Limited (FSN E-Commerce Ventures Pvt Ltd at the time of the round)",
+    "country": "India",
+    "city": "Mumbai",
+    "foundedYear": 2012,
+    "founders": [
+      "Falguni Nayar"
+    ],
+    "sector": "Beauty and personal-care e-commerce",
+    "roundType": "venture",
+    "roundTitle": "Series B",
+    "roundDate": "2015-10-05",
+    "roundAmountText": "About $9–9.5 million (Rs 600m / Rs 60 crore); about 20% stake reported",
+    "investors": [
+      "TVS Capital Funds / TVS Shriram Growth Fund (lead)",
+      "Techpro Ventures",
+      "Family offices of Harsh Mariwala and Atul Nishar",
+      "Dalip Pathak",
+      "Michael Carlos"
+    ],
+    "problem": "Indian shoppers had limited access to a wide range of authentic beauty brands; Nykaa positioned itself as a one-stop, authentic multi-brand beauty store online.",
+    "product": "An online multi-brand beauty and wellness store (makeup, skincare, hair care, fragrance, bath and body, luxury), with content (beauty advice, videos) and a first physical store at Delhi airport T3.",
+    "businessModel": "Inventory-led retail: buys products directly from brands or authorised distributors and sells at a gross margin of 25–40% (Inc42, Oct 2015).",
+    "tractionAtPitch": "1.25 million products sold; over 350 brands; over 4 million site visitors a month; more than 170,000 customers in over 900 cities; average ticket INR 1,400; 5x year-on-year growth; targeting GMV over $15M for the fiscal and positive EBITDA in 18–20 months (Inc42, Oct 2015).",
+    "competitionAtPitch": "Purplle.com directly; Myntra, Amazon, Flipkart and Snapdeal as larger e-commerce players (Inc42, Oct 2015).",
+    "milestones": [
+      {
+        "date": "2014-07",
+        "event": "Raised Rs 20 crore from private investors including HNIs and NRIs; first store planned at Delhi airport T3.",
+        "sourceUrl": "https://www.nykaa.com/media/wysiwyg/PressImages/2-7-2014-Nykaa.com-raises-Rs.20-crores-for-expansion-in-omni-channel-retailing.pdf"
+      },
+      {
+        "date": "2016-09",
+        "event": "Raised Rs 820m (about $12.3m) led by Sunil Munjal at a $120m pre-money valuation.",
+        "sourceUrl": "https://globalventuring.com/blog/2016/09/14/nykaa-plays-nice-with-12m-round/"
+      },
+      {
+        "date": "2021-11",
+        "event": "Shares debuted on BSE and NSE on 10 Nov 2021 at about a 79% premium to the Rs 1,125 issue price; about $13B valuation.",
+        "sourceUrl": "https://www.thequint.com/news/business/nykaa-shares-listed-stock-exchanges-bse-nse-market-capitalisation"
+      },
+      {
+        "date": "2026-06",
+        "event": "Set FY30 targets (over $5B GMV); shares hit a 52-week high, market cap Rs 85,370.6 crore.",
+        "sourceUrl": "https://inc42.com/buzz/nykaa-surges-to-52-week-high-as-investors-cheer-fy30-roadmap/"
+      },
+      {
+        "date": "2026-11",
+        "event": "Q2 FY27: net profit Rs 101.2 crore, operating revenue Rs 3,006 crore, GMV Rs 6,151 crore.",
+        "sourceUrl": "https://inc42.com/?p=579242"
+      }
+    ],
+    "currentStatus": "Active, publicly traded on NSE and BSE and profitable. Q2 FY27 (Sep 2026 quarter) net profit Rs 101.2 crore on operating revenue of Rs 3,006 crore; market capitalisation about Rs 1,07,962 crore on 17 Dec 2026.",
+    "currentStatusAsOf": "2026-12-17",
+    "outcome": "grew",
+    "whyGrewOrFailed": "From about 170,000 customers and a reported $75.5m valuation in 2015, it raised further rounds, listed in November 2021 at about a $13 billion valuation, and by 2026 was profitable with quarterly revenue above Rs 3,000 crore and a market value above Rs 1 lakh crore. Its inventory-led model with authentic stock, its own brands and stores supported margins.",
+    "goldStandard": {
+      "rating": "Strong Success",
+      "multiplier": 3,
+      "reason": "Valued at a reported $75.5 million in the 2015 round, it listed in 2021 at about $13 billion and was worth over Rs 1 lakh crore in December 2026 while profitable, far more than 10× for that round."
+    },
+    "sources": [
+      {
+        "claim": "2014 Rs 20 crore round; HNIs and NRIs; 300 brands, 10,000 SKUs; inventory; Delhi T3 store; authentic sourcing",
+        "url": "https://www.nykaa.com/media/wysiwyg/PressImages/2-7-2014-Nykaa.com-raises-Rs.20-crores-for-expansion-in-omni-channel-retailing.pdf",
+        "publisher": "Nykaa (press release)",
+        "publishedDate": "2014-07-02",
+        "quote": "Nykaa.com has raised Rs. 20 crores through private investors including HNIs and NRIs",
+        "retrievedOn": "2026-12-18"
+      },
+      {
+        "claim": "2015 round: Rs 600m (about $9m) Series C; TVS Capital $3.8m; $75.5m valuation; founders invested $2m",
+        "url": "https://globalventuring.com/blog/2015/09/03/tvs-graces-9m-nykaa-series-c/",
+        "publisher": "Global Venturing",
+        "publishedDate": "2015-09-03",
+        "quote": "The round values the company at $75.5m, a fivefold increase since its previous round in July 2014.",
+        "retrievedOn": "2026-12-18"
+      },
+      {
+        "claim": "2015 round: about $9.5M Series B; about 20% stake; investors; traction; gross margin; competitors; market size",
+        "url": "https://inc42.com/flash-feed/nykaa-secures-9-5-mn/",
+        "publisher": "Inc42",
+        "publishedDate": "2015-10-05",
+        "quote": "It has over 350 brands on board and over 4 Mn visitors on its site every month.",
+        "retrievedOn": "2026-12-18"
+      },
+      {
+        "claim": "2015 traction: customers and cities",
+        "url": "https://inc42.com/flash-feed/nykaa-secures-9-5-mn/",
+        "publisher": "Inc42",
+        "publishedDate": "2015-10-05",
+        "quote": "Today, Nykaa ships to more than 900 cities across the country, serving more than 170,000 customers.",
+        "retrievedOn": "2026-12-18"
+      },
+      {
+        "claim": "2015 gross margin and average ticket",
+        "url": "https://inc42.com/flash-feed/nykaa-secures-9-5-mn/",
+        "publisher": "Inc42",
+        "publishedDate": "2015-10-05",
+        "quote": "Till date, Nykaa has sold 1.25 Mn products at a gross margin of 25- 40% with the average ticket size being INR 1400.",
+        "retrievedOn": "2026-12-18"
+      },
+      {
+        "claim": "2016 round Rs 820m; $120m pre-money; TVS reinvested",
+        "url": "https://globalventuring.com/blog/2016/09/14/nykaa-plays-nice-with-12m-round/",
+        "publisher": "Global Venturing",
+        "publishedDate": "2016-09-14",
+        "quote": "TVS Capital Funds reinvested as part of a round that doubled the beauty e-commerce platform's funding to more than $24.5m.",
+        "retrievedOn": "2026-12-18"
+      },
+      {
+        "claim": "Founder background; founded 2012; own brands",
+        "url": "https://www.nykaa.com/who_are_we/lp",
+        "publisher": "Nykaa",
+        "publishedDate": null,
+        "quote": "She has almost three decades of experience in e-commerce, investment banking and broking.",
+        "retrievedOn": "2026-12-18"
+      },
+      {
+        "claim": "Listing debut; $13B valuation; founder started at 50",
+        "url": "https://techcrunch.com/2021/11/09/indian-fashion-e-commerce-nykaa-makes-stellar-market-debut",
+        "publisher": "TechCrunch",
+        "publishedDate": "2021-11-09",
+        "quote": "I started Nykaa at the age of 50 with no experience.",
+        "retrievedOn": "2026-12-18"
+      },
+      {
+        "claim": "Listing on 10 Nov 2021; market cap on listing day",
+        "url": "https://www.thequint.com/news/business/nykaa-shares-listed-stock-exchanges-bse-nse-market-capitalisation",
+        "publisher": "The Quint",
+        "publishedDate": "2021-11-10",
+        "quote": "According to reports, on Wednesday, Nykaa achieved a market capitalisation of Rs 94,632.74 crore.",
+        "retrievedOn": "2026-12-18"
+      },
+      {
+        "claim": "FY30 roadmap; June 2026 market cap",
+        "url": "https://inc42.com/buzz/nykaa-surges-to-52-week-high-as-investors-cheer-fy30-roadmap/",
+        "publisher": "Inc42",
+        "publishedDate": "2026-06-18",
+        "quote": "Shares of Nykaa climbed 7.1% to touch a 52-week high of ₹301.30 on the BSE during the intraday trading",
+        "retrievedOn": "2026-12-18"
+      },
+      {
+        "claim": "Q2 FY27 results",
+        "url": "https://inc42.com/?p=579242",
+        "publisher": "Inc42",
+        "publishedDate": "2026-11-04",
+        "quote": "Operating revenue rose 28.1% to ₹3,006 Cr from ₹2,346 Cr in Q2 FY26.",
+        "retrievedOn": "2026-12-18"
+      },
+      {
+        "claim": "Market capitalisation on 17 Dec 2026",
+        "url": "https://upstox.com/stocks/fsn-e-commerce-ventures-share-price/INE388Y01029",
+        "publisher": "Upstox",
+        "publishedDate": "2026-12-17",
+        "quote": "The market capitalisation of Nykaa is ₹1,07,961.69 Crores as on 17 Dec, 2026.",
+        "retrievedOn": "2026-12-18"
+      }
+    ],
+    "unverified": [
+      "e27 reported the 2015 round as about INR 60 crore (US$9.2 million) led by TVS Capital (search snippet only; page returned 403).",
+      "Business Standard (2017) said the 2015 money came from the TVS fund and family offices of Atul Nishar, Harsh Mariwala and others (search snippet only; page returned 403).",
+      "Listing-day market cap above Rs 1 trillion (Business Standard headline in search results; page not read).",
+      "Pre-money/post-money for the 2015 round from the original Livemint report (not read; cited second-hand by Global Venturing and Inc42).",
+      "A third-party directory (d2cstory.com) lists 'Nykd by Nykaa' among 'Shark Tank India brands'; no evidence found of any pitch."
+    ],
+    "conflicts": [
+      {
+        "field": "round label",
+        "values": [
+          "Series B (Inc42, Oct 2015)",
+          "Series C (Global Venturing, Sep 2015)"
+        ]
+      },
+      {
+        "field": "round amount",
+        "values": [
+          "Rs 600m, about $9m (Global Venturing)",
+          "about $9.5 Mn (Inc42)"
+        ]
+      },
+      {
+        "field": "lead investor",
+        "values": [
+          "TVS Capital, $3.8m (Global Venturing)",
+          "TVS Shriram Growth Fund and Techpro Ventures (Inc42)"
+        ]
+      },
+      {
+        "field": "2015 valuation",
+        "values": [
+          "$75.5m (Global Venturing)",
+          "Analysis: about 20% for about $9.5M (Inc42) implies about $47.5M post-money"
+        ]
+      }
+    ],
+    "dueDiligence": {
+      "ask": "About $9–9.5M (verified; sources differ)",
+      "equityOffered": "About 20% (Inc42 citing Livemint)",
+      "preMoney": "Not publicly disclosed",
+      "postMoney": "$75.5m reported by Global Venturing (conflicts with the stake implied by Inc42)",
+      "capTable": "Founders (Falguni and Sanjay Nayar invested $2m), 2014 HNI/NRI and family-office investors, TVS; percentages not disclosed",
+      "cac": "Not publicly disclosed",
+      "ltv": "Not publicly disclosed",
+      "grossMargin": "25–40% (Inc42, Oct 2015)",
+      "burnRate": "Not publicly disclosed; positive EBITDA targeted in 18–20 months (so loss-making at the time)",
+      "runway": "Not publicly disclosed",
+      "tam": "India retail beauty and cosmetics market $950M in 2014, expected $2.68B by 2020 (International Beauty Mart report cited by Inc42)",
+      "sam": "Not publicly disclosed",
+      "som": "Not publicly disclosed",
+      "retention": "Not publicly disclosed",
+      "risks": [
+        "Verified: larger marketplaces (Amazon, Flipkart, Myntra, Snapdeal) and Purplle competed",
+        "Analysis: holding inventory ties up cash",
+        "Verified: not yet EBITDA positive",
+        "Analysis: dependence on brand relationships for authentic supply"
+      ],
+      "exitOptions": [
+        "Verified: listed on BSE and NSE in November 2021",
+        "Analysis: at the time, IPO or sale to a large retailer or beauty group"
+      ]
+    },
+    "verifiedOn": "2026-12-18",
+    "sharkTankCheck": {
+      "appeared": "no",
+      "checkedOn": "2026-12-18",
+      "queries": [
+        "Nykaa Shark Tank",
+        "\"Falguni Nayar\" \"Shark Tank\" OR \"Dragons' Den\" pitched appeared",
+        "\"Nykaa\" \"Shark Tank India\" sponsor OR partner OR investment"
+      ],
+      "notes": "No pitch by Nykaa or Falguni Nayar on any Shark Tank or Dragons' Den edition found. Indirect only: a third-party directory lists its own label Nykd among Shark Tank India brands without any episode evidence, and Nykaa has invested in other beauty brands off-show."
+    }
+  },
+  "game": {
+    "order": 9,
+    "inPlay": false,
+    "fictionalName": "Rougeway",
+    "fictionalFounders": [
+      {
+        "name": "Sunita Ramaswamy",
+        "role": "Founder and CEO",
+        "background": "Former investment banker who left a long finance career to sell beauty online."
+      }
+    ],
+    "aliases": [
+      "Nykaa",
+      "Nykaa.com",
+      "FSN E-Commerce",
+      "FSN E-Commerce Ventures",
+      "Nykaa Fashion",
+      "Nykaa Cosmetics",
+      "Nykd",
+      "Kay Beauty",
+      "Dot & Key",
+      "Nykaa Man",
+      "House of Nykaa"
+    ],
+    "era": "past",
+    "pitchYear": 2015,
+    "city": "Mumbai",
+    "sector": "Beauty e-commerce",
+    "plateSector": "Beauty",
+    "teaser": "An online beauty store stocking hundreds of genuine brands, shipped across India.",
+    "roundLabel": "Series B · 2015",
+    "askLabel": "About $9 million",
+    "equityLabel": "About 20% (reported)",
+    "color": "#e5407a",
+    "emoji": "💄",
+    "voice": {
+      "gender": "female",
+      "pitch": 1,
+      "rate": 1
+    },
+    "ask": [
+      0,
+      0
+    ],
+    "pitch": {
+      "hook": "Every genuine beauty brand, one click away, delivered across India.",
+      "cards": [
+        {
+          "key": "name",
+          "value": "Rougeway · Mumbai, 2015",
+          "say": "We’re the team behind Rougeway, from Mumbai."
+        },
+        {
+          "key": "problem",
+          "value": "Genuine beauty brands are hard to find",
+          "say": "Outside a few malls, shoppers struggle to find genuine, branded beauty products.",
+          "note": "Analysis: framing drawn from the company’s 2014 release on authentic, brand-sourced stock."
+        },
+        {
+          "key": "solution",
+          "value": "One online store, 350+ beauty brands",
+          "say": "One online store for makeup, skincare and fragrance, sourced directly from brands.",
+          "note": "Inc42, Oct 2015; company release, Jul 2014."
+        },
+        {
+          "key": "audience",
+          "value": "Beauty shoppers in 900+ cities",
+          "say": "Young, savvy shoppers across India. We ship to more than nine hundred cities.",
+          "note": "Inc42, Oct 2015."
+        },
+        {
+          "key": "model",
+          "value": "We hold stock and sell at a margin",
+          "say": "We hold our own stock and sell at a 25 to 40 percent gross margin.",
+          "note": "Inc42, Oct 2015."
+        },
+        {
+          "key": "market",
+          "value": "$950M market; rivals incl. Purplle, Amazon",
+          "say": "A $950 million beauty market in 2014. Purplle and big marketplaces compete.",
+          "note": "Market figure from a report cited by Inc42, Oct 2015."
+        },
+        {
+          "key": "usp",
+          "value": "170,000+ customers, growing 5x a year",
+          "say": "Over 170,000 customers so far, and we’re growing five times year on year.",
+          "note": "Company figures reported by Inc42, Oct 2015."
+        },
+        {
+          "key": "ask",
+          "value": "About $9 million · Series B",
+          "say": "We’re raising about nine million dollars, for about a fifth of the company.",
+          "note": "Reports differ: $9M to $9.5M; stake about 20% per one report."
+        }
+      ],
+      "close": "Let’s make genuine beauty easy to buy for everyone in India. Thank you!"
+    },
+    "table": {
+      "problem": "Shoppers outside big cities found it hard to buy a wide range of genuine, branded beauty products.",
+      "traction": "1.25 million products sold to over 170,000 customers in 900+ cities; 350+ brands; 4 million monthly visits; 5x year-on-year growth (Oct 2015).",
+      "risk": "Holding stock ties up cash, it was not yet EBITDA positive, and giant marketplaces with deeper pockets could push into beauty.",
+      "terms": [
+        "Gross margin",
+        "Valuation",
+        "Traction"
+      ],
+      "evidence": "About 170,000 customers, 1.25 million products sold at a 25–40% gross margin, average order INR 1,400 (Inc42, Oct 2015). It targeted positive EBITDA in 18–20 months, so it was still loss-making.",
+      "reasons": [
+        "It was the only place in India to buy cosmetics online.",
+        "Customers and sales were growing fast with healthy gross margins, but it was not yet profitable.",
+        "It made every product it sold."
+      ],
+      "supported": 1,
+      "feedback": "Fast growth with solid gross margins was a strong sign, but profits, retention and the true valuation were still unclear.",
+      "business": "We buy beauty products from brands and sell them online at a margin."
+    },
+    "character": {
+      "id": "founder-nykaa",
+      "image": null,
+      "look": {
+        "skin": "#c08a62",
+        "hair": "#1a1210",
+        "hairStyle": "long",
+        "outfit": "#8a2f5a",
+        "outfitAccent": "#f4ece0",
+        "trousers": "#2b2a33",
+        "accessory": "earrings",
+        "height": 0.97
+      },
+      "artStatus": "pending: not in play until its founder character is generated and approved",
+      "brief": {
+        "gender": "female",
+        "age": 50,
+        "appearance": "Indian woman, warm medium-brown skin, shoulder-length wavy dark hair with a few grey strands, small gold stud earrings, confident smile",
+        "outfit": "plum blazer over a cream silk blouse, charcoal trousers, tan loafers"
+      }
+    },
+    "answers": {
+      "market": {
+        "say": "Indian beauty retail was worth about nine hundred and fifty million dollars in 2014, and is expected to reach two point seven billion by 2020.",
+        "note": "International Beauty Mart report cited by Inc42, Oct 2015. Third-party projection, not the company’s own figure."
+      },
+      "revenue": {
+        "say": "We sell at a twenty-five to forty percent gross margin, and this year we aim for over fifteen million dollars of sales value.",
+        "note": "Inc42, Oct 2015. That is a GMV target; actual revenue was not reported."
+      },
+      "customers": {
+        "say": "Over 170,000 customers, one and a quarter million products sold, about fourteen hundred rupees an order, and four million visits a month.",
+        "note": "Inc42, Oct 2015. Repeat rate and acquisition cost were not reported."
+      },
+      "moat": {
+        "say": "Over 350 brands, stock sourced directly from brands, our own beauty content, and a store at Delhi airport.",
+        "note": "Purplle competed directly; Amazon, Flipkart, Myntra and Snapdeal were far bigger."
+      },
+      "team": {
+        "say": "I spent most of my career in investment banking before starting this in 2012.",
+        "note": "Company founder profile. Team size was not reported."
+      },
+      "runway": {
+        "say": "We raised about three and a half million dollars last year. This round funds marketing, hiring and stores, and we target EBITDA break-even in eighteen to twenty months.",
+        "note": "Inc42 and Global Venturing, 2015. Not publicly reported for this pitch: burn rate and runway. Treat it as unknown, and price that risk in."
+      },
+      "valuation": {
+        "say": "We are raising about nine million dollars for about a fifth of the company.",
+        "note": "One report put the valuation at $75.5M; a 20% stake for $9.5M would imply about $47.5M. Treat the price as uncertain."
+      },
+      "exit": {
+        "say": "The biggest risk is that the giant marketplaces push hard into beauty.",
+        "note": "No exit route was promised. Retail companies usually exit through a public listing or a sale to a larger retailer."
+      }
+    },
+    "dealChecks": [
+      {
+        "term": "Valuation",
+        "prompt": "If about $9.5 million buys about 20% of Rougeway, what post-money valuation does that imply?",
+        "options": [
+          "About $19 million",
+          "About $47 million",
+          "About $190 million"
+        ],
+        "answer": 1,
+        "explanation": "$9.5M ÷ 0.20 ≈ $47.5M (Inc42, Oct 2015). Another report put it at $75.5M, so check the price before you sign."
+      },
+      {
+        "term": "Gross margin",
+        "prompt": "Rougeway’s average order is ₹1,400 at a 25–40% gross margin. About how much gross profit is each order?",
+        "options": [
+          "₹35–₹56",
+          "₹350–₹560",
+          "₹1,000–₹1,400"
+        ],
+        "answer": 1,
+        "explanation": "₹1,400 × 25% = ₹350 and × 40% = ₹560 (Inc42, Oct 2015). Delivery, marketing and payment costs still come out of that."
+      },
+      {
+        "term": "Traction",
+        "prompt": "Rougeway has sold 1.25 million products to about 170,000 customers. Roughly how many products per customer is that?",
+        "options": [
+          "About 1",
+          "About 7",
+          "About 70"
+        ],
+        "answer": 1,
+        "explanation": "1,250,000 ÷ 170,000 ≈ 7.4 (Inc42, Oct 2015). It hints at repeat buying, but it is a lifetime total, not a retention rate."
+      }
+    ]
+  }
+}

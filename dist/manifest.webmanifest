@@ -1,0 +1,17 @@
+{
+  "name": "Founding Sharks · Pitch Roulette",
+  "short_name": "Founding Sharks",
+  "description": "Meet real Indian startup founders, ask what an angel investor would ask, and back the ones you believe in.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0A1230",
+  "theme_color": "#0A1230",
+  "categories": ["games", "education", "finance"],
+  "icons": [
+    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

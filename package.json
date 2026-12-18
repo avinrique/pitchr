@@ -6,7 +6,8 @@
   "scripts": {
     "dev": "vite",
     "test": "node --experimental-strip-types --test tests/*.test.mjs",
-    "build": "tsc -p tsconfig.app.json && tsc -p tsconfig.node.json --noEmit && vite build",
+    "build:data": "node scripts/build-startups.mjs",
+    "build": "node scripts/build-startups.mjs --check && tsc -p tsconfig.app.json && tsc -p tsconfig.node.json --noEmit && vite build",
     "preview": "vite preview",
     "server": "node server/index.mjs"
   },

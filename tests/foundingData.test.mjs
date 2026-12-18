@@ -6,7 +6,7 @@ import { research, researchById, ratingMultiplier, verifiedOn, formatDate, judge
 
 
 test('every startup on the table has verified research with sources', () => {
-  assert.equal(startups.length, 8);
+  assert.ok(startups.length >= 8);
   assert.match(verifiedOn, /^\d{4}-\d{2}-\d{2}$/);
   for (const s of startups) {
     const r = researchById(s.id);
@@ -55,18 +55,13 @@ test('cards and teasers never reveal the outcome before the decision', () => {
 test('the asks in the pitches match the verified figures', () => {
   const expected = {
     ola: /≈ ₹1 crore/, 'urban-company': /₹10 crore/, dazo: /not made public/, biteclub: /₹3 crore/,
-    'skippi-ice-pops': /₹45 lakh for 5%/, 'tagz-foods': /₹70 lakh for 1%/, 'hammer-lifestyle': /₹30 lakh for 3%/, 'get-a-whey': /₹1 crore for 8%/,
+    dunzo: /\$12 million/, quibi: /\$1 billion/, razorpay: /\$9 million/, canva: /\$3 million/,
   };
   for (const s of startups) {
     const ask = shortPitches[s.id].cards.find(c => c.key === 'ask');
     assert.match(ask.value, expected[s.id], s.id);
   }
-  assert.match(researchById('hammer-lifestyle').dealText, /40%/);
-  assert.match(researchById('get-a-whey').dealText, /15%/);
-  assert.match(researchById('skippi-ice-pops').dealText, /15%/);
-  assert.match(researchById('tagz-foods').dealText, /2\.75%/);
 });
-
 
 test('decisions are judged against the Gold Standard', () => {
   assert.equal(judge('invest', 'Strong Success'), 'right');
@@ -81,4 +76,42 @@ test('dates display without inventing precision', () => {
   assert.equal(formatDate('2015-04'), 'Apr 2015');
   assert.equal(formatDate('FY23'), 'FY23');
   assert.equal(formatDate(null), 'Date not reported');
+});
+
+test('the deck builds from data/startups, and play never shows a real company or founder name', async () => {
+  const { loadRecords, validate, gameStrings, aliasPattern } = await import('../scripts/build-startups.mjs');
+  const { fictionalize } = await import('../src/founding/fictionalize.ts');
+  const records = loadRecords();
+  assert.deepEqual(validate(records), []);
+  // Catalogued-only records (inPlay false) are never shown; validate() above already checks their game text.
+  for (const r of records.filter(x => x.game.inPlay)) {
+    const hidden = [...r.game.aliases, ...r.real.founders];
+    const shown = [...gameStrings(r.game), fictionalize(r.id, r.real.whyGrewOrFailed), fictionalize(r.id, r.real.currentStatus),
+      fictionalize(r.id, r.real.product), fictionalize(r.id, r.real.goldStandard.reason),
+      ...r.real.milestones.map(m => fictionalize(r.id, m.event)), ...r.real.unverified.map(u => fictionalize(r.id, u))];
+    for (const text of shown) for (const name of hidden) assert.ok(!aliasPattern(name).test(text), `${r.id} shows "${name}" in: ${text}`);
+  }
+});
+
+test('no company in the deck appeared on Shark Tank, and every check is recorded', async () => {
+  const { loadRecords } = await import('../scripts/build-startups.mjs');
+  for (const r of loadRecords()) {
+    assert.equal(r.real.sharkTankCheck.appeared, 'no', r.id);
+    assert.ok(r.real.sharkTankCheck.queries.length > 0, r.id);
+  }
+});
+
+test('every hand deals more bad investments than good ones, without changing any rating', async () => {
+  const { stackHand, isBadMultiple } = await import('../shared/deal.mjs');
+  const { createRoom } = await import('../server/game.mjs');
+  const research = (await import('../src/founding/research.json', { with: { type: 'json' } })).default;
+  const mult = Object.fromEntries(research.companies.map(c => [c.id, c.goldStandard.multiplier]));
+  for (let i = 0; i < 200; i++) {
+    const room = createRoom({ name: 'T', now: 0 });
+    const bad = room.deck.filter(id => isBadMultiple(mult[id])).length;
+    assert.equal(room.deck.length, 5);
+    assert.ok(bad > room.deck.length - bad, `hand ${room.deck} has ${bad} bad`);
+  }
+  // Short on bad items: the hand is still full.
+  assert.equal(stackHand([1, 2, 3, 4, 5, 6], x => x === 1).length, 5);
 });

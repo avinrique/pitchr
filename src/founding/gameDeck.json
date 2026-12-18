@@ -1,0 +1,1579 @@
+[
+  {
+    "id": "ola",
+    "order": 1,
+    "inPlay": true,
+    "fictionalName": "Ridewell Cabs",
+    "fictionalFounders": [
+      {
+        "name": "Vikram Sethi",
+        "role": "Co-founder and CEO",
+        "background": "Engineer who left a big-tech research job to fix how Indian cities book cabs."
+      },
+      {
+        "name": "Aman Batra",
+        "role": "Co-founder and CTO",
+        "background": "Engineer who builds the booking and dispatch technology."
+      }
+    ],
+    "aliases": [
+      "Olacabs",
+      "Ola Cabs",
+      "Ola",
+      "ANI Technologies"
+    ],
+    "era": "past",
+    "pitchYear": 2011,
+    "city": "Mumbai",
+    "sector": "Mobility",
+    "teaser": "A six-month-old company that wants to make booking a cab simple.",
+    "roundLabel": "Angel round · 2011",
+    "askLabel": "About ₹1 crore",
+    "equityLabel": "Not publicly reported",
+    "color": "#f2c94c",
+    "emoji": "🚕",
+    "voice": {
+      "gender": "male",
+      "pitch": 0.95,
+      "rate": 1.02
+    },
+    "plateSector": "Logistics",
+    "ask": [
+      10000000,
+      0
+    ],
+    "pitch": {
+      "hook": "What if booking a cab was as easy as one phone call?",
+      "cards": [
+        {
+          "key": "name",
+          "value": "Ridewell Cabs · Mumbai, 2011",
+          "say": "We’re the team behind Ridewell Cabs, six months old, from Mumbai."
+        },
+        {
+          "key": "problem",
+          "value": "Reliable cabs are hard to book",
+          "say": "Getting a good cab in an Indian city is a gamble."
+        },
+        {
+          "key": "solution",
+          "value": "Book a car online or by phone",
+          "say": "Book online, or call us. Local rentals or outstation."
+        },
+        {
+          "key": "audience",
+          "value": "City travellers and companies",
+          "say": "Busy travellers, and companies that move people every day."
+        },
+        {
+          "key": "model",
+          "value": "Aggregator: we own no cars",
+          "say": "We own no cars. Taxi owners join us, and we send them riders."
+        },
+        {
+          "key": "market",
+          "value": "Radio taxis prove people pay for reliability",
+          "say": "Radio taxis like Meru show people will pay for a reliable ride."
+        },
+        {
+          "key": "usp",
+          "value": "Asset-light: ~100 cars in 6 months",
+          "say": "No fleet to buy, and already about a hundred cars."
+        },
+        {
+          "key": "ask",
+          "value": "≈ ₹1 crore · angel round",
+          "say": "We’re raising about one crore rupees.",
+          "note": "Approximate. A 2011 report estimated ₹40 lakh to ₹1 crore."
+        }
+      ],
+      "close": "Help us put a good cab one call away. Thank you!"
+    },
+    "table": {
+      "problem": "Booking a reliable cab or rental car in Indian cities is hard, and organised supply is thin.",
+      "traction": "About 100 cars on the platform and 3–4 regular corporate clients, six months after launch.",
+      "risk": "Radio-taxi fleets such as Meru already have the brand. Ridewell Cabs must keep enough private car owners on board to stay reliable.",
+      "terms": [
+        "Traction",
+        "Unit economics",
+        "Moat"
+      ],
+      "evidence": "Six months after launch, about 100 privately owned cars were on the platform and 3–4 companies booked regularly (SiliconIndia, 2011). Ridewell Cabs did not own the cars.",
+      "reasons": [
+        "Corporate clients and car owners were joining without Ridewell Cabs buying a fleet.",
+        "Ridewell Cabs owned a large fleet, which kept quality under its control.",
+        "Ridewell Cabs was already the largest cab company in India."
+      ],
+      "supported": 0,
+      "feedback": "Repeat corporate bookings and an asset-light car supply were early signs the model could scale. Ridewell Cabs owned no fleet and was not yet the market leader in 2011.",
+      "business": "We do not own the cars. We bring private taxi owners onto one online platform and send them customers."
+    },
+    "character": {
+      "id": "founder-ola",
+      "image": "founding/founders/ola.webp",
+      "look": {
+        "skin": "#b9825a",
+        "hair": "#1b1410",
+        "hairStyle": "side",
+        "outfit": "#24345c",
+        "outfitAccent": "#e8e2d0",
+        "trousers": "#2a2a33",
+        "accessory": "none",
+        "height": 1.02
+      },
+      "artStatus": "legacy: licence unverified, to be replaced"
+    },
+    "answers": {
+      "market": {
+        "say": "Radio-taxi companies like Meru already prove city riders will pay for a reliable cab. We go after the same riders and the much bigger pool of private taxis with no way to find them.",
+        "note": "Not publicly reported for this pitch: a market-size figure. Treat it as unknown, and price that risk in."
+      },
+      "revenue": {
+        "say": "We do not own cars. Private taxi owners join our platform, and we earn on the trips we send them. Six months in, we have about a hundred cars.",
+        "note": "Not publicly reported for this pitch: revenue. Treat it as unknown, and price that risk in."
+      },
+      "customers": {
+        "say": "People book online or through our call centre, and three or four companies already use us regularly.",
+        "note": "Source: SiliconIndia, 2011. Repeat-rate and acquisition cost were not reported."
+      },
+      "moat": {
+        "say": "Meru runs its own fleet. We add cars without buying them, so we need far less capital to grow.",
+        "note": "Nothing stops a rival from copying an aggregator model. TaxiForSure was founded the same year."
+      },
+      "team": {
+        "say": "We are Vikram Sethi and Aman Batra. We started with a trip-planning business and saw that booking cabs was the bigger problem.",
+        "note": "Prior track record beyond this was not in the sources checked."
+      },
+      "runway": {
+        "say": "This round funds growth from about a hundred cars toward a thousand in two years.",
+        "note": "Not publicly reported for this pitch: burn rate and runway. Treat it as unknown, and price that risk in."
+      },
+      "valuation": {
+        "say": "We are raising about one crore rupees from angels.",
+        "note": "One angel reportedly paid ₹50–60 lakh for about 2%, which implies roughly ₹25–30 crore. A 10× return needs the company to be worth about ₹300 crore, before any dilution."
+      },
+      "exit": {
+        "say": "The risk is that radio-taxi fleets own the brand, and we have to keep enough private owners on board to stay reliable.",
+        "note": "No exit route was promised. Angels get paid in a later funding round, a sale or an IPO."
+      }
+    },
+    "dealChecks": [
+      {
+        "term": "Valuation",
+        "prompt": "One early angel reportedly paid about ₹55 lakh for about 2% of Ridewell Cabs. Roughly what was the whole company worth at that price?",
+        "options": [
+          "About ₹1.1 crore",
+          "About ₹27 crore",
+          "About ₹270 crore"
+        ],
+        "answer": 1,
+        "explanation": "₹55 lakh ÷ 2% ≈ ₹27.5 crore. Business Standard reported ₹50–60 lakh for about 2%."
+      },
+      {
+        "term": "Moat",
+        "prompt": "Ridewell Cabs’s edge over Meru is that it adds private taxis without buying cars. What should an angel ask about that edge?",
+        "options": [
+          "How many cars does Meru own?",
+          "What stops a rival copying the same model?",
+          "Will cab fares rise next year?"
+        ],
+        "answer": 1,
+        "explanation": "An asset-light model grows fast, but nothing stops a rival from copying it. TaxiForSure was founded the same year."
+      },
+      {
+        "term": "Dilution",
+        "prompt": "You own 2% of Ridewell Cabs. A year later a fund buys new shares worth 25% of the enlarged company. What do you own afterwards?",
+        "options": [
+          "1.5%",
+          "2%",
+          "1.75%"
+        ],
+        "answer": 0,
+        "explanation": "Your shares stay the same, but they are now 75% of a bigger total: 2% × 0.75 = 1.5%. Every later round shrinks an angel’s slice."
+      }
+    ]
+  },
+  {
+    "id": "urban-company",
+    "order": 2,
+    "inPlay": true,
+    "fictionalName": "TrustyHands",
+    "fictionalFounders": [
+      {
+        "name": "Rohan Bhatia",
+        "role": "Co-founder and CEO",
+        "background": "Former consultant who kept hearing friends complain about unreliable plumbers."
+      },
+      {
+        "name": "Kunal Seth",
+        "role": "Co-founder",
+        "background": "Former investment analyst who runs growth and operations."
+      },
+      {
+        "name": "Ishaan Grover",
+        "role": "Co-founder",
+        "background": "Engineer who leads product and technology."
+      }
+    ],
+    "aliases": [
+      "UrbanClap",
+      "Urban Company",
+      "UrbanClap Technologies"
+    ],
+    "era": "past",
+    "pitchYear": 2015,
+    "city": "Gurgaon",
+    "sector": "Home services",
+    "teaser": "A marketplace app for finding trusted local professionals.",
+    "roundLabel": "Seed round · 2015",
+    "askLabel": "₹10 crore",
+    "equityLabel": "Not publicly reported",
+    "color": "#6fcf97",
+    "emoji": "🧰",
+    "voice": {
+      "gender": "male",
+      "pitch": 1.05,
+      "rate": 1.03
+    },
+    "plateSector": "Commerce",
+    "ask": [
+      100000000,
+      0
+    ],
+    "pitch": {
+      "hook": "Need a plumber you can actually trust? We’ve got one.",
+      "cards": [
+        {
+          "key": "name",
+          "value": "TrustyHands · Gurgaon, 2015",
+          "say": "We’re the team behind TrustyHands, from Gurgaon."
+        },
+        {
+          "key": "problem",
+          "value": "Trusted local pros are hard to find",
+          "say": "Finding a plumber or tutor you trust is pure guesswork."
+        },
+        {
+          "key": "solution",
+          "value": "An app of vetted professionals",
+          "say": "Our app connects you to vetted pros, from plumbing to photography."
+        },
+        {
+          "key": "audience",
+          "value": "Busy households in Delhi NCR",
+          "say": "We start with busy households in Delhi NCR."
+        },
+        {
+          "key": "model",
+          "value": "Pros pay for the jobs we bring",
+          "say": "Customers browse free. Pros pay for the work we bring them."
+        },
+        {
+          "key": "market",
+          "value": "Directories list numbers, not quality",
+          "say": "Directories give you a phone number. Nobody vouches for quality."
+        },
+        {
+          "key": "usp",
+          "value": "1,000+ pros, 10,000+ customers a month",
+          "say": "In six months, over a thousand pros and ten thousand customers a month.",
+          "note": "Company-reported figures (YourStory, April 2015)."
+        },
+        {
+          "key": "ask",
+          "value": "₹10 crore · seed round",
+          "say": "We’re raising a ten crore rupee seed round."
+        }
+      ],
+      "close": "Let’s make every home service one you can trust. Thank you!"
+    },
+    "table": {
+      "problem": "Finding trusted plumbers, electricians, beauticians or tutors is informal; listings give phone numbers, not quality.",
+      "traction": "1,000+ engaged providers and 10,000+ customers a month in Delhi NCR, about six months after launch (company figures).",
+      "risk": "Listings sites such as JustDial and Sulekha already reach customers, and TrustyHands is in one region and not yet focused on revenue.",
+      "terms": [
+        "Traction",
+        "CAC",
+        "Lead investor"
+      ],
+      "evidence": "In about six months: 1,000+ engaged service providers, 10,000+ customers a month and Rs 5 crore+ of business connected. These are company-reported figures (YourStory, April 2015).",
+      "reasons": [
+        "Audited accounts show a profit in its first year.",
+        "It already operated in ten Indian cities.",
+        "Both customers and professionals were using it quickly, by the company’s own figures."
+      ],
+      "supported": 2,
+      "feedback": "Fast use on both sides of the marketplace was the key signal, though the figures were self-reported and the company was not yet focused on revenue.",
+      "business": "Customers browse for free. We charge the professionals for the business we bring them."
+    },
+    "character": {
+      "id": "founder-urban-company",
+      "image": "founding/founders/urban-company.webp",
+      "look": {
+        "skin": "#c8956b",
+        "hair": "#2b1a12",
+        "hairStyle": "ponytail",
+        "outfit": "#2d6a5a",
+        "outfitAccent": "#f4efe2",
+        "trousers": "#2b2f3a",
+        "accessory": "earrings",
+        "height": 0.97
+      },
+      "artStatus": "legacy: licence unverified, to be replaced"
+    },
+    "answers": {
+      "market": {
+        "say": "Every household needs plumbers, electricians and beauticians, and today they find them by word of mouth or a directory listing.",
+        "note": "Not publicly reported for this pitch: a market-size figure. Treat it as unknown, and price that risk in."
+      },
+      "revenue": {
+        "say": "Customers browse for free. We charge the professionals for the work we bring them. We have connected over five crore rupees of business so far.",
+        "note": "Company claim (YourStory, April 2015). The company said it was not yet focused on revenue."
+      },
+      "customers": {
+        "say": "More than ten thousand customers a month use us, six months after launch, all in Delhi NCR.",
+        "note": "Company-reported. Acquisition cost and repeat rate were not reported."
+      },
+      "moat": {
+        "say": "JustDial gives you a phone number. We vet every professional, so customers trust who walks through the door.",
+        "note": "Direct rivals at the time included Doormint, TimeSaverz, Taskbob and Zepper."
+      },
+      "team": {
+        "say": "We are three co-founders: Rohan Bhatia, Kunal Seth and Ishaan Grover.",
+        "note": "Prior track record was not in the sources checked."
+      },
+      "runway": {
+        "say": "We haven’t published our burn rate or runway.",
+        "note": "Not publicly reported for this pitch: burn rate and runway. Treat it as unknown, and price that risk in."
+      },
+      "valuation": {
+        "say": "The seed round is ten crore rupees, from SAIF Partners and Accel, with Snapdeal’s founders putting in about fifty-seven lakh.",
+        "note": "Not publicly reported for this pitch: valuation and equity sold. Treat it as unknown, and price that risk in."
+      },
+      "exit": {
+        "say": "The risk is that listings sites already reach these customers, and we are in one region and not yet earning much.",
+        "note": "No exit route was promised. Exits come from a later round, a sale or an IPO."
+      }
+    },
+    "dealChecks": [
+      {
+        "term": "Traction",
+        "prompt": "TrustyHands says it connected over ₹5 crore of jobs in 6 months. Before you call that revenue, what must you ask?",
+        "options": [
+          "What commission do you keep on those jobs?",
+          "How many professionals are listed?",
+          "How big was your seed round?"
+        ],
+        "answer": 0,
+        "explanation": "TrustyHands earns a commission, so ₹5 crore of jobs is not ₹5 crore of revenue. The company said it was not yet focused on revenue, and the rate was not reported."
+      },
+      {
+        "term": "Moat",
+        "prompt": "TrustyHands vets every professional, unlike a listings site such as JustDial. Which risk should an angel check first?",
+        "options": [
+          "Whether JustDial will close",
+          "Whether households need plumbers",
+          "Rivals doing the same thing in 2015"
+        ],
+        "answer": 2,
+        "explanation": "Vetting is easy to copy. Doormint, TimeSaverz, Taskbob and Zepper chased the same customers at the same time."
+      },
+      {
+        "term": "Lead investor",
+        "prompt": "TrustyHands’s ₹10 crore seed included ₹57 lakh from Snapdeal’s two founders. What share of the round did they put in?",
+        "options": [
+          "About 57%",
+          "About 5.7%",
+          "About 0.57%"
+        ],
+        "answer": 1,
+        "explanation": "₹57 lakh ÷ ₹10 crore = 5.7%. The funds, SAIF Partners and Accel, put in most of the money."
+      }
+    ]
+  },
+  {
+    "id": "dazo",
+    "order": 3,
+    "inPlay": true,
+    "fictionalName": "Duo Dishes",
+    "fictionalFounders": [
+      {
+        "name": "Meera Iyer",
+        "role": "Co-founder and CEO",
+        "background": "Product manager who was tired of scrolling endless menus at lunch."
+      },
+      {
+        "name": "Tara Khanna",
+        "role": "Co-founder",
+        "background": "Runs restaurant partnerships and the curated menu."
+      }
+    ],
+    "aliases": [
+      "Dazo",
+      "Tapcibo"
+    ],
+    "era": "past",
+    "pitchYear": 2015,
+    "city": "Bengaluru",
+    "sector": "Food delivery",
+    "teaser": "A mobile-only food app with a deliberately short menu.",
+    "roundLabel": "Angel round · 2015",
+    "askLabel": "Undisclosed",
+    "equityLabel": "Not publicly reported",
+    "color": "#eb5757",
+    "emoji": "🍱",
+    "voice": {
+      "gender": "female",
+      "pitch": 1.15,
+      "rate": 1.06
+    },
+    "plateSector": "Commerce",
+    "ask": [
+      0,
+      0
+    ],
+    "pitch": {
+      "hook": "Lunch in two taps. Only the best two dishes, every time.",
+      "cards": [
+        {
+          "key": "name",
+          "value": "Duo Dishes · Bengaluru, 2015",
+          "say": "Hi! We’re the team behind Duo Dishes, from Bengaluru."
+        },
+        {
+          "key": "problem",
+          "value": "Endless menus, late deliveries",
+          "say": "Office lunch means endless menus and late deliveries."
+        },
+        {
+          "key": "solution",
+          "value": "Curated: two dishes per restaurant",
+          "say": "We pick top restaurants, just two dishes each, and deliver ourselves."
+        },
+        {
+          "key": "audience",
+          "value": "Bengaluru office workers",
+          "say": "Made for busy office workers in Bengaluru."
+        },
+        {
+          "key": "model",
+          "value": "Share of every order",
+          "say": "Restaurants get a share of each order. We keep the rest."
+        },
+        {
+          "key": "market",
+          "value": "Big apps sell choice, we sell a quick pick",
+          "say": "Big apps offer endless choice. We offer the best few."
+        },
+        {
+          "key": "usp",
+          "value": "75% of orders from repeat users",
+          "say": "Three in four orders come from people who come back.",
+          "note": "TechCrunch, May 2015: about 250 meals a day."
+        },
+        {
+          "key": "ask",
+          "value": "Angel round · amount not made public",
+          "say": "We’re raising an angel round to grow.",
+          "note": "The amount was never made public. A $235,000 figure could not be confirmed."
+        }
+      ],
+      "close": "Lunch should be the easiest decision of your day. Thank you!"
+    },
+    "table": {
+      "problem": "Office workers face too many food choices and unreliable delivery times.",
+      "traction": "About 250 meals a day and 2,000+ customers in Bengaluru; 75% of orders from repeat users (May 2015).",
+      "risk": "Food delivery is crowded with better-funded rivals, and running last-mile delivery uses a lot of cash.",
+      "terms": [
+        "Burn rate",
+        "Unit economics",
+        "Runway"
+      ],
+      "evidence": "About 250 meals a day, 2,000+ customers and 75% of orders from repeat users (TechCrunch, May 2015). Duo Dishes handled its own last-mile delivery. FoodPanda and Zomato were competing for the same customers.",
+      "reasons": [
+        "Restaurants handled delivery, so Duo Dishes had almost no delivery costs.",
+        "Repeat users showed demand, but volume was small against well-funded rivals.",
+        "It listed more restaurants than any competitor."
+      ],
+      "supported": 1,
+      "feedback": "Repeat use was real, but 250 meals a day is small next to rivals with far more capital, and Duo Dishes paid for its own delivery.",
+      "business": "The restaurant gets a share of every order. We keep the rest for curation and delivery."
+    },
+    "character": {
+      "id": "founder-dazo",
+      "image": "founding/founders/dazo.webp",
+      "look": {
+        "skin": "#a8704a",
+        "hair": "#120c0a",
+        "hairStyle": "long",
+        "outfit": "#7a2e3a",
+        "outfitAccent": "#f6e7c8",
+        "trousers": "#262a33",
+        "accessory": "roundGlasses",
+        "height": 0.96
+      },
+      "artStatus": "legacy: licence unverified, to be replaced"
+    },
+    "answers": {
+      "market": {
+        "say": "Bengaluru’s office workers order lunch every day, and they are tired of scrolling through endless menus.",
+        "note": "Not publicly reported for this pitch: a market-size figure. Treat it as unknown, and price that risk in."
+      },
+      "revenue": {
+        "say": "Restaurants get a share of each order, and we keep the rest for curation and delivery. Most meals cost about a hundred to a hundred and twenty rupees.",
+        "note": "About $1.50–1.90 a meal (TechCrunch). Revenue and margin per order were not reported."
+      },
+      "customers": {
+        "say": "We serve about two hundred and fifty meals a day to over two thousand customers, and three in four orders come from people who come back.",
+        "note": "TechCrunch, May 2015."
+      },
+      "moat": {
+        "say": "Big apps sell choice. We sell a quick, curated pick, two dishes per restaurant.",
+        "note": "Rivals included FoodPanda, Just Eat and Zomato, all with far more funding."
+      },
+      "team": {
+        "say": "We are Meera Iyer and Tara Khanna. We started as an online kitchen and moved to curating restaurants.",
+        "note": "Prior track record was not in the sources checked."
+      },
+      "runway": {
+        "say": "We run our own last-mile delivery and want to launch in seven more cities.",
+        "note": "Not publicly reported for this pitch: burn rate and runway. Treat it as unknown, and price that risk in. Running delivery in eight cities is costly."
+      },
+      "valuation": {
+        "say": "We raised an angel round from tech leaders including Rajan Anandan of Google India.",
+        "note": "Not publicly reported for this pitch: round size and valuation. Treat it as unknown, and price that risk in."
+      },
+      "exit": {
+        "say": "The risk is that food delivery is crowded with rivals who have deeper pockets, and our own delivery uses a lot of cash.",
+        "note": "No exit route was promised."
+      }
+    },
+    "dealChecks": [
+      {
+        "term": "Unit economics",
+        "prompt": "Suppose Duo Dishes keeps ₹30 of each order and spends ₹40 delivering it. What happens on every order?",
+        "options": [
+          "It makes ₹70",
+          "It loses ₹10",
+          "It makes ₹10"
+        ],
+        "answer": 1,
+        "explanation": "₹30 − ₹40 = −₹10. These numbers are made up for practice; Duo Dishes’s real margins were not reported. Selling more of a loss-making order burns cash faster."
+      },
+      {
+        "term": "Runway",
+        "prompt": "Duo Dishes runs its own delivery riders and wants to open in 7 more cities. Which number must an angel ask for first?",
+        "options": [
+          "The price of a meal",
+          "Monthly burn and months of runway",
+          "Dishes per restaurant"
+        ],
+        "answer": 1,
+        "explanation": "Running delivery in eight cities is costly, and Duo Dishes’s burn and runway were never reported. Without them you can’t tell whether this round lasts six months or two years."
+      },
+      {
+        "term": "Traction",
+        "prompt": "Duo Dishes says 3 in 4 of its orders come from customers who come back. Why does an angel care?",
+        "options": [
+          "Repeat buyers show real demand and cost less to win again",
+          "It proves Duo Dishes is profitable",
+          "It shows the market is huge"
+        ],
+        "answer": 0,
+        "explanation": "Repeat orders are strong evidence that people want the product (TechCrunch, May 2015). They say nothing about profit or market size."
+      }
+    ]
+  },
+  {
+    "id": "biteclub",
+    "order": 4,
+    "inPlay": true,
+    "fictionalName": "Hearth Table",
+    "fictionalFounders": [
+      {
+        "name": "Aditya Rao",
+        "role": "Co-founder",
+        "background": "Former corporate employee who missed home-cooked food at the office."
+      },
+      {
+        "name": "Neil Chawla",
+        "role": "Co-founder",
+        "background": "Runs the community of home chefs."
+      },
+      {
+        "name": "Varun Saxena",
+        "role": "Co-founder",
+        "background": "Handles delivery and operations."
+      }
+    ],
+    "aliases": [
+      "Bite Club",
+      "BiteClub"
+    ],
+    "era": "past",
+    "pitchYear": 2015,
+    "city": "Gurgaon",
+    "sector": "Food tech",
+    "teaser": "Home-style meals from a community of chefs, on a menu that changes daily.",
+    "roundLabel": "Seed round · 2015",
+    "askLabel": "₹3 crore",
+    "equityLabel": "Not publicly reported",
+    "color": "#f2994a",
+    "emoji": "🍛",
+    "voice": {
+      "gender": "male",
+      "pitch": 1.1,
+      "rate": 1.05
+    },
+    "plateSector": "Commerce",
+    "ask": [
+      30000000,
+      0
+    ],
+    "pitch": {
+      "hook": "Real home-style food, cooked by home chefs, at your desk.",
+      "cards": [
+        {
+          "key": "name",
+          "value": "Hearth Table · Gurgaon, 2015",
+          "say": "We’re the team behind Hearth Table, from Gurgaon."
+        },
+        {
+          "key": "problem",
+          "value": "Stuck between restaurants and tiffins",
+          "say": "Office-goers are stuck between heavy restaurant food and dull tiffins."
+        },
+        {
+          "key": "solution",
+          "value": "Daily menu from home chefs",
+          "say": "A fresh menu every day, cooked by a community of home chefs."
+        },
+        {
+          "key": "audience",
+          "value": "Office-goers in Gurgaon",
+          "say": "Made for office-goers who miss home food."
+        },
+        {
+          "key": "model",
+          "value": "Managed marketplace · ₹100–300 a meal",
+          "say": "Chefs cook, we deliver, and meals cost one to three hundred rupees."
+        },
+        {
+          "key": "market",
+          "value": "Wholesome everyday meals are a gap",
+          "say": "Restaurants and tiffins both leave a gap for wholesome daily meals."
+        },
+        {
+          "key": "usp",
+          "value": "6,000+ meals in under 3 months",
+          "say": "Over six thousand meals in under three months."
+        },
+        {
+          "key": "ask",
+          "value": "₹3 crore · seed round",
+          "say": "We’re raising a three crore rupee seed round."
+        }
+      ],
+      "close": "Bring home cooking back to work. Thank you!"
+    },
+    "table": {
+      "problem": "Office-goers want wholesome, home-style meals; restaurant food is heavy and tiffins are repetitive.",
+      "traction": "6,000+ meals in under three months, 1,200+ unique customers, 250–300 meals a day (March 2015).",
+      "risk": "A chef marketplace with daily menus is operationally heavy, and many food startups compete for the same customers.",
+      "terms": [
+        "Burn rate",
+        "Churn",
+        "Gross margin"
+      ],
+      "evidence": "More than 6,000 meals served in under three months, over 1,200 unique customers and 250–300 meals a day (March 2015). Rivals included Swiggy, Zomato, TinyOwl and Yumist.",
+      "reasons": [
+        "It had no competitors in its city.",
+        "Chefs paid Hearth Table a fixed monthly fee, so revenue was guaranteed.",
+        "Early demand was growing, but scaling a daily-menu operation would need more funding."
+      ],
+      "supported": 2,
+      "feedback": "Early orders were growing, but a crowded market and a heavy daily operation meant Hearth Table would need to keep raising money.",
+      "business": "We are a managed marketplace between chefs and customers, at about one hundred to three hundred rupees per person."
+    },
+    "character": {
+      "id": "founder-biteclub",
+      "image": "founding/founders/biteclub.webp",
+      "look": {
+        "skin": "#d4a27a",
+        "hair": "#3a2416",
+        "hairStyle": "curly",
+        "outfit": "#3b3f6b",
+        "outfitAccent": "#f2994a",
+        "trousers": "#1f2430",
+        "accessory": "watch",
+        "height": 1.04
+      },
+      "artStatus": "legacy: licence unverified, to be replaced"
+    },
+    "answers": {
+      "market": {
+        "say": "Gurgaon’s office crowd wants wholesome home-style food every day, and restaurants and tiffins both miss that.",
+        "note": "Not publicly reported for this pitch: a market-size figure. Treat it as unknown, and price that risk in."
+      },
+      "revenue": {
+        "say": "Chefs cook, we deliver, and meals cost one to three hundred rupees a person.",
+        "note": "Revenue and margins were not reported."
+      },
+      "customers": {
+        "say": "We served over six thousand meals to more than twelve hundred customers in under three months, about two hundred and fifty to three hundred a day.",
+        "note": "Repeat rate and acquisition cost were not reported."
+      },
+      "moat": {
+        "say": "Our menu changes daily and comes from a curated community of home and professional chefs.",
+        "note": "At least ten food startups chased the same customers, including Swiggy, TinyOwl and Zomato."
+      },
+      "team": {
+        "say": "We are Aditya Rao, Neil Chawla and Varun Saxena.",
+        "note": "Prior track record was not in the sources checked."
+      },
+      "runway": {
+        "say": "We haven’t published our burn rate or runway.",
+        "note": "Not publicly reported for this pitch: burn rate and runway. Treat it as unknown, and price that risk in."
+      },
+      "valuation": {
+        "say": "We are raising three crore rupees, led by Powai Lake Ventures with angels from Capillary, ibibo and Canaan.",
+        "note": "Not publicly reported for this pitch: valuation and equity sold. Treat it as unknown, and price that risk in."
+      },
+      "exit": {
+        "say": "The risk is that a daily-menu chef marketplace is hard to run, and many food startups want the same customers.",
+        "note": "No exit route was promised."
+      }
+    },
+    "dealChecks": [
+      {
+        "term": "Traction",
+        "prompt": "Hearth Table served about 6,000 meals in its first three months. About how many is that a day, on average?",
+        "options": [
+          "About 67",
+          "About 670",
+          "About 7"
+        ],
+        "answer": 0,
+        "explanation": "6,000 ÷ 90 days ≈ 67 a day on average. It reported 250–300 a day by the seed, so it was ramping up quickly."
+      },
+      {
+        "term": "Moat",
+        "prompt": "At least 10 food startups, including Swiggy, TinyOwl and Zomato, chased Hearth Table’s customers. What should an angel ask?",
+        "options": [
+          "Which chef cooks the best dish?",
+          "How many meals did you serve in month 1?",
+          "Why won’t customers switch to a bigger app?"
+        ],
+        "answer": 2,
+        "explanation": "Hearth Table’s answer was a daily menu from curated chefs. An angel has to judge whether that is hard to copy for rivals with far more money."
+      },
+      {
+        "term": "Gross margin",
+        "prompt": "Suppose a ₹200 Hearth Table meal pays the chef ₹120 and costs ₹50 to deliver. What gross margin is left?",
+        "options": [
+          "40%",
+          "25%",
+          "15%"
+        ],
+        "answer": 2,
+        "explanation": "₹200 − ₹120 − ₹50 = ₹30, and ₹30 ÷ ₹200 = 15%. These numbers are made up for practice; Hearth Table’s real margins were not reported."
+      }
+    ]
+  },
+  {
+    "id": "dunzo",
+    "order": 5,
+    "inPlay": true,
+    "fictionalName": "Fetchwise",
+    "fictionalFounders": [
+      {
+        "name": "Karan Desai",
+        "role": "Co-founder and CEO",
+        "background": "Second-time founder who wants every city errand handled through one chat."
+      },
+      {
+        "name": "Rahul Menon",
+        "role": "Co-founder",
+        "background": "Engineer who builds the routing and operations software."
+      },
+      {
+        "name": "Sunil Kapoor",
+        "role": "Co-founder",
+        "background": "Runs city operations and the runner network."
+      },
+      {
+        "name": "Arnav Gill",
+        "role": "Co-founder",
+        "background": "Handles partnerships with local shops and vendors."
+      }
+    ],
+    "aliases": [
+      "Dunzo",
+      "Dunzo Daily",
+      "Dunzo Digital"
+    ],
+    "era": "past",
+    "pitchYear": 2017,
+    "city": "Bengaluru",
+    "sector": "Hyperlocal delivery",
+    "plateSector": "Logistics",
+    "teaser": "A chat app that gets your city errands done for you.",
+    "roundLabel": "Funding round · 2017",
+    "askLabel": "$12 million",
+    "equityLabel": "Not publicly reported",
+    "color": "#2bb673",
+    "emoji": "🛵",
+    "voice": {
+      "gender": "male",
+      "pitch": 1,
+      "rate": 1.04
+    },
+    "ask": [
+      0,
+      0
+    ],
+    "pitch": {
+      "hook": "Text us your to-do list. We’ll get it done across town.",
+      "cards": [
+        {
+          "key": "name",
+          "value": "Fetchwise · Bengaluru, 2017",
+          "say": "We’re the team behind Fetchwise, from Bengaluru."
+        },
+        {
+          "key": "problem",
+          "value": "City errands eat hours every week",
+          "say": "Pick-ups, purchases and repairs eat hours of everyone’s week."
+        },
+        {
+          "key": "solution",
+          "value": "Chat a to-do list; runners do it",
+          "say": "Chat us a task. Our runners and partner shops get it done."
+        },
+        {
+          "key": "audience",
+          "value": "Busy people across Bengaluru",
+          "say": "Built for busy people all over Bengaluru."
+        },
+        {
+          "key": "model",
+          "value": "Customers pay a fee per task",
+          "say": "Customers pay us a fee for each task we complete."
+        },
+        {
+          "key": "market",
+          "value": "45+ hyperlocal startups funded in 2015",
+          "say": "Investors have backed dozens of hyperlocal startups. This space is hot.",
+          "note": "FactorDaily, Dec 2017: over 45 raised $270M+ in nine months of 2015."
+        },
+        {
+          "key": "usp",
+          "value": "~1 lakh tasks a month, 1,500 runners",
+          "say": "About a lakh tasks a month, with fifteen hundred runners.",
+          "note": "FactorDaily, Dec 2017."
+        },
+        {
+          "key": "ask",
+          "value": "$12 million · funding round",
+          "say": "We’re raising twelve million dollars.",
+          "note": "Valuation and stake were not reported."
+        }
+      ],
+      "close": "Let’s give every city a to-do list that does itself. Thank you!"
+    },
+    "table": {
+      "problem": "Getting errands, pick-ups and local purchases done across a city takes time.",
+      "traction": "About 1 lakh transactions a month in Bengaluru with about 1,500 runners (Dec 2017); about $2M raised over 22 months before this round.",
+      "risk": "A runner network costs money for every task, and dozens of funded hyperlocal startups were chasing the same customers.",
+      "terms": [
+        "Unit economics",
+        "Burn rate",
+        "Lead investor"
+      ],
+      "evidence": "About 100,000 transactions a month with roughly 1,500 runners in one city (FactorDaily, Dec 2017). The founder said prices had been raised slightly and logistics did not lose money.",
+      "reasons": [
+        "It already operated profitably in ten cities.",
+        "Usage was real in one city, but the model was unproven at scale and needed a lot of capital.",
+        "It owned the shops it delivered from."
+      ],
+      "supported": 1,
+      "feedback": "Real usage in one city was a good sign, but scaling a runner network means heavy spending before the economics are proven.",
+      "business": "Customers pay us a fee for each task, and we work with local vendor partners."
+    },
+    "character": {
+      "id": "founder-dunzo",
+      "image": "founding/founders/biteclub.webp",
+      "look": {
+        "skin": "#b07a52",
+        "hair": "#16100c",
+        "hairStyle": "short",
+        "outfit": "#2b5d3a",
+        "outfitAccent": "#e8e2d0",
+        "trousers": "#2a2a33",
+        "accessory": "watch",
+        "height": 1
+      },
+      "artStatus": "temporary: shares another founder's image until the character pipeline generates its own"
+    },
+    "answers": {
+      "market": {
+        "say": "In 2015 alone, over forty-five hyperlocal startups raised more than two hundred and seventy million dollars. Investors believe city delivery is big.",
+        "note": "FactorDaily, Dec 2017. Not publicly reported for this pitch: a market-size figure for this company. Treat it as unknown, and price that risk in."
+      },
+      "revenue": {
+        "say": "Customers pay us a fee for each task. We raised prices slightly, and we did not lose money on logistics.",
+        "note": "Founder’s claim (FactorDaily, Dec 2017). Revenue was not reported."
+      },
+      "customers": {
+        "say": "About a lakh tasks a month in Bengaluru, done by roughly fifteen hundred runners.",
+        "note": "FactorDaily, Dec 2017. Repeat rate and acquisition cost were not reported."
+      },
+      "moat": {
+        "say": "We combine software with human operators and a runner network that already handles a lakh tasks a month.",
+        "note": "Dozens of funded hyperlocal startups chased the same customers. No rival was named in Dec 2017 coverage."
+      },
+      "team": {
+        "say": "We are four co-founders. Our CEO built and sold a startup before this one.",
+        "note": "Only the CEO’s earlier startup sale is documented; other prior track records were not in the sources checked."
+      },
+      "runway": {
+        "say": "It took us about two million dollars and twenty-two months to get here. This round is about scale: from a lakh tasks a month to a lakh a day.",
+        "note": "FactorDaily and Inc42, Dec 2017. Not publicly reported for this pitch: burn rate. Treat it as unknown, and price that risk in."
+      },
+      "valuation": {
+        "say": "We are raising twelve million dollars for a minority stake.",
+        "note": "A $30M post-money figure appeared in one report that could not be opened, so the valuation is treated as not reported. A 10× return needs a much larger company and further rounds will dilute you."
+      },
+      "exit": {
+        "say": "The risk is that delivery costs grow as fast as orders. Our goal is to expand to five or six cities.",
+        "note": "No exit route was promised. Hyperlocal exits usually come through a sale to a larger retailer or e-commerce firm."
+      }
+    },
+    "dealChecks": [
+      {
+        "term": "Traction",
+        "prompt": "Fetchwise handles about 1 lakh tasks a month with about 1,500 runners. Roughly how many tasks is that per runner each day?",
+        "options": [
+          "About 2",
+          "About 20",
+          "About 200"
+        ],
+        "answer": 0,
+        "explanation": "100,000 ÷ 30 days ÷ 1,500 runners ≈ 2.2 tasks per runner a day (FactorDaily, Dec 2017). Few tasks per runner means a lot of labour cost in every task."
+      },
+      {
+        "term": "Unit economics",
+        "prompt": "Suppose Fetchwise charges ₹60 a task and spends ₹70 on the runner and fuel. What happens as it grows?",
+        "options": [
+          "It makes ₹10 a task",
+          "It loses more money with every task",
+          "Scale makes it profitable automatically"
+        ],
+        "answer": 1,
+        "explanation": "₹60 − ₹70 = −₹10 a task. These numbers are made up for practice; the real per-task economics were not reported. Growth only helps if each task makes money."
+      },
+      {
+        "term": "Lead investor",
+        "prompt": "Google put $10 million into Fetchwise’s $12 million round. What share of the round is that?",
+        "options": [
+          "About 12%",
+          "About 50%",
+          "About 83%"
+        ],
+        "answer": 2,
+        "explanation": "$10M ÷ $12M ≈ 83% (FactorDaily, Dec 2017). A famous lead adds credibility, but you still need the price, which was not reported."
+      }
+    ]
+  },
+  {
+    "id": "quibi",
+    "order": 6,
+    "inPlay": true,
+    "fictionalName": "Shortcut TV",
+    "fictionalFounders": [
+      {
+        "name": "Martin Greer",
+        "role": "Founder and head of content",
+        "background": "Veteran film-studio chief who has run major animation and movie studios."
+      },
+      {
+        "name": "Diane Holloway",
+        "role": "CEO",
+        "background": "Former CEO of two large technology companies."
+      }
+    ],
+    "aliases": [
+      "Quibi",
+      "NewTV",
+      "WndrCo"
+    ],
+    "era": "past",
+    "pitchYear": 2018,
+    "city": "United States",
+    "sector": "Mobile video streaming",
+    "plateSector": "Creator tools",
+    "teaser": "Studio-quality shows in short episodes, made only for phones.",
+    "roundLabel": "First round · 2018",
+    "askLabel": "$1 billion",
+    "equityLabel": "Not publicly reported",
+    "color": "#7c4dff",
+    "emoji": "📱",
+    "voice": {
+      "gender": "female",
+      "pitch": 1.05,
+      "rate": 1.02
+    },
+    "ask": [
+      0,
+      0
+    ],
+    "pitch": {
+      "hook": "Hollywood-quality shows, made for your phone, ten minutes or less.",
+      "cards": [
+        {
+          "key": "name",
+          "value": "Shortcut TV · USA, 2018",
+          "say": "We’re the team behind Shortcut TV."
+        },
+        {
+          "key": "problem",
+          "value": "Short phone video only earns from ads",
+          "say": "Phone video is huge, but short shows only make money from ads."
+        },
+        {
+          "key": "solution",
+          "value": "Premium short series, built for mobile",
+          "say": "Studio-quality series, in episodes of ten minutes or less."
+        },
+        {
+          "key": "audience",
+          "value": "People who watch video on their phones",
+          "say": "Two billion people watch an hour of phone video a day.",
+          "note": "Founder’s claim, 2018."
+        },
+        {
+          "key": "model",
+          "value": "Subscription, with or without ads",
+          "say": "Subscribe with ads, or pay a little more to skip them.",
+          "note": "Prices were not announced in 2018."
+        },
+        {
+          "key": "market",
+          "value": "Up against YouTube, Facebook, Netflix",
+          "say": "We compete with YouTube, Facebook and Netflix for every spare minute."
+        },
+        {
+          "key": "usp",
+          "value": "Top studio talent and studio backers",
+          "say": "We bring top studio talent, and the big studios are backing us."
+        },
+        {
+          "key": "ask",
+          "value": "$1 billion · first round",
+          "say": "We’re raising one billion dollars before we launch.",
+          "note": "Valuation and stake were not reported."
+        }
+      ],
+      "close": "Let’s make the best ten minutes of everyone’s day. Thank you!"
+    },
+    "table": {
+      "problem": "Short phone video is enormously popular, but premium short-form shows had no paid home; free platforms earn only from ads.",
+      "traction": "Pre-launch: no product, users or revenue yet. Launch planned for late 2019. Backed by major studios, Alibaba and large banks.",
+      "risk": "Free short video already exists on YouTube and Facebook, and paid streaming is crowded. People must pay for a format they already get free.",
+      "terms": [
+        "Valuation",
+        "Traction",
+        "Moat"
+      ],
+      "evidence": "In August 2018 the company had no product or users, and launch was planned for late 2019. It raised $1 billion from studios including Disney, NBCUniversal and Sony, plus Alibaba and major banks.",
+      "reasons": [
+        "It already had millions of paying subscribers.",
+        "Big backers and talent, but no evidence yet that people would pay for short phone shows.",
+        "It had no competitors in mobile video."
+      ],
+      "supported": 1,
+      "feedback": "Money and talent were never the question. The untested part was whether viewers would pay for short shows when free video was everywhere.",
+      "business": "Viewers subscribe, with a cheaper tier that carries ads."
+    },
+    "character": {
+      "id": "founder-quibi",
+      "image": "founding/founders/get-a-whey.webp",
+      "look": {
+        "skin": "#e0b48c",
+        "hair": "#2a1d14",
+        "hairStyle": "bun",
+        "outfit": "#4a2d7a",
+        "outfitAccent": "#f2efe8",
+        "trousers": "#e8e2d0",
+        "accessory": "earrings",
+        "height": 0.98
+      },
+      "artStatus": "temporary: shares another founder's image until the character pipeline generates its own"
+    },
+    "answers": {
+      "market": {
+        "say": "Two billion people spend an hour a day watching video on their phones. Nobody has made premium short shows pay except through ads.",
+        "note": "Founder’s claim (AFP, Aug 2018). Not publicly reported for this pitch: a market-size figure. Treat it as unknown, and price that risk in."
+      },
+      "revenue": {
+        "say": "We have no revenue yet. We will launch next year with an ad-supported tier and an ad-free tier.",
+        "note": "Pre-launch in Aug 2018. Prices were not announced."
+      },
+      "customers": {
+        "say": "We will win viewers with stars and studio-quality shows built for the phone.",
+        "note": "Pre-launch: no users, retention or acquisition-cost data existed."
+      },
+      "moat": {
+        "say": "Our backers are the biggest studios in the world, and our shows are made only for phones.",
+        "note": "YouTube and Facebook already offered free short video; Netflix, HBO and Hulu competed for paid viewers."
+      },
+      "team": {
+        "say": "Our founder ran some of the biggest film studios in the world. Our CEO ran two of the largest technology companies.",
+        "note": "AFP, Aug 2018. Strong track records, though neither had built a mobile subscription service."
+      },
+      "runway": {
+        "say": "This billion dollars funds our shows and our launch.",
+        "note": "Not publicly reported for this pitch: burn rate and runway. Treat it as unknown, and price that risk in."
+      },
+      "valuation": {
+        "say": "We are raising one billion dollars.",
+        "note": "Valuation and stake were not reported. On a round this size, a 10× return needs a company worth many tens of billions."
+      },
+      "exit": {
+        "say": "The risk is that viewers will not pay for short shows when free video is everywhere.",
+        "note": "No exit route was promised. The analysis is ours, not the company’s."
+      }
+    },
+    "dealChecks": [
+      {
+        "term": "Valuation",
+        "prompt": "Suppose investors got 50% of Shortcut TV for its $1 billion. What would the company be worth after the money?",
+        "options": [
+          "$2 billion",
+          "$500 million",
+          "$1 billion"
+        ],
+        "answer": 0,
+        "explanation": "$1B ÷ 50% = $2B after the money. These numbers are made up for practice; the real valuation and stake were not reported."
+      },
+      {
+        "term": "Traction",
+        "prompt": "Shortcut TV has no product and no users yet. What is the main thing an angel cannot check?",
+        "options": [
+          "Whether studios will make shows",
+          "Whether viewers will pay for short phone shows",
+          "Whether phones can play video"
+        ],
+        "answer": 1,
+        "explanation": "Before launch there was no evidence of demand. The backers and talent were real; whether people would pay was untested."
+      },
+      {
+        "term": "Moat",
+        "prompt": "YouTube and Facebook already offer short video for free. What must Shortcut TV prove?",
+        "options": [
+          "That people will pay for what they watch free elsewhere",
+          "That it can buy enough servers",
+          "That studios like the idea"
+        ],
+        "answer": 0,
+        "explanation": "Free competition sets the bar. A paid service needs a reason to pay that free platforms cannot match."
+      }
+    ]
+  },
+  {
+    "id": "razorpay",
+    "order": 7,
+    "inPlay": true,
+    "fictionalName": "Tillpoint",
+    "fictionalFounders": [
+      {
+        "name": "Nikhil Arora",
+        "role": "Co-founder and CEO",
+        "background": "Engineer who started building developer tools in college."
+      },
+      {
+        "name": "Sameer Joshi",
+        "role": "Co-founder and CTO",
+        "background": "Engineer who left a software job abroad to build payments in India."
+      }
+    ],
+    "aliases": [
+      "Razorpay",
+      "RazorpayX",
+      "Razorpay Software",
+      "Razorpay Inc"
+    ],
+    "era": "past",
+    "pitchYear": 2015,
+    "city": "Bengaluru",
+    "sector": "Payments",
+    "plateSector": "Fintech",
+    "teaser": "A payment gateway that developers can plug in with a few lines of code.",
+    "roundLabel": "Series A · 2015",
+    "askLabel": "$9 million",
+    "equityLabel": "Not publicly reported",
+    "color": "#3366ff",
+    "emoji": "💳",
+    "voice": {
+      "gender": "male",
+      "pitch": 0.98,
+      "rate": 1.05
+    },
+    "ask": [
+      0,
+      0
+    ],
+    "pitch": {
+      "hook": "Accept online payments with a few lines of code, not months of paperwork.",
+      "cards": [
+        {
+          "key": "name",
+          "value": "Tillpoint · Bengaluru, 2015",
+          "say": "We’re the team behind Tillpoint, from Bengaluru."
+        },
+        {
+          "key": "problem",
+          "value": "Online payments in India are clunky",
+          "say": "Paying online in India means many redirects, and few developer-friendly tools."
+        },
+        {
+          "key": "solution",
+          "value": "One gateway for cards, banks, wallets",
+          "say": "One gateway for cards, net banking and wallets, built for developers."
+        },
+        {
+          "key": "audience",
+          "value": "Online businesses, small merchants first",
+          "say": "For online businesses, especially smaller merchants the big players ignore."
+        },
+        {
+          "key": "model",
+          "value": "A fee on each payment processed",
+          "say": "We earn a small fee on every payment we process.",
+          "note": "Typical gateway model; 2015 pricing was not disclosed."
+        },
+        {
+          "key": "market",
+          "value": "Well-funded rivals: Paytm, Citrus",
+          "say": "Paytm and Citrus have raised big money. We win on developer experience."
+        },
+        {
+          "key": "usp",
+          "value": "1,800+ merchants in seven months",
+          "say": "Over eighteen hundred merchants since our launch in March.",
+          "note": "Inc42, Oct 2015."
+        },
+        {
+          "key": "ask",
+          "value": "$9 million · Series A",
+          "say": "We’re raising a nine million dollar Series A.",
+          "note": "Valuation and stake were not reported."
+        }
+      ],
+      "close": "Let’s get every Indian business ready to be paid online. Thank you!"
+    },
+    "table": {
+      "problem": "Accepting payments online in India meant several redirects per payment, slow bank approvals and few developer-friendly tools.",
+      "traction": "Launched March 2015; over 1,800 merchants by October 2015, aiming for 5,000 by year end; team of 15.",
+      "risk": "Payments depend on bank partners and regulation, margins per transaction are thin, and better-funded rivals such as Paytm and Citrus compete for merchants.",
+      "terms": [
+        "Traction",
+        "Moat",
+        "Lead investor"
+      ],
+      "evidence": "Over 1,800 merchants in about seven months after launch (Inc42, Oct 2015), with named customers such as Chai Point and Innerchef. Payment volume and revenue were not disclosed.",
+      "reasons": [
+        "It processed most of India’s online payments.",
+        "Merchants were signing up quickly, though volumes and revenue were not disclosed.",
+        "It held its own banking licence."
+      ],
+      "supported": 1,
+      "feedback": "Fast merchant sign-ups showed real demand from developers, but volumes, revenue and margins were still unknown.",
+      "business": "We earn a fee on the payments our merchants accept."
+    },
+    "character": {
+      "id": "founder-razorpay",
+      "image": "founding/founders/tagz-foods.webp",
+      "look": {
+        "skin": "#c08a60",
+        "hair": "#14100c",
+        "hairStyle": "side",
+        "outfit": "#1f3a8c",
+        "outfitAccent": "#f2efe8",
+        "trousers": "#2b2f3a",
+        "accessory": "glasses",
+        "height": 1.01
+      },
+      "artStatus": "temporary: shares another founder's image until the character pipeline generates its own"
+    },
+    "answers": {
+      "market": {
+        "say": "Every business going online in India needs to accept payments, and today that is slow and clunky.",
+        "note": "Not publicly reported for this pitch: a market-size figure. Treat it as unknown, and price that risk in."
+      },
+      "revenue": {
+        "say": "We earn a small fee on every payment we process for our merchants.",
+        "note": "Typical gateway model. 2015 pricing, payment volume and revenue were not disclosed."
+      },
+      "customers": {
+        "say": "Over eighteen hundred merchants joined in seven months. Developers integrate us in minutes, and we aim for five thousand by December.",
+        "note": "Inc42, Oct 2015. Retention and acquisition cost were not reported."
+      },
+      "moat": {
+        "say": "Bank approvals took us six months. That is hard to copy, and developers prefer our tools.",
+        "note": "Paytm and Citrus Payment Solutions were far better funded."
+      },
+      "team": {
+        "say": "We are two engineers who met in college and built developer tools together. Our team is fifteen people.",
+        "note": "Accelerator profile and the company’s blog, Oct 2015."
+      },
+      "runway": {
+        "say": "We raised a seed round and this Series A together, about eleven and a half million dollars.",
+        "note": "Not publicly reported for this pitch: burn rate and runway. Treat it as unknown, and price that risk in."
+      },
+      "valuation": {
+        "say": "We are raising a nine million dollar Series A.",
+        "note": "Valuation and stake were not reported. A 10× return needs the company to grow many times over through later rounds."
+      },
+      "exit": {
+        "say": "The biggest risk is that we depend on bank partners and regulation.",
+        "note": "No exit route was promised. Payments companies usually exit through an IPO or a sale to a larger financial firm."
+      }
+    },
+    "dealChecks": [
+      {
+        "term": "Traction",
+        "prompt": "Tillpoint signed about 1,800 merchants in roughly seven months. About how many a month is that?",
+        "options": [
+          "About 25",
+          "About 250",
+          "About 2,500"
+        ],
+        "answer": 1,
+        "explanation": "1,800 ÷ 7 ≈ 257 a month (Inc42, Oct 2015). Sign-ups are a start; what matters next is how much money flows through them."
+      },
+      {
+        "term": "Due diligence",
+        "prompt": "Tillpoint reports merchant sign-ups but not payment volume or revenue. What should an angel ask for?",
+        "options": [
+          "How much money its merchants process each month",
+          "How many engineers it employs",
+          "Which city its office is in"
+        ],
+        "answer": 0,
+        "explanation": "A payment company earns on volume. Sign-ups without volume can hide inactive merchants, and volume and revenue were not disclosed."
+      },
+      {
+        "term": "Moat",
+        "prompt": "Paytm raised $680 million; Tillpoint is raising $9 million. What could let the smaller company win?",
+        "options": [
+          "Outspending Paytm on advertising",
+          "Charging nothing forever",
+          "A product developers prefer, with bank approvals already won"
+        ],
+        "answer": 2,
+        "explanation": "Inc42 reported Paytm’s Alibaba funding. Tillpoint’s case is developer experience plus six months of bank approvals, which only matters if rivals find it hard to copy."
+      }
+    ]
+  },
+  {
+    "id": "canva",
+    "order": 8,
+    "inPlay": true,
+    "fictionalName": "Layoutly",
+    "fictionalFounders": [
+      {
+        "name": "Claire Bennett",
+        "role": "Co-founder and CEO",
+        "background": "Second-time founder who taught design software at university and saw how hard it was to learn."
+      },
+      {
+        "name": "Liam Doyle",
+        "role": "Co-founder and COO",
+        "background": "Ran the business side of the founders’ first company."
+      },
+      {
+        "name": "Owen Price",
+        "role": "Co-founder and head of product",
+        "background": "Former lead designer at a large technology company."
+      }
+    ],
+    "aliases": [
+      "Canva",
+      "Fusion Books",
+      "Fusion Yearbooks"
+    ],
+    "era": "past",
+    "pitchYear": 2013,
+    "city": "Sydney",
+    "sector": "Design software",
+    "plateSector": "Creator tools",
+    "teaser": "Simple design software that anyone can use in a web browser.",
+    "roundLabel": "Seed round · 2013",
+    "askLabel": "$3 million",
+    "equityLabel": "Not publicly reported",
+    "color": "#00a8b5",
+    "emoji": "🎨",
+    "voice": {
+      "gender": "female",
+      "pitch": 1.1,
+      "rate": 1.04
+    },
+    "ask": [
+      0,
+      0
+    ],
+    "pitch": {
+      "hook": "Design anything in minutes, even if you’ve never used design software.",
+      "cards": [
+        {
+          "key": "name",
+          "value": "Layoutly · Sydney, 2013",
+          "say": "Hi! We’re the team behind Layoutly, from Sydney."
+        },
+        {
+          "key": "problem",
+          "value": "Design tools are hard for non-designers",
+          "say": "Going from an idea to a design has far too many friction points."
+        },
+        {
+          "key": "solution",
+          "value": "Simple online design, in the browser",
+          "say": "A simple, shared design tool that runs in your browser and on iPad."
+        },
+        {
+          "key": "audience",
+          "value": "Everyone who isn’t a designer",
+          "say": "For everyone who needs a design but isn’t a designer."
+        },
+        {
+          "key": "model",
+          "value": "Pre-launch; pricing not announced",
+          "say": "We launch later this year. Pricing comes after that.",
+          "note": "The business model was not disclosed at the time of the round."
+        },
+        {
+          "key": "market",
+          "value": "Desktop design is ripe for disruption",
+          "say": "Desktop design software is ripe for disruption.",
+          "note": "An investor’s view, 2013."
+        },
+        {
+          "key": "usp",
+          "value": "Founders’ first company: 10%+ of schools",
+          "say": "Our first company, school yearbooks, won over ten percent of Australia’s high schools."
+        },
+        {
+          "key": "ask",
+          "value": "$3 million · seed round",
+          "say": "We’re raising a three million dollar seed round.",
+          "note": "Valuation and stake were not reported."
+        }
+      ],
+      "close": "Let’s make good design possible for everyone. Thank you!"
+    },
+    "table": {
+      "problem": "Professional design software is complex, and people who are not designers face many friction points turning an idea into a design.",
+      "traction": "Pre-launch: no users yet. Team of nine in Sydney. The founders’ previous online yearbook business was used by more than 10% of Australian high schools.",
+      "risk": "No product in the market yet, a technical bet on browser-based design, and founders whose track record is in a niche market.",
+      "terms": [
+        "Traction",
+        "Due diligence",
+        "Syndicate"
+      ],
+      "evidence": "Pre-launch with a team of nine (TechCrunch, March 2013). The founders’ yearbook business was used by more than 10% of Australian high schools, and a former lead designer from a large tech company joined as co-founder.",
+      "reasons": [
+        "It already had millions of users.",
+        "A team with a track record and strong backers, but no product in the market yet.",
+        "It was already profitable."
+      ],
+      "supported": 1,
+      "feedback": "This was a bet on the team and the idea: there was no product or user data yet.",
+      "business": "We are launching a free-to-start online design tool; how we will charge has not been announced."
+    },
+    "character": {
+      "id": "founder-canva",
+      "image": "founding/founders/dazo.webp",
+      "look": {
+        "skin": "#f0cfae",
+        "hair": "#5a3a22",
+        "hairStyle": "long",
+        "outfit": "#0e7c86",
+        "outfitAccent": "#f4efe2",
+        "trousers": "#2b2f3a",
+        "accessory": "none",
+        "height": 0.97
+      },
+      "artStatus": "temporary: shares another founder's image until the character pipeline generates its own"
+    },
+    "answers": {
+      "market": {
+        "say": "Desktop design software is ripe for disruption. Everyone needs designs, and few people are designers.",
+        "note": "An investor’s view (Delimiter, March 2013). Not publicly reported for this pitch: a market-size figure. Treat it as unknown, and price that risk in."
+      },
+      "revenue": {
+        "say": "We have not launched yet, so there is no revenue.",
+        "note": "The business model was not disclosed at the round."
+      },
+      "customers": {
+        "say": "Our first company sold online yearbooks to more than ten percent of Australia’s high schools. We know how to reach people.",
+        "note": "SmartCompany, March 2013. The new product itself had no users yet."
+      },
+      "moat": {
+        "say": "Our editor runs in the browser and on iPad, and makes design simple for people who are not designers.",
+        "note": "Desktop design tools were established incumbents."
+      },
+      "team": {
+        "say": "Two of us built a yearbook business together, and our head of product was a lead designer at a large tech company.",
+        "note": "TechCrunch and Delimiter, March 2013."
+      },
+      "runway": {
+        "say": "This seed round takes us to launch. We are a team of nine.",
+        "note": "Not publicly reported for this pitch: burn rate and runway. Treat it as unknown, and price that risk in."
+      },
+      "valuation": {
+        "say": "We are raising a three million dollar seed round.",
+        "note": "Valuation and stake were not reported. A 10× return needs the company to grow many times over through later rounds."
+      },
+      "exit": {
+        "say": "The biggest risk is that we have no product in the market yet.",
+        "note": "No exit route was promised."
+      }
+    },
+    "dealChecks": [
+      {
+        "term": "Valuation",
+        "prompt": "Suppose Layoutly sells 20% of the company for its $3 million seed. What is it worth after the money?",
+        "options": [
+          "$15 million",
+          "$3.6 million",
+          "$60 million"
+        ],
+        "answer": 0,
+        "explanation": "$3M ÷ 20% = $15M after the money. These numbers are made up for practice; the real valuation and stake were not reported."
+      },
+      {
+        "term": "Due diligence",
+        "prompt": "Layoutly has no users yet. What evidence can an angel actually check?",
+        "options": [
+          "Monthly active users",
+          "Customer churn",
+          "The founders’ record with their yearbook business"
+        ],
+        "answer": 2,
+        "explanation": "Before launch there are no product numbers. The founders’ earlier business, used by over 10% of Australian high schools, is the checkable evidence (SmartCompany, March 2013)."
+      },
+      {
+        "term": "Syndicate",
+        "prompt": "Layoutly’s seed brings together US funds, Australian funds and individual angels. Why might that matter to you?",
+        "options": [
+          "Experienced backers can help with later rounds",
+          "It guarantees the company succeeds",
+          "It means you will never be diluted"
+        ],
+        "answer": 0,
+        "explanation": "A syndicate spreads risk and brings networks for the next raise. It guarantees nothing, and later rounds still dilute you."
+      }
+    ]
+  }
+]

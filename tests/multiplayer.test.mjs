@@ -98,7 +98,8 @@ test('after 5 rounds the game ends with standings by coins, return % and correct
 test('avatars are cleaned before other players see them', async () => {
   const game = await import('../server/game.mjs');
   assert.deepEqual(game.cleanAvatar({ skin: 3, hair: 99, hairColor: '1', outfit: -1, outfitColor: 2.5, accessory: 5, expression: 3, evil: '<script>' }),
-    { skin: 3, hair: 0, hairColor: 1, outfit: 0, outfitColor: 0, accessory: 5, expression: 3 });
+    { skin: 3, hair: 0, hairColor: 1, outfit: 0, outfitColor: 0, accessory: 5, expression: 3,
+      faceShape: 0, eyeColor: 0, brows: 0, facialHair: 0, lipstick: 0, blush: 0, backdrop: 0 });
   assert.equal(game.cleanAvatar('nope'), null);
   const room = game.createRoom({ name: 'Asha', avatar: { skin: 9 }, now: 0, random: () => 0.5 });
   assert.equal(room.players[0].avatar.skin, 0);
@@ -124,4 +125,10 @@ test('if everyone decides during the pitch, results come straight away', () => {
   g.decide(room, asha, { invest: false }, 1);
   g.decide(room, bob, { invest: true, amount: 200 }, 2);
   assert.equal(room.phase, 'reveal');
+});
+
+test('the server accepts exactly the avatar options the editor offers', async () => {
+  const game = await import('../server/game.mjs');
+  const { lookLimits } = await import('../src/avatar/avatar.ts');
+  assert.deepEqual(game.LOOK_LIMITS, lookLimits);
 });

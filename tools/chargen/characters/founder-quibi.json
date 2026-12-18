@@ -1,0 +1,19 @@
+{
+  "id": "founder-quibi",
+  "startupId": "quibi",
+  "name": "Diane Holloway",
+  "fictionalCompany": "Shortcut TV",
+  "voice": "female",
+  "subject": "American woman in her late fifties, confident, light skin",
+  "hair": "shoulder-length silver blonde hair",
+  "outfit": "plum blazer over cream silk blouse, slim ivory trousers",
+  "shoes": "nude heels",
+  "negativeExtra": "young woman, teenager, walking",
+  "seeds": [
+    2101,
+    2102,
+    2103,
+    2104
+  ],
+  "extra": ""
+}

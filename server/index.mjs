@@ -2,7 +2,7 @@
 // and Server-Sent Events for live room updates. Run with `npm run server` (port 8787).
 import { createServer } from 'node:http';
 import { readFile, writeFile, mkdir } from 'node:fs/promises';
-import { existsSync } from 'node:fs';
+import { existsSync, statSync } from 'node:fs';
 import { extname, join, normalize } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import * as game from './game.mjs';
@@ -166,11 +166,14 @@ async function api(req, res, url) {
   return json(res, 404, { error: 'Not found.' });
 }
 
-const types = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.webp': 'image/webp', '.png': 'image/png', '.jpg': 'image/jpeg', '.svg': 'image/svg+xml', '.glb': 'model/gltf-binary', '.hdr': 'application/octet-stream', '.json': 'application/json', '.txt': 'text/plain' };
+const types = { '.webmanifest': 'application/manifest+json', '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.webp': 'image/webp', '.png': 'image/png', '.jpg': 'image/jpeg', '.svg': 'image/svg+xml', '.glb': 'model/gltf-binary', '.hdr': 'application/octet-stream', '.json': 'application/json', '.txt': 'text/plain' };
 async function staticFile(res, pathname) {
   const safe = normalize(decodeURIComponent(pathname)).replace(/^(\.\.[/\\])+/, '');
   let file = join(distDir, safe);
-  if (!file.startsWith(distDir) || !existsSync(file) || file.endsWith('/')) file = join(distDir, 'index.html');
+  // A folder (such as /how-to-play/) serves its own index.html. Checking with stat rather than a trailing
+  // '/' also works on Windows, where join() ends a folder path with '\'.
+  if (file.startsWith(distDir) && existsSync(file) && statSync(file).isDirectory()) file = join(file, 'index.html');
+  if (!file.startsWith(distDir) || !existsSync(file) || !statSync(file).isFile()) file = join(distDir, 'index.html');
   try {
     const data = await readFile(file);
     res.writeHead(200, { 'content-type': types[extname(file)] ?? 'application/octet-stream' });

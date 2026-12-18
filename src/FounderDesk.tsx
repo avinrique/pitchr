@@ -4,6 +4,8 @@ import { CompanyBrief } from './CompanyBrief';
 import { pitches, glossary } from './data';
 import { investor, useInvestor } from './investorGame';
 import { quizFor } from './investorCases';
+import { money } from './Home';
+import { QUIZ_PENALTY, QUIZ_REWARD } from '../shared/economy.mjs';
 import { PitchArt } from './PitchArt';
 
 function DeskDialog({ titleId, close, children, kind }: {titleId:string;close:()=>void;children:ReactNode;kind:string}) {
@@ -46,12 +48,12 @@ export function FounderComparison({close, open}: {close:()=>void;open:(id:number
 }
 
 export function TermQuiz({close}: {close:()=>void}) {
-  const {ids,round,quizAnswer} = useInvestor();
+  const {ids,round,quizAnswer,quizCoins} = useInvestor();
   const quiz = quizFor(ids,round);
   const [definition,setDefinition] = useState(false);
   return <DeskDialog titleId="quiz-title" close={close} kind="term-quiz">
-    <div className="desk-sheet-heading"><span className="eyebrow"><BookOpen size={16}/>Deal check · {quiz.company} · 8 XP</span>
-      <h2 id="quiz-title" tabIndex={-1}>Do the investor maths</h2>
+    <div className="desk-sheet-heading"><span className="eyebrow"><BookOpen size={16}/>Deal check · {quiz.company} · +{money(QUIZ_REWARD)} right, −{money(QUIZ_PENALTY)} wrong</span>
+      <h2 id="quiz-title" tabIndex={-1}>What would an angel want to know?</h2>
       <button className="text-button" onClick={() => {if (!definition) investor.learn(quiz.term); setDefinition(!definition);}}
         aria-expanded={definition}>{definition ? 'Hide' : 'What is'} {quiz.term.toLowerCase()}?</button>
       {definition && <p className="quiz-definition">{glossary[quiz.term]}</p>}
@@ -59,7 +61,7 @@ export function TermQuiz({close}: {close:()=>void}) {
       <div className="quiz-options">{quiz.options.map((opt,i) => <button key={i} disabled={quizAnswer !== null}
         className="button" data-state={quizAnswer === null ? '' : i === quiz.answer ? 'correct' : i === quizAnswer ? 'chosen' : ''}
         onClick={() => investor.answer(i)}>{opt}{quizAnswer !== null && i === quiz.answer && <Check size={17}/>}</button>)}</div>
-      {quizAnswer !== null && <div className="quiz-feedback" role="status"><strong>{quizAnswer === quiz.answer ? 'Correct · +8 XP' : 'Answer: '+quiz.options[quiz.answer]}</strong>
+      {quizAnswer !== null && <div className="quiz-feedback" role="status"><strong>{quizAnswer === quiz.answer ? `Correct · +${money(quizCoins)} and 8 XP` : `Wrong · −${money(-quizCoins)}. Answer: ${quiz.options[quiz.answer]}`}</strong>
         <p>{quiz.explanation}</p><button className="button" onClick={close}>Back to founders</button></div>}
     </div>
   </DeskDialog>;

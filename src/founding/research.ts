@@ -9,10 +9,13 @@ export interface Research {
   name: string;
   legalName: string | null;
   city: string;
-  foundedYear: number;
+  foundedYear: number | null;
+  country?: string;
   founders: string[];
   sector: string;
-  roundType: 'angel' | 'seed' | 'shark-tank';
+  roundType: 'angel' | 'seed' | 'venture' | 'shark-tank';
+  /** How the timeline titles the pitched round, e.g. "Series A". */
+  roundTitle?: string;
   roundDate?: string;
   roundAmountText?: string;
   season?: number;

@@ -30,3 +30,14 @@ next-env.d.ts
 # local proposals and exports
 /output/
 server/data/
+
+# Founder character generation (local only): Python env, model cache, work files
+tools/chargen/.venv/
+tools/chargen/.cache/
+tools/chargen/work/
+
+# Local-only outputs (real names / review images); served over the local tunnel, never deployed
+dist/downloads/
+dist/review/
+__pycache__/
+*.pyc

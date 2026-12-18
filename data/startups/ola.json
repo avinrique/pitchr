@@ -1,0 +1,369 @@
+{
+  "id": "ola",
+  "real": {
+    "id": "ola",
+    "name": "Ola (Olacabs, now Ola Consumer)",
+    "legalName": "ANI Technologies Pvt Ltd",
+    "city": "Mumbai (started); later headquartered in Bengaluru",
+    "foundedYear": 2010,
+    "founders": [
+      "Bhavish Aggarwal",
+      "Ankit Bhati"
+    ],
+    "sector": "Mobility / ride-hailing",
+    "roundType": "angel",
+    "roundDate": "April 2011",
+    "roundAmountText": "approximately Rs 1 crore",
+    "roundAmountINR": 10000000,
+    "equity": {
+      "value": null,
+      "note": "Total equity sold in the round is not reported. Business Standard (2014) says Anupam Mittal alone held about 2% of Ola, bought for Rs 50-60 lakh."
+    },
+    "investors": [
+      "Anupam Mittal",
+      "Rehan Yar Khan",
+      "a few other smaller angels (not named in 2011 reports)"
+    ],
+    "problem": "In 2010 it was hard to book a reliable cab or car rental in Indian cities. Aggarwal's earlier venture, Olatrip.com, was a trip-planning and tour business, and the founders saw that booking cabs was the bigger problem.",
+    "product": "Olacabs.com, described in 2011 as a car rental and cab services aggregator. It offered full-day and half-day local rentals and outstation hires from Mumbai, booked online or through a call centre.",
+    "businessModel": "An aggregator that brought private taxi owners onto an online platform for distribution. It did not own the cars.",
+    "tractionAtPitch": "Around 100 cars, with a plan to reach 1,000 in two years, and 3-4 companies as regular clients (SiliconIndia, 2011). The company was about six months old.",
+    "competitionAtPitch": "Radio-taxi operators such as Meru Cabs. Business Standard says Ola's model 'looked similar to the very successful Meru', which was expensive at the time. TaxiForSure (founded 2011) became a direct rival later. No 2011 source checked here names Easy Cabs.",
+    "milestones": [
+      {
+        "date": "2010-12",
+        "event": "Olacabs.com founded and launched (Wikipedia gives 3 December 2010; YourStory 2011 says 'Founded and launched in December 2010').",
+        "sourceUrl": "https://yourstory.com/2011/04/car-rental-portal-olacabs-com-receives-first-round-of-angel-funding-from-anupam-mittal-a-rehan-yar-khan"
+      },
+      {
+        "date": "2011-04",
+        "event": "First angel round of about Rs 1 crore from Anupam Mittal, Rehan Yar Khan and others.",
+        "sourceUrl": "https://www.business-standard.com/article/companies/anupam-mittal-the-fund-man-behind-ola-shaadi-many-more-114112600287_1.html"
+      },
+      {
+        "date": "2012-04-10",
+        "event": "Series A of INR 40 crore from Tiger Global, as reported by YourStory. Operating in Mumbai and Delhi at the time.",
+        "sourceUrl": "https://cwv.yourstory.com/2012/04/car-rental-startup-olacabs-secures-inr-40-crores-funding-from-tigerglobal"
+      },
+      {
+        "date": "2014",
+        "event": "Raised $41 million at a reported valuation of Rs 1,100 crore. A $210 million round led by SoftBank followed.",
+        "sourceUrl": "https://www.business-standard.com/article/companies/anupam-mittal-the-fund-man-behind-ola-shaadi-many-more-114112600287_1.html"
+      },
+      {
+        "date": "2015",
+        "event": "By early 2015 Ola reportedly had the largest market share, ahead of TaxiForSure, Meru and Uber. (Ola acquired TaxiForSure in 2015; this was not checked against a primary source here.)",
+        "sourceUrl": "https://en.wikipedia.org/wiki/OlaCabs"
+      },
+      {
+        "date": "2024-08",
+        "event": "Ola Electric, a separate company also founded by Bhavish Aggarwal, listed on Indian exchanges. It is not part of ANI Technologies' cab business.",
+        "sourceUrl": "https://en.wikipedia.org/wiki/OlaCabs"
+      },
+      {
+        "date": "2026-05-08",
+        "event": "FY25 filings: consolidated revenue fell 42% to Rs 1,170.9 crore and net loss widened to Rs 662.4 crore. The board approved an IPO proposal.",
+        "sourceUrl": "https://entrackr.com/news-analysis/ola-consumer-begins-ipo-process-despite-revenue-decline-and-surge-in-losses-11812352"
+      },
+      {
+        "date": "2026-06-04",
+        "event": "Vanguard funds marked ANI Technologies' fair value down to $70 million, nearly 99% below its $7.3 billion peak valuation.",
+        "sourceUrl": "https://ianslive.in/ola-consumer-valuation-collapses-to-70-million-after-vanguard-markdown--20260604133026"
+      }
+    ],
+    "currentStatus": "Ola Consumer (ANI Technologies) is still operating but struggling. FY25 consolidated revenue was Rs 1,170.9 crore, down 42% from Rs 2,011.9 crore in FY24. FY25 net loss was Rs 662.4 crore, against Rs 328.7 crore in FY24. The board has approved an IPO proposal, but no listing had been reported by the sources checked. In June 2026 Vanguard marked the company's value down to $70 million, from a $7.3 billion peak, citing competition from Rapido. A Moody's downgrade was also reported.",
+    "currentStatusAsOf": "2026-06",
+    "outcome": "mixed",
+    "whyGrewOrFailed": "Why it grew: it entered early with an asset-light aggregator model in a market with little organised cab supply, and raised large venture rounds quickly (Tiger Global in 2012, later SoftBank). By early 2015 it was reported to be the market leader, ahead of TaxiForSure, Meru and Uber. Why it declined: by 2025-26 revenue had fallen sharply and losses had doubled. Reports blame intense competition, especially from Rapido. Its valuation fell from a $7.3 billion peak to $70 million in Vanguard's books.",
+    "goldStandard": {
+      "rating": "Strong Success",
+      "multiplier": 3,
+      "reason": "For a 2011 angel, Ola became one of India's biggest consumer startups. Business Standard (Nov 2014) reported that Anupam Mittal's roughly 2% stake, bought for Rs 50-60 lakh, was worth Rs 22-25 crore within three years. The company later reached a reported $7.3 billion peak valuation (IANS, 2026). The rating has a caveat: by June 2026 Vanguard valued ANI Technologies at only $70 million, and the company is loss-making with a falling top line. Angels who held on without selling in a secondary have seen most of that paper gain disappear. No exit by the 2011 angels was confirmed in the sources checked."
+    },
+    "sources": [
+      {
+        "claim": "First angel round from Anupam Mittal and Rehan Yar Khan; founded December 2010; aggregator model",
+        "url": "https://yourstory.com/2011/04/car-rental-portal-olacabs-com-receives-first-round-of-angel-funding-from-anupam-mittal-a-rehan-yar-khan",
+        "publisher": "YourStory",
+        "publishedDate": "2011-04-21",
+        "quote": "Olacabs.com collaborates with private taxi owners and brings them onto an online platform for efficient distribution."
+      },
+      {
+        "claim": "Round of about Rs 1 crore in April 2011; Mittal held about 2%",
+        "url": "https://www.business-standard.com/article/companies/anupam-mittal-the-fund-man-behind-ola-shaadi-many-more-114112600287_1.html",
+        "publisher": "Business Standard",
+        "publishedDate": "2014-11-27",
+        "quote": "Ola Cabs had raised approximately Rs 1 crore from Anupam Mittal and Rehan Yar Khan"
+      },
+      {
+        "claim": "Value of Mittal's stake",
+        "url": "https://www.business-standard.com/article/companies/anupam-mittal-the-fund-man-behind-ola-shaadi-many-more-114112600287_1.html",
+        "publisher": "Business Standard",
+        "publishedDate": "2014-11-27",
+        "quote": "Mittal's stake in Ola, acquired for Rs 50-60 lakh, has risen in value to Rs 22-25 crore in three years."
+      },
+      {
+        "claim": "Traction in 2011 and estimated round size",
+        "url": "https://www.siliconindia.com/shownews/angel-investors-invests-in-olacabs-nid-82449-cid-100.html",
+        "publisher": "SiliconIndia",
+        "publishedDate": "2011 (no exact date on page)",
+        "quote": "Olacabs.com has 100 cars and they are planning to increase the number to 1000 in the next two years."
+      },
+      {
+        "claim": "Olatrip origin",
+        "url": "https://en.wikipedia.org/wiki/OlaCabs",
+        "publisher": "Wikipedia (secondary)",
+        "publishedDate": "accessed 2026-12",
+        "quote": "Bhavish Aggarwal established Olatrip.com, a trip planning company operating in the Delhi region."
+      },
+      {
+        "claim": "Started as a tour/travel operator and pivoted to cabs",
+        "url": "https://yourstory.com/2019/10/turning-point-ola-unicorn-bhavish-aggarwal-ankit-bhati",
+        "publisher": "YourStory",
+        "publishedDate": "2019-10",
+        "quote": "Ola Trips quickly pivoted into a ride-hailing service when the duo realised that that was the real market."
+      },
+      {
+        "claim": "Series A from Tiger Global",
+        "url": "https://cwv.yourstory.com/2012/04/car-rental-startup-olacabs-secures-inr-40-crores-funding-from-tigerglobal",
+        "publisher": "YourStory",
+        "publishedDate": "2012-04-10",
+        "quote": "secured Series A funding of INR 40 crores from venture capital firm Tiger Global"
+      },
+      {
+        "claim": "Competition with Meru",
+        "url": "https://www.business-standard.com/article/companies/taxi-dreams-a-tale-of-two-friends-116042600343_1.html",
+        "publisher": "Business Standard",
+        "publishedDate": "2016-04-27",
+        "quote": "Ola's model looked similar to the very successful Meru, which, at the time, was an expensive option"
+      },
+      {
+        "claim": "FY25 financials and IPO approval",
+        "url": "https://entrackr.com/news-analysis/ola-consumer-begins-ipo-process-despite-revenue-decline-and-surge-in-losses-11812352",
+        "publisher": "Entrackr",
+        "publishedDate": "2026-05-08",
+        "quote": "its board has approved the IPO proposal and commenced necessary steps toward the proposed listing"
+      },
+      {
+        "claim": "Vanguard markdown to $70 million",
+        "url": "https://ianslive.in/ola-consumer-valuation-collapses-to-70-million-after-vanguard-markdown--20260604133026",
+        "publisher": "IANS",
+        "publishedDate": "2026-06-04",
+        "quote": "a decline of nearly 99 per cent from the company's peak valuation of $7.3 billion"
+      }
+    ],
+    "unverified": [
+      "The '₹1 crore' figure is approximate. Business Standard (2014) says 'approximately Rs 1 crore'. SiliconIndia in 2011 said the amount was undisclosed and estimated it at Rs 40 lakh to Rs 1 crore.",
+      "Contradictory report: YourStory (April 2012) says the founders 'raised angel funding of 2 crores in May 2011' from investors including Kunal Bahl and Rohit Bansal of Snapdeal. This conflicts with the April 2011 reports naming Mittal and Khan, and was not resolved. It may be a second angel tranche or an error.",
+      "Zishaan Hayath appears in a Quartz headline as an Ola angel, but the fetched page did not confirm his participation or amount in the 2011 round.",
+      "Total equity sold and valuation in the 2011 angel round were not found. Only Mittal's roughly 2% stake is reported.",
+      "No 2011-era source checked here names Easy Cabs or TaxiForSure as competitors at the time of the angel pitch. TaxiForSure was founded in 2011 and became a rival later.",
+      "The exact dollar size of the Tiger Global Series A was not confirmed. YourStory reports INR 40 crore.",
+      "Whether the 2011 angels have exited, fully or partly, was not confirmed.",
+      "No completed IPO or DRHP filing date was confirmed as of the latest sources (June 2026)."
+    ],
+    "country": "India",
+    "verifiedOn": "2026-12-13",
+    "sharkTankCheck": {
+      "queries": [
+        "\"Ola\" OR \"Olacabs\" cab \"Shark Tank India\" pitched episode"
+      ],
+      "checkedOn": "2026-12-17",
+      "appeared": "no",
+      "notes": "No pitch on any edition found. Indirect link only: Anupam Mittal (a Shark Tank India judge) invested in Ola in 2011, years before the show and off-screen (OfficeChai)."
+    }
+  },
+  "game": {
+    "order": 1,
+    "inPlay": true,
+    "fictionalName": "Ridewell Cabs",
+    "fictionalFounders": [
+      {
+        "name": "Vikram Sethi",
+        "role": "Co-founder and CEO",
+        "background": "Engineer who left a big-tech research job to fix how Indian cities book cabs."
+      },
+      {
+        "name": "Aman Batra",
+        "role": "Co-founder and CTO",
+        "background": "Engineer who builds the booking and dispatch technology."
+      }
+    ],
+    "aliases": [
+      "Olacabs",
+      "Ola Cabs",
+      "Ola",
+      "ANI Technologies"
+    ],
+    "era": "past",
+    "pitchYear": 2011,
+    "city": "Mumbai",
+    "sector": "Mobility",
+    "teaser": "A six-month-old company that wants to make booking a cab simple.",
+    "roundLabel": "Angel round · 2011",
+    "askLabel": "About ₹1 crore",
+    "equityLabel": "Not publicly reported",
+    "color": "#f2c94c",
+    "emoji": "🚕",
+    "voice": {
+      "gender": "male",
+      "pitch": 0.95,
+      "rate": 1.02
+    },
+    "plateSector": "Logistics",
+    "ask": [
+      10000000,
+      0
+    ],
+    "pitch": {
+      "hook": "What if booking a cab was as easy as one phone call?",
+      "cards": [
+        {
+          "key": "name",
+          "value": "Ridewell Cabs · Mumbai, 2011",
+          "say": "We’re the team behind Ridewell Cabs, six months old, from Mumbai."
+        },
+        {
+          "key": "problem",
+          "value": "Reliable cabs are hard to book",
+          "say": "Getting a good cab in an Indian city is a gamble."
+        },
+        {
+          "key": "solution",
+          "value": "Book a car online or by phone",
+          "say": "Book online, or call us. Local rentals or outstation."
+        },
+        {
+          "key": "audience",
+          "value": "City travellers and companies",
+          "say": "Busy travellers, and companies that move people every day."
+        },
+        {
+          "key": "model",
+          "value": "Aggregator: we own no cars",
+          "say": "We own no cars. Taxi owners join us, and we send them riders."
+        },
+        {
+          "key": "market",
+          "value": "Radio taxis prove people pay for reliability",
+          "say": "Radio taxis like Meru show people will pay for a reliable ride."
+        },
+        {
+          "key": "usp",
+          "value": "Asset-light: ~100 cars in 6 months",
+          "say": "No fleet to buy, and already about a hundred cars."
+        },
+        {
+          "key": "ask",
+          "value": "≈ ₹1 crore · angel round",
+          "say": "We’re raising about one crore rupees.",
+          "note": "Approximate. A 2011 report estimated ₹40 lakh to ₹1 crore."
+        }
+      ],
+      "close": "Help us put a good cab one call away. Thank you!"
+    },
+    "table": {
+      "problem": "Booking a reliable cab or rental car in Indian cities is hard, and organised supply is thin.",
+      "traction": "About 100 cars on the platform and 3–4 regular corporate clients, six months after launch.",
+      "risk": "Radio-taxi fleets such as Meru already have the brand. Ridewell Cabs must keep enough private car owners on board to stay reliable.",
+      "terms": [
+        "Traction",
+        "Unit economics",
+        "Moat"
+      ],
+      "evidence": "Six months after launch, about 100 privately owned cars were on the platform and 3–4 companies booked regularly (SiliconIndia, 2011). Ridewell Cabs did not own the cars.",
+      "reasons": [
+        "Corporate clients and car owners were joining without Ridewell Cabs buying a fleet.",
+        "Ridewell Cabs owned a large fleet, which kept quality under its control.",
+        "Ridewell Cabs was already the largest cab company in India."
+      ],
+      "supported": 0,
+      "feedback": "Repeat corporate bookings and an asset-light car supply were early signs the model could scale. Ridewell Cabs owned no fleet and was not yet the market leader in 2011.",
+      "business": "We do not own the cars. We bring private taxi owners onto one online platform and send them customers."
+    },
+    "character": {
+      "id": "founder-ola",
+      "image": "founding/founders/ola.webp",
+      "look": {
+        "skin": "#b9825a",
+        "hair": "#1b1410",
+        "hairStyle": "side",
+        "outfit": "#24345c",
+        "outfitAccent": "#e8e2d0",
+        "trousers": "#2a2a33",
+        "accessory": "none",
+        "height": 1.02
+      },
+      "artStatus": "legacy: licence unverified, to be replaced"
+    },
+    "answers": {
+      "market": {
+        "say": "Radio-taxi companies like Meru already prove city riders will pay for a reliable cab. We go after the same riders and the much bigger pool of private taxis with no way to find them.",
+        "note": "Not publicly reported for this pitch: a market-size figure. Treat it as unknown, and price that risk in."
+      },
+      "revenue": {
+        "say": "We do not own cars. Private taxi owners join our platform, and we earn on the trips we send them. Six months in, we have about a hundred cars.",
+        "note": "Not publicly reported for this pitch: revenue. Treat it as unknown, and price that risk in."
+      },
+      "customers": {
+        "say": "People book online or through our call centre, and three or four companies already use us regularly.",
+        "note": "Source: SiliconIndia, 2011. Repeat-rate and acquisition cost were not reported."
+      },
+      "moat": {
+        "say": "Meru runs its own fleet. We add cars without buying them, so we need far less capital to grow.",
+        "note": "Nothing stops a rival from copying an aggregator model. TaxiForSure was founded the same year."
+      },
+      "team": {
+        "say": "We are Vikram Sethi and Aman Batra. We started with a trip-planning business and saw that booking cabs was the bigger problem.",
+        "note": "Prior track record beyond this was not in the sources checked."
+      },
+      "runway": {
+        "say": "This round funds growth from about a hundred cars toward a thousand in two years.",
+        "note": "Not publicly reported for this pitch: burn rate and runway. Treat it as unknown, and price that risk in."
+      },
+      "valuation": {
+        "say": "We are raising about one crore rupees from angels.",
+        "note": "One angel reportedly paid ₹50–60 lakh for about 2%, which implies roughly ₹25–30 crore. A 10× return needs the company to be worth about ₹300 crore, before any dilution."
+      },
+      "exit": {
+        "say": "The risk is that radio-taxi fleets own the brand, and we have to keep enough private owners on board to stay reliable.",
+        "note": "No exit route was promised. Angels get paid in a later funding round, a sale or an IPO."
+      }
+    },
+    "dealChecks": [
+      {
+        "term": "Valuation",
+        "prompt": "One early angel reportedly paid about ₹55 lakh for about 2% of Ridewell Cabs. Roughly what was the whole company worth at that price?",
+        "options": [
+          "About ₹1.1 crore",
+          "About ₹27 crore",
+          "About ₹270 crore"
+        ],
+        "answer": 1,
+        "explanation": "₹55 lakh ÷ 2% ≈ ₹27.5 crore. Business Standard reported ₹50–60 lakh for about 2%."
+      },
+      {
+        "term": "Moat",
+        "prompt": "Ridewell Cabs’s edge over Meru is that it adds private taxis without buying cars. What should an angel ask about that edge?",
+        "options": [
+          "How many cars does Meru own?",
+          "What stops a rival copying the same model?",
+          "Will cab fares rise next year?"
+        ],
+        "answer": 1,
+        "explanation": "An asset-light model grows fast, but nothing stops a rival from copying it. TaxiForSure was founded the same year."
+      },
+      {
+        "term": "Dilution",
+        "prompt": "You own 2% of Ridewell Cabs. A year later a fund buys new shares worth 25% of the enlarged company. What do you own afterwards?",
+        "options": [
+          "1.5%",
+          "2%",
+          "1.75%"
+        ],
+        "answer": 0,
+        "explanation": "Your shares stay the same, but they are now 75% of a bigger total: 2% × 0.75 = 1.5%. Every later round shrinks an angel’s slice."
+      }
+    ]
+  }
+}

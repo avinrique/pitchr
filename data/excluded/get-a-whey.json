@@ -1,0 +1,276 @@
+{
+  "id": "get-a-whey",
+  "real": {
+    "id": "get-a-whey",
+    "name": "Get-A-Whey (now Get-A-Way)",
+    "legalName": "Peanut Butter and Jelly Pvt. Ltd.",
+    "city": "Mumbai",
+    "foundedYear": 2018,
+    "founders": [
+      "Jash Shah",
+      "Pashmi Shah Agarwal",
+      "Jimmy Shah"
+    ],
+    "sector": "FMCG / healthy desserts (protein, no-added-sugar ice cream)",
+    "roundType": "shark-tank",
+    "season": 1,
+    "episode": 21,
+    "airDate": "2022-01-17",
+    "askText": "Rs 1 crore for 8% equity (implied valuation Rs 12.5 crore)",
+    "askAmountINR": 10000000,
+    "askEquityPct": 8,
+    "dealText": "Rs 1 crore for 15% equity jointly from Ashneer Grover, Aman Gupta and Vineeta Singh (implied post-money about Rs 6.67 crore)",
+    "dealAmountINR": 10000000,
+    "dealEquityPct": 15,
+    "dealStructureNote": "Pure equity; no debt or royalty reported. Per an episode summary, Vineeta Singh first offered Rs 1 crore for 15%. Aman Gupta and Ashneer Grover offered 12% and Vineeta matched, then the three combined at 15%. The founders countered at Rs 1.5 crore for 15% or Rs 1 crore for 12%; the sharks refused. Peyush Bansal and Anupam Mittal were out.",
+    "investors": [
+      "Ashneer Grover",
+      "Aman Gupta",
+      "Vineeta Singh"
+    ],
+    "dealClosedAfterShow": true,
+    "dealClosedNote": "Likely closed: Venture Intelligence (Dec 2022) says Get-A-Way 'raised INR 1 crore from Aman Gupta, Ashneer Grover and Vineeta Singh', and the founders credited Aman Gupta with restaurant introductions after the show. Not confirmed from filings.",
+    "problem": "Ice cream is a guilt-laden, sugar-heavy treat. The brand's name was pitched as 'get protein instead of getting guilt' for health-conscious and keto consumers.",
+    "product": "Whey-protein ice cream with no added sugar: '10g of protein per scoop and just 4g of fat per scoop'. 12 international flavours plus 4 keto flavours at the time of the show.",
+    "businessModel": "Packaged desserts sold through supermarkets, own website, online platforms and cloud kitchens in about 7 cities at pitch (Mumbai, Pune, Delhi NCR, Bengaluru, Surat, Hyderabad, Chennai). Later e-commerce, quick commerce and retail chains.",
+    "tractionAtPitch": "About Rs 20 lakh monthly sales before the show (The Better India, ScoopWhoop). Founders later said revenue was Rs 2.5 crore before the sharks invested (Business Outreach). Margins: not found.",
+    "competitionAtPitch": "Peyush Bansal exited citing a very competitive ice cream market (episode summary). Incumbent dairy ice cream brands and other low-calorie ice creams.",
+    "milestones": [
+      {
+        "date": "2022-01-17",
+        "event": "Shark Tank India S1 episode airs; Rs 1 crore for 15% from Grover, Gupta, Singh",
+        "sourceUrl": "https://medianews4u.com/get-a-whey-bags-an-investment-of-rs-1-cr-for-15-equity-on-shark-tank-india"
+      },
+      {
+        "date": "2022",
+        "event": "Malaika Arora invests (undisclosed) and becomes brand ambassador",
+        "sourceUrl": "https://www.businessoutreach.in/?p=47284"
+      },
+      {
+        "date": "2022-12-06",
+        "event": "Sky Gate Hospitality (Biryani By Kilo parent) acquires a majority stake for about USD 2 million (Rs 16.6 crore); brand already called Get-A-Way",
+        "sourceUrl": "https://news.ventureintelligence.com/ma/biryani-by-kilo-picks-up-majority-stake-in-healthy-dessert-brand-get-a-way-for-$2-m"
+      },
+      {
+        "date": "2023-02-18",
+        "event": "Reported monthly sales Rs 80 lakh to Rs 1 crore across 19 cities",
+        "sourceUrl": "https://www.thebetterindia.com/311178/shark-tank-india-startups-where-are-they-now-hammer-skippi-get-a-whey/"
+      },
+      {
+        "date": "FY23",
+        "event": "Turnover Rs 7.89 crore",
+        "sourceUrl": "https://www.outlookbusiness.com/corporate/heritage-foods-acquires-51-stake-in-health-ice-cream-maker-get-a-way-for-9-crore"
+      },
+      {
+        "date": "FY24",
+        "event": "Turnover Rs 14.80 crore",
+        "sourceUrl": "https://www.business-standard.com/industry/news/heritage-foods-acquires-majority-stake-get-a-way-protein-ice-cream-125102701115_1.html"
+      },
+      {
+        "date": "FY25",
+        "event": "Turnover Rs 18.08 crore; company claims EBITDA neutral",
+        "sourceUrl": "https://inc42.com/buzz/heritage-foods-acquires-majority-stake-in-dessert-brand-get-a-way"
+      },
+      {
+        "date": "2025-10-27",
+        "event": "Heritage Foods to buy 51% of Peanut Butter and Jelly Pvt Ltd from Sky Gate Hospitality for Rs 9 crore, with option for 20% more from promoters after March 2026",
+        "sourceUrl": "https://www.business-standard.com/industry/news/heritage-foods-acquires-majority-stake-get-a-way-protein-ice-cream-125102701115_1.html"
+      }
+    ],
+    "currentStatus": "Operating as Get-A-Way under majority ownership of Heritage Foods (51% bought from Sky Gate Hospitality for Rs 9 crore, announced Oct 2025). FY25 turnover was Rs 18.08 crore. Whether Heritage exercised the option for a further 20% after March 2026 was not found.",
+    "currentStatusAsOf": "2025-10-30",
+    "outcome": "grew",
+    "whyGrewOrFailed": "Clear health positioning (high protein, no added sugar) and post-show distribution growth (3 to 19 cities, restaurant tie-ups via Aman Gupta). Turnover more than doubled from FY23 to FY25, and the company was bought by two strategic acquirers in succession (Sky Gate Hospitality in 2022, Heritage Foods in 2025). Heritage's 51%-for-Rs 9 crore price implies a valuation (about Rs 17.6 crore) far below Sky Gate's 2022 entry, so not every later investor did well.",
+    "goldStandard": {
+      "rating": "Success",
+      "multiplier": 2,
+      "reason": "The sharks entered at about Rs 6.67 crore post-money (Rs 1 crore for 15%; MediaNews4U, Venture Intelligence, Jan 2022). Heritage Foods' 2025 purchase of 51% for Rs 9 crore implies about Rs 17.6 crore for the whole company (Business Standard, Outlook Business, Oct 2025), about 2.6x the shark entry valuation before any dilution. Sky Gate's 2022 majority purchase for about USD 2 million (Venture Intelligence; law.asia) gave a possible exit at a likely higher implied value. Turnover grew from Rs 7.89 crore (FY23) to Rs 18.08 crore (FY25). Whether, when and at what price the sharks sold is not public, so the rating is held at Success (2x) rather than Strong Success."
+    },
+    "sources": [
+      {
+        "claim": "Founders, Rs 1 crore for 15%, three sharks, product specs",
+        "url": "https://medianews4u.com/get-a-whey-bags-an-investment-of-rs-1-cr-for-15-equity-on-shark-tank-india",
+        "publisher": "MediaNews4U (company press release)",
+        "publishedDate": "2022-01-18",
+        "quote": "Our ice creams have 10g of protein per scoop and just 4g of fat per scoop"
+      },
+      {
+        "claim": "Rs 1 crore for 15% via Shark Tank, Grover, Gupta, Singh",
+        "url": "https://news.ventureintelligence.com/private-equity/ice-cream-brand-get-a-whey-raises-rs.1-cr-via-shark-tank-india-how",
+        "publisher": "Venture Intelligence (citing YourStory)",
+        "publishedDate": "2022-01-24",
+        "quote": "raised INR 1 crore for 15% equity via the Shark Tank India TV show"
+      },
+      {
+        "claim": "Ask Rs 1 crore for 8%; negotiation; Episode 21",
+        "url": "https://bizzbucket.co/shark-tank-india-episode-21-summary-get-whey-sid-seven-design-quirky-naari",
+        "publisher": "Bizzbucket (secondary)",
+        "publishedDate": "unknown",
+        "quote": "Jimmy and Jash locked the deal at 1 crore for 15% equity, the company valuation is 6.67 crore"
+      },
+      {
+        "claim": "Monthly sales Rs 20 lakh before, Rs 80 lakh-1 crore after (equity misreported as 40%)",
+        "url": "https://www.thebetterindia.com/311178/shark-tank-india-startups-where-are-they-now-hammer-skippi-get-a-whey/",
+        "publisher": "The Better India",
+        "publishedDate": "2023-02-18",
+        "quote": "India's very first healthy ice cream"
+      },
+      {
+        "claim": "Revenue Rs 2.5 crore before, Rs 8 crore after; Aman Gupta's help; Malaika Arora",
+        "url": "https://www.businessoutreach.in/?p=47284",
+        "publisher": "Business Outreach",
+        "publishedDate": "2023-02-17",
+        "quote": "Aman Gupta assisted us in connecting with several restaurants"
+      },
+      {
+        "claim": "Sky Gate / Biryani By Kilo majority stake for about USD 2M; Shark Tank investors named",
+        "url": "https://news.ventureintelligence.com/ma/biryani-by-kilo-picks-up-majority-stake-in-healthy-dessert-brand-get-a-way-for-$2-m",
+        "publisher": "Venture Intelligence",
+        "publishedDate": "2022-12-06",
+        "quote": "Get-A-Way had appeared in Shark Tank India Season 1 and raised INR 1 crore from Aman Gupta, Ashneer Grover and Vineeta Singh"
+      },
+      {
+        "claim": "Sky Gate acquisition INR 166 million",
+        "url": "https://law.asia/stratage-law-partners-advised-sky-gate/",
+        "publisher": "Asia Business Law Journal (law.asia)",
+        "publishedDate": "2023-02-13",
+        "quote": "acquisition of a majority stake in healthy dessert startup Get-A-Whey for INR166 million (USD2 million)"
+      },
+      {
+        "claim": "Heritage Foods buys 51% of Peanut Butter and Jelly Pvt Ltd for Rs 9 crore; FY24-25 revenue",
+        "url": "https://www.business-standard.com/industry/news/heritage-foods-acquires-majority-stake-get-a-way-protein-ice-cream-125102701115_1.html",
+        "publisher": "Business Standard",
+        "publishedDate": "2025-10-27",
+        "quote": "Joining the Heritage Foods family is a transformative milestone for us."
+      },
+      {
+        "claim": "FY23-25 turnover; founded 2018",
+        "url": "https://www.outlookbusiness.com/corporate/heritage-foods-acquires-51-stake-in-health-ice-cream-maker-get-a-way-for-9-crore",
+        "publisher": "Outlook Business",
+        "publishedDate": "2025-10-27",
+        "quote": "has acquired a 51 per cent stake... for Rs 9 crore"
+      },
+      {
+        "claim": "Founders siblings plus mother; EBITDA neutral; founded 2018",
+        "url": "https://inc42.com/buzz/heritage-foods-acquires-majority-stake-in-dessert-brand-get-a-way",
+        "publisher": "Inc42",
+        "publishedDate": "2025-10-30",
+        "quote": "Founded in 2018 by siblings duo of Jash and Pashmi, and their mother Jimmy Shah"
+      }
+    ],
+    "unverified": [
+      "Sometimes reported as 'founders Jash Shah and Arsh Shah'. Correction: the founders are Jash Shah, his sister Pashmi Shah Agarwal and their mother Jimmy Shah (Jash and Jimmy pitched on the show). No 'Arsh Shah' was found.",
+      "Confirmed: Rs 1 crore for 15% from Ashneer Grover, Aman Gupta and Vineeta Singh, Season 1. The Better India (2023) says 40%, which contradicts the press release and Venture Intelligence and looks like an error.",
+      "Confirmed: 'now renamed Get-A-Way' is the current brand name: Business Standard, Inc42 and Outlook use Get-A-Way. By Dec 2022 Venture Intelligence already used Get-A-Way while the website was still getawhey.in. The DATE and REASON for the rename were NOT found in any source.",
+      "The ask (Rs 1 crore for 8%) comes from a secondary episode summary only; SharkTankTalks lists the ask as Rs 1 crore for 15%. Treat the ask as weakly sourced.",
+      "Episode 21 / air date 17 Jan 2022 come from a secondary summary plus the press release dated 18 Jan 2022; SharkTankTalks says Episode 20.",
+      "Whether the sharks sold their stakes to Sky Gate in 2022, or still hold them, is not public.",
+      "Heritage's option for a further 20% after March 2026: exercise not confirmed.",
+      "Margins at pitch: not found."
+    ],
+    "country": "India"
+  },
+  "game": {
+    "pitchName": "Get-A-Whey",
+    "era": "current",
+    "pitchYear": 2022,
+    "city": "Mumbai",
+    "sector": "Healthy desserts",
+    "teaser": "High-protein ice cream with no added sugar.",
+    "roundLabel": "Investor pitch · 2022",
+    "askLabel": "₹1 crore",
+    "equityLabel": "8%",
+    "color": "#f2a6c4",
+    "emoji": "🍨",
+    "character": {
+      "skin": "#d9a982",
+      "hair": "#4a2c1c",
+      "hairStyle": "long",
+      "outfit": "#d16a8f",
+      "outfitAccent": "#fff4e6",
+      "trousers": "#33303a",
+      "accessory": "earrings",
+      "height": 0.98
+    },
+    "voice": {
+      "gender": "female",
+      "pitch": 0.95,
+      "rate": 1
+    },
+    "plateSector": "Food",
+    "ask": [
+      10000000,
+      115000000
+    ],
+    "pitch": {
+      "hook": "Ice cream without the guilt. Protein in every scoop!",
+      "cards": [
+        {
+          "key": "name",
+          "value": "Get-A-Whey · Mumbai",
+          "say": "Hi! We’re the team behind Get-A-Whey, from Mumbai."
+        },
+        {
+          "key": "problem",
+          "value": "Ice cream is sugar-heavy",
+          "say": "Ice cream is delicious, but full of sugar and guilt."
+        },
+        {
+          "key": "solution",
+          "value": "Whey-protein ice cream, no added sugar",
+          "say": "Ours is made with whey protein and no added sugar."
+        },
+        {
+          "key": "audience",
+          "value": "Fitness fans and keto eaters",
+          "say": "For fitness fans, and anyone eating keto."
+        },
+        {
+          "key": "model",
+          "value": "Stores, online and cloud kitchens",
+          "say": "We sell in stores, online, and through cloud kitchens."
+        },
+        {
+          "key": "market",
+          "value": "Health-aware buyers want treats too",
+          "say": "Health-aware buyers still want dessert."
+        },
+        {
+          "key": "usp",
+          "value": "10 g protein, 4 g fat a scoop",
+          "say": "Ten grams of protein, and just four grams of fat a scoop."
+        },
+        {
+          "key": "ask",
+          "value": "₹1 crore for 8%",
+          "say": "We’re asking one crore rupees for eight percent.",
+          "note": "Weakly sourced. One source gives ₹1 crore for 15%."
+        }
+      ],
+      "close": "Treat yourself, guilt-free. Thank you!"
+    },
+    "table": {
+      "problem": "Ice cream is loaded with sugar and little nutrition.",
+      "traction": "About ₹20 lakh of sales a month across about seven cities.",
+      "risk": "Ice cream is very competitive, and the ask terms come from a single secondary source.",
+      "terms": [
+        "Traction",
+        "Unit economics",
+        "Valuation"
+      ],
+      "evidence": "About ₹20 lakh of sales a month through supermarkets, online platforms and cloud kitchens in about seven cities, with a clear high-protein, no-added-sugar position.",
+      "reasons": [
+        "It sold in only one shop.",
+        "Its health position was clear and it already sold in several cities.",
+        "It was profitable with audited accounts."
+      ],
+      "supported": 1,
+      "feedback": "A clear product position and multi-city sales gave the brand room to grow in a crowded category.",
+      "business": "We sell through supermarkets, our website, online platforms and cloud kitchens, in about seven cities."
+    }
+  },
+  "exclusion": {
+    "reason": "Appeared on Shark Tank India Season 1",
+    "checkedOn": "2026-12-17"
+  }
+}

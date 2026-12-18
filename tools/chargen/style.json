@@ -1,0 +1,54 @@
+{
+  "about": "Shared look for every generated founder. Written from measurements and visual review of the game's existing founders (full-body, front-facing, photo-real digital render, soft studio light, smart-casual clothes, tight head-to-shoe crop, hard alpha edge). The existing images are never fed to the model.",
+  "prompt": "full body, head to shoes, {subject}, {outfit}, {shoes}, {hair}, standing still, empty open hands, closed lips, photorealistic 3D render, vibrant colors, crisp detail, soft studio light, light grey background",
+  "negative": "cropped, cut off feet, cut off head, close-up, half body, hands in pockets, crossed arms, holding object, multiple people, watermark, deformed hands, extra fingers, open mouth, closed eyes, cartoon, anime, painting, blurry, dull colors, dark background",
+  "generate": {
+    "width": 640,
+    "height": 1536,
+    "steps": 32,
+    "guidance": 6.0,
+    "scheduler": "DPMSolverMultistep (Karras sigmas)"
+  },
+  "faceDetail": {
+    "cropScale": 2.4,
+    "size": 768,
+    "strength": 0.33,
+    "steps": 30,
+    "prompt": "photo-realistic face of {subject}, {hair}, calm neutral expression, closed lips, eyes open looking at camera, soft studio light, sharp detail"
+  },
+  "faceStates": {
+    "strength": 0.62,
+    "steps": 30,
+    "eyes": {
+      "half": "eyes half closed, relaxed eyelids, natural blink midway",
+      "closed": "eyes fully closed, relaxed eyelids, natural blink"
+    },
+    "mouth": {
+      "rest": null,
+      "small": "lips slightly parted while speaking, small gap between lips",
+      "open": "mouth open saying 'ah' while speaking, upper teeth visible",
+      "round": "lips rounded and pushed forward saying 'oo' while speaking",
+      "wide": "mouth wide saying 'ee' while speaking, teeth visible, lips stretched",
+      "smile": "gentle closed-mouth smile"
+    }
+  },
+  "output": {
+    "displayHeight": 853,
+    "alphaThreshold": 0.5
+  },
+  "tokenLimit": 77,
+  "memory": {
+    "minFreeGB": 1.2,
+    "note": "Each heavy step checks free + reclaimable memory first and stops cleanly below this."
+  },
+  "pose": {
+    "about": "OpenPose guide drawn from numbers, not traced from any image. headsTall and shoulderWidth are the mean of measurements of the existing founders (6.7 heads; shoulders 0.17 of height). handOut keeps the wrists clear of the hips for gestures.",
+    "top": 0.055,
+    "feet": 0.93,
+    "headsTall": 6.7,
+    "shoulderWidth": 0.175,
+    "handOut": 0.075,
+    "strength": 0.8,
+    "until": 0.85
+  }
+}

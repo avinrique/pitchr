@@ -1,0 +1,338 @@
+{
+  "id": "biteclub",
+  "real": {
+    "id": "biteclub",
+    "name": "Bite Club (BiteClub)",
+    "legalName": null,
+    "city": "Gurgaon (Gurugram), not Bengaluru",
+    "foundedYear": 2014,
+    "founders": [
+      "Prateek Agarwal",
+      "Aushim Krishan",
+      "Sidhharth Sharma"
+    ],
+    "sector": "Food tech / chef-to-consumer meal marketplace",
+    "roundType": "seed",
+    "roundDate": "March 2015",
+    "roundAmountText": "Rs 3 crore (reported as $500K by Franchise India)",
+    "roundAmountINR": 30000000,
+    "equity": {
+      "value": null,
+      "note": "Not reported."
+    },
+    "investors": [
+      "Powai Lake Ventures (lead)",
+      "Aneesh Reddy (Capillary Technologies)",
+      "Ashish Kashyap (ibibo/Goibibo)",
+      "Alok Mittal (Canaan Partners)"
+    ],
+    "problem": "Office-goers and others in Gurgaon wanted wholesome, home-style meals delivered, as an alternative to restaurant food or tiffin services.",
+    "product": "A mobile app (Android first, later web and iOS) with a daily-changing menu of home-style meals cooked by a curated community of home, amateur and professional chefs. No minimum order.",
+    "businessModel": "A managed marketplace connecting chefs with consumers, priced at about Rs 100-300 per person. It described itself as a mix of restaurant and tiffin service.",
+    "tractionAtPitch": "At the March 2015 seed: more than 6,000 meals served in under three months, more than 1,200 unique customers, and about 250-300 meals a day. By December 2015: over 1,00,000 meals in the first year, about 1,000 meals a day, and about 180 chefs.",
+    "competitionAtPitch": "Foodpanda, Dazo, Grab, Yumist, Frsh, TinyOwl, Swiggy, SpoonJoy, Zomato, Imly.in and MasalaBox (YourStory, June 2015). InnerChef was also named in December 2015.",
+    "milestones": [
+      {
+        "date": "2014-11",
+        "event": "Launched in Gurgaon.",
+        "sourceUrl": "https://cwv.yourstory.com/2015/12/bite-club-growx-funding"
+      },
+      {
+        "date": "2015-03-12",
+        "event": "Raised Rs 3 crore seed/angel round led by Powai Lake Ventures with angels Aneesh Reddy, Ashish Kashyap and Alok Mittal.",
+        "sourceUrl": "https://www.restaurantindia.in/news/bite-club-raises-rs-3-crore-funding-from-powai-lake-ventures.n8963"
+      },
+      {
+        "date": "2015-12-01",
+        "event": "Undisclosed pre-Series A led by growX ventures, with The Phoenix Fund (via Enablers) and Powai Lake Ventures. The CEO called it a 'sub-million dollar round'.",
+        "sourceUrl": "https://www.business-standard.com/article/companies/bite-club-raises-pre-series-a-fund-from-growx-ventures-115120100251_1.html"
+      },
+      {
+        "date": "2016-07",
+        "event": "Halted operations after failing to raise another round. The CEO called it a 'temporary halt'.",
+        "sourceUrl": "https://inc42.com/?p=52161"
+      },
+      {
+        "date": "2016-08-25",
+        "event": "Inc42 reported Bite Club had closed in July 2016. Chefs were told the founders were suspending operations because of 'their failure to raise another round'.",
+        "sourceUrl": "https://inc42.com/buzz/food-aggregator-shutdown/"
+      }
+    ],
+    "currentStatus": "Stopped operations in July 2016. The founder called it a temporary halt, but no restart was found in later coverage.",
+    "currentStatusAsOf": "2016-08",
+    "outcome": "failed",
+    "whyGrewOrFailed": "It could not raise the next funding round during the 2016 food-tech funding downturn. The CEO cited operational problems that came up 'repeatedly' while scaling. Inc42 reported that four Gurgaon food aggregators shut down around the same time.",
+    "goldStandard": {
+      "rating": "Failure",
+      "multiplier": 0,
+      "reason": "Bite Club raised a Rs 3 crore seed in March 2015 and a small pre-Series A in December 2015. It then halted operations in July 2016 after failing to raise another round (Inc42, 19 July and 25 August 2016). No restart, acquisition or return of capital was found, so the seed investors most likely lost their money."
+    },
+    "sources": [
+      {
+        "claim": "Rs 3 crore seed in March 2015, investors and traction",
+        "url": "https://www.restaurantindia.in/news/bite-club-raises-rs-3-crore-funding-from-powai-lake-ventures.n8963",
+        "publisher": "Restaurant India",
+        "publishedDate": "2015-03-12",
+        "quote": null,
+        "quoteNote": "No verbatim excerpt recorded (was: Bite Club raises Rs 3 crore funding from Powai Lake Ventures (headline))"
+      },
+      {
+        "claim": "Seed reported as $500K",
+        "url": "https://franchiseindia.com/entrepreneur/news/Food-startup-Bite-Club-raises-500K-from-Powai-Lake-Ventures-6125",
+        "publisher": "Franchise India / Entrepreneur",
+        "publishedDate": "2015-03-12",
+        "quote": null,
+        "quoteNote": "No verbatim excerpt recorded (was: Food startup Bite Club raises $500K from Powai Lake Ventures (headline))"
+      },
+      {
+        "claim": "Founders, model, competition",
+        "url": "https://yourstory.com/2015/06/bite-club/",
+        "publisher": "YourStory",
+        "publishedDate": "2015-06-09",
+        "quote": "a managed marketplace connecting people who cook with consumers"
+      },
+      {
+        "claim": "Pre-Series A and traction",
+        "url": "https://www.business-standard.com/article/companies/bite-club-raises-pre-series-a-fund-from-growx-ventures-115120100251_1.html",
+        "publisher": "Business Standard",
+        "publishedDate": "2015-12-02",
+        "quote": "The firm has already served over 1,00,000 meals within one year of its inception"
+      },
+      {
+        "claim": "Sub-million-dollar pre-Series A; founders; launched November 2014",
+        "url": "https://cwv.yourstory.com/2015/12/bite-club-growx-funding",
+        "publisher": "YourStory",
+        "publishedDate": "2015-12",
+        "quote": "sub-million dollar round"
+      },
+      {
+        "claim": "Halted operations",
+        "url": "https://inc42.com/?p=52161",
+        "publisher": "Inc42",
+        "publishedDate": "2016-07-19",
+        "quote": "We are on a temporary halt. While scaling up we faced certain problems repeatedly."
+      },
+      {
+        "claim": "Closed in July 2016 after failing to raise",
+        "url": "https://inc42.com/buzz/food-aggregator-shutdown/",
+        "publisher": "Inc42",
+        "publishedDate": "2016-08-25",
+        "quote": "their failure to raise another round"
+      }
+    ],
+    "unverified": [
+      "The city is sometimes misreported. Bite Club was based in Gurgaon (Delhi-NCR), not Bengaluru, in every source checked.",
+      "'$2 million angel-backed seed funding, closed within eight months' is contradicted. The seed was Rs 3 crore (about $500K) in March 2015, roughly four months after the November 2014 launch. A later pre-Series A was undisclosed and described as 'sub-million dollar'. No source reports $2 million.",
+      "A 2015 founding year is sometimes given, which is slightly off. It launched in November 2014.",
+      "It was not a 'curated dinner delivery subscription'. Sources describe a daily-changing menu marketplace of chef-cooked meals with per-order pricing, not a subscription.",
+      "The exact amount of the December 2015 pre-Series A is undisclosed.",
+      "Legal entity name not found.",
+      "Some sources were checked as paraphrased summaries. The Restaurant India and Franchise India quotes are headlines."
+    ],
+    "country": "India",
+    "verifiedOn": "2026-12-13",
+    "sharkTankCheck": {
+      "queries": [
+        "\"Dazo\" OR \"Bite Club\" food delivery Bengaluru Gurgaon \"Shark Tank\""
+      ],
+      "checkedOn": "2026-12-17",
+      "appeared": "no",
+      "notes": "No result links Bite Club (Gurgaon) to any Shark Tank edition."
+    }
+  },
+  "game": {
+    "order": 4,
+    "inPlay": true,
+    "fictionalName": "Hearth Table",
+    "fictionalFounders": [
+      {
+        "name": "Aditya Rao",
+        "role": "Co-founder",
+        "background": "Former corporate employee who missed home-cooked food at the office."
+      },
+      {
+        "name": "Neil Chawla",
+        "role": "Co-founder",
+        "background": "Runs the community of home chefs."
+      },
+      {
+        "name": "Varun Saxena",
+        "role": "Co-founder",
+        "background": "Handles delivery and operations."
+      }
+    ],
+    "aliases": [
+      "Bite Club",
+      "BiteClub"
+    ],
+    "era": "past",
+    "pitchYear": 2015,
+    "city": "Gurgaon",
+    "sector": "Food tech",
+    "teaser": "Home-style meals from a community of chefs, on a menu that changes daily.",
+    "roundLabel": "Seed round · 2015",
+    "askLabel": "₹3 crore",
+    "equityLabel": "Not publicly reported",
+    "color": "#f2994a",
+    "emoji": "🍛",
+    "voice": {
+      "gender": "male",
+      "pitch": 1.1,
+      "rate": 1.05
+    },
+    "plateSector": "Commerce",
+    "ask": [
+      30000000,
+      0
+    ],
+    "pitch": {
+      "hook": "Real home-style food, cooked by home chefs, at your desk.",
+      "cards": [
+        {
+          "key": "name",
+          "value": "Hearth Table · Gurgaon, 2015",
+          "say": "We’re the team behind Hearth Table, from Gurgaon."
+        },
+        {
+          "key": "problem",
+          "value": "Stuck between restaurants and tiffins",
+          "say": "Office-goers are stuck between heavy restaurant food and dull tiffins."
+        },
+        {
+          "key": "solution",
+          "value": "Daily menu from home chefs",
+          "say": "A fresh menu every day, cooked by a community of home chefs."
+        },
+        {
+          "key": "audience",
+          "value": "Office-goers in Gurgaon",
+          "say": "Made for office-goers who miss home food."
+        },
+        {
+          "key": "model",
+          "value": "Managed marketplace · ₹100–300 a meal",
+          "say": "Chefs cook, we deliver, and meals cost one to three hundred rupees."
+        },
+        {
+          "key": "market",
+          "value": "Wholesome everyday meals are a gap",
+          "say": "Restaurants and tiffins both leave a gap for wholesome daily meals."
+        },
+        {
+          "key": "usp",
+          "value": "6,000+ meals in under 3 months",
+          "say": "Over six thousand meals in under three months."
+        },
+        {
+          "key": "ask",
+          "value": "₹3 crore · seed round",
+          "say": "We’re raising a three crore rupee seed round."
+        }
+      ],
+      "close": "Bring home cooking back to work. Thank you!"
+    },
+    "table": {
+      "problem": "Office-goers want wholesome, home-style meals; restaurant food is heavy and tiffins are repetitive.",
+      "traction": "6,000+ meals in under three months, 1,200+ unique customers, 250–300 meals a day (March 2015).",
+      "risk": "A chef marketplace with daily menus is operationally heavy, and many food startups compete for the same customers.",
+      "terms": [
+        "Burn rate",
+        "Churn",
+        "Gross margin"
+      ],
+      "evidence": "More than 6,000 meals served in under three months, over 1,200 unique customers and 250–300 meals a day (March 2015). Rivals included Swiggy, Zomato, TinyOwl and Yumist.",
+      "reasons": [
+        "It had no competitors in its city.",
+        "Chefs paid Hearth Table a fixed monthly fee, so revenue was guaranteed.",
+        "Early demand was growing, but scaling a daily-menu operation would need more funding."
+      ],
+      "supported": 2,
+      "feedback": "Early orders were growing, but a crowded market and a heavy daily operation meant Hearth Table would need to keep raising money.",
+      "business": "We are a managed marketplace between chefs and customers, at about one hundred to three hundred rupees per person."
+    },
+    "character": {
+      "id": "founder-biteclub",
+      "image": "founding/founders/biteclub.webp",
+      "look": {
+        "skin": "#d4a27a",
+        "hair": "#3a2416",
+        "hairStyle": "curly",
+        "outfit": "#3b3f6b",
+        "outfitAccent": "#f2994a",
+        "trousers": "#1f2430",
+        "accessory": "watch",
+        "height": 1.04
+      },
+      "artStatus": "legacy: licence unverified, to be replaced"
+    },
+    "answers": {
+      "market": {
+        "say": "Gurgaon’s office crowd wants wholesome home-style food every day, and restaurants and tiffins both miss that.",
+        "note": "Not publicly reported for this pitch: a market-size figure. Treat it as unknown, and price that risk in."
+      },
+      "revenue": {
+        "say": "Chefs cook, we deliver, and meals cost one to three hundred rupees a person.",
+        "note": "Revenue and margins were not reported."
+      },
+      "customers": {
+        "say": "We served over six thousand meals to more than twelve hundred customers in under three months, about two hundred and fifty to three hundred a day.",
+        "note": "Repeat rate and acquisition cost were not reported."
+      },
+      "moat": {
+        "say": "Our menu changes daily and comes from a curated community of home and professional chefs.",
+        "note": "At least ten food startups chased the same customers, including Swiggy, TinyOwl and Zomato."
+      },
+      "team": {
+        "say": "We are Aditya Rao, Neil Chawla and Varun Saxena.",
+        "note": "Prior track record was not in the sources checked."
+      },
+      "runway": {
+        "say": "We haven’t published our burn rate or runway.",
+        "note": "Not publicly reported for this pitch: burn rate and runway. Treat it as unknown, and price that risk in."
+      },
+      "valuation": {
+        "say": "We are raising three crore rupees, led by Powai Lake Ventures with angels from Capillary, ibibo and Canaan.",
+        "note": "Not publicly reported for this pitch: valuation and equity sold. Treat it as unknown, and price that risk in."
+      },
+      "exit": {
+        "say": "The risk is that a daily-menu chef marketplace is hard to run, and many food startups want the same customers.",
+        "note": "No exit route was promised."
+      }
+    },
+    "dealChecks": [
+      {
+        "term": "Traction",
+        "prompt": "Hearth Table served about 6,000 meals in its first three months. About how many is that a day, on average?",
+        "options": [
+          "About 67",
+          "About 670",
+          "About 7"
+        ],
+        "answer": 0,
+        "explanation": "6,000 ÷ 90 days ≈ 67 a day on average. It reported 250–300 a day by the seed, so it was ramping up quickly."
+      },
+      {
+        "term": "Moat",
+        "prompt": "At least 10 food startups, including Swiggy, TinyOwl and Zomato, chased Hearth Table’s customers. What should an angel ask?",
+        "options": [
+          "Which chef cooks the best dish?",
+          "How many meals did you serve in month 1?",
+          "Why won’t customers switch to a bigger app?"
+        ],
+        "answer": 2,
+        "explanation": "Hearth Table’s answer was a daily menu from curated chefs. An angel has to judge whether that is hard to copy for rivals with far more money."
+      },
+      {
+        "term": "Gross margin",
+        "prompt": "Suppose a ₹200 Hearth Table meal pays the chef ₹120 and costs ₹50 to deliver. What gross margin is left?",
+        "options": [
+          "40%",
+          "25%",
+          "15%"
+        ],
+        "answer": 2,
+        "explanation": "₹200 − ₹120 − ₹50 = ₹30, and ₹30 ÷ ₹200 = 15%. These numbers are made up for practice; Hearth Table’s real margins were not reported."
+      }
+    ]
+  }
+}

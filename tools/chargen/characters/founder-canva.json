@@ -1,0 +1,19 @@
+{
+  "id": "founder-canva",
+  "startupId": "canva",
+  "name": "Claire Bennett",
+  "fictionalCompany": "Layoutly",
+  "voice": "female",
+  "subject": "Australian woman in her late twenties, fair skin, friendly",
+  "hair": "long wavy light brown hair",
+  "outfit": "teal knit cardigan over white top, dark slim jeans",
+  "shoes": "white sneakers",
+  "negativeExtra": "teenager, walking",
+  "seeds": [
+    4101,
+    4102,
+    4103,
+    4104
+  ],
+  "extra": ""
+}

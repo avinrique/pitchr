@@ -1,0 +1,446 @@
+{
+  "id": "babylon-health",
+  "real": {
+    "id": "babylon-health",
+    "name": "Babylon Health",
+    "legalName": "Babylon Healthcare Services Limited (UK operating company, as named in funding records); later Babylon Holdings Limited, listed on the NYSE in 2021. UK holding company Babylon Group Holdings entered administration in 2023.",
+    "country": "United Kingdom",
+    "city": "London",
+    "foundedYear": 2013,
+    "founders": [
+      "Ali Parsa"
+    ],
+    "sector": "Digital health",
+    "roundType": "seed",
+    "roundTitle": "Series A",
+    "roundDate": "2016-01-13",
+    "roundAmountText": "$25 million (about £17.4 million)",
+    "investors": [
+      "Investment AB Kinnevik (lead)",
+      "Hoxton Ventures (original backer)",
+      "Founders of BXR Group",
+      "Demis Hassabis and Mustafa Suleyman (DeepMind co-founders)",
+      "Richard Reed, Adam Balon and Jon Wright (Innocent Drinks co-founders)"
+    ],
+    "problem": "Seeing a GP in the UK could mean waiting days for an appointment; Babylon offered phone and video access to doctors within minutes.",
+    "product": "A smartphone app giving 7-day-a-week video and phone consultations with employed doctors, with plans to add an AI symptom-checking component.",
+    "businessModel": "Consumer subscription of £4.99 a month, plus access through employers' healthcare provision. What it charged businesses was not disclosed.",
+    "tractionAtPitch": "Reported as 150,000 registered users (Financial Times, via Gulf News) or 250,000 people/patients covered (The Next Web, City AM) in January 2016; about 100 doctors employed full-time. Financial performance not disclosed.",
+    "competitionAtPitch": "PushDoctor, a UK video-consultation startup that had recently raised an $8.2M Series A (TechCrunch, Jan 2016).",
+    "milestones": [
+      {
+        "date": "2017-04",
+        "event": "Raised $60M; reported valuation of more than $200M.",
+        "sourceUrl": "https://techcrunch.com/2017/04/25/babylon-health-raises-further-60m-to-continue-building-out-ai-doctor-app"
+      },
+      {
+        "date": "2019-08",
+        "event": "Closed a $550M round valuing it at more than $2B; said it covered 4.3 million people worldwide.",
+        "sourceUrl": "https://techcrunch.com/2019/08/02/babylon-health-confirms-550m-raise-to-expand-its-ai-based-health-services-to-the-us-and-asia"
+      },
+      {
+        "date": "2021-10",
+        "event": "Listed on the New York Stock Exchange via a SPAC at a reported $4.2bn valuation.",
+        "sourceUrl": "https://theweek.com/uk/health/babylon-health-the-failed-ai-wonder-app-that-dazzled-politicians"
+      },
+      {
+        "date": "2023-06",
+        "event": "Agreed to be taken private in a deal backed by its main creditor; Kinnevik wrote off its investment in full.",
+        "sourceUrl": "https://www.kinnevik.com/investor-relations/press-releases/2023/kinneviks-interim-report-1-january-30-june-2023/"
+      },
+      {
+        "date": "2023-08",
+        "event": "Merger with MindMaze fell through; US business put into Chapter 7; UK holding company and AI unit entered administration (Alvarez & Marsal).",
+        "sourceUrl": "https://techcrunch.com/?p=2593011"
+      },
+      {
+        "date": "2023-09",
+        "event": "UK businesses sold to eMed Healthcare UK; price reported as undisclosed (pharmaphorum) or £500,000 (The Week).",
+        "sourceUrl": "https://pharmaphorum.com/news/two-babylon-health-divisions-have-been-sold-emed"
+      }
+    ],
+    "currentStatus": "Defunct as a company: US operations in Chapter 7 liquidation and UK holding company in administration in 2023; UK clinical businesses sold to eMed Healthcare UK, and the GP at Hand practice continued (later as eMed GP at Hand, per search results).",
+    "currentStatusAsOf": "2023-11-26",
+    "outcome": "failed",
+    "whyGrewOrFailed": "It grew fast on paper, from a $25M Series A in 2016 to a $550M round at over $2B in 2019 and a $4.2bn NYSE listing via SPAC in 2021, but losses grew and the shares collapsed. In 2023 a take-private deal with MindMaze fell through, the US business went into Chapter 7 and the UK holding company into administration, with the UK businesses sold to eMed. Its 2016 lead investor, Kinnevik, wrote off its stake in full. It also faced public criticism: The Week reports CQC concerns in 2017 and a 2018 Lancet commentary questioning its chatbot claims.",
+    "goldStandard": {
+      "rating": "Failure",
+      "multiplier": 0,
+      "reason": "Despite a $4.2bn listing in 2021, the company collapsed into Chapter 7 and administration in 2023 and its Series A lead wrote off its investment in full; borderline only for anyone who sold shares near the peak."
+    },
+    "sources": [
+      {
+        "claim": "Series A amount, lead and co-investors; ~100 doctors; subscription model; valuation not disclosed; PushDoctor competitor; AI plans",
+        "url": "https://techcrunch.com/2016/01/13/babylon-health/",
+        "publisher": "TechCrunch",
+        "publishedDate": "2016-01-13",
+        "quote": "has raised a $25 million Series A round led by Investment AB Kinnevik",
+        "retrievedOn": "2026-12-18"
+      },
+      {
+        "claim": "£17.4m equivalent; investors; founder and CEO; public release planned for 2016",
+        "url": "https://www.uktech.news/2016/01/14/digital-healthcare-provider-babylon-closes-25m-series-a-round/",
+        "publisher": "UKTN (UK Tech News)",
+        "publishedDate": "2016-01-14",
+        "quote": "Dr Ali Parsa, founder and CEO of",
+        "retrievedOn": "2026-12-18"
+      },
+      {
+        "claim": "250,000 users in the UK; £4.99 pricing; largest European digital health Series A",
+        "url": "https://thenextweb.com/news/london-startup-babylon-thinks-its-ai-doctor-could-predict-your-future-health",
+        "publisher": "The Next Web",
+        "publishedDate": "2016-01-14",
+        "quote": "the largest series A round in European digital healthcare to date",
+        "retrievedOn": "2026-12-18"
+      },
+      {
+        "claim": "250,000 patients covered; founder a former Goldman Sachs banker; founded 2013",
+        "url": "https://www.cityam.com/?p=352650",
+        "publisher": "City AM",
+        "publishedDate": "2016-01-14",
+        "quote": "covers 250,000 patients",
+        "retrievedOn": "2026-12-18"
+      },
+      {
+        "claim": "150,000 registered users; £4.99 a month; 100 full-time doctors; financials not disclosed; ~$100M valuation per people familiar; founder background (Circle)",
+        "url": "https://gulfnews.com/business/health-care-app-set-for-a-leap-into-artificial-intelligence-1.1654128",
+        "publisher": "Gulf News (republishing the Financial Times)",
+        "publishedDate": "2016-01",
+        "quote": "150,000 registered users",
+        "retrievedOn": "2026-12-18"
+      },
+      {
+        "claim": "2017 $60M round; valuation more than $200M; 250,000 people advised by symptom checker",
+        "url": "https://techcrunch.com/2017/04/25/babylon-health-raises-further-60m-to-continue-building-out-ai-doctor-app",
+        "publisher": "TechCrunch",
+        "publishedDate": "2017-04-25",
+        "quote": "has raised $60 million in new funding.",
+        "retrievedOn": "2026-12-18"
+      },
+      {
+        "claim": "2019 $550M round at over $2B; 4.3M people covered; about £72M raised before",
+        "url": "https://techcrunch.com/2019/08/02/babylon-health-confirms-550m-raise-to-expand-its-ai-based-health-services-to-the-us-and-asia",
+        "publisher": "TechCrunch",
+        "publishedDate": "2019-08-02",
+        "quote": "It has closed a $550 million round of funding, valuing Babylon Health at more than $2 billion, it announced today.",
+        "retrievedOn": "2026-12-18"
+      },
+      {
+        "claim": "$4.2bn valuation after NYSE listing; US and UK bankruptcy; UK assets sold for £500,000; CQC concerns 2017; Lancet 2018",
+        "url": "https://theweek.com/uk/health/babylon-health-the-failed-ai-wonder-app-that-dazzled-politicians",
+        "publisher": "The Week",
+        "publishedDate": "2023-11-26",
+        "quote": "Its UK assets have since been sold off for £500,000",
+        "retrievedOn": "2026-12-18"
+      },
+      {
+        "claim": "Kinnevik wrote off its investment in full after the take-private deal",
+        "url": "https://www.kinnevik.com/investor-relations/press-releases/2023/kinneviks-interim-report-1-january-30-june-2023/",
+        "publisher": "Kinnevik",
+        "publishedDate": "2023-07-11",
+        "quote": "Babylon Health announced it had agreed to be taken private in a transaction supported by the company's main creditor",
+        "retrievedOn": "2026-12-18"
+      },
+      {
+        "claim": "US Chapter 7; UK administration; MindMaze; market cap just over $5,000",
+        "url": "https://techcrunch.com/?p=2593011",
+        "publisher": "TechCrunch",
+        "publishedDate": "2023-08-31",
+        "quote": "put the U.S. business in Chapter 7 insolvency",
+        "retrievedOn": "2026-12-18"
+      },
+      {
+        "claim": "Administrators Alvarez & Marsal; entities in administration; clinical services business sold to eMed; $4.2bn at NYSE listing",
+        "url": "https://www.uktech.news/medtech/babylon-health-administration-20230831",
+        "publisher": "UKTN (UK Tech News)",
+        "publishedDate": "2023-08-31",
+        "quote": "Alvarez & Marsal were confirmed last night as the administrator for Babylon.",
+        "retrievedOn": "2026-12-18"
+      },
+      {
+        "claim": "Sale of two divisions to eMed Healthcare UK for an undisclosed price; GP at Hand not in administration; MindMaze merger fell through",
+        "url": "https://pharmaphorum.com/news/two-babylon-health-divisions-have-been-sold-emed",
+        "publisher": "pharmaphorum",
+        "publishedDate": "2023-09-05",
+        "quote": "bid to merge the group with Swiss tech firm MindMaze fell through",
+        "retrievedOn": "2026-12-18"
+      }
+    ],
+    "unverified": [
+      "Kinnevik's own cheque in the Series A ($14M, from an aggregator search snippet only).",
+      "Kinnevik's write-down amounts in SEK (Swedish press, search summary only).",
+      "GP at Hand launch in November 2017 and its rename to eMed GP at Hand (Wikipedia/search snippets only).",
+      "Exact Series A valuation: 'in excess of $100 million' (FT, as reported by TechCrunch) or about $100M from people familiar with the matter; never confirmed by the company.",
+      "Legal entity names (from funding records and press; registry not checked)."
+    ],
+    "conflicts": [
+      {
+        "field": "users at pitch (Jan 2016)",
+        "values": [
+          "150,000 registered users (Financial Times via Gulf News)",
+          "250,000 people/patients (The Next Web; City AM)"
+        ]
+      },
+      {
+        "field": "price of UK assets sold to eMed (2023)",
+        "values": [
+          "Undisclosed (pharmaphorum)",
+          "£500,000 (The Week)"
+        ]
+      },
+      {
+        "field": "whether GP at Hand was part of the eMed sale",
+        "values": [
+          "Included in the clinical services business sold (UKTN, 31 Aug 2023)",
+          "Not placed into administration and remains operational (pharmaphorum, 5 Sep 2023)"
+        ]
+      },
+      {
+        "field": "peak valuation",
+        "values": [
+          "$4.2bn at the NYSE listing (UKTN; The Week)",
+          "Market cap of more than $3.5bn after listing (pharmaphorum)",
+          "'once valued at nearly $2 billion' (TechCrunch 2023 headline/body)"
+        ]
+      }
+    ],
+    "dueDiligence": {
+      "ask": "$25M (verified)",
+      "equityOffered": "Not publicly disclosed",
+      "preMoney": "Not publicly disclosed",
+      "postMoney": "Not publicly disclosed; reported as about or above $100M by people familiar with the matter (unverified)",
+      "capTable": "Founder, Hoxton Ventures, Kinnevik, BXR founders and angels including DeepMind and Innocent Drinks co-founders; percentages not disclosed",
+      "cac": "Not publicly disclosed",
+      "ltv": "Not publicly disclosed",
+      "grossMargin": "Not publicly disclosed",
+      "burnRate": "Not publicly disclosed",
+      "runway": "Not publicly disclosed",
+      "tam": "Not publicly disclosed",
+      "sam": "Not publicly disclosed",
+      "som": "Not publicly disclosed",
+      "retention": "Not publicly disclosed",
+      "risks": [
+        "Verified: employs its own doctors (about 100 full-time), a costly model to scale",
+        "Verified: financial performance not disclosed at the round",
+        "Analysis: clinical safety and medical regulation (later, The Week reports CQC concerns in 2017 and Lancet criticism of chatbot claims in 2018)",
+        "Verified that a funded UK rival existed (PushDoctor)"
+      ],
+      "exitOptions": [
+        "Analysis: at the time, a sale to an insurer or healthcare group, or an IPO",
+        "Actual: NYSE listing via SPAC in 2021, then Chapter 7 (US) and administration (UK) in 2023"
+      ]
+    },
+    "verifiedOn": "2026-12-18",
+    "sharkTankCheck": {
+      "appeared": "no",
+      "checkedOn": "2026-12-18",
+      "queries": [
+        "Babylon Health Dragons' Den",
+        "Ali Parsa \"Dragons' Den\" OR \"Shark Tank\" Babylon",
+        "\"Babylon Health\" \"Shark Tank\" pitch"
+      ],
+      "notes": "No result links Babylon Health or its founder to any Shark Tank or Dragons' Den edition, as a pitch or as an investment by a Shark or Dragon."
+    }
+  },
+  "game": {
+    "order": 13,
+    "inPlay": false,
+    "fictionalName": "Medvane",
+    "fictionalFounders": [
+      {
+        "name": "Julian Harcourt",
+        "role": "Founder and CEO",
+        "background": "Former finance professional who went on to run a private healthcare business."
+      }
+    ],
+    "aliases": [
+      "Babylon",
+      "Babylon Health",
+      "Babylon Healthcare",
+      "Babylon Healthcare Services",
+      "Babylon Holdings",
+      "Babylon Partners",
+      "GP at Hand",
+      "eMed"
+    ],
+    "era": "past",
+    "pitchYear": 2016,
+    "city": "London",
+    "sector": "Digital health",
+    "plateSector": "Healthtech",
+    "teaser": "A doctor on your phone, seven days a week, for less than a sandwich a week.",
+    "roundLabel": "Series A · 2016",
+    "askLabel": "$25 million",
+    "equityLabel": "Not publicly reported",
+    "color": "#1fa38a",
+    "emoji": "🩺",
+    "voice": {
+      "gender": "male",
+      "pitch": 0.95,
+      "rate": 1.0
+    },
+    "ask": [
+      0,
+      0
+    ],
+    "pitch": {
+      "hook": "See a real doctor on your phone in minutes, not days.",
+      "cards": [
+        {
+          "key": "name",
+          "value": "Medvane · London, 2016",
+          "say": "We’re the team behind Medvane, from London."
+        },
+        {
+          "key": "problem",
+          "value": "Waiting days to see a GP",
+          "say": "Getting a doctor’s appointment can take days. Most problems need minutes, not a waiting room."
+        },
+        {
+          "key": "solution",
+          "value": "Video and phone consults via an app",
+          "say": "Our app connects you to one of our doctors by video, seven days a week."
+        },
+        {
+          "key": "audience",
+          "value": "Busy UK adults and their employers",
+          "say": "For busy people across the UK, and employers who provide healthcare."
+        },
+        {
+          "key": "model",
+          "value": "£4.99 a month subscription",
+          "say": "Members pay four ninety-nine a month. Employers can also offer us as a benefit.",
+          "note": "The Next Web and the Financial Times, Jan 2016. Business pricing was not disclosed."
+        },
+        {
+          "key": "market",
+          "value": "Video-doctor rivals are raising money too",
+          "say": "Other video-doctor apps are raising money. We employ our own doctors full-time.",
+          "note": "TechCrunch named a UK rival with an $8.2M Series A."
+        },
+        {
+          "key": "usp",
+          "value": "About 100 in-house doctors, AI on the way",
+          "say": "About a hundred doctors on staff, and next, artificial intelligence to check symptoms first.",
+          "note": "TechCrunch and the Financial Times, Jan 2016."
+        },
+        {
+          "key": "ask",
+          "value": "$25 million · Series A",
+          "say": "We’re raising a twenty-five million dollar Series A.",
+          "note": "Valuation and stake were not officially disclosed."
+        }
+      ],
+      "close": "Let’s put a doctor in every pocket in Britain, and then the world. Thank you!"
+    },
+    "table": {
+      "problem": "Patients could wait days for a GP appointment, while many problems need only a short conversation with a doctor.",
+      "traction": "Reported as 150,000 registered users or 250,000 people covered (sources differ), with about 100 doctors employed full-time. Revenue was not disclosed.",
+      "risk": "Employing doctors is expensive, medical services are tightly regulated and safety-critical, the planned AI was unproven, and a funded UK rival offered video consultations too.",
+      "terms": [
+        "Traction",
+        "Unit economics",
+        "Valuation"
+      ],
+      "evidence": "Press in January 2016 reported 150,000 registered users (Financial Times) or 250,000 people (The Next Web, City AM), a £4.99 monthly price and about 100 doctors. How many paid, and revenue, were not disclosed.",
+      "reasons": [
+        "It had published audited profits for two years.",
+        "Users were signing up, though how many paid each month was not disclosed.",
+        "It already held an exclusive national contract."
+      ],
+      "supported": 1,
+      "feedback": "Sign-ups showed real interest, but with doctors on salary the key unknowns were how many users paid and whether each one covered its cost.",
+      "business": "Members pay a monthly subscription; employers can also buy access for staff."
+    },
+    "character": {
+      "id": "founder-babylon-health",
+      "image": null,
+      "look": {
+        "skin": "#e0b896",
+        "hair": "#5a4632",
+        "hairStyle": "short",
+        "outfit": "#1f6f63",
+        "outfitAccent": "#f3f1ea",
+        "trousers": "#3a3f4a",
+        "accessory": "watch",
+        "height": 1.02
+      },
+      "artStatus": "pending: not in play until its founder character is generated and approved",
+      "brief": {
+        "gender": "male",
+        "age": 46,
+        "appearance": "White British man, short light-brown hair greying at the temples, clean-shaven, friendly confident expression",
+        "outfit": "Teal unstructured blazer over a white open-collar shirt, charcoal chinos, brown leather shoes"
+      }
+    },
+    "answers": {
+      "market": {
+        "say": "Everyone needs a doctor sometimes, and waiting days for a GP frustrates millions of people in Britain.",
+        "note": "Not publicly reported for this pitch: a market-size figure. Treat it as unknown, and price that risk in."
+      },
+      "revenue": {
+        "say": "Members pay four ninety-nine a month, and employers can offer us to their staff.",
+        "note": "Pricing from The Next Web and the Financial Times, Jan 2016. Revenue and paying-member numbers were not disclosed."
+      },
+      "customers": {
+        "say": "Hundreds of thousands of people in the UK can use our service today.",
+        "note": "Reports differed: 150,000 registered users (Financial Times) or 250,000 people (The Next Web, City AM). Paying members and retention were not reported."
+      },
+      "moat": {
+        "say": "We employ about a hundred doctors ourselves, and we are building artificial intelligence to check symptoms before a consultation.",
+        "note": "TechCrunch, Jan 2016. A UK rival offering video consultations had raised $8.2M. The AI was not yet launched."
+      },
+      "team": {
+        "say": "I worked in finance and then ran a private healthcare business. Leading AI researchers advise us.",
+        "note": "City AM and the Financial Times, Jan 2016. Team size beyond the doctors was not reported."
+      },
+      "runway": {
+        "say": "This round funds hiring and building our AI. Our first backer is investing again.",
+        "note": "Not publicly reported for this pitch: burn rate and runway. Treat it as unknown, and price that risk in."
+      },
+      "valuation": {
+        "say": "We are raising twenty-five million dollars. We are not discussing valuation publicly.",
+        "note": "The company did not disclose it; press reported about or above $100M, citing people familiar with the matter."
+      },
+      "exit": {
+        "say": "Healthcare is enormous. A model that works in Britain can travel worldwide.",
+        "note": "No exit route was promised. Health-services companies usually exit through an IPO or a sale to an insurer or healthcare group."
+      }
+    },
+    "dealChecks": [
+      {
+        "term": "Unit economics",
+        "prompt": "Medvane charges £4.99 a month. About how much does one member pay in a full year?",
+        "options": [
+          "About £5",
+          "About £60",
+          "About £600"
+        ],
+        "answer": 1,
+        "explanation": "£4.99 × 12 ≈ £60 a year (The Next Web, Jan 2016). With doctors on salary, an investor must ask whether £60 covers each member’s consultations."
+      },
+      {
+        "term": "Valuation",
+        "prompt": "Press put the valuation at about $100 million. If that were post-money, what stake would $25 million buy?",
+        "options": [
+          "About 2.5%",
+          "About 25%",
+          "About 75%"
+        ],
+        "answer": 1,
+        "explanation": "$25M ÷ $100M = 25%. The ~$100M figure came from people familiar with the deal, not the company, and the stake was never disclosed."
+      },
+      {
+        "term": "Traction",
+        "prompt": "One report says 150,000 registered users; others say 250,000 people. What should an investor ask?",
+        "options": [
+          "Which number sounds better in a press release",
+          "How many people pay each month, and how often they use it",
+          "How many doctors work in the London office"
+        ],
+        "answer": 1,
+        "explanation": "Registered or covered users are not paying members. Sources differed (Financial Times vs The Next Web and City AM), and paying numbers were not disclosed."
+      }
+    ]
+  }
+}

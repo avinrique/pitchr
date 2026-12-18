@@ -1,0 +1,290 @@
+{
+  "id": "skippi-ice-pops",
+  "real": {
+    "id": "skippi-ice-pops",
+    "name": "Skippi Ice Pops",
+    "legalName": "Kabra Global Products Pvt. Ltd.",
+    "city": "Hyderabad",
+    "foundedYear": 2021,
+    "founders": [
+      "Ravi Kabra",
+      "Anuja Kabra"
+    ],
+    "sector": "FMCG / packaged frozen confectionery (ice pops)",
+    "roundType": "shark-tank",
+    "season": 1,
+    "episode": 6,
+    "airDate": "2021-12-27",
+    "askText": "Rs 45 lakh for 5% equity (implied valuation Rs 9 crore)",
+    "askAmountINR": 4500000,
+    "askEquityPct": 5,
+    "dealText": "Rs 1 crore for 15% equity from all five sharks (implied post-money about Rs 6.67 crore); Peyush Bansal later joined, taking the reported total to Rs 1.2 crore",
+    "dealAmountINR": 10000000,
+    "dealEquityPct": 15,
+    "dealStructureNote": "Pure equity on air; first 'All Shark Deal' of Shark Tank India. No debt or royalty reported. Later reports say Peyush Bansal joined after the show (total Rs 1.2 crore); Entrepreneur India (2025) says Rs 1.2 crore for 18% from six sharks. Inc42 (2024) says 'INR 1.2 Cr in exchange for a 5% equity', which conflicts with all other reports and looks like an error.",
+    "investors": [
+      "Ashneer Grover",
+      "Anupam Mittal",
+      "Aman Gupta",
+      "Vineeta Singh",
+      "Namita Thapar",
+      "Peyush Bansal (joined after the show, per reports)"
+    ],
+    "dealClosedAfterShow": true,
+    "dealClosedNote": "Not confirmed by a filing reviewed here, but post-show reports (The Better India, Business Insider, Entrepreneur India 2025) describe the money as received, and say Peyush Bansal added to it after the show.",
+    "problem": "Ice pops normally need cold-chain storage. Parents wanted a trustworthy brand for a treat that is usually unbranded and full of artificial ingredients. Skippi sells liquid pops at room temperature that buyers freeze at home.",
+    "product": "Liquid ice pops sold at room temperature and frozen at home (about 8 hours), made with natural colours and flavours. Launch flavours included raspberry, orange, mango, bubblegum, cola and lemon. Priced at Rs 240 for a 12-pop box and Rs 666 for a 36-pop bag (Dec 2021).",
+    "businessModel": "Packaged FMCG sold through general retail (660+ outlets in Hyderabad and 2,200 across India in Dec 2021) and e-commerce (Amazon, Flipkart, own site). Later moved into quick commerce. Backed by the founders' family business Prabhat Udyog (40+ years in food and beverage).",
+    "tractionAtPitch": "About Rs 5 lakh a month in sales before the show (The Better India 2023; Business Insider). Inc42 puts FY22 revenue at about Rs 2.5 crore. Earlier the founders had lost Rs 11 lakh during the Covid lockdown. Margins at pitch: not found.",
+    "competitionAtPitch": "Ravi Kabra claimed no direct competitor: 'We are offering a product that has no competitors as of now', citing patented manufacturing technology. Unbranded local ice pops were the de facto alternative.",
+    "milestones": [
+      {
+        "date": "2021-12-27",
+        "event": "Shark Tank India S1 episode airs; all-shark deal of Rs 1 crore for 15%",
+        "sourceUrl": "https://theprint.in/ani-press-releases/skippi-ice-pops-gets-10-million-inr-investment-from-shark-tank-india/790027"
+      },
+      {
+        "date": "2022-05-12",
+        "event": "Ashneer Grover publicly cites '40X growth in sales'",
+        "sourceUrl": "https://zeenews.india.com/companies/shark-tank-india-success-story-ashneer-grover-shares-photo-with-participant-whose-startup-grew-40x-2463012.html/amp"
+      },
+      {
+        "date": "2023-02-18",
+        "event": "Reported monthly sales above Rs 70 lakh, up from Rs 5 lakh before the show",
+        "sourceUrl": "https://www.thebetterindia.com/311178/shark-tank-india-startups-where-are-they-now-hammer-skippi-get-a-whey/"
+      },
+      {
+        "date": "FY23",
+        "event": "Revenue about Rs 15.4 crore (vs about Rs 2.5 crore in FY22)",
+        "sourceUrl": "https://inc42.com/?p=469607"
+      },
+      {
+        "date": "2024-04",
+        "event": "USD 1.43 million seed round",
+        "sourceUrl": "https://india.entrepreneur.com/news-and-trends/skippi-raises-inr-12-cr-in-extended-pre-series-a-to-boost/493721"
+      },
+      {
+        "date": "FY24",
+        "event": "Operating revenue Rs 20 crore, net loss Rs 12.9 crore",
+        "sourceUrl": "https://inc42.com/?p=542461"
+      },
+      {
+        "date": "2025-06-24",
+        "event": "Rs 12 crore extended pre-Series A (Rs 10 crore from Dubai-based family offices of Surya, Rs 2 crore from angels)",
+        "sourceUrl": "https://entrackr.com/snippets/ice-popsicle-brand-skippi-raises-rs-12-cr-in-extended-pre-series-a-round-9396900"
+      },
+      {
+        "date": "FY25",
+        "event": "Operating revenue fell 59% to Rs 8.2 crore; net loss Rs 6.3 crore",
+        "sourceUrl": "https://inc42.com/?p=542461"
+      },
+      {
+        "date": "2025-12-18",
+        "event": "Inc42 reports salary delays, layoffs, unpaid PF dues, overdue borrowings and distributor complaints",
+        "sourceUrl": "https://inc42.com/?p=542461"
+      }
+    ],
+    "currentStatus": "Operating, but under strain. Revenue peaked at Rs 20 crore (FY24), then fell to Rs 8.2 crore (FY25), with continuing losses. Inc42 (Dec 2025) reported layoffs, salary delays, statutory dues and compliance issues. The company says it is now 'fundamentally stronger and profitable' after cost cuts and plans a Rs 30-50 crore Series A in mid-2026. No report of that Series A closing was found.",
+    "currentStatusAsOf": "2025-12-18",
+    "outcome": "mixed",
+    "whyGrewOrFailed": "Shark Tank exposure drove a sharp sales jump: monthly sales rose from about Rs 5 lakh, and revenue grew from Rs 2.5 crore (FY22) to Rs 20 crore (FY24), helped by wider retail and quick-commerce distribution. Rapid expansion came with heavy spending (FY24 expenses Rs 33.3 crore against Rs 20 crore revenue), and distributors were left with unsold stock. Revenue then halved in FY25 amid cost cuts and compliance problems.",
+    "goldStandard": {
+      "rating": "Uncertain",
+      "multiplier": 1,
+      "reason": "The sharks entered at an implied Rs 6.67 crore post-money valuation (Rs 1 crore for 15%; Business Insider, ThePrint/ANI). Skippi later raised a USD 1.43 million seed round (2024) and a Rs 12 crore pre-Series A (Entrackr, June 2025), but no valuation was disclosed for either, so any mark-up on the sharks' stake cannot be verified. Revenue has since fallen 59% to Rs 8.2 crore in FY25, with net losses, overdue borrowings and unpaid PF dues (Inc42, Dec 2025). Early growth was real but did not last, and there is no exit or disclosed valuation, so the conservative rating is Uncertain."
+    },
+    "sources": [
+      {
+        "claim": "Founders, all-shark deal Rs 1 crore for 15%, air date",
+        "url": "https://theprint.in/ani-press-releases/skippi-ice-pops-gets-10-million-inr-investment-from-shark-tank-india/790027",
+        "publisher": "ThePrint (ANI/NewsVoir press release)",
+        "publishedDate": "2021-12-28",
+        "quote": "received funding of a whopping 10 million INR for 15 per cent equity",
+        "quoteNote": "Page sits behind a bot check; excerpt could not be re-verified automatically."
+      },
+      {
+        "claim": "Five sharks named; outlets and pricing",
+        "url": "https://telanganatoday.com/hyderabad-based-skippi-ice-pops-gets-rs-1-crore-from-shark-tank-india",
+        "publisher": "Telangana Today",
+        "publishedDate": "2021-12-28",
+        "quote": "The Hyderabad brand received backing from all five sharks (investors)"
+      },
+      {
+        "claim": "Ask was Rs 45 lakh for 5%",
+        "url": "https://zeenews.india.com/companies/shark-tank-india-success-story-ashneer-grover-shares-photo-with-participant-whose-startup-grew-40x-2463012.html/amp",
+        "publisher": "Zee News",
+        "publishedDate": "2022-05-12",
+        "quote": "Ravi and Anuja Kabra asked for Rs 45 lakhs for a 5% stake (summary of article text)"
+      },
+      {
+        "claim": "40x sales growth per Ashneer Grover",
+        "url": "https://zeenews.india.com/companies/shark-tank-india-success-story-ashneer-grover-shares-photo-with-participant-whose-startup-grew-40x-2463012.html/amp",
+        "publisher": "Zee News",
+        "publishedDate": "2022-05-12",
+        "quote": "probably the biggest success story from @sharktank.india Season 1 with 40X growth in sales"
+      },
+      {
+        "claim": "Rs 11 lakh pandemic loss; no-competitor claim; room-temperature model",
+        "url": "https://www.thebetterindia.com/273408/skippi-ice-popsicles-ravi-anuja-kabra-win-million-shark-tank/",
+        "publisher": "The Better India",
+        "publishedDate": "2022-01-17",
+        "quote": "We are offering a product that has no competitors as of now"
+      },
+      {
+        "claim": "Monthly sales Rs 5 lakh before the show, above Rs 70 lakh after",
+        "url": "https://www.thebetterindia.com/311178/shark-tank-india-startups-where-are-they-now-hammer-skippi-get-a-whey/",
+        "publisher": "The Better India",
+        "publishedDate": "2023-02-18",
+        "quote": "the first business to get an all-shark deal"
+      },
+      {
+        "claim": "Peyush Bansal later raised the total to Rs 1.2 crore; Rs 5 lakh to Rs 2 crore monthly",
+        "url": "https://www.businessinsider.in/business/startups/news/skippi-ice-pops-what-this-hyderabad-popsicle-brand-is-doing-after-raising-rs-1-crore-from-shark-tank-india-season-1/articleshow/96759786.cms",
+        "publisher": "Business Insider India",
+        "publishedDate": "2023-01 (approx.; date not shown on fetched copy)",
+        "quote": "from ₹5 lakh to ₹2 crore"
+      },
+      {
+        "claim": "FY22 Rs 2.5 crore, FY23 Rs 15.4 crore revenue; founded 2021",
+        "url": "https://inc42.com/?p=469607",
+        "publisher": "Inc42",
+        "publishedDate": "2024-07-25",
+        "quote": "Skippi was able to secure a deal from all five judges on the show for INR 1.2 Cr in exchange for a 5% equity."
+      },
+      {
+        "claim": "FY25 revenue Rs 8.2 crore, down 59% from Rs 20 crore; losses; compliance problems",
+        "url": "https://inc42.com/?p=542461",
+        "publisher": "Inc42",
+        "publishedDate": "2025-12-18",
+        "quote": "I've been trying to contact the company for the last one year. No one is picking up the calls."
+      },
+      {
+        "claim": "Rs 12 crore extended pre-Series A",
+        "url": "https://entrackr.com/snippets/ice-popsicle-brand-skippi-raises-rs-12-cr-in-extended-pre-series-a-round-9396900",
+        "publisher": "Entrackr",
+        "publishedDate": "2025-06-24",
+        "quote": "Ice popsicle brand Skippi has raised Rs 12 crore ($1.4 million) in an extended pre-Series A funding round"
+      },
+      {
+        "claim": "USD 1.43M seed (Apr 2024); 1.2 crore from six sharks for 18%",
+        "url": "https://india.entrepreneur.com/news-and-trends/skippi-raises-inr-12-cr-in-extended-pre-series-a-to-boost/493721",
+        "publisher": "Entrepreneur India",
+        "publishedDate": "2025-06-24",
+        "quote": "This funding is a big step for Skippi as we work to become a top FMCG brand in India."
+      }
+    ],
+    "unverified": [
+      "Sometimes reported as 'founders Ravi and Ritu'. Correction: the co-founders are Ravi Kabra and Anuja Kabra (husband and wife).",
+      "Confirmed: 'Rs 1 crore for 15%, Season 1, all five sharks' is the on-air deal. Later reports say Peyush Bansal joined after the show (total Rs 1.2 crore; one source says 18% total). The final post-show cap-table split was not verified from filings.",
+      "Episode number 6 is inferred from the 27 Dec 2021 air date and the weekday schedule (Ep 1 aired 20 Dec 2021). No source stating the episode number was found.",
+      "Founded year: Inc42 says 2021 and The Better India says launched April 2021, but Business Insider says the company started just before Covid in 2020 (the founders lost money in the lockdown, which fits an earlier launch attempt).",
+      "Margins at pitch: not found.",
+      "Valuations of the 2024 seed and 2025 pre-Series A rounds: not disclosed.",
+      "Whether the planned mid-2026 Series A closed: no report found."
+    ],
+    "country": "India"
+  },
+  "game": {
+    "pitchName": "Skippi Ice Pops",
+    "era": "current",
+    "pitchYear": 2021,
+    "city": "Hyderabad",
+    "sector": "Packaged food",
+    "teaser": "Ice pops you buy at room temperature and freeze at home.",
+    "roundLabel": "Investor pitch · 2021",
+    "askLabel": "₹45 lakh",
+    "equityLabel": "5%",
+    "color": "#bb6bd9",
+    "emoji": "🍭",
+    "character": {
+      "skin": "#c48a62",
+      "hair": "#1c1210",
+      "hairStyle": "bun",
+      "outfit": "#8e44ad",
+      "outfitAccent": "#ffd166",
+      "trousers": "#2d2440",
+      "accessory": "scarf",
+      "height": 0.95
+    },
+    "voice": {
+      "gender": "female",
+      "pitch": 1,
+      "rate": 0.98
+    },
+    "plateSector": "Food",
+    "ask": [
+      4500000,
+      85500000
+    ],
+    "pitch": {
+      "hook": "Ice pops that live in your cupboard. Just freeze and enjoy!",
+      "cards": [
+        {
+          "key": "name",
+          "value": "Skippi Ice Pops · Hyderabad",
+          "say": "Hello! We’re the team behind Skippi Ice Pops, from Hyderabad."
+        },
+        {
+          "key": "problem",
+          "value": "Pops need freezers and are unbranded",
+          "say": "Ice pops need freezers everywhere, and most are unbranded."
+        },
+        {
+          "key": "solution",
+          "value": "Room-temperature pops, frozen at home",
+          "say": "Ours travel at room temperature. You freeze them at home."
+        },
+        {
+          "key": "audience",
+          "value": "Kids and parents who want a trusted treat",
+          "say": "For kids, and parents who want a treat they can trust."
+        },
+        {
+          "key": "model",
+          "value": "Shops plus Amazon and Flipkart",
+          "say": "We sell in shops, and online on Amazon and Flipkart."
+        },
+        {
+          "key": "market",
+          "value": "A loved treat with no big brand",
+          "say": "Everyone loves ice pops, but no one owns the brand."
+        },
+        {
+          "key": "usp",
+          "value": "Natural flavours, no cold chain",
+          "say": "Natural colours and flavours, and no cold chain needed.",
+          "note": "Founder’s claim of no direct competitor."
+        },
+        {
+          "key": "ask",
+          "value": "₹45 lakh for 5%",
+          "say": "We’re asking forty-five lakh rupees for five percent."
+        }
+      ],
+      "close": "Let’s put a Skippi in every home freezer. Thank you!"
+    },
+    "table": {
+      "problem": "Most ice pops are unbranded and artificial, and they need a freezer from factory to shop.",
+      "traction": "About ₹5 lakh of sales a month; 660+ outlets in Hyderabad and about 2,200 across India.",
+      "risk": "Sales are still small, and the founders’ claim of no direct competitor is their own.",
+      "terms": [
+        "Traction",
+        "Valuation",
+        "Gross margin"
+      ],
+      "evidence": "About ₹5 lakh of sales a month across roughly 2,200 outlets, after losing ₹11 lakh in the lockdown. The ask values the company at ₹9 crore.",
+      "reasons": [
+        "Distribution was wide, but sales per outlet were still small.",
+        "It already sold crores of rupees every month.",
+        "It owned a freezer network across India."
+      ],
+      "supported": 0,
+      "feedback": "Wide distribution with small sales meant growth was possible but not yet proven.",
+      "business": "We sell packed boxes in shops and online. A box of twelve pops costs two hundred and forty rupees."
+    }
+  },
+  "exclusion": {
+    "reason": "Appeared on Shark Tank India Season 1",
+    "checkedOn": "2026-12-17"
+  }
+}

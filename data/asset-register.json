@@ -1,0 +1,62 @@
+{
+  "about": "Every visual asset the game ships, where it came from and under what licence. Read by the PDF dossier. Update it whenever an asset is added, replaced or generated.",
+  "updated": "2026-12-18",
+  "groups": [
+    {
+      "path": "public/assets/founding/founders/*.webp",
+      "what": "The 8 photo-real founder cut-outs used in the pitch pop-up (4 of them also stand in for the 4 newer companies until their own founders are approved).",
+      "source": "Added in commit 869eb86 (2026-12-17, automatic checkpoint). Earlier commits (c45546b, c5e55ea, bfab249) describe the founding art as adapted from a \"Cashflow\" game. No file metadata, attribution note or licence was found.",
+      "licence": "Unverified",
+      "status": "Kept unchanged at the user's instruction. Not used as input to any generation. Replace or license before public release (decision D4)."
+    },
+    {
+      "path": "public/assets/founding/stage.webp, chairs.webp",
+      "what": "Pitch-room stage and chairs behind the founders.",
+      "source": "Commit history describes them as from the same \"Cashflow\" game set (2026-12-13). No attribution found.",
+      "licence": "Unverified",
+      "status": "In use. Replace or license before public release."
+    },
+    {
+      "path": "public/assets/founders/*.webp",
+      "what": "Older illustrated founder portraits.",
+      "source": "Open Peeps by Pablo Stanley, rendered with the DiceBear Open Peeps collection (public/assets/founders/ATTRIBUTION.txt).",
+      "licence": "CC0 1.0",
+      "status": "Licence recorded."
+    },
+    {
+      "path": "public/assets/dealer/*.glb",
+      "what": "3D dealer.",
+      "source": "\"Confident Executive Portrait\" by XRProfXR (pinckneyb) on Sketchfab, adapted (public/assets/dealer/ATTRIBUTION.txt).",
+      "licence": "CC BY 4.0 (attribution required)",
+      "status": "Licence recorded; credit must stay visible in the game's credits."
+    },
+    {
+      "path": "public/assets/roulette/*",
+      "what": "Roulette wheel model and render.",
+      "source": "\"European Roulette Wheel\" by rattenheimer on Sketchfab, via the dogabeey/roulette-game repository (public/assets/roulette/ATTRIBUTION.txt).",
+      "licence": "CC BY 4.0 (attribution required)",
+      "status": "Licence recorded."
+    },
+    {
+      "path": "public/assets/casino/*.webp",
+      "what": "Table felt and dealer/table textures (18 files).",
+      "source": "Added 2026-12-02 (commit 5e74f3e). No attribution note.",
+      "licence": "Not recorded",
+      "status": "Provenance to be confirmed by the project owner."
+    },
+    {
+      "path": "public/assets/pitches/*",
+      "what": "Sector illustrations for pitch cards.",
+      "source": "Present since the initial commit (648f5e2, 2026-11-30). No attribution note.",
+      "licence": "Not recorded",
+      "status": "Provenance to be confirmed by the project owner."
+    },
+    {
+      "path": "public/assets/founding/generated/<character>/",
+      "what": "New founder characters (body, head layer, eye and mouth states, rig.json) made by tools/chargen.",
+      "source": "Generated locally on the project Mac from text prompts only, with the models listed in tools/chargen/models.json. Each rig.json carries the seed, prompt, settings and model revisions.",
+      "licence": "Original output. SDXL outputs are usable commercially under CreativeML Open RAIL++-M (use restrictions in its Attachment A apply); the other models are MIT or Apache-2.0.",
+      "status": "None promoted yet: each character is added only after the user approves its review sheet."
+    }
+  ]
+}

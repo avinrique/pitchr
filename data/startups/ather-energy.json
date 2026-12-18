@@ -1,0 +1,456 @@
+{
+  "id": "ather-energy",
+  "real": {
+    "id": "ather-energy",
+    "name": "Ather Energy",
+    "legalName": "Ather Energy Limited (listed on NSE and BSE since May 2025; formerly Ather Energy Pvt Ltd)",
+    "country": "India",
+    "city": "Bengaluru (started at IIT Madras, Chennai)",
+    "foundedYear": 2013,
+    "founders": [
+      "Tarun Mehta",
+      "Swapnil Jain"
+    ],
+    "sector": "Electric two-wheelers",
+    "roundType": "seed",
+    "roundTitle": "Series A",
+    "roundDate": "2015-05",
+    "roundAmountText": "About $12 million (Rs 75.33 crore), led by Tiger Global",
+    "investors": [
+      "Tiger Global (lead)"
+    ],
+    "problem": "India buys millions of petrol scooters a year, while electric two-wheelers were a tiny niche; the founders wanted an electric scooter on par with petrol ones.",
+    "product": "The Ather S340, a connected electric scooter with a lithium-ion battery pack, touchscreen dashboard, aluminium chassis and 75 km/h top speed, designed in India.",
+    "businessModel": "Selling electric scooters to consumers (2015 pricing not publicly disclosed).",
+    "tractionAtPitch": "Pre-revenue: prototype stage, test rides planned for October 2015, launch planned in Bengaluru, Chennai and Delhi by early 2016; website sign-ups for test rides reported but not quantified. Earlier $1M seed (late 2014) from Flipkart's founders and Raju Venkatraman. Team size not publicly disclosed.",
+    "competitionAtPitch": "Petrol scooters dominated (about 4.88 million scooters sold in India in 2015); electric two-wheelers were a niche (about 20,000 sold in FY2015-16 per the industry body SMEV). No named EV rival appears in the round coverage.",
+    "milestones": [
+      {
+        "date": "2016-10",
+        "event": "Hero MotoCorp approved up to Rs 205 crore for a 26-30% stake; Rs 180 crore fresh round. S340 launch pushed to 2017.",
+        "sourceUrl": "https://www.autocarpro.in/news-national/ather-energy-raises-rs-180-crore-investment-hero-motocorp-22314"
+      },
+      {
+        "date": "2018-06",
+        "event": "Launched the Ather 340 and 450 in Bengaluru at Rs 1,09,750 and Rs 1,24,750 on-road, plus a charging network plan.",
+        "sourceUrl": "https://www.autocarpro.in/news-national/ather-energy-launches-340-450-electric-scooters-29784"
+      },
+      {
+        "date": "2024-02",
+        "event": "Market share stuck at about 11% while Ola Electric grew to 33%; reported private valuation about $800M.",
+        "sourceUrl": "https://inc42.com/features/ather-energy-stagnation-what-stalled-indias-og-ev-startup/"
+      },
+      {
+        "date": "2025-05",
+        "event": "Listed on NSE and BSE after a Rs 2,981 crore IPO at Rs 321 a share; Tiger Global reported at 8.3x on its OFS.",
+        "sourceUrl": "https://inc42.com/buzz/ather-energy-shares-list-at-2-premium-over-ipo-price"
+      },
+      {
+        "date": "2026-07",
+        "event": "Shares hit a record Rs 1,313.65; market cap Rs 50,175 crore. Hero MotoCorp the largest shareholder at 29.48%.",
+        "sourceUrl": "https://www.businesstoday.in/markets/stocks/story/ather-energy-shares-rise-hit-record-high-heres-why-543008-2026-07-15"
+      },
+      {
+        "date": "2026-10",
+        "event": "First quarterly net profit (Rs 1.3 crore) in Q2 FY27 on Rs 1,464 crore revenue; 93,211 vehicles sold in the quarter.",
+        "sourceUrl": "https://entrackr.com/fintrackr/ather-energy-turns-profitable-in-q2-fy27-revenue-surges-63-12753153"
+      }
+    ],
+    "currentStatus": "Active and listed on NSE/BSE. Q2 FY27 (Jul-Sep 2026): revenue from operations Rs 1,464 crore, net profit Rs 1.3 crore, 93,211 vehicles; third in e-scooter registrations with 14.71% share in September 2026. Market cap Rs 50,175 crore at its July 2026 record high.",
+    "currentStatusAsOf": "2026-10-26",
+    "outcome": "grew",
+    "whyGrewOrFailed": "Ather was slow to reach market (the scooter promised for early 2016 launched in June 2018) and its share stalled at about 11% while Ola Electric grew in 2023-24. It kept a premium product and charging network, brought in Hero MotoCorp as a strategic backer, listed in May 2025 and by 2026 had a market cap of about Rs 50,000 crore, revenue rising over 60% a year and its first quarterly profit.",
+    "goldStandard": {
+      "rating": "Strong Success",
+      "multiplier": 3,
+      "reason": "A 2015 prototype-stage round in a company that listed in 2025 and reached a Rs 50,175 crore market cap in 2026; Tiger Global made about 8.3x on its partial exit at the IPO price."
+    },
+    "sources": [
+      {
+        "claim": "$12M (Rs 75.33 crore) round led by Tiger Global; use of funds; S340; founders; launch plan; test drives; $1M seed from Flipkart founders",
+        "url": "https://inc42.com/buzz/tiger-global-invests-12-mn-ather-energy",
+        "publisher": "Inc42",
+        "publishedDate": "2015-05-30",
+        "quote": "the AtherS340 is planned for launch in Bangalore, Chennai and Delhi by early 2016",
+        "retrievedOn": "2026-12-18"
+      },
+      {
+        "claim": "IIT Madras incubation; seed co-investor Raju Venkatraman; 75 km/h top speed; test rides in October; investor and CEO quotes",
+        "url": "https://www.franchiseindia.com/entrepreneur/news/Tiger-Global-invests-12M-in-electric-vehicle-start-up-Ather-Energy-6482",
+        "publisher": "Franchise India (Entrepreneur India)",
+        "publishedDate": "2015-06-01",
+        "quote": "We see great potential in Ather's product offering and the technology",
+        "retrievedOn": "2026-12-18"
+      },
+      {
+        "claim": "$12M from Tiger Global for the S340, planned for 2016",
+        "url": "https://www.electrive.com/2015/06/12/ather-energy",
+        "publisher": "electrive.com",
+        "publishedDate": "2015-06-12",
+        "quote": "12-million dollar investment",
+        "retrievedOn": "2026-12-18"
+      },
+      {
+        "claim": "$12M round; S340 about 20% lighter than comparable petrol scooters; CEO quote",
+        "url": "https://chargedevs.com/newswire/indian-electric-scooter-builder-receives-12-million-in-funding/",
+        "publisher": "Charged EVs",
+        "publishedDate": "2015-06-15",
+        "quote": "aims to build smart, connected electric vehicles of the future",
+        "retrievedOn": "2026-12-18"
+      },
+      {
+        "claim": "Incorporated 2013; incubated at IIT Madras Incubation Cell; founder roles",
+        "url": "https://respark.iitm.ac.in/Ather-Energy",
+        "publisher": "IIT Madras Research Park",
+        "publishedDate": null,
+        "quote": "IIT Madras Engineering Design alumnus leading Ather Energy's strategy, fundraising and overall business",
+        "retrievedOn": "2026-12-18"
+      },
+      {
+        "claim": "India two-wheeler and scooter sales in 2015",
+        "url": "https://www.autocarpro.in/analysis-sales/india-sales-analysis-cy2015-wheelers-10312",
+        "publisher": "Autocar Professional",
+        "publishedDate": "2016-02-02",
+        "quote": "the scooter segment has consolidated its share",
+        "retrievedOn": "2026-12-18"
+      },
+      {
+        "claim": "About 20,000 electric two-wheelers sold in FY2015-16 (SMEV)",
+        "url": "https://bikewale.com/news/20000-electric-twowheelers-sold-in-fy-20152016",
+        "publisher": "BikeWale",
+        "publishedDate": "2016-04-04",
+        "quote": "A total of 22,000 units were sold in the last financial year, where majority of them came from two-wheelers at 20,000.",
+        "retrievedOn": "2026-12-18"
+      },
+      {
+        "claim": "Hero MotoCorp Rs 205 crore for 26-30%; Rs 180 crore fresh round; launch delayed to 2017",
+        "url": "https://www.autocarpro.in/news-national/ather-energy-raises-rs-180-crore-investment-hero-motocorp-22314",
+        "publisher": "Autocar Professional",
+        "publishedDate": "2016-10-27",
+        "quote": "a fresh round of funding of Rs 180 crore, which forms the bulk of an overall Rs 205 crore investment",
+        "retrievedOn": "2026-12-18"
+      },
+      {
+        "claim": "Launch of 340 and 450 in June 2018; prices; charging network plan",
+        "url": "https://www.autocarpro.in/news-national/ather-energy-launches-340-450-electric-scooters-29784",
+        "publisher": "Autocar Professional",
+        "publishedDate": "2018-06-05",
+        "quote": "These prices are on-road, inclusive of Rs 22,000 subsidy",
+        "retrievedOn": "2026-12-18"
+      },
+      {
+        "claim": "Stalled market share vs Ola Electric; early production; $800M private valuation; over $400M raised",
+        "url": "https://inc42.com/features/ather-energy-stagnation-what-stalled-indias-og-ev-startup/",
+        "publisher": "Inc42",
+        "publishedDate": "2024-02-12",
+        "quote": "Ather's market share has remained stagnant at 11% during this time",
+        "retrievedOn": "2026-12-18"
+      },
+      {
+        "claim": "IPO at Rs 321; Rs 2,981 crore issue; listing premium; investor returns from OFS",
+        "url": "https://inc42.com/buzz/ather-energy-shares-list-at-2-premium-over-ipo-price",
+        "publisher": "Inc42",
+        "publishedDate": "2025-05-06",
+        "quote": "a fresh issue of INR 2,626 Cr and an offer-for-sale (OFS) of INR 355 Cr",
+        "retrievedOn": "2026-12-18"
+      },
+      {
+        "claim": "Record high and Rs 50,175 crore market cap; Hero 29.48% stake",
+        "url": "https://www.businesstoday.in/markets/stocks/story/ather-energy-shares-rise-hit-record-high-heres-why-543008-2026-07-15",
+        "publisher": "Business Today",
+        "publishedDate": "2026-07-15",
+        "quote": "Market cap of the firm stood at Rs 50,175 crore.",
+        "retrievedOn": "2026-12-18"
+      },
+      {
+        "claim": "Q2 FY27 revenue, profit, volumes, market share",
+        "url": "https://entrackr.com/fintrackr/ather-energy-turns-profitable-in-q2-fy27-revenue-surges-63-12753153",
+        "publisher": "Entrackr",
+        "publishedDate": "2026-10-26",
+        "quote": "a net profit of Rs 1.3 crore in Q2 FY27, compared with a net loss of Rs 154 crore in the year-ago quarter",
+        "retrievedOn": "2026-12-18"
+      }
+    ],
+    "unverified": [
+      "The 'Series A' label for the 2015 round (funding databases only; press does not name the series).",
+      "Exact announcement date 29 May 2015 (Business Standard/PTI page could not be fetched; Inc42 dated 30 May 2015).",
+      "Market cap of about Rs 77,000-81,600 crore and share price near Rs 1,950-2,050 in Nov-Dec 2026 (search summaries and an undated quote page only).",
+      "Calendar-2015 electric two-wheeler retail sales of 1,453 units (Autocar Pro table, search snippet only).",
+      "Team size in 2015.",
+      "Valuation of the 2015 round.",
+      "Round label \"Series A\" appears only in funding databases; 2015 press describes a funding round led by Tiger Global."
+    ],
+    "conflicts": [
+      {
+        "field": "founding",
+        "values": [
+          "Founded 2013 by Tarun Mehta and Swapnil Jain at IIT Madras (Inc42 2015, IIT Madras Research Park)",
+          "Founded in 2014 by the creators of Flipkart (Charged EVs, 2015; the Flipkart founders were seed investors)"
+        ]
+      },
+      {
+        "field": "size of the electric two-wheeler market around 2015",
+        "values": [
+          "About 20,000 units in FY2015-16 (SMEV via BikeWale)",
+          "1,453 units in calendar 2015 (Autocar Pro table, snippet only; likely a narrower retail measure)"
+        ]
+      },
+      {
+        "field": "Hero MotoCorp 2016 stake",
+        "values": [
+          "26-30% (Autocar Pro body text)",
+          "30% (Autocar Pro headline summary)"
+        ]
+      }
+    ],
+    "dueDiligence": {
+      "ask": "About $12M (verified)",
+      "equityOffered": "Not publicly disclosed",
+      "preMoney": "Not publicly disclosed",
+      "postMoney": "Not publicly disclosed",
+      "capTable": "Founders, Flipkart's two founders and Raju Venkatraman (seed), IIT Madras (incubator), then Tiger Global; percentages not disclosed",
+      "cac": "Not publicly disclosed",
+      "ltv": "Not publicly disclosed",
+      "grossMargin": "Not publicly disclosed (pre-revenue in 2015)",
+      "burnRate": "Not publicly disclosed",
+      "runway": "Not publicly disclosed",
+      "tam": "Not publicly disclosed. Analysis: about 4.88 million scooters were sold in India in 2015 (Autocar Pro).",
+      "sam": "Not publicly disclosed",
+      "som": "Not publicly disclosed",
+      "retention": "Not publicly disclosed",
+      "risks": [
+        "Verified: pre-revenue hardware; the planned early-2016 launch slipped to June 2018",
+        "Verified: electric two-wheelers were a niche of about 20,000 units a year",
+        "Analysis: battery cost and charging infrastructure",
+        "Analysis: dependence on government EV subsidies (the 2018 price included a Rs 22,000 subsidy)",
+        "Analysis: incumbent two-wheeler makers could enter electric"
+      ],
+      "exitOptions": [
+        "Verified: listed on NSE/BSE in May 2025",
+        "Analysis: strategic sale to an incumbent two-wheeler maker"
+      ]
+    },
+    "verifiedOn": "2026-12-18",
+    "sharkTankCheck": {
+      "appeared": "no",
+      "checkedOn": "2026-12-18",
+      "queries": [
+        "Ather Energy Shark Tank",
+        "\"Ather Energy\" \"Shark Tank India\" pitch OR episode OR sponsor",
+        "Tarun Mehta Swapnil Jain \"Dragons' Den\" OR \"Shark Tank\" appeared"
+      ],
+      "notes": "No pitch by Ather or its founders on any Shark Tank, Dragons' Den or similar show found. A Shark Tank India S5 brand 'BabyWorks by Swapnil' surfaced in one result; it is an unrelated childcare brand. Another EV company (Zypp Electric) pitched on Shark Tank India S1, unrelated."
+    }
+  },
+  "game": {
+    "order": 10,
+    "inPlay": false,
+    "fictionalName": "Voltwing",
+    "fictionalFounders": [
+      {
+        "name": "Dev Malhotra",
+        "role": "Co-founder and CEO",
+        "background": "Engineering-design graduate who began the scooter as a university research project."
+      },
+      {
+        "name": "Pranav Kulkarni",
+        "role": "Co-founder and CTO",
+        "background": "Engineer from the same university who leads the vehicle's hardware and software."
+      }
+    ],
+    "aliases": [
+      "Ather",
+      "Ather Energy",
+      "Ather S340",
+      "AtherS340",
+      "S340",
+      "Ather 340",
+      "Ather 450",
+      "450X",
+      "Rizta",
+      "Ather Grid",
+      "AtherGrid"
+    ],
+    "era": "past",
+    "pitchYear": 2015,
+    "city": "Bengaluru",
+    "sector": "Electric two-wheelers",
+    "plateSector": "EV",
+    "teaser": "A smart electric scooter, designed from scratch in India, to rival petrol scooters.",
+    "roundLabel": "Series A · 2015",
+    "askLabel": "$12 million",
+    "equityLabel": "Not publicly reported",
+    "color": "#1fa67a",
+    "emoji": "🛵",
+    "voice": {
+      "gender": "male",
+      "pitch": 1,
+      "rate": 1.03
+    },
+    "ask": [
+      0,
+      0
+    ],
+    "pitch": {
+      "hook": "An electric scooter as good as petrol, designed and built in India.",
+      "cards": [
+        {
+          "key": "name",
+          "value": "Voltwing · Bengaluru, 2015",
+          "say": "We’re the team behind Voltwing, a smart electric scooter from Bengaluru."
+        },
+        {
+          "key": "problem",
+          "value": "Electric scooters are slow and basic",
+          "say": "Indians buy millions of petrol scooters; today’s electric ones can’t compete.",
+          "note": "About 4.88 million scooters sold in 2015 (Autocar Pro); about 20,000 electric two-wheelers in FY2015-16 (SMEV)."
+        },
+        {
+          "key": "solution",
+          "value": "A connected scooter, 75 km/h top speed",
+          "say": "Lithium-ion battery, touchscreen dashboard, light aluminium frame, seventy-five kilometres an hour.",
+          "note": "Company specifications reported in June 2015."
+        },
+        {
+          "key": "audience",
+          "value": "City commuters in three metros first",
+          "say": "City commuters, starting with Bengaluru, Chennai and Delhi."
+        },
+        {
+          "key": "model",
+          "value": "We sell the scooters to riders",
+          "say": "We design and sell our own scooters directly to riders.",
+          "note": "Price was not disclosed in 2015."
+        },
+        {
+          "key": "market",
+          "value": "Petrol scooters rule; electric is tiny",
+          "say": "Petrol scooters own the road. Electric is a tiny niche we want to grow.",
+          "note": "No specific electric rival was named in the round coverage."
+        },
+        {
+          "key": "usp",
+          "value": "Designed from scratch in India",
+          "say": "Every part of the design is our own, started inside a university lab.",
+          "note": "Incubated at a university incubator from 2013."
+        },
+        {
+          "key": "ask",
+          "value": "$12 million · prototype stage",
+          "say": "We’re raising twelve million dollars to test, build and launch the scooter.",
+          "note": "Valuation and stake were not reported."
+        }
+      ],
+      "close": "Let’s make the scooter India rides every day electric. Thank you!"
+    },
+    "table": {
+      "problem": "India's scooter riders had only petrol options or slow, basic electric models; electric two-wheelers were a tiny niche.",
+      "traction": "Pre-revenue: a prototype, test rides planned for October 2015 and a launch targeted for early 2016 in three cities. A $1 million seed round in 2014.",
+      "risk": "Hardware takes years and lots of capital to reach the road, batteries are costly, charging is scarce, and big petrol-scooter makers could go electric.",
+      "terms": [
+        "Traction",
+        "Burn rate",
+        "Market size"
+      ],
+      "evidence": "Only a prototype and test-ride sign-ups on its website, with no number given (Inc42, May 2015). No sales, price or revenue existed yet.",
+      "reasons": [
+        "It was already selling thousands of scooters a month.",
+        "The product looked strong, but it was pre-revenue and the hard part, manufacturing at scale, was still ahead.",
+        "It owned a nationwide charging network."
+      ],
+      "supported": 1,
+      "feedback": "A credible design and serious backers, but no sales yet: this was a bet on the team delivering a hardware product on time.",
+      "business": "We design our own electric scooters and sell them to riders."
+    },
+    "character": {
+      "id": "founder-ather-energy",
+      "image": null,
+      "look": {
+        "skin": "#b98258",
+        "hair": "#17110d",
+        "hairStyle": "short",
+        "outfit": "#1f7a5c",
+        "outfitAccent": "#f1eee6",
+        "trousers": "#3a3f4a",
+        "accessory": "none",
+        "height": 1.02
+      },
+      "artStatus": "pending: not in play until its founder character is generated and approved",
+      "brief": {
+        "gender": "male",
+        "age": 27,
+        "appearance": "Young Indian man, medium-brown skin, short neat black hair, light stubble, lean build, friendly confident expression",
+        "outfit": "Teal-green zip-up bomber jacket over an off-white crew-neck T-shirt, slate-grey chinos, white sneakers"
+      }
+    },
+    "answers": {
+      "market": {
+        "say": "India sells close to five million scooters a year, almost all petrol. Electric is tiny today, and we think that changes.",
+        "note": "About 4.88 million scooters in 2015 (Autocar Pro) and about 20,000 electric two-wheelers in FY2015-16 (SMEV). No electric market forecast was given."
+      },
+      "revenue": {
+        "say": "We have no revenue yet. We will earn by selling our scooters, starting early next year.",
+        "note": "Pre-revenue in 2015. Price and margins were not disclosed."
+      },
+      "customers": {
+        "say": "People are signing up on our website for test rides, which start this October.",
+        "note": "The number of sign-ups was not reported."
+      },
+      "moat": {
+        "say": "We designed the scooter from the ground up, from the battery pack to the dashboard software. That takes years to copy.",
+        "note": "Analysis: large petrol-scooter makers had far more money and dealers, and could build electric models."
+      },
+      "team": {
+        "say": "We are two engineers from the same university, where we started this as a design project in 2013.",
+        "note": "Incubated at a university incubator. Team size was not reported."
+      },
+      "runway": {
+        "say": "We raised a one million dollar seed round last year. This round pays for testing, production and launch.",
+        "note": "Not publicly reported for this pitch: burn rate and runway. Hardware usually needs more rounds before sales."
+      },
+      "valuation": {
+        "say": "We are raising twelve million dollars.",
+        "note": "Valuation and stake were not reported. A prototype-stage price is a bet on the team shipping a product."
+      },
+      "exit": {
+        "say": "The biggest risk is getting a new vehicle built at scale, on time and at a price people will pay.",
+        "note": "No exit route was promised. Vehicle companies usually exit through a public listing or a sale to a large manufacturer."
+      }
+    },
+    "dealChecks": [
+      {
+        "term": "Market size",
+        "prompt": "About 20,000 electric two-wheelers sold in a year in which India bought about 4.9 million scooters. Roughly what share is that?",
+        "options": [
+          "About 0.4%",
+          "About 4%",
+          "About 40%"
+        ],
+        "answer": 0,
+        "explanation": "20,000 ÷ 4,880,000 ≈ 0.4% (SMEV via BikeWale for FY2015-16; Autocar Pro for 2015 scooters, so the years differ slightly). A tiny share means big upside only if riders switch."
+      },
+      {
+        "term": "Burn rate",
+        "prompt": "Suppose Voltwing spends $400,000 a month before any sales. How long would $12 million last?",
+        "options": [
+          "About 6 months",
+          "About 30 months",
+          "About 10 years"
+        ],
+        "answer": 1,
+        "explanation": "$12M ÷ $0.4M = 30 months. The spending figure is made up for practice; the real burn rate was not reported. Hardware delays eat runway fast."
+      },
+      {
+        "term": "Traction",
+        "prompt": "Voltwing has a prototype and website sign-ups for test rides, but no sales. What is the strongest proof an angel can get now?",
+        "options": [
+          "The number of social media followers",
+          "Test-ride feedback and the size of the waiting list",
+          "The office location"
+        ],
+        "answer": 1,
+        "explanation": "Before sales, real demand shows in test rides and sign-ups. The 2015 coverage mentioned sign-ups but gave no number, so an investor should ask."
+      }
+    ]
+  }
+}

@@ -1,0 +1,457 @@
+{
+  "id": "canva",
+  "real": {
+    "id": "canva",
+    "name": "Canva",
+    "legalName": "Not publicly disclosed (in fetched sources)",
+    "country": "Australia",
+    "city": "Sydney",
+    "foundedYear": null,
+    "founders": [
+      "Melanie Perkins",
+      "Cliff Obrecht",
+      "Cameron Adams"
+    ],
+    "sector": "Design software",
+    "roundType": "seed",
+    "roundTitle": "Seed round",
+    "roundDate": "2013-03-19",
+    "roundAmountText": "$3 million (reported as US$3M by one source; see conflicts)",
+    "investors": [
+      "Matrix Partners",
+      "InterWest Partners",
+      "500 Startups",
+      "Blackbird Ventures",
+      "Square Peg / Paul Bassat",
+      "Bill Tai",
+      "Lars Rasmussen",
+      "Ken Goldman",
+      "Commercialisation Australia"
+    ],
+    "problem": "Turning an idea into a design had 'a huge number of friction points'; desktop design software was seen as ripe for disruption.",
+    "product": "A pre-launch, simple-to-use online collaborative design platform built on HTML5 for the web and iPad.",
+    "businessModel": "Not disclosed at the round. At the August 2013 launch: free to use, with paid images at about $1 per licence.",
+    "tractionAtPitch": "Pre-launch, no users. The founders' previous business, Fusion Books (online school yearbooks, launched 2007), was used by more than 10% of Australian high schools. Team of nine in Sydney.",
+    "competitionAtPitch": "No competitor named in sources dated on or before the round; Photoshop and InDesign were named at the August 2013 launch.",
+    "milestones": [
+      {
+        "date": "2013-08-26",
+        "event": "Public launch; free to use.",
+        "sourceUrl": "https://techcrunch.com/2013/08/26/backed-by-3-million-in-funding-canva-launches-a-graphic-design-platform-anyone-can-use"
+      },
+      {
+        "date": "2014-07",
+        "event": "600,000 users; $3.6M round led by Founders Fund and Shasta Ventures.",
+        "sourceUrl": "https://www.avcj.com/avcj/news/51039/founders-fund-shasta-ventures-back-australias-canva"
+      },
+      {
+        "date": "2015-05",
+        "event": "2.3M users; $6M raised; launched a product for businesses.",
+        "sourceUrl": "https://techcrunch.com/2015/05/04/design-platform-canva-raises-6-million-expands-to-businesses-with-canva-for-work"
+      },
+      {
+        "date": "2018-01",
+        "event": "$40M at a $1B valuation; 10M users and 294,000 paying customers; profitable in 2017.",
+        "sourceUrl": "https://techcrunch.com/2018/01/08/new-sequoia-china-investment-values-australian-design-company-canva-at-1-billion/"
+      },
+      {
+        "date": "2025-08",
+        "event": "Employee share sale at a $42B valuation; $3.3B annualised revenue.",
+        "sourceUrl": "https://fortune.com/2025/08/22/canva-billionaire-founders-minting-overnight-millionaires-employee-share-sale/"
+      },
+      {
+        "date": "2026-02",
+        "event": "$4B annual recurring revenue; 31M+ paid users.",
+        "sourceUrl": "https://techcrunch.com/2026/02/18/canva-gets-to-4b-in-revenue-as-llm-referral-traffic-rises/"
+      },
+      {
+        "date": "2026-09",
+        "event": "US fund managers marked the valuation down to between US$34.9B and US$39.3B; growth forecast cut.",
+        "sourceUrl": "https://www.forbes.com.au/news/innovation/canva-valuation-marked-down-by-us-titans-t-rowe-price-and-franklin-templeton/"
+      }
+    ],
+    "currentStatus": "Private and not listed; management calls it IPO-ready but expects a listing no earlier than 2027. Valuation marked down from its 2025 peak.",
+    "currentStatusAsOf": "2026-12-08",
+    "outcome": "grew",
+    "whyGrewOrFailed": "A free-to-start web design tool for non-designers, it grew from 600,000 users in 2014 to 10 million users and profitability in 2017, then to about $4B in annual recurring revenue and 31M+ paid users by early 2026. In 2026 slower growth led to valuation markdowns from the $42B peak.",
+    "goldStandard": {
+      "rating": "Strong Success",
+      "multiplier": 3,
+      "reason": "Profitable by 2017 and valued at up to $42 billion in 2025, from a $3 million seed round; 2026 markdowns lowered but did not erase the gain."
+    },
+    "sources": [
+      {
+        "claim": "$3M seed; investors; founders; Fusion Books 10% of market; team of nine",
+        "url": "https://techcrunch.com/2013/03/19/canva-raises-3-million-to-make-design-accessible-to-everyone/",
+        "publisher": "TechCrunch",
+        "publishedDate": "2013-03-19",
+        "quote": "it raised $3 million in seed funding"
+      },
+      {
+        "claim": "Australian investors; Commercialisation Australia; product; Google designer co-founder",
+        "url": "https://delimiter.com.au/2013/03/20/pre-launch-web-startup-canva-raises-3m/",
+        "publisher": "Delimiter",
+        "publishedDate": "2013-03-20",
+        "quote": "Commercialisation Australia contributed through its Early Stage Commercialisation program."
+      },
+      {
+        "claim": "Blackbird's first investment of $250,000",
+        "url": "https://business.gov.au/Grants-and-Programs/Early-Stage-Venture-Capital-Limited-Partnerships/Customer-stories/Blackbird-Ventures",
+        "publisher": "business.gov.au",
+        "publishedDate": null,
+        "quote": "This first investment of $250,000 has since grown to more than $650 million."
+      },
+      {
+        "claim": "Fusion Books used by 10%+ of Australian high schools; team size",
+        "url": "https://www.smartcompany.com.au/growth/how-to-raise-3-million-while-kitesurfing-in-hawaii-sydney-start-up-canva-s-exotic-capital-boost/",
+        "publisher": "SmartCompany",
+        "publishedDate": "2013-03-19",
+        "quote": "more than 10% of Australian high schools"
+      },
+      {
+        "claim": "Seed reported in US dollars",
+        "url": "https://thebridge.jp/2013/04/aussie-startup-canva-raises-usd-3m-seed-round-to-build-collaborative-design-platform",
+        "publisher": "The BRIDGE",
+        "publishedDate": "2013-04-11",
+        "quote": "300万米ドル"
+      },
+      {
+        "claim": "Launch; free; paid images; Photoshop and InDesign comparison",
+        "url": "https://techcrunch.com/2013/08/26/backed-by-3-million-in-funding-canva-launches-a-graphic-design-platform-anyone-can-use",
+        "publisher": "TechCrunch",
+        "publishedDate": "2013-08-26",
+        "quote": "Canva is completely free to use."
+      },
+      {
+        "claim": "2014 round; 600,000 users",
+        "url": "https://www.avcj.com/avcj/news/51039/founders-fund-shasta-ventures-back-australias-canva",
+        "publisher": "AVCJ",
+        "publishedDate": "2014-07-24",
+        "quote": "Existing investors Matrix Partners, Blackbird Ventures, and Square Peg Capital also participated."
+      },
+      {
+        "claim": "2015 round; 2.3M users",
+        "url": "https://techcrunch.com/2015/05/04/design-platform-canva-raises-6-million-expands-to-businesses-with-canva-for-work",
+        "publisher": "TechCrunch",
+        "publishedDate": "2015-05-04",
+        "quote": "2.3 million users"
+      },
+      {
+        "claim": "$40M at $1B; profitable 2017; 10M users",
+        "url": "https://techcrunch.com/2018/01/08/new-sequoia-china-investment-values-australian-design-company-canva-at-1-billion/",
+        "publisher": "TechCrunch",
+        "publishedDate": "2018-01-08",
+        "quote": "notched 294,000 paying customers"
+      },
+      {
+        "claim": "$42B share sale; $3.3B annualised revenue",
+        "url": "https://fortune.com/2025/08/22/canva-billionaire-founders-minting-overnight-millionaires-employee-share-sale/",
+        "publisher": "Fortune",
+        "publishedDate": "2025-08-22",
+        "quote": "$3.3 billion in annualized revenue"
+      },
+      {
+        "claim": "$4B ARR; 31M+ paid users",
+        "url": "https://techcrunch.com/2026/02/18/canva-gets-to-4b-in-revenue-as-llm-referral-traffic-rises/",
+        "publisher": "TechCrunch",
+        "publishedDate": "2026-02-18",
+        "quote": "over 31 million paid users"
+      },
+      {
+        "claim": "2026 valuation markdowns; growth forecast cut",
+        "url": "https://www.forbes.com.au/news/innovation/canva-valuation-marked-down-by-us-titans-t-rowe-price-and-franklin-templeton/",
+        "publisher": "Forbes Australia",
+        "publishedDate": "2026-09-18",
+        "quote": "from US$42 billion to US$34.9 billion"
+      },
+      {
+        "claim": "Current status: IPO-ready, no firm timeline",
+        "url": "https://fortune.com/2026/12/08/canva-jumped-the-gun-ai-cora-relaunch/",
+        "publisher": "Fortune",
+        "publishedDate": "2026-12-08",
+        "quote": "fully IPO ready"
+      },
+      {
+        "claim": "IPO not before 2027",
+        "url": "https://startupdaily.net/topic/business/patient-capital-canva-delays-ipo-to-2027-amid-ai-pivot/",
+        "publisher": "Startup Daily",
+        "publishedDate": "2026-04-17",
+        "quote": "Investors in Canva will have to wait until at least 2027"
+      }
+    ],
+    "unverified": [
+      "Founding year and Perth origin (company newsroom returned 403).",
+      "Lead investor of the seed round.",
+      "Total funding to date.",
+      "Whether a '$2M revenue' figure in the founder's published pitch deck refers to the yearbook business, and for which year."
+    ],
+    "conflicts": [
+      {
+        "field": "seed currency",
+        "values": [
+          "'$3 million' (TechCrunch, Delimiter, SmartCompany)",
+          "US$3M (The BRIDGE)"
+        ]
+      },
+      {
+        "field": "seed investors",
+        "values": [
+          "Blackbird listed by Delimiter, The BRIDGE and business.gov.au",
+          "Blackbird not named by TechCrunch"
+        ]
+      },
+      {
+        "field": "2026 valuation",
+        "values": [
+          "US$38.2B (T. Rowe Price)",
+          "US$39.3B (Franklin Templeton)",
+          "US$34.9B (Blackbird)",
+          "$27.5B (MSCI broker quotes, Fortune Dec 2026)"
+        ]
+      },
+      {
+        "field": "2025 revenue",
+        "values": [
+          "$3.3B annualised (Aug 2025, Fortune)",
+          "$4B ARR (end of 2025, TechCrunch)"
+        ]
+      }
+    ],
+    "dueDiligence": {
+      "ask": "$3M (verified)",
+      "equityOffered": "Not publicly disclosed",
+      "preMoney": "Not publicly disclosed",
+      "postMoney": "Not publicly disclosed",
+      "capTable": "Investor list verified; percentages not disclosed",
+      "cac": "Not publicly disclosed",
+      "ltv": "Not publicly disclosed",
+      "grossMargin": "Not publicly disclosed",
+      "burnRate": "Not publicly disclosed",
+      "runway": "Not publicly disclosed",
+      "tam": "Not publicly disclosed",
+      "sam": "Not publicly disclosed",
+      "som": "Not publicly disclosed",
+      "retention": "Not publicly disclosed",
+      "risks": [
+        "Analysis: pre-launch, no users",
+        "Analysis: incumbent desktop design tools",
+        "Analysis: founders' prior business was a niche market",
+        "Analysis: technical bet on browser-based design"
+      ],
+      "exitOptions": [
+        "Analysis: acquisition by a design or software incumbent",
+        "Analysis: IPO (now discussed for 2027 or later)"
+      ]
+    },
+    "verifiedOn": "2026-12-17",
+    "sharkTankCheck": {
+      "appeared": "no",
+      "checkedOn": "2026-12-17",
+      "queries": [
+        "Canva \"Shark Tank\" Melanie Perkins pitched",
+        "\"Fusion Books\" OR \"Fusion Yearbooks\" \"Shark Tank\" OR \"Dragons' Den\" Perkins",
+        "Canva \"Shark Tank Australia\""
+      ],
+      "notes": "No appearance by the company, its predecessor or its founders on any Shark Tank or Dragons' Den edition found; early funding came from VCs and angels."
+    }
+  },
+  "game": {
+    "order": 8,
+    "inPlay": true,
+    "fictionalName": "Layoutly",
+    "fictionalFounders": [
+      {
+        "name": "Claire Bennett",
+        "role": "Co-founder and CEO",
+        "background": "Second-time founder who taught design software at university and saw how hard it was to learn."
+      },
+      {
+        "name": "Liam Doyle",
+        "role": "Co-founder and COO",
+        "background": "Ran the business side of the founders’ first company."
+      },
+      {
+        "name": "Owen Price",
+        "role": "Co-founder and head of product",
+        "background": "Former lead designer at a large technology company."
+      }
+    ],
+    "aliases": [
+      "Canva",
+      "Fusion Books",
+      "Fusion Yearbooks"
+    ],
+    "era": "past",
+    "pitchYear": 2013,
+    "city": "Sydney",
+    "sector": "Design software",
+    "plateSector": "Creator tools",
+    "teaser": "Simple design software that anyone can use in a web browser.",
+    "roundLabel": "Seed round · 2013",
+    "askLabel": "$3 million",
+    "equityLabel": "Not publicly reported",
+    "color": "#00a8b5",
+    "emoji": "🎨",
+    "voice": {
+      "gender": "female",
+      "pitch": 1.1,
+      "rate": 1.04
+    },
+    "ask": [
+      0,
+      0
+    ],
+    "pitch": {
+      "hook": "Design anything in minutes, even if you’ve never used design software.",
+      "cards": [
+        {
+          "key": "name",
+          "value": "Layoutly · Sydney, 2013",
+          "say": "Hi! We’re the team behind Layoutly, from Sydney."
+        },
+        {
+          "key": "problem",
+          "value": "Design tools are hard for non-designers",
+          "say": "Going from an idea to a design has far too many friction points."
+        },
+        {
+          "key": "solution",
+          "value": "Simple online design, in the browser",
+          "say": "A simple, shared design tool that runs in your browser and on iPad."
+        },
+        {
+          "key": "audience",
+          "value": "Everyone who isn’t a designer",
+          "say": "For everyone who needs a design but isn’t a designer."
+        },
+        {
+          "key": "model",
+          "value": "Pre-launch; pricing not announced",
+          "say": "We launch later this year. Pricing comes after that.",
+          "note": "The business model was not disclosed at the time of the round."
+        },
+        {
+          "key": "market",
+          "value": "Desktop design is ripe for disruption",
+          "say": "Desktop design software is ripe for disruption.",
+          "note": "An investor’s view, 2013."
+        },
+        {
+          "key": "usp",
+          "value": "Founders’ first company: 10%+ of schools",
+          "say": "Our first company, school yearbooks, won over ten percent of Australia’s high schools."
+        },
+        {
+          "key": "ask",
+          "value": "$3 million · seed round",
+          "say": "We’re raising a three million dollar seed round.",
+          "note": "Valuation and stake were not reported."
+        }
+      ],
+      "close": "Let’s make good design possible for everyone. Thank you!"
+    },
+    "table": {
+      "problem": "Professional design software is complex, and people who are not designers face many friction points turning an idea into a design.",
+      "traction": "Pre-launch: no users yet. Team of nine in Sydney. The founders’ previous online yearbook business was used by more than 10% of Australian high schools.",
+      "risk": "No product in the market yet, a technical bet on browser-based design, and founders whose track record is in a niche market.",
+      "terms": [
+        "Traction",
+        "Due diligence",
+        "Syndicate"
+      ],
+      "evidence": "Pre-launch with a team of nine (TechCrunch, March 2013). The founders’ yearbook business was used by more than 10% of Australian high schools, and a former lead designer from a large tech company joined as co-founder.",
+      "reasons": [
+        "It already had millions of users.",
+        "A team with a track record and strong backers, but no product in the market yet.",
+        "It was already profitable."
+      ],
+      "supported": 1,
+      "feedback": "This was a bet on the team and the idea: there was no product or user data yet.",
+      "business": "We are launching a free-to-start online design tool; how we will charge has not been announced."
+    },
+    "character": {
+      "id": "founder-canva",
+      "image": "founding/founders/dazo.webp",
+      "look": {
+        "skin": "#f0cfae",
+        "hair": "#5a3a22",
+        "hairStyle": "long",
+        "outfit": "#0e7c86",
+        "outfitAccent": "#f4efe2",
+        "trousers": "#2b2f3a",
+        "accessory": "none",
+        "height": 0.97
+      },
+      "artStatus": "temporary: shares another founder's image until the character pipeline generates its own"
+    },
+    "answers": {
+      "market": {
+        "say": "Desktop design software is ripe for disruption. Everyone needs designs, and few people are designers.",
+        "note": "An investor’s view (Delimiter, March 2013). Not publicly reported for this pitch: a market-size figure. Treat it as unknown, and price that risk in."
+      },
+      "revenue": {
+        "say": "We have not launched yet, so there is no revenue.",
+        "note": "The business model was not disclosed at the round."
+      },
+      "customers": {
+        "say": "Our first company sold online yearbooks to more than ten percent of Australia’s high schools. We know how to reach people.",
+        "note": "SmartCompany, March 2013. The new product itself had no users yet."
+      },
+      "moat": {
+        "say": "Our editor runs in the browser and on iPad, and makes design simple for people who are not designers.",
+        "note": "Desktop design tools were established incumbents."
+      },
+      "team": {
+        "say": "Two of us built a yearbook business together, and our head of product was a lead designer at a large tech company.",
+        "note": "TechCrunch and Delimiter, March 2013."
+      },
+      "runway": {
+        "say": "This seed round takes us to launch. We are a team of nine.",
+        "note": "Not publicly reported for this pitch: burn rate and runway. Treat it as unknown, and price that risk in."
+      },
+      "valuation": {
+        "say": "We are raising a three million dollar seed round.",
+        "note": "Valuation and stake were not reported. A 10× return needs the company to grow many times over through later rounds."
+      },
+      "exit": {
+        "say": "The biggest risk is that we have no product in the market yet.",
+        "note": "No exit route was promised."
+      }
+    },
+    "dealChecks": [
+      {
+        "term": "Valuation",
+        "prompt": "Suppose Layoutly sells 20% of the company for its $3 million seed. What is it worth after the money?",
+        "options": [
+          "$15 million",
+          "$3.6 million",
+          "$60 million"
+        ],
+        "answer": 0,
+        "explanation": "$3M ÷ 20% = $15M after the money. These numbers are made up for practice; the real valuation and stake were not reported."
+      },
+      {
+        "term": "Due diligence",
+        "prompt": "Layoutly has no users yet. What evidence can an angel actually check?",
+        "options": [
+          "Monthly active users",
+          "Customer churn",
+          "The founders’ record with their yearbook business"
+        ],
+        "answer": 2,
+        "explanation": "Before launch there are no product numbers. The founders’ earlier business, used by over 10% of Australian high schools, is the checkable evidence (SmartCompany, March 2013)."
+      },
+      {
+        "term": "Syndicate",
+        "prompt": "Layoutly’s seed brings together US funds, Australian funds and individual angels. Why might that matter to you?",
+        "options": [
+          "Experienced backers can help with later rounds",
+          "It guarantees the company succeeds",
+          "It means you will never be diluted"
+        ],
+        "answer": 0,
+        "explanation": "A syndicate spreads risk and brings networks for the next raise. It guarantees nothing, and later rounds still dilute you."
+      }
+    ]
+  }
+}

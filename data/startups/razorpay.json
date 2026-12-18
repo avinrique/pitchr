@@ -1,0 +1,415 @@
+{
+  "id": "razorpay",
+  "real": {
+    "id": "razorpay",
+    "name": "Razorpay",
+    "legalName": "Razorpay Software Limited (reported; formerly Razorpay Software Private Limited). Razorpay Inc. (US) merged into the Indian company in May 2025.",
+    "country": "India",
+    "city": "Bengaluru (started in Jaipur)",
+    "foundedYear": 2014,
+    "founders": [
+      "Harshil Mathur",
+      "Shashank Kumar"
+    ],
+    "sector": "Payments",
+    "roundType": "seed",
+    "roundTitle": "Series A",
+    "roundDate": "2015-10-27",
+    "roundAmountText": "$9 million (INR 58 crore), announced with a $2.5 million seed round",
+    "investors": [
+      "Tiger Global (lead)",
+      "Matrix Partners"
+    ],
+    "problem": "Online payments in India needed several redirects per payment and lacked developer-friendly APIs; incumbents neglected smaller merchants.",
+    "product": "A payment gateway that processes internet payments in real time across credit and debit cards, net banking and digital wallets.",
+    "businessModel": "Per-transaction fees (typical gateway model; 2015 pricing not publicly disclosed).",
+    "tractionAtPitch": "Launched in March 2015 at Y Combinator Demo Day; over 1,800 merchants by October 2015 with a target of 5,000 by year end; team of 15.",
+    "competitionAtPitch": "Paytm (raised $680M from Alibaba) and Citrus Payment Solutions (raised about $25M), named as peers.",
+    "milestones": [
+      {
+        "date": "2016-12",
+        "event": "13,000 merchants, adding about 1,000 a month.",
+        "sourceUrl": "https://inc42.com/startups/interviews/razorpay-fintech-harshil/"
+      },
+      {
+        "date": "2018-01",
+        "event": "$20M Series B co-led by Tiger Global and YC Continuity.",
+        "sourceUrl": "https://globalventuring.com/blog/2019/06/19/razorpay-rakes-in-series-c-cash/"
+      },
+      {
+        "date": "2019-06",
+        "event": "$75M Series C co-led by Ribbit Capital and Sequoia India.",
+        "sourceUrl": "https://globalventuring.com/blog/2019/06/19/razorpay-rakes-in-series-c-cash/"
+      },
+      {
+        "date": "2021-04",
+        "event": "$160M Series E at a $3B valuation (after a $100M Series D in Oct 2020 at just over $1B).",
+        "sourceUrl": "https://techcrunch.com/2021/04/18/razorpay-160-million-raise-valuation-hits-3-billion/"
+      },
+      {
+        "date": "2021-12",
+        "event": "$375M Series F at a $7.5B valuation; over 8M businesses served.",
+        "sourceUrl": "https://techcrunch.com/2021/12/19/indian-fintech-giant-razorpay-valued-at-7-5-billion-in-375-million-funding"
+      },
+      {
+        "date": "2025-05",
+        "event": "Reverse flip completed: the US parent merged into the Indian company.",
+        "sourceUrl": "https://entrackr.com/news/razorpay-completes-reverse-flip-to-india-9317267"
+      },
+      {
+        "date": "2026-11",
+        "event": "In-principle listing approvals from BSE and NSE for an IPO.",
+        "sourceUrl": "https://www.businesstoday.in/latest/corporate/story/razorpay-crosses-rs16-16-lakh-crore-in-payments-in-fy26-572012-2026-12-08"
+      }
+    ],
+    "currentStatus": "Active and preparing an IPO (in-principle BSE/NSE approvals in November 2026). FY26 revenue from operations Rs 4,401 crore with a loss after tax of Rs 392 crore.",
+    "currentStatusAsOf": "2026-12-08",
+    "outcome": "grew",
+    "whyGrewOrFailed": "It went from about 1,800 merchants in October 2015 to 13,000 by December 2016 and over 8 million businesses by 2021, with its valuation rising from just over $1B in 2020 to $7.5B in 2021. FY26 revenue reached Rs 4,401 crore, though it was still loss-making, and it is moving toward a public listing in India.",
+    "goldStandard": {
+      "rating": "Strong Success",
+      "multiplier": 3,
+      "reason": "From a 2015 Series A to a $7.5 billion valuation in 2021 and an IPO in preparation in 2026; still loss-making in FY26."
+    },
+    "sources": [
+      {
+        "claim": "Series A led by Tiger Global with Matrix; seed; angels; team; problem",
+        "url": "https://razorpay.com/blog/series-a-funding-2/",
+        "publisher": "Razorpay",
+        "publishedDate": "2015-10-27",
+        "quote": "Our Series A was led by Tiger Global with participation from Matrix Partners"
+      },
+      {
+        "claim": "YC W15; founded 2014; founder backgrounds",
+        "url": "https://www.ycombinator.com/companies/razorpay",
+        "publisher": "Y Combinator",
+        "publishedDate": null,
+        "quote": "India's only full-stack financial solutions company for businesses."
+      },
+      {
+        "claim": "1,800+ merchants; INR 58 crore; peers Paytm and Citrus; team; Jaipur move",
+        "url": "https://inc42.com/?p=30615",
+        "publisher": "Inc42",
+        "publishedDate": "2015-10-27",
+        "quote": "Since its launch in March this year, it has seen over 1,800 merchants use its platform."
+      },
+      {
+        "claim": "Seed backers incl. GMO Venture Partners; YC $120K",
+        "url": "https://globalventuring.com/blog/2015/10/28/razorpay-cuts-to-9m-series-a/",
+        "publisher": "Global Venturing",
+        "publishedDate": "2015-10-28",
+        "quote": "GMO Venture Partners, Matrix Partners, Y Combinator and a total of 33 angel investors"
+      },
+      {
+        "claim": "Bank-approval challenge; 13,000 merchants in Dec 2016",
+        "url": "https://inc42.com/startups/interviews/razorpay-fintech-harshil/",
+        "publisher": "Inc42",
+        "publishedDate": "2016-12-13",
+        "quote": "all our time was devoted towards procuring the required regulatory approvals from banks"
+      },
+      {
+        "claim": "Series B and C; 2018/2019 valuations",
+        "url": "https://globalventuring.com/blog/2019/06/19/razorpay-rakes-in-series-c-cash/",
+        "publisher": "Global Venturing",
+        "publishedDate": "2019-06-19",
+        "quote": "co-led by Tiger Global and Y Combinator's Continuity Fund"
+      },
+      {
+        "claim": "Series D and E; $3B valuation",
+        "url": "https://techcrunch.com/2021/04/18/razorpay-160-million-raise-valuation-hits-3-billion/",
+        "publisher": "TechCrunch",
+        "publishedDate": "2021-04-18",
+        "quote": "raised $160 million in its Series E financing round"
+      },
+      {
+        "claim": "Series F; $7.5B; $740M+ raised; 8M businesses",
+        "url": "https://techcrunch.com/2021/12/19/indian-fintech-giant-razorpay-valued-at-7-5-billion-in-375-million-funding",
+        "publisher": "TechCrunch",
+        "publishedDate": "2021-12-19",
+        "quote": "has raised $375 million in its Series F financing round"
+      },
+      {
+        "claim": "FY24 and FY25 revenue; gross profit; FY25 loss",
+        "url": "https://entrackr.com/fintrackr/razorpay-revenue-soars-65-in-fy25-gross-profit-crosses-rs-1200-cr-10567344",
+        "publisher": "Entrackr",
+        "publishedDate": "2025-10-16",
+        "quote": "consolidated revenue to Rs 3,783 crore, compared to Rs 2,296 crore in FY24"
+      },
+      {
+        "claim": "FY26 figures; IPO status; payment volume",
+        "url": "https://www.businesstoday.in/latest/corporate/story/razorpay-crosses-rs16-16-lakh-crore-in-payments-in-fy26-572012-2026-12-08",
+        "publisher": "Business Today",
+        "publishedDate": "2026-12-08",
+        "quote": "The company's loss after tax narrowed to ₹392 crore in FY26, compared with ₹1,225 crore in FY25."
+      },
+      {
+        "claim": "Reverse flip",
+        "url": "https://entrackr.com/news/razorpay-completes-reverse-flip-to-india-9317267",
+        "publisher": "Entrackr",
+        "publishedDate": "2025-05-29",
+        "quote": "amalgamation of Razorpay Inc. with Razorpay India"
+      }
+    ],
+    "unverified": [
+      "Current legal name 'Razorpay Software Limited' (search summary only).",
+      "Who led the seed round.",
+      "2015 pricing.",
+      "Series D investors."
+    ],
+    "conflicts": [
+      {
+        "field": "seed backers",
+        "values": [
+          "Matrix Partners and Y Combinator (Razorpay blog)",
+          "GMO Venture Partners, Matrix Partners, Y Combinator (Global Venturing)"
+        ]
+      },
+      {
+        "field": "total raised in 2015",
+        "values": [
+          "$11.5M (Razorpay blog; Inc42 2015)",
+          "$11.6M (Inc42 2016)"
+        ]
+      },
+      {
+        "field": "FY25 loss",
+        "values": [
+          "Rs 1,225 crore loss after tax (Business Today)",
+          "Rs 1,209 crore (Entrackr)"
+        ]
+      }
+    ],
+    "dueDiligence": {
+      "ask": "$9M (verified)",
+      "equityOffered": "Not publicly disclosed",
+      "preMoney": "Not publicly disclosed",
+      "postMoney": "Not publicly disclosed",
+      "capTable": "Founders, Matrix, YC, 33 angels and Tiger Global at the Series A; percentages not disclosed",
+      "cac": "Not publicly disclosed",
+      "ltv": "Not publicly disclosed",
+      "grossMargin": "Not publicly disclosed in 2015; FY25 gross profit Rs 1,277 crore on Rs 3,783 crore revenue (about 34%, ratio is analysis)",
+      "burnRate": "Not publicly disclosed",
+      "runway": "Not publicly disclosed",
+      "tam": "Not publicly disclosed",
+      "sam": "Not publicly disclosed",
+      "som": "Not publicly disclosed",
+      "retention": "Not publicly disclosed",
+      "risks": [
+        "Verified: depends on bank partnerships; the first six months went on bank approvals",
+        "Analysis: payments regulation",
+        "Verified that better-funded peers existed (Paytm, Citrus)",
+        "Analysis: thin per-transaction margins"
+      ],
+      "exitOptions": [
+        "Verified: IPO in preparation (2026)",
+        "Analysis: acquisition by a bank or payments company"
+      ]
+    },
+    "verifiedOn": "2026-12-17",
+    "sharkTankCheck": {
+      "appeared": "no",
+      "checkedOn": "2026-12-17",
+      "queries": [
+        "Razorpay Shark Tank",
+        "\"Razorpay\" \"Shark Tank India\" sponsor OR partner OR \"payment partner\"",
+        "Harshil Mathur Shashank Kumar Dragons' Den OR \"Shark Tank\" pitched appeared"
+      ],
+      "notes": "No pitch on any Shark Tank or Dragons' Den edition found. Indirect link (unverified, snippet only): some Shark Tank India brands use its checkout product, which makes it a vendor, not a participant."
+    }
+  },
+  "game": {
+    "order": 7,
+    "inPlay": true,
+    "fictionalName": "Tillpoint",
+    "fictionalFounders": [
+      {
+        "name": "Nikhil Arora",
+        "role": "Co-founder and CEO",
+        "background": "Engineer who started building developer tools in college."
+      },
+      {
+        "name": "Sameer Joshi",
+        "role": "Co-founder and CTO",
+        "background": "Engineer who left a software job abroad to build payments in India."
+      }
+    ],
+    "aliases": [
+      "Razorpay",
+      "RazorpayX",
+      "Razorpay Software",
+      "Razorpay Inc"
+    ],
+    "era": "past",
+    "pitchYear": 2015,
+    "city": "Bengaluru",
+    "sector": "Payments",
+    "plateSector": "Fintech",
+    "teaser": "A payment gateway that developers can plug in with a few lines of code.",
+    "roundLabel": "Series A · 2015",
+    "askLabel": "$9 million",
+    "equityLabel": "Not publicly reported",
+    "color": "#3366ff",
+    "emoji": "💳",
+    "voice": {
+      "gender": "male",
+      "pitch": 0.98,
+      "rate": 1.05
+    },
+    "ask": [
+      0,
+      0
+    ],
+    "pitch": {
+      "hook": "Accept online payments with a few lines of code, not months of paperwork.",
+      "cards": [
+        {
+          "key": "name",
+          "value": "Tillpoint · Bengaluru, 2015",
+          "say": "We’re the team behind Tillpoint, from Bengaluru."
+        },
+        {
+          "key": "problem",
+          "value": "Online payments in India are clunky",
+          "say": "Paying online in India means many redirects, and few developer-friendly tools."
+        },
+        {
+          "key": "solution",
+          "value": "One gateway for cards, banks, wallets",
+          "say": "One gateway for cards, net banking and wallets, built for developers."
+        },
+        {
+          "key": "audience",
+          "value": "Online businesses, small merchants first",
+          "say": "For online businesses, especially smaller merchants the big players ignore."
+        },
+        {
+          "key": "model",
+          "value": "A fee on each payment processed",
+          "say": "We earn a small fee on every payment we process.",
+          "note": "Typical gateway model; 2015 pricing was not disclosed."
+        },
+        {
+          "key": "market",
+          "value": "Well-funded rivals: Paytm, Citrus",
+          "say": "Paytm and Citrus have raised big money. We win on developer experience."
+        },
+        {
+          "key": "usp",
+          "value": "1,800+ merchants in seven months",
+          "say": "Over eighteen hundred merchants since our launch in March.",
+          "note": "Inc42, Oct 2015."
+        },
+        {
+          "key": "ask",
+          "value": "$9 million · Series A",
+          "say": "We’re raising a nine million dollar Series A.",
+          "note": "Valuation and stake were not reported."
+        }
+      ],
+      "close": "Let’s get every Indian business ready to be paid online. Thank you!"
+    },
+    "table": {
+      "problem": "Accepting payments online in India meant several redirects per payment, slow bank approvals and few developer-friendly tools.",
+      "traction": "Launched March 2015; over 1,800 merchants by October 2015, aiming for 5,000 by year end; team of 15.",
+      "risk": "Payments depend on bank partners and regulation, margins per transaction are thin, and better-funded rivals such as Paytm and Citrus compete for merchants.",
+      "terms": [
+        "Traction",
+        "Moat",
+        "Lead investor"
+      ],
+      "evidence": "Over 1,800 merchants in about seven months after launch (Inc42, Oct 2015), with named customers such as Chai Point and Innerchef. Payment volume and revenue were not disclosed.",
+      "reasons": [
+        "It processed most of India’s online payments.",
+        "Merchants were signing up quickly, though volumes and revenue were not disclosed.",
+        "It held its own banking licence."
+      ],
+      "supported": 1,
+      "feedback": "Fast merchant sign-ups showed real demand from developers, but volumes, revenue and margins were still unknown.",
+      "business": "We earn a fee on the payments our merchants accept."
+    },
+    "character": {
+      "id": "founder-razorpay",
+      "image": "founding/founders/tagz-foods.webp",
+      "look": {
+        "skin": "#c08a60",
+        "hair": "#14100c",
+        "hairStyle": "side",
+        "outfit": "#1f3a8c",
+        "outfitAccent": "#f2efe8",
+        "trousers": "#2b2f3a",
+        "accessory": "glasses",
+        "height": 1.01
+      },
+      "artStatus": "temporary: shares another founder's image until the character pipeline generates its own"
+    },
+    "answers": {
+      "market": {
+        "say": "Every business going online in India needs to accept payments, and today that is slow and clunky.",
+        "note": "Not publicly reported for this pitch: a market-size figure. Treat it as unknown, and price that risk in."
+      },
+      "revenue": {
+        "say": "We earn a small fee on every payment we process for our merchants.",
+        "note": "Typical gateway model. 2015 pricing, payment volume and revenue were not disclosed."
+      },
+      "customers": {
+        "say": "Over eighteen hundred merchants joined in seven months. Developers integrate us in minutes, and we aim for five thousand by December.",
+        "note": "Inc42, Oct 2015. Retention and acquisition cost were not reported."
+      },
+      "moat": {
+        "say": "Bank approvals took us six months. That is hard to copy, and developers prefer our tools.",
+        "note": "Paytm and Citrus Payment Solutions were far better funded."
+      },
+      "team": {
+        "say": "We are two engineers who met in college and built developer tools together. Our team is fifteen people.",
+        "note": "Accelerator profile and the company’s blog, Oct 2015."
+      },
+      "runway": {
+        "say": "We raised a seed round and this Series A together, about eleven and a half million dollars.",
+        "note": "Not publicly reported for this pitch: burn rate and runway. Treat it as unknown, and price that risk in."
+      },
+      "valuation": {
+        "say": "We are raising a nine million dollar Series A.",
+        "note": "Valuation and stake were not reported. A 10× return needs the company to grow many times over through later rounds."
+      },
+      "exit": {
+        "say": "The biggest risk is that we depend on bank partners and regulation.",
+        "note": "No exit route was promised. Payments companies usually exit through an IPO or a sale to a larger financial firm."
+      }
+    },
+    "dealChecks": [
+      {
+        "term": "Traction",
+        "prompt": "Tillpoint signed about 1,800 merchants in roughly seven months. About how many a month is that?",
+        "options": [
+          "About 25",
+          "About 250",
+          "About 2,500"
+        ],
+        "answer": 1,
+        "explanation": "1,800 ÷ 7 ≈ 257 a month (Inc42, Oct 2015). Sign-ups are a start; what matters next is how much money flows through them."
+      },
+      {
+        "term": "Due diligence",
+        "prompt": "Tillpoint reports merchant sign-ups but not payment volume or revenue. What should an angel ask for?",
+        "options": [
+          "How much money its merchants process each month",
+          "How many engineers it employs",
+          "Which city its office is in"
+        ],
+        "answer": 0,
+        "explanation": "A payment company earns on volume. Sign-ups without volume can hide inactive merchants, and volume and revenue were not disclosed."
+      },
+      {
+        "term": "Moat",
+        "prompt": "Paytm raised $680 million; Tillpoint is raising $9 million. What could let the smaller company win?",
+        "options": [
+          "Outspending Paytm on advertising",
+          "Charging nothing forever",
+          "A product developers prefer, with bank approvals already won"
+        ],
+        "answer": 2,
+        "explanation": "Inc42 reported Paytm’s Alibaba funding. Tillpoint’s case is developer experience plus six months of bank approvals, which only matters if rivals find it hard to copy."
+      }
+    ]
+  }
+}

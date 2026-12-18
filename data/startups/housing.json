@@ -1,0 +1,448 @@
+{
+  "id": "housing",
+  "real": {
+    "id": "housing",
+    "name": "Housing.com",
+    "legalName": "Locon Solutions Private Limited (owner of the Housing.com brand); started as Housing.co.in",
+    "country": "India",
+    "city": "Mumbai",
+    "foundedYear": 2012,
+    "founders": [
+      "Rahul Yadav",
+      "Advitiya Sharma"
+    ],
+    "foundersNote": "Founded by 12 IIT Bombay graduates; Rahul Yadav (CEO) and Advitiya Sharma are the co-founders named in the cited round coverage. The other ten are not listed here.",
+    "sector": "Online real-estate listings",
+    "roundType": "seed",
+    "roundTitle": "Fourth funding round",
+    "roundDate": "2014-06-19",
+    "roundAmountText": "Rs 115 crore (about $19 million): Helion Rs 48 crore, Nexus Rs 43 crore, Qualcomm Ventures Rs 24 crore; post-money valuation about Rs 300 crore (about $49.8 million)",
+    "investors": [
+      "Helion Venture Partners (co-lead)",
+      "Qualcomm Ventures (co-lead)",
+      "Nexus Venture Partners (existing investor)"
+    ],
+    "problem": "Searching for a home to rent or buy in Indian cities relied on brokers and unstructured listings, with little reliable data on what was available where.",
+    "product": "A map-based property search site and app showing homes for rent or sale, filterable by rooms, covering rentals, resale, agents, PGs, new projects and plots.",
+    "businessModel": "Not publicly disclosed at the round. Analysis: listing portals typically charge brokers and developers for listings, leads and advertising.",
+    "tractionAtPitch": "Founded June 2012; over 200 employees by June 2013; in 23 to 25 cities by June 2014; listing over 2,000 new houses a day (up from about 200); over 80,000 houses mapped in Mumbai and 50,000 in Bengaluru; about Rs 138 crore raised in four rounds including this one. Revenue not disclosed.",
+    "competitionAtPitch": "CommonFloor had raised Rs 64 crore in a round led by Tiger Global and Accel Partners (Inc42, June 2014). Analysis: older portals such as 99acres and MagicBricks also competed; not named in the cited round coverage.",
+    "milestones": [
+      {
+        "date": "2014-12",
+        "event": "SoftBank led a $90M round; total raised passed $121M.",
+        "sourceUrl": "https://inc42.com/buzz/online-real-estate-platform-housing-com-bags-90-mn-funding-softbank"
+      },
+      {
+        "date": "2015-07",
+        "event": "Board removed co-founder and CEO Rahul Yadav, citing his behaviour towards investors, the ecosystem and the media.",
+        "sourceUrl": "https://techcrunch.com/2015/07/01/rahul-yadav-fired-as-housing-com-ceo"
+      },
+      {
+        "date": "2017-01",
+        "event": "Merged into rival PropTiger in an all-share deal valuing Housing.com at about $70-75M; REA Group invested $50M and SoftBank $5M in the combined company.",
+        "sourceUrl": "https://globalventuring.com/blog/2017/01/11/housing-com-changes-owners-with-55m-round/"
+      },
+      {
+        "date": "2026-07",
+        "event": "REA India agreed to sell Locon Solutions (Housing.com) to Aurum PropTech in an all-share deal valued at Rs 458.06 crore; REA expected a loss on divestment of about A$110M.",
+        "sourceUrl": "https://www.businesstoday.in/real-estate/story/aurum-proptech-to-acquire-housingcom-for-rs458-crore-543469-2026-07-16"
+      },
+      {
+        "date": "2026-09",
+        "event": "Aurum PropTech allotted its shares to REA India, completing the acquisition.",
+        "sourceUrl": "https://www.sahi.com/news/aurum-proptech-allocates-458-06-crore-shares-to-rea-india-for-locon-solutions-acquisition"
+      }
+    ],
+    "currentStatus": "Active, owned by Aurum PropTech after a share-swap acquisition from REA India completed in September 2026 (deal value Rs 458.06 crore). Locon Solutions reported turnover of Rs 687.46 crore in FY25 and Rs 309.80 crore in FY26.",
+    "currentStatusAsOf": "2026-09-30",
+    "outcome": "mixed",
+    "whyGrewOrFailed": "The product grew fast after this round and SoftBank put in $90M months later, but the company burned through its funding, removed its CEO in 2015 and was folded into PropTiger in 2017 at about $70-75M, only modestly above this round's roughly $50M post-money and after much larger later investment. It survived as a leading listings brand under REA Group, but REA sold it in 2026 for Rs 458 crore while booking a loss of about A$110M.",
+    "goldStandard": {
+      "rating": "Uncertain",
+      "multiplier": 1,
+      "reason": "Valued at about $50M in this round, it was sold in an all-share deal at $70-75M in 2017 and for Rs 458 crore in 2026; borderline with Failure, because the stake of this round's investors in those deals was not disclosed and was likely diluted by later rounds (analysis)."
+    },
+    "sources": [
+      {
+        "claim": "June 2013 $2.5M from Nexus; founded June 2012; 200+ employees; map-based search; cities",
+        "url": "https://techcrunch.com/2013/06/06/with-2-5m-injection-from-nexus-indian-housing-marketplace-launches-in-bangalore",
+        "publisher": "TechCrunch",
+        "publishedDate": "2013-06-06",
+        "quote": "In spite of its age, Housing.co.in has already crossed 200 employees.",
+        "retrievedOn": "2026-12-18"
+      },
+      {
+        "claim": "Rs 115 crore round; investors; Rs 300 crore valuation; 12 IIT Bombay founders; 23 cities; Rs 138 crore raised; CommonFloor's Rs 64 crore",
+        "url": "https://inc42.com/buzz/housing-com-raises-rs-115-cr-helion-qualcomm-existing-investor-nexus-venture-partners/amp",
+        "publisher": "Inc42",
+        "publishedDate": "2014-06-19",
+        "quote": "Housing is now valued at Rs 300 Cr.",
+        "retrievedOn": "2026-12-18"
+      },
+      {
+        "claim": "$19M round co-led by Qualcomm and Helion; Rs 3bn ($49.8M) valuation; 2,000 new houses a day; earlier $12M and $2.5M rounds; $33.5M total",
+        "url": "https://globalventuring.com/qualcomm-logs-on-to-housing-com",
+        "publisher": "Global Venturing",
+        "publishedDate": "2014-06-25",
+        "quote": "The latest investment valued the company at approximately Rs 3bn ($49.8m).",
+        "retrievedOn": "2026-12-18"
+      },
+      {
+        "claim": "Per-investor split; 80,000 houses in Mumbai and 50,000 in Bengaluru; 25 cities; plan to map one crore houses",
+        "url": "https://technuter.blogspot.com/2014/06/housingcom-raises-rs115-crore-funding.html",
+        "publisher": "Technuter (blog)",
+        "publishedDate": "2014-06-19",
+        "quote": "While Helion has pumped in Rs.48 crore, Nexus has invested Rs.43 crore, and Qualcomm, Rs.24 crore.",
+        "retrievedOn": "2026-12-18"
+      },
+      {
+        "claim": "SoftBank-led $90M round, Dec 2014; more than $121M raised",
+        "url": "https://inc42.com/buzz/online-real-estate-platform-housing-com-bags-90-mn-funding-softbank",
+        "publisher": "Inc42",
+        "publishedDate": "2014-12-16",
+        "quote": "formally announced through release that it has invested $90 Mn in the company.",
+        "retrievedOn": "2026-12-18"
+      },
+      {
+        "claim": "CEO Rahul Yadav removed by the board",
+        "url": "https://techcrunch.com/2015/07/01/rahul-yadav-fired-as-housing-com-ceo",
+        "publisher": "TechCrunch",
+        "publishedDate": "2015-07-01",
+        "quote": "unanimously agreed… with reference to his behavior towards investors, ecosystem and the media",
+        "retrievedOn": "2026-12-18"
+      },
+      {
+        "claim": "2017 sale to PropTiger at about $75M; $160M raised; REA $50M",
+        "url": "https://techcrunch.com/2017/01/10/proptiger-buys-up-troubled-rival-housing-com-in-consolidation-of-indias-top-real-estate-startups/",
+        "publisher": "TechCrunch",
+        "publishedDate": "2017-01-10",
+        "quote": "the deal values Housing.com at around $75 million",
+        "retrievedOn": "2026-12-18"
+      },
+      {
+        "claim": "All-share deal at $70-75M; shareholders get Elara Technologies stake; REA $50M, SoftBank $5M",
+        "url": "https://globalventuring.com/blog/2017/01/11/housing-com-changes-owners-with-55m-round/",
+        "publisher": "Global Venturing",
+        "publishedDate": "2017-01-11",
+        "quote": "Housing.com was valued at $70m to $75m in the deal while PropTiger was valued at $200m to $210m",
+        "retrievedOn": "2026-12-18"
+      },
+      {
+        "claim": "2026 sale of Locon Solutions to Aurum PropTech at Rs 458.06 crore; FY25 turnover Rs 687.46 crore",
+        "url": "https://www.businesstoday.in/real-estate/story/aurum-proptech-to-acquire-housingcom-for-rs458-crore-543469-2026-07-16",
+        "publisher": "Business Today",
+        "publishedDate": "2026-07-16",
+        "quote": "Locon Solutions, incorporated under the Companies Act, 2013, owns the Housing.com brand.",
+        "retrievedOn": "2026-12-18"
+      },
+      {
+        "claim": "REA's expected A$110M loss on divestment; REA India FY26 contribution",
+        "url": "https://www.onlinemarketplaces.com/?p=105503",
+        "publisher": "Online Marketplaces",
+        "publishedDate": "2026-07-16",
+        "quote": "expected to result in an overall loss on divestment of approximately A$110m",
+        "retrievedOn": "2026-12-18"
+      },
+      {
+        "claim": "Share allotment completing the acquisition; FY26 turnover Rs 309.80 crore",
+        "url": "https://www.sahi.com/news/aurum-proptech-allocates-458-06-crore-shares-to-rea-india-for-locon-solutions-acquisition",
+        "publisher": "Sahi",
+        "publishedDate": "2026-09-30",
+        "quote": "Aurum PropTech Limited has completed the allotment of equity shares to REA India Pte. Limited",
+        "retrievedOn": "2026-12-18"
+      }
+    ],
+    "unverified": [
+      "Peak valuation of about $220-250M after the Dec 2014 SoftBank round (search summary only).",
+      "Commentary that SoftBank wrote off over 65% of its investment by 2017 (search summary only).",
+      "Housing.com's claim to have introduced verified listings in 2012, and 2013 reports of staff photographing and verifying each property (pages not retrievable).",
+      "Other co-founders' names, e.g. Snehil Bakshi (search summary only).",
+      "Whether Helion, Nexus and Qualcomm kept their Elara shares or sold them before 2026, and at what price.",
+      "Housing.com's revenue in 2014.",
+      "Reason for the drop in Locon's turnover from FY25 to FY26 (one secondary report)."
+    ],
+    "conflicts": [
+      {
+        "field": "cities at the round",
+        "values": [
+          "23 cities (Inc42, June 2014)",
+          "25 cities (Technuter, June 2014)"
+        ]
+      },
+      {
+        "field": "round lead",
+        "values": [
+          "Co-led by Qualcomm and Helion (Global Venturing)",
+          "Helion and Qualcomm leading, Nexus participating (Inc42)"
+        ]
+      },
+      {
+        "field": "2017 deal value",
+        "values": [
+          "About $75M (TechCrunch)",
+          "$70-75M (Global Venturing)"
+        ]
+      },
+      {
+        "field": "SoftBank's Dec 2014 investment",
+        "values": [
+          "$90M announced (Inc42)",
+          "Earlier report of $70M for a 30% stake (cited in Inc42)"
+        ]
+      },
+      {
+        "field": "total raised before 2017",
+        "values": [
+          "$160M (TechCrunch, citing Crunchbase)",
+          "$169M (Global Venturing)"
+        ]
+      }
+    ],
+    "dueDiligence": {
+      "ask": "Rs 115 crore, about $19M (verified)",
+      "equityOffered": "Not publicly disclosed. Analysis: Rs 115 crore of Rs 300 crore post-money is about 38%.",
+      "preMoney": "Not publicly disclosed. Analysis: about Rs 185 crore if the Rs 300 crore figure is post-money.",
+      "postMoney": "About Rs 300 crore, about $49.8M (verified, reported)",
+      "capTable": "Founders, Nexus, Helion (also in the April 2014 round) and Qualcomm Ventures; percentages not disclosed",
+      "cac": "Not publicly disclosed",
+      "ltv": "Not publicly disclosed",
+      "grossMargin": "Not publicly disclosed",
+      "burnRate": "Not publicly disclosed",
+      "runway": "Not publicly disclosed",
+      "tam": "Not publicly disclosed",
+      "sam": "Not publicly disclosed",
+      "som": "Not publicly disclosed",
+      "retention": "Not publicly disclosed",
+      "risks": [
+        "Verified: better-funded rivals were raising (CommonFloor Rs 64 crore)",
+        "Analysis: revenue not disclosed; listings growth may not turn into paying customers",
+        "Analysis: collecting property data city by city is costly",
+        "Analysis: a young team scaling to hundreds of staff"
+      ],
+      "exitOptions": [
+        "Verified: sold to PropTiger in 2017 and to Aurum PropTech in 2026, both all-share",
+        "Analysis: IPO or sale to a media or real-estate group"
+      ]
+    },
+    "verifiedOn": "2026-12-18",
+    "sharkTankCheck": {
+      "appeared": "no",
+      "checkedOn": "2026-12-18",
+      "queries": [
+        "Housing.com Shark Tank",
+        "Rahul Yadav Advitiya Sharma Housing founders \"Shark Tank\" OR \"Dragons' Den\"",
+        "\"Housing.com\" OR \"Locon Solutions\" pitched \"Shark Tank India\" OR \"Dragons' Den\" episode"
+      ],
+      "notes": "No pitch on any Shark Tank, Dragons' Den or similar show found. Only indirect link: Housing.com's news site publishes articles about Shark Tank India judges' homes, which is editorial content, not participation."
+    }
+  },
+  "game": {
+    "order": 11,
+    "inPlay": false,
+    "fictionalName": "Plotlight",
+    "fictionalFounders": [
+      {
+        "name": "Arjun Khurana",
+        "role": "Co-founder and CEO",
+        "background": "Engineer who started the company with a group of college classmates."
+      },
+      {
+        "name": "Ritvik Anand",
+        "role": "Co-founder",
+        "background": "Engineer who runs the team that collects and maps property data."
+      }
+    ],
+    "aliases": [
+      "Housing.com",
+      "Housing",
+      "Housing.co.in",
+      "Locon Solutions",
+      "Locon",
+      "Elara Technologies",
+      "PropTiger",
+      "Makaan",
+      "REA India",
+      "Housing Edge"
+    ],
+    "era": "past",
+    "pitchYear": 2014,
+    "city": "Mumbai",
+    "sector": "Online real-estate listings",
+    "plateSector": "Proptech",
+    "teaser": "A map of every home for rent or sale, block by block.",
+    "roundLabel": "Fourth round · 2014",
+    "askLabel": "Rs 115 crore (about $19 million)",
+    "equityLabel": "About 38% (analysis from the reported valuation)",
+    "color": "#2f9e8f",
+    "emoji": "🏠",
+    "voice": {
+      "gender": "male",
+      "pitch": 1.04,
+      "rate": 1.07
+    },
+    "ask": [
+      0,
+      0
+    ],
+    "pitch": {
+      "hook": "Find your next home on a map, not through a broker's phone.",
+      "cards": [
+        {
+          "key": "name",
+          "value": "Plotlight · Mumbai, 2014",
+          "say": "We're the team behind Plotlight, twelve engineers from one college in Mumbai."
+        },
+        {
+          "key": "problem",
+          "value": "Finding a home means brokers and guesswork",
+          "say": "Finding a flat in India means chasing brokers, with no reliable picture of what's available."
+        },
+        {
+          "key": "solution",
+          "value": "Every home on a map, with real details",
+          "say": "We put every home on a map, with rooms, prices and neighbourhood details."
+        },
+        {
+          "key": "audience",
+          "value": "Renters and buyers in big Indian cities",
+          "say": "For people renting or buying homes in India's biggest cities."
+        },
+        {
+          "key": "model",
+          "value": "Not disclosed at the round",
+          "say": "Brokers and builders want buyers; we bring them the buyers.",
+          "note": "How the company earned money, and its revenue, were not disclosed in round coverage."
+        },
+        {
+          "key": "market",
+          "value": "Rivals raising too, e.g. CommonFloor",
+          "say": "Other portals are raising big money too. We win on data and design.",
+          "note": "Inc42, June 2014: CommonFloor raised Rs 64 crore."
+        },
+        {
+          "key": "usp",
+          "value": "2,000+ new homes added a day",
+          "say": "We went from two hundred new homes a day to over two thousand.",
+          "note": "Global Venturing and a launch report, June 2014."
+        },
+        {
+          "key": "ask",
+          "value": "Rs 115 crore · about $19 million",
+          "say": "We're raising one hundred and fifteen crore rupees.",
+          "note": "Reported valuation about Rs 300 crore after the round."
+        }
+      ],
+      "close": "Let's make finding a home in India as easy as opening a map. Thank you!"
+    },
+    "table": {
+      "problem": "Renters and buyers in Indian cities depended on brokers and messy listings, with little reliable data on homes and neighbourhoods.",
+      "traction": "In 23 to 25 cities; listing over 2,000 new homes a day, up from about 200; tens of thousands of homes mapped in two cities; over 200 staff a year earlier.",
+      "risk": "Revenue was not disclosed, rivals were raising large rounds, and mapping homes city by city needs many people and a lot of cash.",
+      "terms": [
+        "Valuation",
+        "Traction",
+        "Moat"
+      ],
+      "evidence": "Listings grew about tenfold, and reports named 80,000 homes mapped in one city and 50,000 in another (June 2014). Revenue, paying customers and burn were not disclosed.",
+      "reasons": [
+        "It was already earning more than its rivals.",
+        "Listings were growing fast, but revenue was not disclosed.",
+        "It had exclusive deals with every major builder."
+      ],
+      "supported": 1,
+      "feedback": "Fast listing growth showed users and data, but nobody outside knew whether brokers or builders were paying for it yet.",
+      "business": "We bring home-seekers to brokers and builders; our pricing was not disclosed."
+    },
+    "character": {
+      "id": "founder-housing",
+      "image": null,
+      "look": {
+        "skin": "#b98458",
+        "hair": "#15110d",
+        "hairStyle": "short",
+        "outfit": "#c9952e",
+        "outfitAccent": "#f4f1ea",
+        "trousers": "#3a3d44",
+        "accessory": "glasses",
+        "height": 1
+      },
+      "artStatus": "pending: not in play until its founder character is generated and approved",
+      "brief": {
+        "gender": "male",
+        "age": 25,
+        "appearance": "Indian man in his mid-twenties, slim build, short wavy black hair, clean-shaven, thin rectangular glasses",
+        "outfit": "Mustard-yellow crew-neck sweater over a white collared shirt, charcoal chinos, white sneakers"
+      }
+    },
+    "answers": {
+      "market": {
+        "say": "Every family that moves in a big Indian city has to find a home, and today it means brokers and guesswork.",
+        "note": "Not publicly reported for this pitch: a market-size figure. Treat it as unknown, and price that risk in."
+      },
+      "revenue": {
+        "say": "Brokers and builders want serious buyers, and we bring them those buyers.",
+        "note": "How it earned money, and its revenue, were not disclosed in the round coverage."
+      },
+      "customers": {
+        "say": "We now list over two thousand new homes a day, up from about two hundred, across more than twenty cities.",
+        "note": "Global Venturing and a launch report, June 2014. Visitor numbers and paying customers were not reported."
+      },
+      "moat": {
+        "say": "We have mapped eighty thousand homes in one city and fifty thousand in another. Rivals would have to collect all that themselves.",
+        "note": "Launch report, June 2014. A rival, CommonFloor, had just raised Rs 64 crore."
+      },
+      "team": {
+        "say": "Twelve of us founded this straight out of engineering college, and we had over two hundred people a year ago.",
+        "note": "Inc42, June 2014; TechCrunch, June 2013."
+      },
+      "runway": {
+        "say": "With this round we will have raised about one hundred and thirty-eight crore rupees in four rounds.",
+        "note": "Not publicly reported for this pitch: burn rate and runway. Treat it as unknown, and price that risk in."
+      },
+      "valuation": {
+        "say": "We are raising one hundred and fifteen crore rupees, valuing us at about three hundred crore after the round.",
+        "note": "Reported by Inc42 and Global Venturing, June 2014. The stake was not stated; about 38% is arithmetic from those figures."
+      },
+      "exit": {
+        "say": "The biggest risk is that we spend a lot collecting data before brokers and builders start paying.",
+        "note": "No exit route was promised. Listing portals usually exit through an IPO or a sale to a media or property group."
+      }
+    },
+    "dealChecks": [
+      {
+        "term": "Valuation",
+        "prompt": "Plotlight raises Rs 115 crore at a reported Rs 300 crore valuation after the round. Roughly what share do the new investors get?",
+        "options": [
+          "About 12%",
+          "About 38%",
+          "About 75%"
+        ],
+        "answer": 1,
+        "explanation": "115 ÷ 300 ≈ 38% (Inc42, June 2014). Selling that much in one round is a lot; later rounds will dilute everyone further."
+      },
+      {
+        "term": "Traction",
+        "prompt": "Daily new listings grew from about 200 to over 2,000. What should an investor ask next?",
+        "options": [
+          "How many brokers or builders pay, and how much",
+          "How many engineers it employs",
+          "How many colours its map uses"
+        ],
+        "answer": 0,
+        "explanation": "Listings show the product works, but revenue was not disclosed. Growth without paying customers can burn cash fast."
+      },
+      {
+        "term": "Moat",
+        "prompt": "Plotlight has mapped 80,000 homes in one city. Why might that be hard for rivals to copy?",
+        "options": [
+          "Rivals cannot buy computers",
+          "Each home's data had to be collected on the ground",
+          "The government bans other maps"
+        ],
+        "answer": 1,
+        "explanation": "Data gathered home by home takes time and people (launch report, June 2014). It is only a moat if it stays costly for a well-funded rival to match."
+      }
+    ]
+  }
+}

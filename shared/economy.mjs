@@ -13,6 +13,12 @@
  */
 export const DILUTION = 0.35;
 export const MISREAD_HAIRCUT = 0.2;
+/**
+ * Coins for a deal check. A right answer earns QUIZ_REWARD and a wrong one costs QUIZ_PENALTY. With
+ * three choices, guessing loses coins on average, so it pays to think like an angel before answering.
+ */
+export const QUIZ_REWARD = 250;
+export const QUIZ_PENALTY = 250;
 
 /** Coins back per coin invested, after dilution, for a Gold Standard multiplier (3, 2, 1 or 0). */
 export function effectiveMultiple(gold, misread = false) {

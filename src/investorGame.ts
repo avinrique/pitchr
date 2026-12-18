@@ -1,4 +1,5 @@
-import { MISREAD_HAIRCUT } from '../shared/economy.mjs';
+import { MISREAD_HAIRCUT, QUIZ_PENALTY, QUIZ_REWARD } from '../shared/economy.mjs';
+import { stackHand } from '../shared/deal.mjs';
 import { interviewLimit, isQuestion, type Question } from './interviewScript.ts';
 import { create } from 'zustand';
 import { glossary, pitches, type Term } from './data.ts';
@@ -19,6 +20,8 @@ export interface HandRecord {
   positions: { id: number; stake: number; reason: number; net: number; supported: boolean }[];
   quizAnswer: number | null;
   quizCorrect: boolean;
+  /** Coins the deal check earned (positive) or cost (negative). They are already in `start`. */
+  quizCoins: number;
   xp: number;
 }
 export interface InvestorState {
@@ -39,6 +42,8 @@ export interface InvestorState {
   stakes: Record<number, number>;
   reasons: Record<number, number>;
   quizAnswer: number | null;
+  /** Coins this hand's deal check earned or cost, already added to `start` and `bankroll`. */
+  quizCoins: number;
   start: number;
   campaignStart: number;
   journal: HandRecord[];
@@ -51,6 +56,10 @@ export const campaignTarget = (start: number) => Math.ceil(start * 1.25);
 export const perFounderCap = (start: number) => Math.floor(start / 4);
 const stakeDollars = (start: number, amount: number) => Math.max(0, Math.min(perFounderCap(start), Math.floor(amount)));
 /** Net coins for a stake. A call backed by a reason the evidence doesn't support returns less (shared/economy.mjs). */
+/** Coins a deal-check answer earns or costs, never taking the balance below zero. */
+export function quizCoins(balance: number, correct: boolean) {
+  return correct ? QUIZ_REWARD : 0 - Math.min(balance, QUIZ_PENALTY);
+}
 export function positionNet(id: number, stake: number, misread = false) {
   const returnPerHundred = Math.round(caseFor(id).multiple * (misread ? 1 - MISREAD_HAIRCUT : 1) * 100);
   return Math.round(stake * returnPerHundred / 100) - stake;
@@ -111,8 +120,9 @@ function newHand(round: number, start: number, journal: HandRecord[]) {
     ...shuffle(ids.filter(id => previous.includes(id))).sort(bySeen),
   ];
   return {
-    phase: 'scout' as const, ids: candidates.slice(0, 5), revealed: [], interviews: {}, round, start,
-    reserved: null, pick: null, callStake: 0, pocket: null, spinEndAt: 0, second: null, stakes: {}, reasons: {}, quizAnswer: null,
+    // Three of the five are bad investments: returns below 1x after dilution (shared/deal.mjs). Least-seen first.
+    phase: 'scout' as const, ids: stackHand(candidates, id => pitches[id].multiple < 1), revealed: [], interviews: {}, round, start,
+    reserved: null, pick: null, callStake: 0, pocket: null, spinEndAt: 0, second: null, stakes: {}, reasons: {}, quizAnswer: null, quizCoins: 0,
   };
 }
 
@@ -138,6 +148,7 @@ function validReceipt(hand: HandRecord, index: number) {
     && validPocket(hand.pick) && validPocket(hand.pocket) && whole(hand.start) && validStake(hand.start, hand.callStake)
     && whole(hand.end) && whole(hand.xp)
     && (hand.quizAnswer === null || quizAnswered(hand.ids, hand.round, hand.quizAnswer)) && typeof hand.quizCorrect === 'boolean'
+    && Number.isSafeInteger(hand.quizCoins) && (hand.quizAnswer !== null || hand.quizCoins === 0)
     && Array.isArray(hand.positions) && hand.positions.length === 2 && hand.positions.every((pos, i) =>
       pos && pos.id === (i === 0 ? hand.reserved : hand.second) && validReason(pos.id, pos.reason)
       && validStake(hand.start, pos.stake) && Number.isSafeInteger(pos.net) && typeof pos.supported === 'boolean')
@@ -151,7 +162,8 @@ function playable(s: InvestorState): boolean {
     || !validStake(s.start, s.callStake) || (s.pick === null && s.callStake !== 0)
     || !Array.isArray(s.learned) || !s.learned.every(isTerm)
     || !Array.isArray(s.journal) || s.journal.length !== s.round - (s.phase === 'review' ? 0 : 1)
-    || !s.journal.every(validReceipt) || (s.quizAnswer !== null && !quizAnswered(s.ids, s.round, s.quizAnswer))) return false;
+    || !s.journal.every(validReceipt) || (s.quizAnswer !== null && !quizAnswered(s.ids, s.round, s.quizAnswer))
+    || !Number.isSafeInteger(s.quizCoins) || (s.quizAnswer === null && s.quizCoins !== 0)) return false;
   if (!s.stakes || !s.reasons || Array.isArray(s.stakes) || Array.isArray(s.reasons)
     || typeof s.stakes !== 'object' || typeof s.reasons !== 'object') return false;
   const allocated = s.phase === 'allocate' || s.phase === 'review';
@@ -180,9 +192,11 @@ function readJson(key: string) {
 function savedHand(value: unknown) {
   if (!value || typeof value !== 'object') return null;
   // In-flight spins saved before the deadline was stored can land at their original pocket.
-  const hand = { spinEndAt: 0, revealed: [] as number[], callStake: 0, ...value } as InvestorState;
+  const hand = { spinEndAt: 0, revealed: [] as number[], callStake: 0, quizCoins: 0, ...value } as InvestorState;
   if (Array.isArray(hand.journal)) {
-    hand.journal = hand.journal.map(receipt => receipt && !Object.hasOwn(receipt, 'callStake') ? { ...receipt, callStake: 0 } : receipt);
+    // Receipts saved before calls and deal-check coins existed had neither, so both were zero.
+    hand.journal = hand.journal.map(receipt => receipt
+      ? { ...receipt, callStake: receipt.callStake ?? 0, quizCoins: receipt.quizCoins ?? 0 } : receipt);
   }
   if (!playable(hand)) return null;
   const interviews = hand.interviews ?? {};
@@ -303,7 +317,10 @@ export const investor = {
   answer(index: number) {
     const s = state();
     if (s.phase !== 'scout' || s.quizAnswer !== null || !quizAnswered(s.ids, s.round, index)) return;
-    update({ quizAnswer: index, xp: s.xp + (index === quizFor(s.ids, s.round).answer ? 8 : 0) });
+    // The coins land at once: the hand now starts from the new balance, so stake caps follow it.
+    const correct = index === quizFor(s.ids, s.round).answer;
+    const coins = quizCoins(s.start, correct);
+    update({ quizAnswer: index, quizCoins: coins, xp: s.xp + (correct ? 8 : 0), bankroll: s.start + coins, start: s.start + coins });
   },
   learn(term: Term) {
     const s = state();
@@ -323,7 +340,7 @@ export const investor = {
     const quizCorrect = s.quizAnswer === quizFor(s.ids, s.round).answer;
     const receipt: HandRecord = {
       round: s.round, ids: [...s.ids], reserved: s.reserved, second: s.second, pick: s.pick, callStake: s.callStake, pocket: s.pocket,
-      start: s.start, end, positions, quizAnswer: s.quizAnswer, quizCorrect, xp: judgmentXP + (quizCorrect ? 8 : 0),
+      start: s.start, end, positions, quizAnswer: s.quizAnswer, quizCorrect, quizCoins: s.quizCoins, xp: judgmentXP + (quizCorrect ? 8 : 0),
     };
     update({ phase: 'review', journal: [...s.journal, receipt], bankroll: end, xp: s.xp + judgmentXP });
   },

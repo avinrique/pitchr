@@ -1,1243 +1,1555 @@
 {
- "verifiedOn": "2026-12-13",
- "companies": [
-  {
-   "id": "ola",
-   "name": "Ola (Olacabs, now Ola Consumer)",
-   "legalName": "ANI Technologies Pvt Ltd",
-   "city": "Mumbai (started); later headquartered in Bengaluru",
-   "foundedYear": 2010,
-   "founders": [
-    "Bhavish Aggarwal",
-    "Ankit Bhati"
-   ],
-   "sector": "Mobility / ride-hailing",
-   "roundType": "angel",
-   "roundDate": "April 2011",
-   "roundAmountText": "approximately Rs 1 crore",
-   "roundAmountINR": 10000000,
-   "equity": {
-    "value": null,
-    "note": "Total equity sold in the round is not reported. Business Standard (2014) says Anupam Mittal alone held about 2% of Ola, bought for Rs 50-60 lakh."
-   },
-   "investors": [
-    "Anupam Mittal",
-    "Rehan Yar Khan",
-    "a few other smaller angels (not named in 2011 reports)"
-   ],
-   "problem": "In 2010 it was hard to book a reliable cab or car rental in Indian cities. Aggarwal's earlier venture, Olatrip.com, was a trip-planning and tour business, and the founders saw that booking cabs was the bigger problem.",
-   "product": "Olacabs.com, described in 2011 as a car rental and cab services aggregator. It offered full-day and half-day local rentals and outstation hires from Mumbai, booked online or through a call centre.",
-   "businessModel": "An aggregator that brought private taxi owners onto an online platform for distribution. It did not own the cars.",
-   "tractionAtPitch": "Around 100 cars, with a plan to reach 1,000 in two years, and 3-4 companies as regular clients (SiliconIndia, 2011). The company was about six months old.",
-   "competitionAtPitch": "Radio-taxi operators such as Meru Cabs. Business Standard says Ola's model 'looked similar to the very successful Meru', which was expensive at the time. TaxiForSure (founded 2011) became a direct rival later. No 2011 source checked here names Easy Cabs.",
-   "milestones": [
+  "verifiedOn": "2026-12-17",
+  "companies": [
     {
-     "date": "2010-12",
-     "event": "Olacabs.com founded and launched (Wikipedia gives 3 December 2010; YourStory 2011 says 'Founded and launched in December 2010').",
-     "sourceUrl": "https://yourstory.com/2011/04/car-rental-portal-olacabs-com-receives-first-round-of-angel-funding-from-anupam-mittal-a-rehan-yar-khan"
+      "id": "ola",
+      "name": "Ola (Olacabs, now Ola Consumer)",
+      "legalName": "ANI Technologies Pvt Ltd",
+      "city": "Mumbai (started); later headquartered in Bengaluru",
+      "foundedYear": 2010,
+      "founders": [
+        "Bhavish Aggarwal",
+        "Ankit Bhati"
+      ],
+      "sector": "Mobility / ride-hailing",
+      "roundType": "angel",
+      "roundDate": "April 2011",
+      "roundAmountText": "approximately Rs 1 crore",
+      "roundAmountINR": 10000000,
+      "equity": {
+        "value": null,
+        "note": "Total equity sold in the round is not reported. Business Standard (2014) says Anupam Mittal alone held about 2% of Ola, bought for Rs 50-60 lakh."
+      },
+      "investors": [
+        "Anupam Mittal",
+        "Rehan Yar Khan",
+        "a few other smaller angels (not named in 2011 reports)"
+      ],
+      "problem": "In 2010 it was hard to book a reliable cab or car rental in Indian cities. Aggarwal's earlier venture, Olatrip.com, was a trip-planning and tour business, and the founders saw that booking cabs was the bigger problem.",
+      "product": "Olacabs.com, described in 2011 as a car rental and cab services aggregator. It offered full-day and half-day local rentals and outstation hires from Mumbai, booked online or through a call centre.",
+      "businessModel": "An aggregator that brought private taxi owners onto an online platform for distribution. It did not own the cars.",
+      "tractionAtPitch": "Around 100 cars, with a plan to reach 1,000 in two years, and 3-4 companies as regular clients (SiliconIndia, 2011). The company was about six months old.",
+      "competitionAtPitch": "Radio-taxi operators such as Meru Cabs. Business Standard says Ola's model 'looked similar to the very successful Meru', which was expensive at the time. TaxiForSure (founded 2011) became a direct rival later. No 2011 source checked here names Easy Cabs.",
+      "milestones": [
+        {
+          "date": "2010-12",
+          "event": "Olacabs.com founded and launched (Wikipedia gives 3 December 2010; YourStory 2011 says 'Founded and launched in December 2010').",
+          "sourceUrl": "https://yourstory.com/2011/04/car-rental-portal-olacabs-com-receives-first-round-of-angel-funding-from-anupam-mittal-a-rehan-yar-khan"
+        },
+        {
+          "date": "2011-04",
+          "event": "First angel round of about Rs 1 crore from Anupam Mittal, Rehan Yar Khan and others.",
+          "sourceUrl": "https://www.business-standard.com/article/companies/anupam-mittal-the-fund-man-behind-ola-shaadi-many-more-114112600287_1.html"
+        },
+        {
+          "date": "2012-04-10",
+          "event": "Series A of INR 40 crore from Tiger Global, as reported by YourStory. Operating in Mumbai and Delhi at the time.",
+          "sourceUrl": "https://cwv.yourstory.com/2012/04/car-rental-startup-olacabs-secures-inr-40-crores-funding-from-tigerglobal"
+        },
+        {
+          "date": "2014",
+          "event": "Raised $41 million at a reported valuation of Rs 1,100 crore. A $210 million round led by SoftBank followed.",
+          "sourceUrl": "https://www.business-standard.com/article/companies/anupam-mittal-the-fund-man-behind-ola-shaadi-many-more-114112600287_1.html"
+        },
+        {
+          "date": "2015",
+          "event": "By early 2015 Ola reportedly had the largest market share, ahead of TaxiForSure, Meru and Uber. (Ola acquired TaxiForSure in 2015; this was not checked against a primary source here.)",
+          "sourceUrl": "https://en.wikipedia.org/wiki/OlaCabs"
+        },
+        {
+          "date": "2024-08",
+          "event": "Ola Electric, a separate company also founded by Bhavish Aggarwal, listed on Indian exchanges. It is not part of ANI Technologies' cab business.",
+          "sourceUrl": "https://en.wikipedia.org/wiki/OlaCabs"
+        },
+        {
+          "date": "2026-05-08",
+          "event": "FY25 filings: consolidated revenue fell 42% to Rs 1,170.9 crore and net loss widened to Rs 662.4 crore. The board approved an IPO proposal.",
+          "sourceUrl": "https://entrackr.com/news-analysis/ola-consumer-begins-ipo-process-despite-revenue-decline-and-surge-in-losses-11812352"
+        },
+        {
+          "date": "2026-06-04",
+          "event": "Vanguard funds marked ANI Technologies' fair value down to $70 million, nearly 99% below its $7.3 billion peak valuation.",
+          "sourceUrl": "https://ianslive.in/ola-consumer-valuation-collapses-to-70-million-after-vanguard-markdown--20260604133026"
+        }
+      ],
+      "currentStatus": "Ola Consumer (ANI Technologies) is still operating but struggling. FY25 consolidated revenue was Rs 1,170.9 crore, down 42% from Rs 2,011.9 crore in FY24. FY25 net loss was Rs 662.4 crore, against Rs 328.7 crore in FY24. The board has approved an IPO proposal, but no listing had been reported by the sources checked. In June 2026 Vanguard marked the company's value down to $70 million, from a $7.3 billion peak, citing competition from Rapido. A Moody's downgrade was also reported.",
+      "currentStatusAsOf": "2026-06",
+      "outcome": "mixed",
+      "whyGrewOrFailed": "Why it grew: it entered early with an asset-light aggregator model in a market with little organised cab supply, and raised large venture rounds quickly (Tiger Global in 2012, later SoftBank). By early 2015 it was reported to be the market leader, ahead of TaxiForSure, Meru and Uber. Why it declined: by 2025-26 revenue had fallen sharply and losses had doubled. Reports blame intense competition, especially from Rapido. Its valuation fell from a $7.3 billion peak to $70 million in Vanguard's books.",
+      "goldStandard": {
+        "rating": "Strong Success",
+        "multiplier": 3,
+        "reason": "For a 2011 angel, Ola became one of India's biggest consumer startups. Business Standard (Nov 2014) reported that Anupam Mittal's roughly 2% stake, bought for Rs 50-60 lakh, was worth Rs 22-25 crore within three years. The company later reached a reported $7.3 billion peak valuation (IANS, 2026). The rating has a caveat: by June 2026 Vanguard valued ANI Technologies at only $70 million, and the company is loss-making with a falling top line. Angels who held on without selling in a secondary have seen most of that paper gain disappear. No exit by the 2011 angels was confirmed in the sources checked."
+      },
+      "sources": [
+        {
+          "claim": "First angel round from Anupam Mittal and Rehan Yar Khan; founded December 2010; aggregator model",
+          "url": "https://yourstory.com/2011/04/car-rental-portal-olacabs-com-receives-first-round-of-angel-funding-from-anupam-mittal-a-rehan-yar-khan",
+          "publisher": "YourStory",
+          "publishedDate": "2011-04-21",
+          "quote": "Olacabs.com collaborates with private taxi owners and brings them onto an online platform for efficient distribution."
+        },
+        {
+          "claim": "Round of about Rs 1 crore in April 2011; Mittal held about 2%",
+          "url": "https://www.business-standard.com/article/companies/anupam-mittal-the-fund-man-behind-ola-shaadi-many-more-114112600287_1.html",
+          "publisher": "Business Standard",
+          "publishedDate": "2014-11-27",
+          "quote": "Ola Cabs had raised approximately Rs 1 crore from Anupam Mittal and Rehan Yar Khan"
+        },
+        {
+          "claim": "Value of Mittal's stake",
+          "url": "https://www.business-standard.com/article/companies/anupam-mittal-the-fund-man-behind-ola-shaadi-many-more-114112600287_1.html",
+          "publisher": "Business Standard",
+          "publishedDate": "2014-11-27",
+          "quote": "Mittal's stake in Ola, acquired for Rs 50-60 lakh, has risen in value to Rs 22-25 crore in three years."
+        },
+        {
+          "claim": "Traction in 2011 and estimated round size",
+          "url": "https://www.siliconindia.com/shownews/angel-investors-invests-in-olacabs-nid-82449-cid-100.html",
+          "publisher": "SiliconIndia",
+          "publishedDate": "2011 (no exact date on page)",
+          "quote": "Olacabs.com has 100 cars and they are planning to increase the number to 1000 in the next two years."
+        },
+        {
+          "claim": "Olatrip origin",
+          "url": "https://en.wikipedia.org/wiki/OlaCabs",
+          "publisher": "Wikipedia (secondary)",
+          "publishedDate": "accessed 2026-12",
+          "quote": "Bhavish Aggarwal established Olatrip.com, a trip planning company operating in the Delhi region."
+        },
+        {
+          "claim": "Started as a tour/travel operator and pivoted to cabs",
+          "url": "https://yourstory.com/2019/10/turning-point-ola-unicorn-bhavish-aggarwal-ankit-bhati",
+          "publisher": "YourStory",
+          "publishedDate": "2019-10",
+          "quote": "Ola Trips quickly pivoted into a ride-hailing service when the duo realised that that was the real market."
+        },
+        {
+          "claim": "Series A from Tiger Global",
+          "url": "https://cwv.yourstory.com/2012/04/car-rental-startup-olacabs-secures-inr-40-crores-funding-from-tigerglobal",
+          "publisher": "YourStory",
+          "publishedDate": "2012-04-10",
+          "quote": "secured Series A funding of INR 40 crores from venture capital firm Tiger Global"
+        },
+        {
+          "claim": "Competition with Meru",
+          "url": "https://www.business-standard.com/article/companies/taxi-dreams-a-tale-of-two-friends-116042600343_1.html",
+          "publisher": "Business Standard",
+          "publishedDate": "2016-04-27",
+          "quote": "Ola's model looked similar to the very successful Meru, which, at the time, was an expensive option"
+        },
+        {
+          "claim": "FY25 financials and IPO approval",
+          "url": "https://entrackr.com/news-analysis/ola-consumer-begins-ipo-process-despite-revenue-decline-and-surge-in-losses-11812352",
+          "publisher": "Entrackr",
+          "publishedDate": "2026-05-08",
+          "quote": "its board has approved the IPO proposal and commenced necessary steps toward the proposed listing"
+        },
+        {
+          "claim": "Vanguard markdown to $70 million",
+          "url": "https://ianslive.in/ola-consumer-valuation-collapses-to-70-million-after-vanguard-markdown--20260604133026",
+          "publisher": "IANS",
+          "publishedDate": "2026-06-04",
+          "quote": "a decline of nearly 99 per cent from the company's peak valuation of $7.3 billion"
+        }
+      ],
+      "unverified": [
+        "The '₹1 crore' figure is approximate. Business Standard (2014) says 'approximately Rs 1 crore'. SiliconIndia in 2011 said the amount was undisclosed and estimated it at Rs 40 lakh to Rs 1 crore.",
+        "Contradictory report: YourStory (April 2012) says the founders 'raised angel funding of 2 crores in May 2011' from investors including Kunal Bahl and Rohit Bansal of Snapdeal. This conflicts with the April 2011 reports naming Mittal and Khan, and was not resolved. It may be a second angel tranche or an error.",
+        "Zishaan Hayath appears in a Quartz headline as an Ola angel, but the fetched page did not confirm his participation or amount in the 2011 round.",
+        "Total equity sold and valuation in the 2011 angel round were not found. Only Mittal's roughly 2% stake is reported.",
+        "No 2011-era source checked here names Easy Cabs or TaxiForSure as competitors at the time of the angel pitch. TaxiForSure was founded in 2011 and became a rival later.",
+        "The exact dollar size of the Tiger Global Series A was not confirmed. YourStory reports INR 40 crore.",
+        "Whether the 2011 angels have exited, fully or partly, was not confirmed.",
+        "No completed IPO or DRHP filing date was confirmed as of the latest sources (June 2026)."
+      ],
+      "country": "India",
+      "verifiedOn": "2026-12-13",
+      "sharkTankCheck": {
+        "queries": [
+          "\"Ola\" OR \"Olacabs\" cab \"Shark Tank India\" pitched episode"
+        ],
+        "checkedOn": "2026-12-17",
+        "appeared": "no",
+        "notes": "No pitch on any edition found. Indirect link only: Anupam Mittal (a Shark Tank India judge) invested in Ola in 2011, years before the show and off-screen (OfficeChai)."
+      }
     },
     {
-     "date": "2011-04",
-     "event": "First angel round of about Rs 1 crore from Anupam Mittal, Rehan Yar Khan and others.",
-     "sourceUrl": "https://www.business-standard.com/article/companies/anupam-mittal-the-fund-man-behind-ola-shaadi-many-more-114112600287_1.html"
+      "id": "urban-company",
+      "name": "Urban Company (formerly UrbanClap)",
+      "legalName": "Urban Company Ltd (formerly UrbanClap Technologies India Pvt Ltd; the former name was not verified from a filing)",
+      "city": "Gurgaon (Gurugram)",
+      "foundedYear": 2014,
+      "founders": [
+        "Abhiraj Singh Bhal",
+        "Varun Khaitan",
+        "Raghav Chandra"
+      ],
+      "sector": "Home services marketplace",
+      "roundType": "seed",
+      "roundDate": "April 2015",
+      "roundAmountText": "Rs 10 crore (total seed round). Kunal Bahl and Rohit Bansal's share is reported as INR 57 lakh.",
+      "roundAmountINR": 100000000,
+      "equity": {
+        "value": null,
+        "note": "Equity sold in the seed round was not found. The 195x exit multiple reported in 2024 relates only to Bahl and Bansal's INR 57 lakh."
+      },
+      "investors": [
+        "SAIF Partners",
+        "Accel Partners",
+        "Kunal Bahl (Snapdeal co-founder)",
+        "Rohit Bansal (Snapdeal co-founder)"
+      ],
+      "problem": "Finding trusted local service professionals (plumbers, electricians, beauticians, photographers, tutors) was informal and unreliable. Existing options were mostly listings directories such as JustDial and Sulekha.",
+      "product": "A mobile-first services marketplace, Android app at launch, connecting customers with vetted professionals for plumbing, electrical work, wedding photography, yoga instruction, interior design and more.",
+      "businessModel": "Charges service professionals for business generated through the platform: a commission or take on jobs. YourStory 2015: 'The business model is to charge professionals for the business UrbanClap would generate for them.'",
+      "tractionAtPitch": "About six months after launch: 1,000+ engaged service providers, more than 10,000 customers a month, and over Rs 5 crore of business value connected (company claims, YourStory, April 2015). Not yet focused on revenue. Delhi-NCR only at the time.",
+      "competitionAtPitch": "YourStory (April 2015) named direct competitors Doormint, TimeSaverz, Mr. Right, Taskbob and Zepper, and indirect ones JustDial, Sulekha, YellowPages, Near.in and others. Housejoy and Zimmber were not named in the sources checked.",
+      "milestones": [
+        {
+          "date": "2014-10",
+          "event": "UrbanClap founded in Gurgaon.",
+          "sourceUrl": "https://www.business-standard.com/article/pti-stories/snapdeal-founders-invest-in-urbanclap-115041600974_1.html"
+        },
+        {
+          "date": "2015-04-16",
+          "event": "Rs 10 crore seed round from SAIF Partners, Accel Partners, Kunal Bahl and Rohit Bansal.",
+          "sourceUrl": "https://www.business-standard.com/article/pti-stories/snapdeal-founders-invest-in-urbanclap-115041600974_1.html"
+        },
+        {
+          "date": "2015-06-29",
+          "event": "$10 million Series A from SAIF Partners and Accel Partners.",
+          "sourceUrl": "https://techcrunch.com/2015/06/29/urbanclap-seriesa"
+        },
+        {
+          "date": "2020-01-30",
+          "event": "UrbanClap rebranded as Urban Company.",
+          "sourceUrl": "https://www.business-standard.com/article/pti-stories/urbanclap-rebrands-itself-as-urban-company-120013000832_1.html"
+        },
+        {
+          "date": "2024-07-18",
+          "event": "Kunal Bahl and Rohit Bansal sold their stake in a secondary to Dharana Capital for INR 111 crore, 195x their INR 57 lakh 2015 investment (per ET via Inc42).",
+          "sourceUrl": "https://inc42.com/buzz/snapdeal-cofounders-kunal-bahl-rohit-bansal-exit-urban-company-with-nearly-200x-returns"
+        },
+        {
+          "date": "2024-07-24",
+          "event": "FY24: loss before tax narrowed to INR 93 crore and net revenue rose 30% to INR 827 crore (per ET; Inc42 notes it did not independently verify).",
+          "sourceUrl": "https://inc42.com/?p=469547"
+        },
+        {
+          "date": "2025-06",
+          "event": "FY25: first full-year consolidated net profit of about Rs 240 crore, helped by a roughly Rs 211 crore deferred tax credit. Revenue about Rs 1,144 crore, up 38%.",
+          "sourceUrl": "https://www.business-standard.com/markets/news/urban-company-ipo-makes-solid-debut-shares-list-at-58-percent-premium-nse-bse-125091700235_1.html"
+        },
+        {
+          "date": "2025-09-17",
+          "event": "Listed on NSE and BSE. Issue price Rs 103, listing at Rs 162.25 on NSE and Rs 161 on BSE. Rs 1,900 crore IPO, subscribed 103.63 times.",
+          "sourceUrl": "https://www.business-standard.com/markets/news/urban-company-ipo-makes-solid-debut-shares-list-at-58-percent-premium-nse-bse-125091700235_1.html"
+        },
+        {
+          "date": "2026-05-08",
+          "event": "Q4 FY26 loss of Rs 161 crore on revenue of Rs 426 crore (up 43%). Shares closed at Rs 139.55, market cap Rs 21,521 crore.",
+          "sourceUrl": "https://www.businesstoday.in/markets/stocks/story/urban-company-shares-slip-5-as-q4-loss-widens-530557-2026-05-08"
+        },
+        {
+          "date": "2026-07-31",
+          "event": "Q1 FY27: total income Rs 566.17 crore (up 42.1%), net loss Rs 92.12 crore.",
+          "sourceUrl": "https://www.angelone.in/news/stocks/urban-company-share-price-gains-over-13-after-q1-fy27-earnings-results-total-income-up-42-1-yoy"
+        }
+      ],
+      "currentStatus": "Listed on NSE and BSE since 17 September 2025 (ticker URBANCO). Revenue is growing about 40% a year, but the company returned to quarterly losses in FY26-FY27, which reports link to investment in its InstaHelp segment. Shares traded around Rs 140-147 in mid-2026, above the Rs 103 issue price but below the Rs 162 listing price. Market cap was Rs 21,521 crore on 8 May 2026.",
+      "currentStatusAsOf": "2026-08",
+      "outcome": "grew",
+      "whyGrewOrFailed": "It used a managed marketplace that vets and standardises service professionals instead of only listing them like JustDial, and backed this with heavy early venture funding: SAIF and Accel seed plus a $10 million Series A within three months. It expanded into categories and cities and later abroad (UAE, Singapore, Australia by 2020). It reached first full-year profit in FY25, partly through a deferred tax credit, and listed in 2025 at a strong premium.",
+      "goldStandard": {
+        "rating": "Strong Success",
+        "multiplier": 3,
+        "reason": "Seed investors saw a successful IPO. Urban Company listed on 17 September 2025 at Rs 162.25 on NSE, 58% above the Rs 103 issue price, after a 103x oversubscribed Rs 1,900 crore IPO (Business Standard). Its market cap was Rs 21,521 crore in May 2026 (Business Today). Kunal Bahl and Rohit Bansal exited before the IPO, in July 2024, with INR 111 crore, 195x their INR 57 lakh 2015 investment (Inc42 citing ET). This is the clearest example of a strong outcome for an early investor in this set."
+      },
+      "sources": [
+        {
+          "claim": "Rs 10 crore seed in April 2015 from SAIF, Accel, Bahl and Bansal; founded October 2014",
+          "url": "https://www.business-standard.com/article/pti-stories/snapdeal-founders-invest-in-urbanclap-115041600974_1.html",
+          "publisher": "Business Standard (PTI)",
+          "publishedDate": "2015-04-16",
+          "quote": null,
+          "quoteNote": "No verbatim excerpt recorded (was: UrbanClap raised Rs 10 crore in seed funding from SAIF Partners, Accel Partners and Snapdeal founders Rohit Bansal and Kunal Bahl (paraphrase from fetched summary; not verbatim))"
+        },
+        {
+          "claim": "Business model, traction and competition at seed",
+          "url": "https://yourstory.com/2015/04/urbanclap/",
+          "publisher": "YourStory",
+          "publishedDate": "2015-04",
+          "quote": "The business model is to charge professionals for the business UrbanClap would generate for them"
+        },
+        {
+          "claim": "Bahl and Bansal invested INR 57 lakh in 2015; exited for INR 111 crore",
+          "url": "https://inc42.com/buzz/snapdeal-cofounders-kunal-bahl-rohit-bansal-exit-urban-company-with-nearly-200x-returns",
+          "publisher": "Inc42 (citing Economic Times)",
+          "publishedDate": "2024-07-18",
+          "quote": "the duo exited the hyperlocal services startup with INR 111 Cr, 195X of their INR 57 Lakh investment in 2015"
+        },
+        {
+          "claim": "Series A of $10 million",
+          "url": "https://techcrunch.com/2015/06/29/urbanclap-seriesa",
+          "publisher": "TechCrunch",
+          "publishedDate": "2015-06-29",
+          "quote": null,
+          "quoteNote": "No verbatim excerpt recorded (was: Local Services Marketplace UrbanClap Gets $10M Series A To Expand Throughout India (headline))"
+        },
+        {
+          "claim": "Rebrand to Urban Company",
+          "url": "https://www.business-standard.com/article/pti-stories/urbanclap-rebrands-itself-as-urban-company-120013000832_1.html",
+          "publisher": "Business Standard (PTI)",
+          "publishedDate": "2020-01-30",
+          "quote": "The new umbrella brand captures our ambition to be a horizontal gig marketplace with a global footprint."
+        },
+        {
+          "claim": "FY24 loss before tax and revenue",
+          "url": "https://inc42.com/?p=469547",
+          "publisher": "Inc42 (citing ET)",
+          "publishedDate": "2024-07-24",
+          "quote": "loss before tax of INR 93 Cr"
+        },
+        {
+          "claim": "IPO listing and FY25 financials",
+          "url": "https://www.business-standard.com/markets/news/urban-company-ipo-makes-solid-debut-shares-list-at-58-percent-premium-nse-bse-125091700235_1.html",
+          "publisher": "Business Standard",
+          "publishedDate": "2025-09-17",
+          "quote": "the IPO issue price of ₹103 per share"
+        },
+        {
+          "claim": "IPO size and market cap on listing day",
+          "url": "https://entrackr.com/news/urban-company-lists-at-58-premium-in-stock-market-debut-10472107",
+          "publisher": "Entrackr",
+          "publishedDate": "2025-09-17",
+          "quote": "the total market capitalization of Rs 24,169.1 crore (around $2.7 billion)"
+        },
+        {
+          "claim": "Q4 FY26 loss and market cap",
+          "url": "https://www.businesstoday.in/markets/stocks/story/urban-company-shares-slip-5-as-q4-loss-widens-530557-2026-05-08",
+          "publisher": "Business Today",
+          "publishedDate": "2026-05-08",
+          "quote": "Market cap of the firm stood at Rs 21,521 crore."
+        },
+        {
+          "claim": "Q1 FY27 results",
+          "url": "https://www.angelone.in/news/stocks/urban-company-share-price-gains-over-13-after-q1-fy27-earnings-results-total-income-up-42-1-yoy",
+          "publisher": "Angel One",
+          "publishedDate": "2026-08-03",
+          "quote": null,
+          "quoteNote": "No verbatim excerpt recorded (was: Net loss of ₹92.12 crore in Q1 FY27 (paraphrase from fetched summary; not verbatim))"
+        }
+      ],
+      "unverified": [
+        "A '₹57 lakh seed' figure is often quoted, but it is only part of the round. INR 57 lakh is what Kunal Bahl and Rohit Bansal reportedly put in. The full seed round was Rs 10 crore, led by SAIF Partners and Accel Partners (Business Standard/PTI, 16 April 2015).",
+        "No source found for a '2014, Rs 25 lakh' round. The company was founded in October 2014, and the first reported external round was April 2015.",
+        "'Profitable FY24' is wrong. FY24 had a loss before tax of about INR 93 crore. The first full-year profit was FY25 (about Rs 240 crore), and roughly Rs 211 crore of that was a deferred tax credit.",
+        "The market cap at the exact listing price was not reported. Entrackr gives Rs 24,169.1 crore at Rs 168.3 intraday on listing day.",
+        "Housejoy and Zimmber were not named as competitors in the April 2015 seed-time sources checked. Timesaverz was.",
+        "Equity sold in the seed round and seed-round valuation were not found.",
+        "The quotes from the Business Standard 2015 seed article and the Angel One Q1 FY27 article are paraphrases from the fetch tool, not exact text."
+      ],
+      "country": "India",
+      "verifiedOn": "2026-12-13",
+      "sharkTankCheck": {
+        "queries": [
+          "\"Urban Company\" OR \"UrbanClap\" \"Shark Tank\" pitched"
+        ],
+        "checkedOn": "2026-12-17",
+        "appeared": "no",
+        "notes": "No pitch on any edition found; early funding came from VCs directly (Elevation investment memo, 2014)."
+      }
     },
     {
-     "date": "2012-04-10",
-     "event": "Series A of INR 40 crore from Tiger Global, as reported by YourStory. Operating in Mumbai and Delhi at the time.",
-     "sourceUrl": "https://cwv.yourstory.com/2012/04/car-rental-startup-olacabs-secures-inr-40-crores-funding-from-tigerglobal"
+      "id": "dazo",
+      "name": "Dazo (formerly TapCibo)",
+      "legalName": "Tapcibo Online Solutions (per CB Insights; exact corporate suffix not verified)",
+      "city": "Bengaluru",
+      "foundedYear": 2014,
+      "founders": [
+        "Shashaank Shekhar Singhal",
+        "Monica Rastogi"
+      ],
+      "sector": "Food tech / food delivery",
+      "roundType": "angel",
+      "roundDate": "April 2015",
+      "roundAmountText": "undisclosed amount",
+      "roundAmountINR": null,
+      "equity": {
+        "value": null,
+        "note": "Not reported."
+      },
+      "investors": [
+        "Rajan Anandan (Google India)",
+        "Amit Agarwal (Amazon India)",
+        "Sumit Jain (CommonFloor)",
+        "Aprameya Radhakrishna (TaxiForSure)",
+        "Alok Goel (ex-FreeCharge)",
+        "Vinay Goel (Google)",
+        "Gaurav Munjal (Flatchat)",
+        "Ashish Dev Kapur (listed by CB Insights)"
+      ],
+      "problem": "Ordering food was inconvenient for Bengaluru office workers: too many choices and inconsistent delivery times from existing services.",
+      "product": "A mobile-only, curated food ordering app. About 20 partner restaurants each offered just two dishes for lunch, afternoon snacks and dinner, with Dazo handling last-mile delivery. It began as an online, internet-based kitchen and pivoted to aggregating select restaurants.",
+      "businessModel": "Restaurants received a percentage of the order value, and Dazo kept the remainder for curation and delivery. Most meals cost about $1.50-$1.90. Founders also pitched it as an analytics company sharing customer feedback with partners.",
+      "tractionAtPitch": "About 250 meals a day, more than 2,000 customers in Bengaluru, and 75% of orders from repeat users who ordered about two meals a week (TechCrunch, May 2015).",
+      "competitionAtPitch": "FoodPanda, Just Eat and Zomato (TechCrunch, May 2015). Later coverage also names TinyOwl and Swiggy, which had 'considerably deeper pockets'. Holachef was not named in the sources checked.",
+      "milestones": [
+        {
+          "date": "2014-10",
+          "event": "Founded as TapCibo by Shashaank Shekhar Singhal and Monica Rastogi.",
+          "sourceUrl": "https://techcrunch.com/2015/05/14/dazo"
+        },
+        {
+          "date": "2015-04",
+          "event": "Raised an undisclosed angel round from Rajan Anandan and other tech executives.",
+          "sourceUrl": "https://business-standard.com/article/companies/bengaluru-based-food-tech-startup-dazo-shuts-down-due-to-lack-of-funding-115100700721_1.html"
+        },
+        {
+          "date": "2015-05-14",
+          "event": "TechCrunch profile: about 250 meals a day and 2,000+ customers; plans to launch in seven more cities.",
+          "sourceUrl": "https://techcrunch.com/2015/05/14/dazo"
+        },
+        {
+          "date": "2015-10-07",
+          "event": "Announced it was winding up operations, less than a year after launch.",
+          "sourceUrl": "https://inc42.com/flash-feed/dazo-to-shutdown-operations"
+        }
+      ],
+      "currentStatus": "Shut down in October 2015. The founders said the team would work on a new product.",
+      "currentStatusAsOf": "2015-10",
+      "outcome": "failed",
+      "whyGrewOrFailed": "The CEO told Business Standard it was 'short on capital' while trying to expand to more cities, and said early food-tech players were 'forced to invest on building logistics'. Coverage also points to well-funded competitors (Swiggy, TinyOwl, FoodPanda) with 'more cash to burn', in a capital-intensive, discount-driven market during the 2015 food-tech funding slowdown.",
+      "goldStandard": {
+        "rating": "Failure",
+        "multiplier": 0,
+        "reason": "Dazo shut down in October 2015, about six months after its angel round and less than a year after launch (Business Standard, Inc42, OfficeChai, 7 October 2015). No acquisition or asset sale was reported, so angels most likely got no return."
+      },
+      "sources": [
+        {
+          "claim": "Founders, founding date and traction",
+          "url": "https://techcrunch.com/2015/05/14/dazo",
+          "publisher": "TechCrunch",
+          "publishedDate": "2015-05-14",
+          "quote": "Dazo was founded in October 2014 by Shashaank Shekhar Singhal and Monica Rastogi"
+        },
+        {
+          "claim": "Undisclosed funding in April; shutdown for lack of capital",
+          "url": "https://business-standard.com/article/companies/bengaluru-based-food-tech-startup-dazo-shuts-down-due-to-lack-of-funding-115100700721_1.html",
+          "publisher": "Business Standard",
+          "publishedDate": "2015-10-08",
+          "quote": "We were scaling up and were looking to get into more cities, but were short on capital."
+        },
+        {
+          "claim": "Pivot from internet kitchen to curated aggregator",
+          "url": "https://business-standard.com/article/companies/bengaluru-based-food-tech-startup-dazo-shuts-down-due-to-lack-of-funding-115100700721_1.html",
+          "publisher": "Business Standard",
+          "publishedDate": "2015-10-08",
+          "quote": "started as an online restaurant or internet-based kitchen and pivoted to an aggregator of select restaurants"
+        },
+        {
+          "claim": "Shutdown and investors",
+          "url": "https://inc42.com/flash-feed/dazo-to-shutdown-operations",
+          "publisher": "Inc42",
+          "publishedDate": "2015-10-07",
+          "quote": "As a team we've decided to move over this business and we'll be working on a new product."
+        },
+        {
+          "claim": "Competitors with deeper pockets",
+          "url": "https://officechai.com/news/dazo-shuts-down/",
+          "publisher": "OfficeChai",
+          "publishedDate": "2015-10-07",
+          "quote": "considerably deeper pockets and more cash to burn"
+        }
+      ],
+      "unverified": [
+        "Founder names are sometimes misreported. Dazo was founded by Shashaank Shekhar Singhal and Monica Rastogi, not Ananth Raghuraman (TechCrunch, May 2015).",
+        "'Raised over $235,000' was not found in any source checked. Business Standard, Inc42 and OfficeChai all call the amount undisclosed, and Crunchbase hides it. Treat the figure as unverified.",
+        "Founding year: TechCrunch says October 2014, not 2015. The public launch as Dazo was in 2015. Failory and Indie Hackers say 2015-2016, but 2015 news coverage dates the shutdown to October 2015.",
+        "No founder blog post titled 'why we shut down' was found. The only founder statements located are quotes given to Business Standard and Inc42.",
+        "The investor list is assembled from several articles. The individual amounts invested are not known."
+      ],
+      "country": "India",
+      "verifiedOn": "2026-12-13",
+      "sharkTankCheck": {
+        "queries": [
+          "\"Dazo\" OR \"Bite Club\" food delivery Bengaluru Gurgaon \"Shark Tank\""
+        ],
+        "checkedOn": "2026-12-17",
+        "appeared": "no",
+        "notes": "No result links Dazo (formerly Tapcibo) to any Shark Tank edition."
+      }
     },
     {
-     "date": "2014",
-     "event": "Raised $41 million at a reported valuation of Rs 1,100 crore. A $210 million round led by SoftBank followed.",
-     "sourceUrl": "https://www.business-standard.com/article/companies/anupam-mittal-the-fund-man-behind-ola-shaadi-many-more-114112600287_1.html"
+      "id": "biteclub",
+      "name": "Bite Club (BiteClub)",
+      "legalName": null,
+      "city": "Gurgaon (Gurugram), not Bengaluru",
+      "foundedYear": 2014,
+      "founders": [
+        "Prateek Agarwal",
+        "Aushim Krishan",
+        "Sidhharth Sharma"
+      ],
+      "sector": "Food tech / chef-to-consumer meal marketplace",
+      "roundType": "seed",
+      "roundDate": "March 2015",
+      "roundAmountText": "Rs 3 crore (reported as $500K by Franchise India)",
+      "roundAmountINR": 30000000,
+      "equity": {
+        "value": null,
+        "note": "Not reported."
+      },
+      "investors": [
+        "Powai Lake Ventures (lead)",
+        "Aneesh Reddy (Capillary Technologies)",
+        "Ashish Kashyap (ibibo/Goibibo)",
+        "Alok Mittal (Canaan Partners)"
+      ],
+      "problem": "Office-goers and others in Gurgaon wanted wholesome, home-style meals delivered, as an alternative to restaurant food or tiffin services.",
+      "product": "A mobile app (Android first, later web and iOS) with a daily-changing menu of home-style meals cooked by a curated community of home, amateur and professional chefs. No minimum order.",
+      "businessModel": "A managed marketplace connecting chefs with consumers, priced at about Rs 100-300 per person. It described itself as a mix of restaurant and tiffin service.",
+      "tractionAtPitch": "At the March 2015 seed: more than 6,000 meals served in under three months, more than 1,200 unique customers, and about 250-300 meals a day. By December 2015: over 1,00,000 meals in the first year, about 1,000 meals a day, and about 180 chefs.",
+      "competitionAtPitch": "Foodpanda, Dazo, Grab, Yumist, Frsh, TinyOwl, Swiggy, SpoonJoy, Zomato, Imly.in and MasalaBox (YourStory, June 2015). InnerChef was also named in December 2015.",
+      "milestones": [
+        {
+          "date": "2014-11",
+          "event": "Launched in Gurgaon.",
+          "sourceUrl": "https://cwv.yourstory.com/2015/12/bite-club-growx-funding"
+        },
+        {
+          "date": "2015-03-12",
+          "event": "Raised Rs 3 crore seed/angel round led by Powai Lake Ventures with angels Aneesh Reddy, Ashish Kashyap and Alok Mittal.",
+          "sourceUrl": "https://www.restaurantindia.in/news/bite-club-raises-rs-3-crore-funding-from-powai-lake-ventures.n8963"
+        },
+        {
+          "date": "2015-12-01",
+          "event": "Undisclosed pre-Series A led by growX ventures, with The Phoenix Fund (via Enablers) and Powai Lake Ventures. The CEO called it a 'sub-million dollar round'.",
+          "sourceUrl": "https://www.business-standard.com/article/companies/bite-club-raises-pre-series-a-fund-from-growx-ventures-115120100251_1.html"
+        },
+        {
+          "date": "2016-07",
+          "event": "Halted operations after failing to raise another round. The CEO called it a 'temporary halt'.",
+          "sourceUrl": "https://inc42.com/?p=52161"
+        },
+        {
+          "date": "2016-08-25",
+          "event": "Inc42 reported Bite Club had closed in July 2016. Chefs were told the founders were suspending operations because of 'their failure to raise another round'.",
+          "sourceUrl": "https://inc42.com/buzz/food-aggregator-shutdown/"
+        }
+      ],
+      "currentStatus": "Stopped operations in July 2016. The founder called it a temporary halt, but no restart was found in later coverage.",
+      "currentStatusAsOf": "2016-08",
+      "outcome": "failed",
+      "whyGrewOrFailed": "It could not raise the next funding round during the 2016 food-tech funding downturn. The CEO cited operational problems that came up 'repeatedly' while scaling. Inc42 reported that four Gurgaon food aggregators shut down around the same time.",
+      "goldStandard": {
+        "rating": "Failure",
+        "multiplier": 0,
+        "reason": "Bite Club raised a Rs 3 crore seed in March 2015 and a small pre-Series A in December 2015. It then halted operations in July 2016 after failing to raise another round (Inc42, 19 July and 25 August 2016). No restart, acquisition or return of capital was found, so the seed investors most likely lost their money."
+      },
+      "sources": [
+        {
+          "claim": "Rs 3 crore seed in March 2015, investors and traction",
+          "url": "https://www.restaurantindia.in/news/bite-club-raises-rs-3-crore-funding-from-powai-lake-ventures.n8963",
+          "publisher": "Restaurant India",
+          "publishedDate": "2015-03-12",
+          "quote": null,
+          "quoteNote": "No verbatim excerpt recorded (was: Bite Club raises Rs 3 crore funding from Powai Lake Ventures (headline))"
+        },
+        {
+          "claim": "Seed reported as $500K",
+          "url": "https://franchiseindia.com/entrepreneur/news/Food-startup-Bite-Club-raises-500K-from-Powai-Lake-Ventures-6125",
+          "publisher": "Franchise India / Entrepreneur",
+          "publishedDate": "2015-03-12",
+          "quote": null,
+          "quoteNote": "No verbatim excerpt recorded (was: Food startup Bite Club raises $500K from Powai Lake Ventures (headline))"
+        },
+        {
+          "claim": "Founders, model, competition",
+          "url": "https://yourstory.com/2015/06/bite-club/",
+          "publisher": "YourStory",
+          "publishedDate": "2015-06-09",
+          "quote": "a managed marketplace connecting people who cook with consumers"
+        },
+        {
+          "claim": "Pre-Series A and traction",
+          "url": "https://www.business-standard.com/article/companies/bite-club-raises-pre-series-a-fund-from-growx-ventures-115120100251_1.html",
+          "publisher": "Business Standard",
+          "publishedDate": "2015-12-02",
+          "quote": "The firm has already served over 1,00,000 meals within one year of its inception"
+        },
+        {
+          "claim": "Sub-million-dollar pre-Series A; founders; launched November 2014",
+          "url": "https://cwv.yourstory.com/2015/12/bite-club-growx-funding",
+          "publisher": "YourStory",
+          "publishedDate": "2015-12",
+          "quote": "sub-million dollar round"
+        },
+        {
+          "claim": "Halted operations",
+          "url": "https://inc42.com/?p=52161",
+          "publisher": "Inc42",
+          "publishedDate": "2016-07-19",
+          "quote": "We are on a temporary halt. While scaling up we faced certain problems repeatedly."
+        },
+        {
+          "claim": "Closed in July 2016 after failing to raise",
+          "url": "https://inc42.com/buzz/food-aggregator-shutdown/",
+          "publisher": "Inc42",
+          "publishedDate": "2016-08-25",
+          "quote": "their failure to raise another round"
+        }
+      ],
+      "unverified": [
+        "The city is sometimes misreported. Bite Club was based in Gurgaon (Delhi-NCR), not Bengaluru, in every source checked.",
+        "'$2 million angel-backed seed funding, closed within eight months' is contradicted. The seed was Rs 3 crore (about $500K) in March 2015, roughly four months after the November 2014 launch. A later pre-Series A was undisclosed and described as 'sub-million dollar'. No source reports $2 million.",
+        "A 2015 founding year is sometimes given, which is slightly off. It launched in November 2014.",
+        "It was not a 'curated dinner delivery subscription'. Sources describe a daily-changing menu marketplace of chef-cooked meals with per-order pricing, not a subscription.",
+        "The exact amount of the December 2015 pre-Series A is undisclosed.",
+        "Legal entity name not found.",
+        "Some sources were checked as paraphrased summaries. The Restaurant India and Franchise India quotes are headlines."
+      ],
+      "country": "India",
+      "verifiedOn": "2026-12-13",
+      "sharkTankCheck": {
+        "queries": [
+          "\"Dazo\" OR \"Bite Club\" food delivery Bengaluru Gurgaon \"Shark Tank\""
+        ],
+        "checkedOn": "2026-12-17",
+        "appeared": "no",
+        "notes": "No result links Bite Club (Gurgaon) to any Shark Tank edition."
+      }
     },
     {
-     "date": "2015",
-     "event": "By early 2015 Ola reportedly had the largest market share, ahead of TaxiForSure, Meru and Uber. (Ola acquired TaxiForSure in 2015; this was not checked against a primary source here.)",
-     "sourceUrl": "https://en.wikipedia.org/wiki/OlaCabs"
+      "id": "dunzo",
+      "name": "Dunzo",
+      "legalName": "Dunzo Digital Private Limited (CIN U74900KA2014PTC075256)",
+      "country": "India",
+      "city": "Bengaluru",
+      "foundedYear": 2014,
+      "founders": [
+        "Kabeer Biswas",
+        "Mukund Jha",
+        "Dalvir Suri",
+        "Ankur Aggarwal"
+      ],
+      "sector": "Hyperlocal delivery",
+      "roundType": "seed",
+      "roundTitle": "Google-led round",
+      "roundDate": "2017-12-05",
+      "roundAmountText": "$12 million in total, $10 million of it from Google, for a minority stake",
+      "investors": [
+        "Google",
+        "Blume Ventures",
+        "Aspada"
+      ],
+      "problem": "Getting errands, pick-ups and local purchases done across a city.",
+      "product": "A chat-based app: users send to-do lists that Dunzo completes with runners and vendor partners, using software plus human operators. Categories in Dec 2017: shipping packages, buying, repairs and home services.",
+      "businessModel": "Fees charged to customers per task; revenue not disclosed in Dec 2017.",
+      "tractionAtPitch": "About 100,000 transactions a month in Bengaluru with about 1,500 runners (Dec 2017). About $2 million raised over 22 months before this round, including a $650K pre-Series A in March 2016.",
+      "competitionAtPitch": "No direct rivals named in Dec 2017 coverage; sector context: over 45 hyperlocal startups raised more than $270 million in the first nine months of 2015.",
+      "milestones": [
+        {
+          "date": "2022-01-06",
+          "event": "Raised $240M led by Reliance Retail ($200M for 25.8%), reported valuation $775M.",
+          "sourceUrl": "https://techcrunch.com/2022/01/06/reliance-retail-backs-dunzo-in-240-million-funding"
+        },
+        {
+          "date": "2023-04-06",
+          "event": "Laid off about 30% of staff (about 300 people); reportedly raised $75M in convertible notes.",
+          "sourceUrl": "https://entrackr.com/2023/04/reliance-backed-dunzo-lays-off-30-of-workforce/"
+        },
+        {
+          "date": "2023-10-02",
+          "event": "Co-founder Dalvir Suri exited; salaries had been delayed for months.",
+          "sourceUrl": "https://inc42.com/buzz/dunzo-cofounder-dalvir-suri-to-exit-financially-stressed-startup/"
+        },
+        {
+          "date": "2023-11-06",
+          "event": "FY23 filings: Rs 226 crore operating revenue, Rs 1,801 crore loss.",
+          "sourceUrl": "https://entrackr.com/2023/11/dunzo-posts-rs-1800-cr-loss-rs-226-cr-revenue-in-fy23"
+        },
+        {
+          "date": "2025-01-13",
+          "event": "App and website taken offline; the CEO joined Flipkart Minutes.",
+          "sourceUrl": "https://www.storyboard18.com/brand-marketing/dunzo-app-and-website-shut-down-after-cofounder-kabeer-biswas-joins-flipkart-53316.htm"
+        },
+        {
+          "date": "2025-08-06",
+          "event": "NCLT Bengaluru admitted an insolvency petition (CIRP) filed by Velvin Packaging.",
+          "sourceUrl": "https://www.livelaw.in/ibc-cases/nclt-bengaluru-admits-insolvency-petition-against-dunzo-digital-private-limited-for-debt-of-rs-191-crore-304593"
+        },
+        {
+          "date": "2026-09-17",
+          "event": "Fresh invitation for resolution plans (Form G) issued.",
+          "sourceUrl": "https://ibbi.gov.in/claims/rp-process/U74900KA2014PTC075256"
+        }
+      ],
+      "currentStatus": "Operations shut since January 2025. The company is in the corporate insolvency resolution process; a third invitation for resolution plans was issued on 17 Sep 2026. No approved plan or liquidation order found.",
+      "currentStatusAsOf": "2026-12-11",
+      "outcome": "failed",
+      "whyGrewOrFailed": "It grew to a reported $775M valuation in 2022, then pushed into dark-store quick commerce that proved too hard to scale. FY23 losses were Rs 1,801 crore on Rs 226 crore of revenue. Layoffs, salary delays and unpaid vendors followed while Blinkit, Zepto and Instamart took most of the market. It shut in January 2025 and entered insolvency in August 2025.",
+      "goldStandard": {
+        "rating": "Failure",
+        "multiplier": 0,
+        "reason": "Operations shut in January 2025 and the company entered insolvency in August 2025; its largest investor wrote off its stake."
+      },
+      "sources": [
+        {
+          "claim": "Dec 2017 $12M round from Google, minority stake; $650K pre-Series A (2016); founders; 2017 goals",
+          "url": "https://inc42.com/buzz/dunzo-hyperlocal-google-funding",
+          "publisher": "Inc42",
+          "publishedDate": "2017-12-05",
+          "quote": "has raised $12 Mn funding from Google against a minority stake in the startup"
+        },
+        {
+          "claim": "Google invested $10M of $12M; ~100,000 transactions a month, ~1,500 runners; ~$2M raised over 22 months; hyperlocal funding context",
+          "url": "https://archive.factordaily.com/dunzo-google-investment-in-india/",
+          "publisher": "FactorDaily",
+          "publishedDate": "2017-12-06",
+          "quote": "With about 1,500 runners, Dunzo services nearly 100,000 transactions a month in the city."
+        },
+        {
+          "claim": "2022 $240M round, Reliance $200M for 25.8%, $775M valuation, 7 cities",
+          "url": "https://techcrunch.com/2022/01/06/reliance-retail-backs-dunzo-in-240-million-funding",
+          "publisher": "TechCrunch",
+          "publishedDate": "2022-01-06",
+          "quote": "Reliance Retail is investing $200 million in the round for a 25.8% stake"
+        },
+        {
+          "claim": "30% layoffs; $75M convertible notes (reported)",
+          "url": "https://entrackr.com/2023/04/reliance-backed-dunzo-lays-off-30-of-workforce/",
+          "publisher": "Entrackr",
+          "publishedDate": "2023-04-06",
+          "quote": "laying off 30% of its workforces, affecting nearly 300 people"
+        },
+        {
+          "claim": "Co-founder exit; salary delays; stalled Series G; 2014 founding",
+          "url": "https://inc42.com/buzz/dunzo-cofounder-dalvir-suri-to-exit-financially-stressed-startup/",
+          "publisher": "Inc42",
+          "publishedDate": "2023-10-02",
+          "quote": "He has been meaning to take a break for sometime now"
+        },
+        {
+          "claim": "FY22 and FY23 revenue and losses; revenue mix",
+          "url": "https://entrackr.com/2023/11/dunzo-posts-rs-1800-cr-loss-rs-226-cr-revenue-in-fy23",
+          "publisher": "Entrackr",
+          "publishedDate": "2023-11-06",
+          "quote": "caused the company's losses to rise 3.8X to Rs 1801 crore in FY23 from Rs 464 crore in FY22"
+        },
+        {
+          "claim": "App and website offline in January 2025",
+          "url": "https://www.storyboard18.com/brand-marketing/dunzo-app-and-website-shut-down-after-cofounder-kabeer-biswas-joins-flipkart-53316.htm",
+          "publisher": "Storyboard18",
+          "publishedDate": "2025-01-14",
+          "quote": "Dunzo abruptly took its website and mobile app offline on Monday."
+        },
+        {
+          "claim": "Downfall analysis: dark-store pivot, $744M peak, $450M+ raised",
+          "url": "https://inc42.com/features/dunzo-kabeer-biswas-downfall-reliance/",
+          "publisher": "Inc42",
+          "publishedDate": "2025-01-19",
+          "quote": "surged to a staggering INR 1,801 Cr, but operating revenue only increased to INR 226.6 Cr"
+        },
+        {
+          "claim": "Shutdown, unpaid dues, Reliance write-off, market share of rivals",
+          "url": "https://restofworld.org/2025/dunzo-shutdown-india-quick-commerce/",
+          "publisher": "Rest of World",
+          "publishedDate": "2025-03",
+          "quote": "did not pay the government taxes that the company had deducted from workers' salaries starting mid-2023"
+        },
+        {
+          "claim": "CIRP admitted on a Section 9 petition by Velvin Packaging",
+          "url": "https://www.livelaw.in/ibc-cases/nclt-bengaluru-admits-insolvency-petition-against-dunzo-digital-private-limited-for-debt-of-rs-191-crore-304593",
+          "publisher": "LiveLaw",
+          "publishedDate": "2025-09-21",
+          "quote": "The section 9 IBC petition was filed by the Velvin Packaging Solutions"
+        },
+        {
+          "claim": "Current insolvency status, legal name and CIN",
+          "url": "https://ibbi.gov.in/claims/rp-process/U74900KA2014PTC075256",
+          "publisher": "Insolvency and Bankruptcy Board of India",
+          "publishedDate": null,
+          "quote": "Fresh Form G is issued on 17/09/2026."
+        }
+      ],
+      "unverified": [
+        "Round label 'Series B' for Dec 2017 (search snippets only).",
+        "$30M post-money / about $17M pre-money valuation in Dec 2017 (Deccan Herald snippet; page returned 403).",
+        "Google's investment in rupees (Rs 64.58 crore / Rs 65 crore; snippets only).",
+        "Founding year: 2015 per Inc42 (2017) vs 2014 per later Inc42, Rest of World and the CIN."
+      ],
+      "conflicts": [
+        {
+          "field": "foundedYear",
+          "values": [
+            "2015 (Inc42, 2017-12-05)",
+            "2014 (Inc42 2023 and 2025; Rest of World 2025; CIN)"
+          ]
+        },
+        {
+          "field": "totalFunding",
+          "values": [
+            "over $450M (Inc42, 2025-01-19)",
+            "close to $485M (Inc42, 2025-09-04)"
+          ]
+        },
+        {
+          "field": "Reliance write-off",
+          "values": [
+            "$200M (Rest of World)",
+            "$240M (Inc42, 2025-09-04)"
+          ]
+        },
+        {
+          "field": "insolvency petitioner",
+          "values": [
+            "Velvin Packaging, admitted 2025-08-06 (LiveLaw, IBBI)",
+            "Exotel Techcom (Inc42, 2025-09-04)"
+          ]
+        }
+      ],
+      "dueDiligence": {
+        "ask": "$12M (verified)",
+        "equityOffered": "Minority stake; percentage not publicly disclosed",
+        "preMoney": "Not publicly disclosed",
+        "postMoney": "Not publicly disclosed",
+        "capTable": "Not publicly disclosed at the round; by 2022 Reliance held the largest stake (verified)",
+        "cac": "Not publicly disclosed",
+        "ltv": "Not publicly disclosed",
+        "grossMargin": "Not publicly disclosed",
+        "burnRate": "Not publicly disclosed; FY23 total costs Rs 2,054 crore (verified)",
+        "runway": "Not publicly disclosed",
+        "tam": "Not publicly disclosed",
+        "sam": "Not publicly disclosed",
+        "som": "Not publicly disclosed",
+        "retention": "Not publicly disclosed",
+        "risks": [
+          "Capital-intensive delivery and later dark stores (verified cost data)",
+          "Well-funded competitors (verified)",
+          "Analysis: a strategic investor that also runs a competing retail business"
+        ],
+        "exitOptions": [
+          "Analysis: at the time, acquisition by a large retailer or e-commerce company",
+          "Now: an insolvency resolution plan or liquidation"
+        ]
+      },
+      "verifiedOn": "2026-12-17",
+      "sharkTankCheck": {
+        "appeared": "no",
+        "checkedOn": "2026-12-17",
+        "queries": [
+          "Dunzo Shark Tank",
+          "\"Dunzo\" \"Shark Tank India\" pitch OR investor OR episode",
+          "Dunzo \"Dragons' Den\""
+        ],
+        "notes": "No result links Dunzo to any Shark Tank edition or Dragons' Den, as a pitch or as an investment by a Shark."
+      }
     },
     {
-     "date": "2024-08",
-     "event": "Ola Electric, a separate company also founded by Bhavish Aggarwal, listed on Indian exchanges. It is not part of ANI Technologies' cab business.",
-     "sourceUrl": "https://en.wikipedia.org/wiki/OlaCabs"
+      "id": "quibi",
+      "name": "Quibi",
+      "legalName": "Not publicly disclosed (operated as NewTV before October 2018)",
+      "country": "United States",
+      "city": "Not verified (Wikipedia: Los Angeles)",
+      "foundedYear": 2018,
+      "founders": [
+        "Jeffrey Katzenberg",
+        "Meg Whitman"
+      ],
+      "sector": "Mobile video streaming",
+      "roundType": "seed",
+      "roundTitle": "First funding round (as NewTV)",
+      "roundDate": "2018-08-07",
+      "roundAmountText": "$1 billion",
+      "investors": [
+        "21st Century Fox",
+        "Disney",
+        "Entertainment One",
+        "ITV",
+        "Lionsgate",
+        "MGM",
+        "NBCUniversal",
+        "Sony Pictures",
+        "Viacom",
+        "WarnerMedia",
+        "Alibaba",
+        "Goldman Sachs",
+        "JPMorgan Chase",
+        "Liberty Global",
+        "Madrone Capital"
+      ],
+      "problem": "Billions of people watch short video on phones, but no platform had made premium short-form shows pay other than through advertising.",
+      "product": "A mobile-first service of premium original short series, episodes of 10 minutes or less, designed for phones.",
+      "businessModel": "Planned ad-supported and ad-free subscription tiers; prices not announced in August 2018. Launched in April 2020 at $4.99 a month with ads.",
+      "tractionAtPitch": "Pre-launch: no users or revenue. Launch targeted for late 2019.",
+      "competitionAtPitch": "Facebook and YouTube (free short video); Netflix, HBO and Hulu (paid streaming).",
+      "milestones": [
+        {
+          "date": "2018-10-10",
+          "event": "NewTV renamed Quibi ('quick bites').",
+          "sourceUrl": "https://fortune.com/2018/10/10/quibi-newtv-katzenberg-whitman/"
+        },
+        {
+          "date": "2020-03-04",
+          "event": "Closed a $750M second round; $1.75B raised in total; valuation not disclosed.",
+          "sourceUrl": "https://techcrunch.com/2020/03/04/quibi-closes-on-750-million-as-its-date-with-destiny-approaches"
+        },
+        {
+          "date": "2020-04-06",
+          "event": "Launched at $4.99 a month with ads after a 90-day free trial.",
+          "sourceUrl": "https://techcrunch.com/2020/10/23/the-short-strange-life-of-quibi"
+        },
+        {
+          "date": "2020-10-21",
+          "event": "Founders' open letter announced the business was winding down.",
+          "sourceUrl": "https://www.yahoo.com/news/quibi-reveals-why-failed-somber-222124437.html"
+        },
+        {
+          "date": "2020-12-01",
+          "event": "Streaming ended ('on or about December 1, 2020').",
+          "sourceUrl": "https://techcrunch.com/2020/10/23/the-short-strange-life-of-quibi"
+        },
+        {
+          "date": "2021-01-08",
+          "event": "Roku acquired exclusive distribution rights to Quibi's programmes; terms undisclosed.",
+          "sourceUrl": "https://www.pbs.org/newshour/arts/roku-buys-library-of-the-short-lived-streaming-service-quibi"
+        }
+      ],
+      "currentStatus": "Shut down: streaming ended around 1 December 2020 and the content library was sold to Roku in January 2021.",
+      "currentStatusAsOf": "2021-01-08",
+      "outcome": "failed",
+      "whyGrewOrFailed": "It launched in April 2020 and announced its wind-down six months later. The founders wrote that either the idea was not strong enough for a standalone service or the timing was wrong, and suspected both; one founder blamed the pandemic. Reported factors include a mobile-only launch, no free tier and weak conversion: about 500,000 paying subscribers against a 7 million first-year projection.",
+      "goldStandard": {
+        "rating": "Failure",
+        "multiplier": 0,
+        "reason": "Shut down about six months after launch, having raised $1.75 billion; about $350 million was reportedly left to return to shareholders."
+      },
+      "sources": [
+        {
+          "claim": "$1B first round as NewTV, investor list, mobile-first short series",
+          "url": "https://techcrunch.com/2018/08/08/jeffrey-katzenbergs-mobile-video-startup-newtv-closes-on-1-billion/",
+          "publisher": "TechCrunch",
+          "publishedDate": "2018-08-08",
+          "quote": "has closed on a billion in new funding"
+        },
+        {
+          "claim": "2018 product, problem framing, competitors, launch target, team backgrounds",
+          "url": "https://phys.org/news/2018-08-tv-for-phone-start-up-1bn-hollywood.html",
+          "publisher": "AFP via phys.org",
+          "publishedDate": "2018-08-07",
+          "quote": "'bite-sized' formats of 10 minutes or less"
+        },
+        {
+          "claim": "2018 competition and launch timing",
+          "url": "https://www.engadget.com/2018-08-09-media-giants-invest-1-billion-newtv.html",
+          "publisher": "Engadget",
+          "publishedDate": "2018-08-09",
+          "quote": "premium lineup of original short-form series of 10-minute-long episodes"
+        },
+        {
+          "claim": "Rename to Quibi; licensing model",
+          "url": "https://fortune.com/2018/10/10/quibi-newtv-katzenberg-whitman/",
+          "publisher": "Fortune",
+          "publishedDate": "2018-10-10",
+          "quote": "Episodes will run around 10 minutes."
+        },
+        {
+          "claim": "$750M second round; $1.75B total; valuation not disclosed",
+          "url": "https://techcrunch.com/2020/03/04/quibi-closes-on-750-million-as-its-date-with-destiny-approaches",
+          "publisher": "TechCrunch",
+          "publishedDate": "2020-03-04",
+          "quote": "To date, Quibi has raised $1.75 billion."
+        },
+        {
+          "claim": "Wind-down open letter",
+          "url": "https://www.yahoo.com/news/quibi-reveals-why-failed-somber-222124437.html",
+          "publisher": "Business Insider (via Yahoo News)",
+          "publishedDate": "2020-10-21",
+          "quote": "winding down the business and looking to sell its content and technology assets"
+        },
+        {
+          "claim": "$350M to return; failed sale attempts; 7M/$250M projection",
+          "url": "https://techcrunch.com/2020/10/21/quibi-is-dead",
+          "publisher": "TechCrunch",
+          "publishedDate": "2020-10-21",
+          "quote": "Quibi will have $350 million left to return to shareholders"
+        },
+        {
+          "claim": "Reasons for failure; ~500K subscribers",
+          "url": "https://www.nbcnews.com/business/business-news/look-why-quibi-failed-so-soon-after-launching-n1244312",
+          "publisher": "NBC News",
+          "publishedDate": "2020-10-22",
+          "quote": "product market fit was wrong"
+        },
+        {
+          "claim": "Founders' reasons quoted",
+          "url": "https://www.cbsnews.com/news/quibi-shutting-down",
+          "publisher": "CBS News",
+          "publishedDate": "2020-10-22",
+          "quote": "we suspect it's been a combination of the two"
+        },
+        {
+          "claim": "Launch date, pricing, end of streaming",
+          "url": "https://techcrunch.com/2020/10/23/the-short-strange-life-of-quibi",
+          "publisher": "TechCrunch",
+          "publishedDate": "2020-10-23",
+          "quote": "We anticipate that the service will end streaming on or about December 1, 2020."
+        },
+        {
+          "claim": "Roku deal, terms undisclosed",
+          "url": "https://www.pbs.org/newshour/arts/roku-buys-library-of-the-short-lived-streaming-service-quibi",
+          "publisher": "PBS NewsHour (AP)",
+          "publishedDate": "2021-01-08",
+          "quote": "Financial terms were undisclosed Friday."
+        }
+      ],
+      "unverified": [
+        "Founding month (August 2018) and Los Angeles headquarters (Wikipedia only).",
+        "Roku price under $100M (Wikipedia citing WSJ; not read).",
+        "Founders' open letter read via Business Insider and CBS, not the original (Medium returned 403)."
+      ],
+      "conflicts": [
+        {
+          "field": "totalFunding",
+          "values": [
+            "$1.75B (TechCrunch 2020-03-04, PBS, NBC)",
+            "'nearly $2 billion' (TechCrunch 2020-10-21)"
+          ]
+        },
+        {
+          "field": "2018 round leads",
+          "values": [
+            "'led by strategic partners' Goldman Sachs, JPMorgan, Liberty Global, Madrone (TechCrunch)",
+            "Disney, 21st Century Fox and Warner Bros 'led' (Engadget)"
+          ]
+        },
+        {
+          "field": "active users",
+          "values": [
+            "1.3M (NBC; TechCrunch 2020-10-23)",
+            "1.5M (TechCrunch 2020-10-21)"
+          ]
+        },
+        {
+          "field": "third-party installs",
+          "values": [
+            "2.6M first month (NBC citing Sensor Tower)",
+            "2.9M (TechCrunch citing Sensor Tower)",
+            "9.6M (CBS citing Sensor Tower)"
+          ]
+        }
+      ],
+      "dueDiligence": {
+        "ask": "$1B (verified)",
+        "equityOffered": "Not publicly disclosed",
+        "preMoney": "Not publicly disclosed",
+        "postMoney": "Not publicly disclosed",
+        "capTable": "Investor names verified; stakes not disclosed",
+        "cac": "Not publicly disclosed",
+        "ltv": "Not publicly disclosed",
+        "grossMargin": "Not publicly disclosed",
+        "burnRate": "Not publicly disclosed (about $1B reportedly spent by late 2020; not company-confirmed)",
+        "runway": "Not publicly disclosed",
+        "tam": "Not publicly disclosed (founder cited 2 billion people watching an hour of phone video a day)",
+        "sam": "Not publicly disclosed",
+        "som": "Not publicly disclosed",
+        "retention": "Not publicly disclosed",
+        "risks": [
+          "Analysis: free short video already widely available",
+          "Analysis: crowded paid streaming market",
+          "Analysis: no product to test demand before spending",
+          "Verified (later): patent litigation over its rotating-video technology"
+        ],
+        "exitOptions": [
+          "Verified (later): sale attempts to Apple, Facebook and WarnerMedia failed",
+          "Verified (later): library sold to Roku; cash returned to shareholders"
+        ]
+      },
+      "verifiedOn": "2026-12-17",
+      "sharkTankCheck": {
+        "appeared": "no",
+        "checkedOn": "2026-12-17",
+        "queries": [
+          "Quibi Shark Tank",
+          "\"Quibi\" \"Shark Tank\" Mark Cuban OR Kevin O'Leary investor",
+          "Quibi \"Dragons' Den\" OR \"Lions' Den\" OR \"Die Höhle der Löwen\" pitch"
+        ],
+        "notes": "No pitch on any Shark Tank, Dragons' Den or Die Höhle der Löwen edition found. Indirect links only: a Shark appeared on a 2020 conference panel discussing Quibi (commentary, not investment)."
+      }
     },
     {
-     "date": "2026-05-08",
-     "event": "FY25 filings: consolidated revenue fell 42% to Rs 1,170.9 crore and net loss widened to Rs 662.4 crore. The board approved an IPO proposal.",
-     "sourceUrl": "https://entrackr.com/news-analysis/ola-consumer-begins-ipo-process-despite-revenue-decline-and-surge-in-losses-11812352"
+      "id": "razorpay",
+      "name": "Razorpay",
+      "legalName": "Razorpay Software Limited (reported; formerly Razorpay Software Private Limited). Razorpay Inc. (US) merged into the Indian company in May 2025.",
+      "country": "India",
+      "city": "Bengaluru (started in Jaipur)",
+      "foundedYear": 2014,
+      "founders": [
+        "Harshil Mathur",
+        "Shashank Kumar"
+      ],
+      "sector": "Payments",
+      "roundType": "seed",
+      "roundTitle": "Series A",
+      "roundDate": "2015-10-27",
+      "roundAmountText": "$9 million (INR 58 crore), announced with a $2.5 million seed round",
+      "investors": [
+        "Tiger Global (lead)",
+        "Matrix Partners"
+      ],
+      "problem": "Online payments in India needed several redirects per payment and lacked developer-friendly APIs; incumbents neglected smaller merchants.",
+      "product": "A payment gateway that processes internet payments in real time across credit and debit cards, net banking and digital wallets.",
+      "businessModel": "Per-transaction fees (typical gateway model; 2015 pricing not publicly disclosed).",
+      "tractionAtPitch": "Launched in March 2015 at Y Combinator Demo Day; over 1,800 merchants by October 2015 with a target of 5,000 by year end; team of 15.",
+      "competitionAtPitch": "Paytm (raised $680M from Alibaba) and Citrus Payment Solutions (raised about $25M), named as peers.",
+      "milestones": [
+        {
+          "date": "2016-12",
+          "event": "13,000 merchants, adding about 1,000 a month.",
+          "sourceUrl": "https://inc42.com/startups/interviews/razorpay-fintech-harshil/"
+        },
+        {
+          "date": "2018-01",
+          "event": "$20M Series B co-led by Tiger Global and YC Continuity.",
+          "sourceUrl": "https://globalventuring.com/blog/2019/06/19/razorpay-rakes-in-series-c-cash/"
+        },
+        {
+          "date": "2019-06",
+          "event": "$75M Series C co-led by Ribbit Capital and Sequoia India.",
+          "sourceUrl": "https://globalventuring.com/blog/2019/06/19/razorpay-rakes-in-series-c-cash/"
+        },
+        {
+          "date": "2021-04",
+          "event": "$160M Series E at a $3B valuation (after a $100M Series D in Oct 2020 at just over $1B).",
+          "sourceUrl": "https://techcrunch.com/2021/04/18/razorpay-160-million-raise-valuation-hits-3-billion/"
+        },
+        {
+          "date": "2021-12",
+          "event": "$375M Series F at a $7.5B valuation; over 8M businesses served.",
+          "sourceUrl": "https://techcrunch.com/2021/12/19/indian-fintech-giant-razorpay-valued-at-7-5-billion-in-375-million-funding"
+        },
+        {
+          "date": "2025-05",
+          "event": "Reverse flip completed: the US parent merged into the Indian company.",
+          "sourceUrl": "https://entrackr.com/news/razorpay-completes-reverse-flip-to-india-9317267"
+        },
+        {
+          "date": "2026-11",
+          "event": "In-principle listing approvals from BSE and NSE for an IPO.",
+          "sourceUrl": "https://www.businesstoday.in/latest/corporate/story/razorpay-crosses-rs16-16-lakh-crore-in-payments-in-fy26-572012-2026-12-08"
+        }
+      ],
+      "currentStatus": "Active and preparing an IPO (in-principle BSE/NSE approvals in November 2026). FY26 revenue from operations Rs 4,401 crore with a loss after tax of Rs 392 crore.",
+      "currentStatusAsOf": "2026-12-08",
+      "outcome": "grew",
+      "whyGrewOrFailed": "It went from about 1,800 merchants in October 2015 to 13,000 by December 2016 and over 8 million businesses by 2021, with its valuation rising from just over $1B in 2020 to $7.5B in 2021. FY26 revenue reached Rs 4,401 crore, though it was still loss-making, and it is moving toward a public listing in India.",
+      "goldStandard": {
+        "rating": "Strong Success",
+        "multiplier": 3,
+        "reason": "From a 2015 Series A to a $7.5 billion valuation in 2021 and an IPO in preparation in 2026; still loss-making in FY26."
+      },
+      "sources": [
+        {
+          "claim": "Series A led by Tiger Global with Matrix; seed; angels; team; problem",
+          "url": "https://razorpay.com/blog/series-a-funding-2/",
+          "publisher": "Razorpay",
+          "publishedDate": "2015-10-27",
+          "quote": "Our Series A was led by Tiger Global with participation from Matrix Partners"
+        },
+        {
+          "claim": "YC W15; founded 2014; founder backgrounds",
+          "url": "https://www.ycombinator.com/companies/razorpay",
+          "publisher": "Y Combinator",
+          "publishedDate": null,
+          "quote": "India's only full-stack financial solutions company for businesses."
+        },
+        {
+          "claim": "1,800+ merchants; INR 58 crore; peers Paytm and Citrus; team; Jaipur move",
+          "url": "https://inc42.com/?p=30615",
+          "publisher": "Inc42",
+          "publishedDate": "2015-10-27",
+          "quote": "Since its launch in March this year, it has seen over 1,800 merchants use its platform."
+        },
+        {
+          "claim": "Seed backers incl. GMO Venture Partners; YC $120K",
+          "url": "https://globalventuring.com/blog/2015/10/28/razorpay-cuts-to-9m-series-a/",
+          "publisher": "Global Venturing",
+          "publishedDate": "2015-10-28",
+          "quote": "GMO Venture Partners, Matrix Partners, Y Combinator and a total of 33 angel investors"
+        },
+        {
+          "claim": "Bank-approval challenge; 13,000 merchants in Dec 2016",
+          "url": "https://inc42.com/startups/interviews/razorpay-fintech-harshil/",
+          "publisher": "Inc42",
+          "publishedDate": "2016-12-13",
+          "quote": "all our time was devoted towards procuring the required regulatory approvals from banks"
+        },
+        {
+          "claim": "Series B and C; 2018/2019 valuations",
+          "url": "https://globalventuring.com/blog/2019/06/19/razorpay-rakes-in-series-c-cash/",
+          "publisher": "Global Venturing",
+          "publishedDate": "2019-06-19",
+          "quote": "co-led by Tiger Global and Y Combinator's Continuity Fund"
+        },
+        {
+          "claim": "Series D and E; $3B valuation",
+          "url": "https://techcrunch.com/2021/04/18/razorpay-160-million-raise-valuation-hits-3-billion/",
+          "publisher": "TechCrunch",
+          "publishedDate": "2021-04-18",
+          "quote": "raised $160 million in its Series E financing round"
+        },
+        {
+          "claim": "Series F; $7.5B; $740M+ raised; 8M businesses",
+          "url": "https://techcrunch.com/2021/12/19/indian-fintech-giant-razorpay-valued-at-7-5-billion-in-375-million-funding",
+          "publisher": "TechCrunch",
+          "publishedDate": "2021-12-19",
+          "quote": "has raised $375 million in its Series F financing round"
+        },
+        {
+          "claim": "FY24 and FY25 revenue; gross profit; FY25 loss",
+          "url": "https://entrackr.com/fintrackr/razorpay-revenue-soars-65-in-fy25-gross-profit-crosses-rs-1200-cr-10567344",
+          "publisher": "Entrackr",
+          "publishedDate": "2025-10-16",
+          "quote": "consolidated revenue to Rs 3,783 crore, compared to Rs 2,296 crore in FY24"
+        },
+        {
+          "claim": "FY26 figures; IPO status; payment volume",
+          "url": "https://www.businesstoday.in/latest/corporate/story/razorpay-crosses-rs16-16-lakh-crore-in-payments-in-fy26-572012-2026-12-08",
+          "publisher": "Business Today",
+          "publishedDate": "2026-12-08",
+          "quote": "The company's loss after tax narrowed to ₹392 crore in FY26, compared with ₹1,225 crore in FY25."
+        },
+        {
+          "claim": "Reverse flip",
+          "url": "https://entrackr.com/news/razorpay-completes-reverse-flip-to-india-9317267",
+          "publisher": "Entrackr",
+          "publishedDate": "2025-05-29",
+          "quote": "amalgamation of Razorpay Inc. with Razorpay India"
+        }
+      ],
+      "unverified": [
+        "Current legal name 'Razorpay Software Limited' (search summary only).",
+        "Who led the seed round.",
+        "2015 pricing.",
+        "Series D investors."
+      ],
+      "conflicts": [
+        {
+          "field": "seed backers",
+          "values": [
+            "Matrix Partners and Y Combinator (Razorpay blog)",
+            "GMO Venture Partners, Matrix Partners, Y Combinator (Global Venturing)"
+          ]
+        },
+        {
+          "field": "total raised in 2015",
+          "values": [
+            "$11.5M (Razorpay blog; Inc42 2015)",
+            "$11.6M (Inc42 2016)"
+          ]
+        },
+        {
+          "field": "FY25 loss",
+          "values": [
+            "Rs 1,225 crore loss after tax (Business Today)",
+            "Rs 1,209 crore (Entrackr)"
+          ]
+        }
+      ],
+      "dueDiligence": {
+        "ask": "$9M (verified)",
+        "equityOffered": "Not publicly disclosed",
+        "preMoney": "Not publicly disclosed",
+        "postMoney": "Not publicly disclosed",
+        "capTable": "Founders, Matrix, YC, 33 angels and Tiger Global at the Series A; percentages not disclosed",
+        "cac": "Not publicly disclosed",
+        "ltv": "Not publicly disclosed",
+        "grossMargin": "Not publicly disclosed in 2015; FY25 gross profit Rs 1,277 crore on Rs 3,783 crore revenue (about 34%, ratio is analysis)",
+        "burnRate": "Not publicly disclosed",
+        "runway": "Not publicly disclosed",
+        "tam": "Not publicly disclosed",
+        "sam": "Not publicly disclosed",
+        "som": "Not publicly disclosed",
+        "retention": "Not publicly disclosed",
+        "risks": [
+          "Verified: depends on bank partnerships; the first six months went on bank approvals",
+          "Analysis: payments regulation",
+          "Verified that better-funded peers existed (Paytm, Citrus)",
+          "Analysis: thin per-transaction margins"
+        ],
+        "exitOptions": [
+          "Verified: IPO in preparation (2026)",
+          "Analysis: acquisition by a bank or payments company"
+        ]
+      },
+      "verifiedOn": "2026-12-17",
+      "sharkTankCheck": {
+        "appeared": "no",
+        "checkedOn": "2026-12-17",
+        "queries": [
+          "Razorpay Shark Tank",
+          "\"Razorpay\" \"Shark Tank India\" sponsor OR partner OR \"payment partner\"",
+          "Harshil Mathur Shashank Kumar Dragons' Den OR \"Shark Tank\" pitched appeared"
+        ],
+        "notes": "No pitch on any Shark Tank or Dragons' Den edition found. Indirect link (unverified, snippet only): some Shark Tank India brands use its checkout product, which makes it a vendor, not a participant."
+      }
     },
     {
-     "date": "2026-06-04",
-     "event": "Vanguard funds marked ANI Technologies' fair value down to $70 million, nearly 99% below its $7.3 billion peak valuation.",
-     "sourceUrl": "https://ianslive.in/ola-consumer-valuation-collapses-to-70-million-after-vanguard-markdown--20260604133026"
+      "id": "canva",
+      "name": "Canva",
+      "legalName": "Not publicly disclosed (in fetched sources)",
+      "country": "Australia",
+      "city": "Sydney",
+      "foundedYear": null,
+      "founders": [
+        "Melanie Perkins",
+        "Cliff Obrecht",
+        "Cameron Adams"
+      ],
+      "sector": "Design software",
+      "roundType": "seed",
+      "roundTitle": "Seed round",
+      "roundDate": "2013-03-19",
+      "roundAmountText": "$3 million (reported as US$3M by one source; see conflicts)",
+      "investors": [
+        "Matrix Partners",
+        "InterWest Partners",
+        "500 Startups",
+        "Blackbird Ventures",
+        "Square Peg / Paul Bassat",
+        "Bill Tai",
+        "Lars Rasmussen",
+        "Ken Goldman",
+        "Commercialisation Australia"
+      ],
+      "problem": "Turning an idea into a design had 'a huge number of friction points'; desktop design software was seen as ripe for disruption.",
+      "product": "A pre-launch, simple-to-use online collaborative design platform built on HTML5 for the web and iPad.",
+      "businessModel": "Not disclosed at the round. At the August 2013 launch: free to use, with paid images at about $1 per licence.",
+      "tractionAtPitch": "Pre-launch, no users. The founders' previous business, Fusion Books (online school yearbooks, launched 2007), was used by more than 10% of Australian high schools. Team of nine in Sydney.",
+      "competitionAtPitch": "No competitor named in sources dated on or before the round; Photoshop and InDesign were named at the August 2013 launch.",
+      "milestones": [
+        {
+          "date": "2013-08-26",
+          "event": "Public launch; free to use.",
+          "sourceUrl": "https://techcrunch.com/2013/08/26/backed-by-3-million-in-funding-canva-launches-a-graphic-design-platform-anyone-can-use"
+        },
+        {
+          "date": "2014-07",
+          "event": "600,000 users; $3.6M round led by Founders Fund and Shasta Ventures.",
+          "sourceUrl": "https://www.avcj.com/avcj/news/51039/founders-fund-shasta-ventures-back-australias-canva"
+        },
+        {
+          "date": "2015-05",
+          "event": "2.3M users; $6M raised; launched a product for businesses.",
+          "sourceUrl": "https://techcrunch.com/2015/05/04/design-platform-canva-raises-6-million-expands-to-businesses-with-canva-for-work"
+        },
+        {
+          "date": "2018-01",
+          "event": "$40M at a $1B valuation; 10M users and 294,000 paying customers; profitable in 2017.",
+          "sourceUrl": "https://techcrunch.com/2018/01/08/new-sequoia-china-investment-values-australian-design-company-canva-at-1-billion/"
+        },
+        {
+          "date": "2025-08",
+          "event": "Employee share sale at a $42B valuation; $3.3B annualised revenue.",
+          "sourceUrl": "https://fortune.com/2025/08/22/canva-billionaire-founders-minting-overnight-millionaires-employee-share-sale/"
+        },
+        {
+          "date": "2026-02",
+          "event": "$4B annual recurring revenue; 31M+ paid users.",
+          "sourceUrl": "https://techcrunch.com/2026/02/18/canva-gets-to-4b-in-revenue-as-llm-referral-traffic-rises/"
+        },
+        {
+          "date": "2026-09",
+          "event": "US fund managers marked the valuation down to between US$34.9B and US$39.3B; growth forecast cut.",
+          "sourceUrl": "https://www.forbes.com.au/news/innovation/canva-valuation-marked-down-by-us-titans-t-rowe-price-and-franklin-templeton/"
+        }
+      ],
+      "currentStatus": "Private and not listed; management calls it IPO-ready but expects a listing no earlier than 2027. Valuation marked down from its 2025 peak.",
+      "currentStatusAsOf": "2026-12-08",
+      "outcome": "grew",
+      "whyGrewOrFailed": "A free-to-start web design tool for non-designers, it grew from 600,000 users in 2014 to 10 million users and profitability in 2017, then to about $4B in annual recurring revenue and 31M+ paid users by early 2026. In 2026 slower growth led to valuation markdowns from the $42B peak.",
+      "goldStandard": {
+        "rating": "Strong Success",
+        "multiplier": 3,
+        "reason": "Profitable by 2017 and valued at up to $42 billion in 2025, from a $3 million seed round; 2026 markdowns lowered but did not erase the gain."
+      },
+      "sources": [
+        {
+          "claim": "$3M seed; investors; founders; Fusion Books 10% of market; team of nine",
+          "url": "https://techcrunch.com/2013/03/19/canva-raises-3-million-to-make-design-accessible-to-everyone/",
+          "publisher": "TechCrunch",
+          "publishedDate": "2013-03-19",
+          "quote": "it raised $3 million in seed funding"
+        },
+        {
+          "claim": "Australian investors; Commercialisation Australia; product; Google designer co-founder",
+          "url": "https://delimiter.com.au/2013/03/20/pre-launch-web-startup-canva-raises-3m/",
+          "publisher": "Delimiter",
+          "publishedDate": "2013-03-20",
+          "quote": "Commercialisation Australia contributed through its Early Stage Commercialisation program."
+        },
+        {
+          "claim": "Blackbird's first investment of $250,000",
+          "url": "https://business.gov.au/Grants-and-Programs/Early-Stage-Venture-Capital-Limited-Partnerships/Customer-stories/Blackbird-Ventures",
+          "publisher": "business.gov.au",
+          "publishedDate": null,
+          "quote": "This first investment of $250,000 has since grown to more than $650 million."
+        },
+        {
+          "claim": "Fusion Books used by 10%+ of Australian high schools; team size",
+          "url": "https://www.smartcompany.com.au/growth/how-to-raise-3-million-while-kitesurfing-in-hawaii-sydney-start-up-canva-s-exotic-capital-boost/",
+          "publisher": "SmartCompany",
+          "publishedDate": "2013-03-19",
+          "quote": "more than 10% of Australian high schools"
+        },
+        {
+          "claim": "Seed reported in US dollars",
+          "url": "https://thebridge.jp/2013/04/aussie-startup-canva-raises-usd-3m-seed-round-to-build-collaborative-design-platform",
+          "publisher": "The BRIDGE",
+          "publishedDate": "2013-04-11",
+          "quote": "300万米ドル"
+        },
+        {
+          "claim": "Launch; free; paid images; Photoshop and InDesign comparison",
+          "url": "https://techcrunch.com/2013/08/26/backed-by-3-million-in-funding-canva-launches-a-graphic-design-platform-anyone-can-use",
+          "publisher": "TechCrunch",
+          "publishedDate": "2013-08-26",
+          "quote": "Canva is completely free to use."
+        },
+        {
+          "claim": "2014 round; 600,000 users",
+          "url": "https://www.avcj.com/avcj/news/51039/founders-fund-shasta-ventures-back-australias-canva",
+          "publisher": "AVCJ",
+          "publishedDate": "2014-07-24",
+          "quote": "Existing investors Matrix Partners, Blackbird Ventures, and Square Peg Capital also participated."
+        },
+        {
+          "claim": "2015 round; 2.3M users",
+          "url": "https://techcrunch.com/2015/05/04/design-platform-canva-raises-6-million-expands-to-businesses-with-canva-for-work",
+          "publisher": "TechCrunch",
+          "publishedDate": "2015-05-04",
+          "quote": "2.3 million users"
+        },
+        {
+          "claim": "$40M at $1B; profitable 2017; 10M users",
+          "url": "https://techcrunch.com/2018/01/08/new-sequoia-china-investment-values-australian-design-company-canva-at-1-billion/",
+          "publisher": "TechCrunch",
+          "publishedDate": "2018-01-08",
+          "quote": "notched 294,000 paying customers"
+        },
+        {
+          "claim": "$42B share sale; $3.3B annualised revenue",
+          "url": "https://fortune.com/2025/08/22/canva-billionaire-founders-minting-overnight-millionaires-employee-share-sale/",
+          "publisher": "Fortune",
+          "publishedDate": "2025-08-22",
+          "quote": "$3.3 billion in annualized revenue"
+        },
+        {
+          "claim": "$4B ARR; 31M+ paid users",
+          "url": "https://techcrunch.com/2026/02/18/canva-gets-to-4b-in-revenue-as-llm-referral-traffic-rises/",
+          "publisher": "TechCrunch",
+          "publishedDate": "2026-02-18",
+          "quote": "over 31 million paid users"
+        },
+        {
+          "claim": "2026 valuation markdowns; growth forecast cut",
+          "url": "https://www.forbes.com.au/news/innovation/canva-valuation-marked-down-by-us-titans-t-rowe-price-and-franklin-templeton/",
+          "publisher": "Forbes Australia",
+          "publishedDate": "2026-09-18",
+          "quote": "from US$42 billion to US$34.9 billion"
+        },
+        {
+          "claim": "Current status: IPO-ready, no firm timeline",
+          "url": "https://fortune.com/2026/12/08/canva-jumped-the-gun-ai-cora-relaunch/",
+          "publisher": "Fortune",
+          "publishedDate": "2026-12-08",
+          "quote": "fully IPO ready"
+        },
+        {
+          "claim": "IPO not before 2027",
+          "url": "https://startupdaily.net/topic/business/patient-capital-canva-delays-ipo-to-2027-amid-ai-pivot/",
+          "publisher": "Startup Daily",
+          "publishedDate": "2026-04-17",
+          "quote": "Investors in Canva will have to wait until at least 2027"
+        }
+      ],
+      "unverified": [
+        "Founding year and Perth origin (company newsroom returned 403).",
+        "Lead investor of the seed round.",
+        "Total funding to date.",
+        "Whether a '$2M revenue' figure in the founder's published pitch deck refers to the yearbook business, and for which year."
+      ],
+      "conflicts": [
+        {
+          "field": "seed currency",
+          "values": [
+            "'$3 million' (TechCrunch, Delimiter, SmartCompany)",
+            "US$3M (The BRIDGE)"
+          ]
+        },
+        {
+          "field": "seed investors",
+          "values": [
+            "Blackbird listed by Delimiter, The BRIDGE and business.gov.au",
+            "Blackbird not named by TechCrunch"
+          ]
+        },
+        {
+          "field": "2026 valuation",
+          "values": [
+            "US$38.2B (T. Rowe Price)",
+            "US$39.3B (Franklin Templeton)",
+            "US$34.9B (Blackbird)",
+            "$27.5B (MSCI broker quotes, Fortune Dec 2026)"
+          ]
+        },
+        {
+          "field": "2025 revenue",
+          "values": [
+            "$3.3B annualised (Aug 2025, Fortune)",
+            "$4B ARR (end of 2025, TechCrunch)"
+          ]
+        }
+      ],
+      "dueDiligence": {
+        "ask": "$3M (verified)",
+        "equityOffered": "Not publicly disclosed",
+        "preMoney": "Not publicly disclosed",
+        "postMoney": "Not publicly disclosed",
+        "capTable": "Investor list verified; percentages not disclosed",
+        "cac": "Not publicly disclosed",
+        "ltv": "Not publicly disclosed",
+        "grossMargin": "Not publicly disclosed",
+        "burnRate": "Not publicly disclosed",
+        "runway": "Not publicly disclosed",
+        "tam": "Not publicly disclosed",
+        "sam": "Not publicly disclosed",
+        "som": "Not publicly disclosed",
+        "retention": "Not publicly disclosed",
+        "risks": [
+          "Analysis: pre-launch, no users",
+          "Analysis: incumbent desktop design tools",
+          "Analysis: founders' prior business was a niche market",
+          "Analysis: technical bet on browser-based design"
+        ],
+        "exitOptions": [
+          "Analysis: acquisition by a design or software incumbent",
+          "Analysis: IPO (now discussed for 2027 or later)"
+        ]
+      },
+      "verifiedOn": "2026-12-17",
+      "sharkTankCheck": {
+        "appeared": "no",
+        "checkedOn": "2026-12-17",
+        "queries": [
+          "Canva \"Shark Tank\" Melanie Perkins pitched",
+          "\"Fusion Books\" OR \"Fusion Yearbooks\" \"Shark Tank\" OR \"Dragons' Den\" Perkins",
+          "Canva \"Shark Tank Australia\""
+        ],
+        "notes": "No appearance by the company, its predecessor or its founders on any Shark Tank or Dragons' Den edition found; early funding came from VCs and angels."
+      }
     }
-   ],
-   "currentStatus": "Ola Consumer (ANI Technologies) is still operating but struggling. FY25 consolidated revenue was Rs 1,170.9 crore, down 42% from Rs 2,011.9 crore in FY24. FY25 net loss was Rs 662.4 crore, against Rs 328.7 crore in FY24. The board has approved an IPO proposal, but no listing had been reported by the sources checked. In June 2026 Vanguard marked the company's value down to $70 million, from a $7.3 billion peak, citing competition from Rapido. A Moody's downgrade was also reported.",
-   "currentStatusAsOf": "2026-06",
-   "outcome": "mixed",
-   "whyGrewOrFailed": "Why it grew: it entered early with an asset-light aggregator model in a market with little organised cab supply, and raised large venture rounds quickly (Tiger Global in 2012, later SoftBank). By early 2015 it was reported to be the market leader, ahead of TaxiForSure, Meru and Uber. Why it declined: by 2025-26 revenue had fallen sharply and losses had doubled. Reports blame intense competition, especially from Rapido. Its valuation fell from a $7.3 billion peak to $70 million in Vanguard's books.",
-   "goldStandard": {
-    "rating": "Strong Success",
-    "multiplier": 3,
-    "reason": "For a 2011 angel, Ola became one of India's biggest consumer startups. Business Standard (Nov 2014) reported that Anupam Mittal's roughly 2% stake, bought for Rs 50-60 lakh, was worth Rs 22-25 crore within three years. The company later reached a reported $7.3 billion peak valuation (IANS, 2026). The rating has a caveat: by June 2026 Vanguard valued ANI Technologies at only $70 million, and the company is loss-making with a falling top line. Angels who held on without selling in a secondary have seen most of that paper gain disappear. No exit by the 2011 angels was confirmed in the sources checked."
-   },
-   "sources": [
-    {
-     "claim": "First angel round from Anupam Mittal and Rehan Yar Khan; founded December 2010; aggregator model",
-     "url": "https://yourstory.com/2011/04/car-rental-portal-olacabs-com-receives-first-round-of-angel-funding-from-anupam-mittal-a-rehan-yar-khan",
-     "publisher": "YourStory",
-     "publishedDate": "2011-04-21",
-     "quote": "Olacabs.com collaborates with private taxi owners and brings them onto an online platform for efficient distribution."
-    },
-    {
-     "claim": "Round of about Rs 1 crore in April 2011; Mittal held about 2%",
-     "url": "https://www.business-standard.com/article/companies/anupam-mittal-the-fund-man-behind-ola-shaadi-many-more-114112600287_1.html",
-     "publisher": "Business Standard",
-     "publishedDate": "2014-11-27",
-     "quote": "Ola Cabs had raised approximately Rs 1 crore from Anupam Mittal and Rehan Yar Khan"
-    },
-    {
-     "claim": "Value of Mittal's stake",
-     "url": "https://www.business-standard.com/article/companies/anupam-mittal-the-fund-man-behind-ola-shaadi-many-more-114112600287_1.html",
-     "publisher": "Business Standard",
-     "publishedDate": "2014-11-27",
-     "quote": "Mittal's stake in Ola, acquired for Rs 50-60 lakh, has risen in value to Rs 22-25 crore in three years."
-    },
-    {
-     "claim": "Traction in 2011 and estimated round size",
-     "url": "https://www.siliconindia.com/shownews/angel-investors-invests-in-olacabs-nid-82449-cid-100.html",
-     "publisher": "SiliconIndia",
-     "publishedDate": "2011 (no exact date on page)",
-     "quote": "Olacabs.com has 100 cars and they are planning to increase the number to 1000 in the next two years."
-    },
-    {
-     "claim": "Olatrip origin",
-     "url": "https://en.wikipedia.org/wiki/OlaCabs",
-     "publisher": "Wikipedia (secondary)",
-     "publishedDate": "accessed 2026-12",
-     "quote": "Bhavish Aggarwal established Olatrip.com, a trip planning company operating in the Delhi region."
-    },
-    {
-     "claim": "Started as a tour/travel operator and pivoted to cabs",
-     "url": "https://yourstory.com/2019/10/turning-point-ola-unicorn-bhavish-aggarwal-ankit-bhati",
-     "publisher": "YourStory",
-     "publishedDate": "2019-10",
-     "quote": "Ola Trips quickly pivoted into a ride-hailing service when the duo realised that that was the real market."
-    },
-    {
-     "claim": "Series A from Tiger Global",
-     "url": "https://cwv.yourstory.com/2012/04/car-rental-startup-olacabs-secures-inr-40-crores-funding-from-tigerglobal",
-     "publisher": "YourStory",
-     "publishedDate": "2012-04-10",
-     "quote": "secured Series A funding of INR 40 crores from venture capital firm Tiger Global"
-    },
-    {
-     "claim": "Competition with Meru",
-     "url": "https://www.business-standard.com/article/companies/taxi-dreams-a-tale-of-two-friends-116042600343_1.html",
-     "publisher": "Business Standard",
-     "publishedDate": "2016-04-27",
-     "quote": "Ola's model looked similar to the very successful Meru, which, at the time, was an expensive option"
-    },
-    {
-     "claim": "FY25 financials and IPO approval",
-     "url": "https://entrackr.com/news-analysis/ola-consumer-begins-ipo-process-despite-revenue-decline-and-surge-in-losses-11812352",
-     "publisher": "Entrackr",
-     "publishedDate": "2026-05-08",
-     "quote": "its board has approved the IPO proposal and commenced necessary steps toward the proposed listing"
-    },
-    {
-     "claim": "Vanguard markdown to $70 million",
-     "url": "https://ianslive.in/ola-consumer-valuation-collapses-to-70-million-after-vanguard-markdown--20260604133026",
-     "publisher": "IANS",
-     "publishedDate": "2026-06-04",
-     "quote": "nearly 99 per cent from a peak valuation of $7.3 billion"
-    }
-   ],
-   "unverified": [
-    "The '₹1 crore' figure is approximate. Business Standard (2014) says 'approximately Rs 1 crore'. SiliconIndia in 2011 said the amount was undisclosed and estimated it at Rs 40 lakh to Rs 1 crore.",
-    "Contradictory report: YourStory (April 2012) says the founders 'raised angel funding of 2 crores in May 2011' from investors including Kunal Bahl and Rohit Bansal of Snapdeal. This conflicts with the April 2011 reports naming Mittal and Khan, and was not resolved. It may be a second angel tranche or an error.",
-    "Zishaan Hayath appears in a Quartz headline as an Ola angel, but the fetched page did not confirm his participation or amount in the 2011 round.",
-    "Total equity sold and valuation in the 2011 angel round were not found. Only Mittal's roughly 2% stake is reported.",
-    "No 2011-era source checked here names Easy Cabs or TaxiForSure as competitors at the time of the angel pitch. TaxiForSure was founded in 2011 and became a rival later.",
-    "The exact dollar size of the Tiger Global Series A was not confirmed. YourStory reports INR 40 crore.",
-    "Whether the 2011 angels have exited, fully or partly, was not confirmed.",
-    "No completed IPO or DRHP filing date was confirmed as of the latest sources (June 2026)."
-   ]
-  },
-  {
-   "id": "urban-company",
-   "name": "Urban Company (formerly UrbanClap)",
-   "legalName": "Urban Company Ltd (formerly UrbanClap Technologies India Pvt Ltd; the former name was not verified from a filing)",
-   "city": "Gurgaon (Gurugram)",
-   "foundedYear": 2014,
-   "founders": [
-    "Abhiraj Singh Bhal",
-    "Varun Khaitan",
-    "Raghav Chandra"
-   ],
-   "sector": "Home services marketplace",
-   "roundType": "seed",
-   "roundDate": "April 2015",
-   "roundAmountText": "Rs 10 crore (total seed round). Kunal Bahl and Rohit Bansal's share is reported as INR 57 lakh.",
-   "roundAmountINR": 100000000,
-   "equity": {
-    "value": null,
-    "note": "Equity sold in the seed round was not found. The 195x exit multiple reported in 2024 relates only to Bahl and Bansal's INR 57 lakh."
-   },
-   "investors": [
-    "SAIF Partners",
-    "Accel Partners",
-    "Kunal Bahl (Snapdeal co-founder)",
-    "Rohit Bansal (Snapdeal co-founder)"
-   ],
-   "problem": "Finding trusted local service professionals (plumbers, electricians, beauticians, photographers, tutors) was informal and unreliable. Existing options were mostly listings directories such as JustDial and Sulekha.",
-   "product": "A mobile-first services marketplace, Android app at launch, connecting customers with vetted professionals for plumbing, electrical work, wedding photography, yoga instruction, interior design and more.",
-   "businessModel": "Charges service professionals for business generated through the platform: a commission or take on jobs. YourStory 2015: 'The business model is to charge professionals for the business UrbanClap would generate for them.'",
-   "tractionAtPitch": "About six months after launch: 1,000+ engaged service providers, more than 10,000 customers a month, and over Rs 5 crore of business value connected (company claims, YourStory, April 2015). Not yet focused on revenue. Delhi-NCR only at the time.",
-   "competitionAtPitch": "YourStory (April 2015) named direct competitors Doormint, TimeSaverz, Mr. Right, Taskbob and Zepper, and indirect ones JustDial, Sulekha, YellowPages, Near.in and others. Housejoy and Zimmber were not named in the sources checked.",
-   "milestones": [
-    {
-     "date": "2014-10",
-     "event": "UrbanClap founded in Gurgaon.",
-     "sourceUrl": "https://www.business-standard.com/article/pti-stories/snapdeal-founders-invest-in-urbanclap-115041600974_1.html"
-    },
-    {
-     "date": "2015-04-16",
-     "event": "Rs 10 crore seed round from SAIF Partners, Accel Partners, Kunal Bahl and Rohit Bansal.",
-     "sourceUrl": "https://www.business-standard.com/article/pti-stories/snapdeal-founders-invest-in-urbanclap-115041600974_1.html"
-    },
-    {
-     "date": "2015-06-29",
-     "event": "$10 million Series A from SAIF Partners and Accel Partners.",
-     "sourceUrl": "https://techcrunch.com/2015/06/29/urbanclap-seriesa"
-    },
-    {
-     "date": "2020-01-30",
-     "event": "UrbanClap rebranded as Urban Company.",
-     "sourceUrl": "https://www.business-standard.com/article/pti-stories/urbanclap-rebrands-itself-as-urban-company-120013000832_1.html"
-    },
-    {
-     "date": "2024-07-18",
-     "event": "Kunal Bahl and Rohit Bansal sold their stake in a secondary to Dharana Capital for INR 111 crore, 195x their INR 57 lakh 2015 investment (per ET via Inc42).",
-     "sourceUrl": "https://inc42.com/buzz/snapdeal-cofounders-kunal-bahl-rohit-bansal-exit-urban-company-with-nearly-200x-returns"
-    },
-    {
-     "date": "2024-07-24",
-     "event": "FY24: loss before tax narrowed to INR 93 crore and net revenue rose 30% to INR 827 crore (per ET; Inc42 notes it did not independently verify).",
-     "sourceUrl": "https://inc42.com/?p=469547"
-    },
-    {
-     "date": "2025-06",
-     "event": "FY25: first full-year consolidated net profit of about Rs 240 crore, helped by a roughly Rs 211 crore deferred tax credit. Revenue about Rs 1,144 crore, up 38%.",
-     "sourceUrl": "https://www.business-standard.com/markets/news/urban-company-ipo-makes-solid-debut-shares-list-at-58-percent-premium-nse-bse-125091700235_1.html"
-    },
-    {
-     "date": "2025-09-17",
-     "event": "Listed on NSE and BSE. Issue price Rs 103, listing at Rs 162.25 on NSE and Rs 161 on BSE. Rs 1,900 crore IPO, subscribed 103.63 times.",
-     "sourceUrl": "https://www.business-standard.com/markets/news/urban-company-ipo-makes-solid-debut-shares-list-at-58-percent-premium-nse-bse-125091700235_1.html"
-    },
-    {
-     "date": "2026-05-08",
-     "event": "Q4 FY26 loss of Rs 161 crore on revenue of Rs 426 crore (up 43%). Shares closed at Rs 139.55, market cap Rs 21,521 crore.",
-     "sourceUrl": "https://www.businesstoday.in/markets/stocks/story/urban-company-shares-slip-5-as-q4-loss-widens-530557-2026-05-08"
-    },
-    {
-     "date": "2026-07-31",
-     "event": "Q1 FY27: total income Rs 566.17 crore (up 42.1%), net loss Rs 92.12 crore.",
-     "sourceUrl": "https://www.angelone.in/news/stocks/urban-company-share-price-gains-over-13-after-q1-fy27-earnings-results-total-income-up-42-1-yoy"
-    }
-   ],
-   "currentStatus": "Listed on NSE and BSE since 17 September 2025 (ticker URBANCO). Revenue is growing about 40% a year, but the company returned to quarterly losses in FY26-FY27, which reports link to investment in its InstaHelp segment. Shares traded around Rs 140-147 in mid-2026, above the Rs 103 issue price but below the Rs 162 listing price. Market cap was Rs 21,521 crore on 8 May 2026.",
-   "currentStatusAsOf": "2026-08",
-   "outcome": "grew",
-   "whyGrewOrFailed": "It used a managed marketplace that vets and standardises service professionals instead of only listing them like JustDial, and backed this with heavy early venture funding: SAIF and Accel seed plus a $10 million Series A within three months. It expanded into categories and cities and later abroad (UAE, Singapore, Australia by 2020). It reached first full-year profit in FY25, partly through a deferred tax credit, and listed in 2025 at a strong premium.",
-   "goldStandard": {
-    "rating": "Strong Success",
-    "multiplier": 3,
-    "reason": "Seed investors saw a successful IPO. Urban Company listed on 17 September 2025 at Rs 162.25 on NSE, 58% above the Rs 103 issue price, after a 103x oversubscribed Rs 1,900 crore IPO (Business Standard). Its market cap was Rs 21,521 crore in May 2026 (Business Today). Kunal Bahl and Rohit Bansal exited before the IPO, in July 2024, with INR 111 crore, 195x their INR 57 lakh 2015 investment (Inc42 citing ET). This is the clearest example of a strong outcome for an early investor in this set."
-   },
-   "sources": [
-    {
-     "claim": "Rs 10 crore seed in April 2015 from SAIF, Accel, Bahl and Bansal; founded October 2014",
-     "url": "https://www.business-standard.com/article/pti-stories/snapdeal-founders-invest-in-urbanclap-115041600974_1.html",
-     "publisher": "Business Standard (PTI)",
-     "publishedDate": "2015-04-16",
-     "quote": "UrbanClap raised Rs 10 crore in seed funding from SAIF Partners, Accel Partners and Snapdeal founders Rohit Bansal and Kunal Bahl (paraphrase from fetched summary; not verbatim)"
-    },
-    {
-     "claim": "Business model, traction and competition at seed",
-     "url": "https://yourstory.com/2015/04/urbanclap/",
-     "publisher": "YourStory",
-     "publishedDate": "2015-04",
-     "quote": "The business model is to charge professionals for the business UrbanClap would generate for them."
-    },
-    {
-     "claim": "Bahl and Bansal invested INR 57 lakh in 2015; exited for INR 111 crore",
-     "url": "https://inc42.com/buzz/snapdeal-cofounders-kunal-bahl-rohit-bansal-exit-urban-company-with-nearly-200x-returns",
-     "publisher": "Inc42 (citing Economic Times)",
-     "publishedDate": "2024-07-18",
-     "quote": "the duo exited the hyperlocal services startup with INR 111 Cr, 195X of their INR 57 Lakh investment in 2015"
-    },
-    {
-     "claim": "Series A of $10 million",
-     "url": "https://techcrunch.com/2015/06/29/urbanclap-seriesa",
-     "publisher": "TechCrunch",
-     "publishedDate": "2015-06-29",
-     "quote": "Local Services Marketplace UrbanClap Gets $10M Series A To Expand Throughout India (headline)"
-    },
-    {
-     "claim": "Rebrand to Urban Company",
-     "url": "https://www.business-standard.com/article/pti-stories/urbanclap-rebrands-itself-as-urban-company-120013000832_1.html",
-     "publisher": "Business Standard (PTI)",
-     "publishedDate": "2020-01-30",
-     "quote": "The new umbrella brand captures our ambition to be a horizontal gig marketplace with a global footprint."
-    },
-    {
-     "claim": "FY24 loss before tax and revenue",
-     "url": "https://inc42.com/?p=469547",
-     "publisher": "Inc42 (citing ET)",
-     "publishedDate": "2024-07-24",
-     "quote": "loss before tax of INR 93 Cr"
-    },
-    {
-     "claim": "IPO listing and FY25 financials",
-     "url": "https://www.business-standard.com/markets/news/urban-company-ipo-makes-solid-debut-shares-list-at-58-percent-premium-nse-bse-125091700235_1.html",
-     "publisher": "Business Standard",
-     "publishedDate": "2025-09-17",
-     "quote": "the IPO issue price of ₹103 per share"
-    },
-    {
-     "claim": "IPO size and market cap on listing day",
-     "url": "https://entrackr.com/news/urban-company-lists-at-58-premium-in-stock-market-debut-10472107",
-     "publisher": "Entrackr",
-     "publishedDate": "2025-09-17",
-     "quote": "the total market capitalization of Rs 24,169.1 crore (around $2.7 billion)"
-    },
-    {
-     "claim": "Q4 FY26 loss and market cap",
-     "url": "https://www.businesstoday.in/markets/stocks/story/urban-company-shares-slip-5-as-q4-loss-widens-530557-2026-05-08",
-     "publisher": "Business Today",
-     "publishedDate": "2026-05-08",
-     "quote": "Market cap of the firm stood at Rs 21,521 crore."
-    },
-    {
-     "claim": "Q1 FY27 results",
-     "url": "https://www.angelone.in/news/stocks/urban-company-share-price-gains-over-13-after-q1-fy27-earnings-results-total-income-up-42-1-yoy",
-     "publisher": "Angel One",
-     "publishedDate": "2026-08-03",
-     "quote": "Net loss of ₹92.12 crore in Q1 FY27 (paraphrase from fetched summary; not verbatim)"
-    }
-   ],
-   "unverified": [
-    "A '₹57 lakh seed' figure is often quoted, but it is only part of the round. INR 57 lakh is what Kunal Bahl and Rohit Bansal reportedly put in. The full seed round was Rs 10 crore, led by SAIF Partners and Accel Partners (Business Standard/PTI, 16 April 2015).",
-    "No source found for a '2014, Rs 25 lakh' round. The company was founded in October 2014, and the first reported external round was April 2015.",
-    "'Profitable FY24' is wrong. FY24 had a loss before tax of about INR 93 crore. The first full-year profit was FY25 (about Rs 240 crore), and roughly Rs 211 crore of that was a deferred tax credit.",
-    "The market cap at the exact listing price was not reported. Entrackr gives Rs 24,169.1 crore at Rs 168.3 intraday on listing day.",
-    "Housejoy and Zimmber were not named as competitors in the April 2015 seed-time sources checked. Timesaverz was.",
-    "Equity sold in the seed round and seed-round valuation were not found.",
-    "The quotes from the Business Standard 2015 seed article and the Angel One Q1 FY27 article are paraphrases from the fetch tool, not exact text."
-   ]
-  },
-  {
-   "id": "dazo",
-   "name": "Dazo (formerly TapCibo)",
-   "legalName": "Tapcibo Online Solutions (per CB Insights; exact corporate suffix not verified)",
-   "city": "Bengaluru",
-   "foundedYear": 2014,
-   "founders": [
-    "Shashaank Shekhar Singhal",
-    "Monica Rastogi"
-   ],
-   "sector": "Food tech / food delivery",
-   "roundType": "angel",
-   "roundDate": "April 2015",
-   "roundAmountText": "undisclosed amount",
-   "roundAmountINR": null,
-   "equity": {
-    "value": null,
-    "note": "Not reported."
-   },
-   "investors": [
-    "Rajan Anandan (Google India)",
-    "Amit Agarwal (Amazon India)",
-    "Sumit Jain (CommonFloor)",
-    "Aprameya Radhakrishna (TaxiForSure)",
-    "Alok Goel (ex-FreeCharge)",
-    "Vinay Goel (Google)",
-    "Gaurav Munjal (Flatchat)",
-    "Ashish Dev Kapur (listed by CB Insights)"
-   ],
-   "problem": "Ordering food was inconvenient for Bengaluru office workers: too many choices and inconsistent delivery times from existing services.",
-   "product": "A mobile-only, curated food ordering app. About 20 partner restaurants each offered just two dishes for lunch, afternoon snacks and dinner, with Dazo handling last-mile delivery. It began as an online, internet-based kitchen and pivoted to aggregating select restaurants.",
-   "businessModel": "Restaurants received a percentage of the order value, and Dazo kept the remainder for curation and delivery. Most meals cost about $1.50-$1.90. Founders also pitched it as an analytics company sharing customer feedback with partners.",
-   "tractionAtPitch": "About 250 meals a day, more than 2,000 customers in Bengaluru, and 75% of orders from repeat users who ordered about two meals a week (TechCrunch, May 2015).",
-   "competitionAtPitch": "FoodPanda, Just Eat and Zomato (TechCrunch, May 2015). Later coverage also names TinyOwl and Swiggy, which had 'considerably deeper pockets'. Holachef was not named in the sources checked.",
-   "milestones": [
-    {
-     "date": "2014-10",
-     "event": "Founded as TapCibo by Shashaank Shekhar Singhal and Monica Rastogi.",
-     "sourceUrl": "https://techcrunch.com/2015/05/14/dazo"
-    },
-    {
-     "date": "2015-04",
-     "event": "Raised an undisclosed angel round from Rajan Anandan and other tech executives.",
-     "sourceUrl": "https://business-standard.com/article/companies/bengaluru-based-food-tech-startup-dazo-shuts-down-due-to-lack-of-funding-115100700721_1.html"
-    },
-    {
-     "date": "2015-05-14",
-     "event": "TechCrunch profile: about 250 meals a day and 2,000+ customers; plans to launch in seven more cities.",
-     "sourceUrl": "https://techcrunch.com/2015/05/14/dazo"
-    },
-    {
-     "date": "2015-10-07",
-     "event": "Announced it was winding up operations, less than a year after launch.",
-     "sourceUrl": "https://inc42.com/flash-feed/dazo-to-shutdown-operations"
-    }
-   ],
-   "currentStatus": "Shut down in October 2015. The founders said the team would work on a new product.",
-   "currentStatusAsOf": "2015-10",
-   "outcome": "failed",
-   "whyGrewOrFailed": "The CEO told Business Standard it was 'short on capital' while trying to expand to more cities, and said early food-tech players were 'forced to invest on building logistics'. Coverage also points to well-funded competitors (Swiggy, TinyOwl, FoodPanda) with 'more cash to burn', in a capital-intensive, discount-driven market during the 2015 food-tech funding slowdown.",
-   "goldStandard": {
-    "rating": "Failure",
-    "multiplier": 0,
-    "reason": "Dazo shut down in October 2015, about six months after its angel round and less than a year after launch (Business Standard, Inc42, OfficeChai, 7 October 2015). No acquisition or asset sale was reported, so angels most likely got no return."
-   },
-   "sources": [
-    {
-     "claim": "Founders, founding date and traction",
-     "url": "https://techcrunch.com/2015/05/14/dazo",
-     "publisher": "TechCrunch",
-     "publishedDate": "2015-05-14",
-     "quote": "Dazo was founded in October 2014 by Shashaank Shekhar Singhal and Monica Rastogi"
-    },
-    {
-     "claim": "Undisclosed funding in April; shutdown for lack of capital",
-     "url": "https://business-standard.com/article/companies/bengaluru-based-food-tech-startup-dazo-shuts-down-due-to-lack-of-funding-115100700721_1.html",
-     "publisher": "Business Standard",
-     "publishedDate": "2015-10-08",
-     "quote": "We were scaling up and were looking to get into more cities, but were short on capital."
-    },
-    {
-     "claim": "Pivot from internet kitchen to curated aggregator",
-     "url": "https://business-standard.com/article/companies/bengaluru-based-food-tech-startup-dazo-shuts-down-due-to-lack-of-funding-115100700721_1.html",
-     "publisher": "Business Standard",
-     "publishedDate": "2015-10-08",
-     "quote": "started as an online restaurant or internet-based kitchen and pivoted to an aggregator of select restaurants"
-    },
-    {
-     "claim": "Shutdown and investors",
-     "url": "https://inc42.com/flash-feed/dazo-to-shutdown-operations",
-     "publisher": "Inc42",
-     "publishedDate": "2015-10-07",
-     "quote": "As a team we've decided to move over this business and we'll be working on a new product."
-    },
-    {
-     "claim": "Competitors with deeper pockets",
-     "url": "https://officechai.com/news/dazo-shuts-down/",
-     "publisher": "OfficeChai",
-     "publishedDate": "2015-10-07",
-     "quote": "considerably deeper pockets and more cash to burn"
-    }
-   ],
-   "unverified": [
-    "Founder names are sometimes misreported. Dazo was founded by Shashaank Shekhar Singhal and Monica Rastogi, not Ananth Raghuraman (TechCrunch, May 2015).",
-    "'Raised over $235,000' was not found in any source checked. Business Standard, Inc42 and OfficeChai all call the amount undisclosed, and Crunchbase hides it. Treat the figure as unverified.",
-    "Founding year: TechCrunch says October 2014, not 2015. The public launch as Dazo was in 2015. Failory and Indie Hackers say 2015-2016, but 2015 news coverage dates the shutdown to October 2015.",
-    "No founder blog post titled 'why we shut down' was found. The only founder statements located are quotes given to Business Standard and Inc42.",
-    "The investor list is assembled from several articles. The individual amounts invested are not known."
-   ]
-  },
-  {
-   "id": "biteclub",
-   "name": "Bite Club (BiteClub)",
-   "legalName": null,
-   "city": "Gurgaon (Gurugram), not Bengaluru",
-   "foundedYear": 2014,
-   "founders": [
-    "Prateek Agarwal",
-    "Aushim Krishan",
-    "Sidhharth Sharma"
-   ],
-   "sector": "Food tech / chef-to-consumer meal marketplace",
-   "roundType": "seed",
-   "roundDate": "March 2015",
-   "roundAmountText": "Rs 3 crore (reported as $500K by Franchise India)",
-   "roundAmountINR": 30000000,
-   "equity": {
-    "value": null,
-    "note": "Not reported."
-   },
-   "investors": [
-    "Powai Lake Ventures (lead)",
-    "Aneesh Reddy (Capillary Technologies)",
-    "Ashish Kashyap (ibibo/Goibibo)",
-    "Alok Mittal (Canaan Partners)"
-   ],
-   "problem": "Office-goers and others in Gurgaon wanted wholesome, home-style meals delivered, as an alternative to restaurant food or tiffin services.",
-   "product": "A mobile app (Android first, later web and iOS) with a daily-changing menu of home-style meals cooked by a curated community of home, amateur and professional chefs. No minimum order.",
-   "businessModel": "A managed marketplace connecting chefs with consumers, priced at about Rs 100-300 per person. It described itself as a mix of restaurant and tiffin service.",
-   "tractionAtPitch": "At the March 2015 seed: more than 6,000 meals served in under three months, more than 1,200 unique customers, and about 250-300 meals a day. By December 2015: over 1,00,000 meals in the first year, about 1,000 meals a day, and about 180 chefs.",
-   "competitionAtPitch": "Foodpanda, Dazo, Grab, Yumist, Frsh, TinyOwl, Swiggy, SpoonJoy, Zomato, Imly.in and MasalaBox (YourStory, June 2015). InnerChef was also named in December 2015.",
-   "milestones": [
-    {
-     "date": "2014-11",
-     "event": "Launched in Gurgaon.",
-     "sourceUrl": "https://cwv.yourstory.com/2015/12/bite-club-growx-funding"
-    },
-    {
-     "date": "2015-03-12",
-     "event": "Raised Rs 3 crore seed/angel round led by Powai Lake Ventures with angels Aneesh Reddy, Ashish Kashyap and Alok Mittal.",
-     "sourceUrl": "https://www.restaurantindia.in/news/bite-club-raises-rs-3-crore-funding-from-powai-lake-ventures.n8963"
-    },
-    {
-     "date": "2015-12-01",
-     "event": "Undisclosed pre-Series A led by growX ventures, with The Phoenix Fund (via Enablers) and Powai Lake Ventures. The CEO called it a 'sub-million dollar round'.",
-     "sourceUrl": "https://www.business-standard.com/article/companies/bite-club-raises-pre-series-a-fund-from-growx-ventures-115120100251_1.html"
-    },
-    {
-     "date": "2016-07",
-     "event": "Halted operations after failing to raise another round. The CEO called it a 'temporary halt'.",
-     "sourceUrl": "https://inc42.com/?p=52161"
-    },
-    {
-     "date": "2016-08-25",
-     "event": "Inc42 reported Bite Club had closed in July 2016. Chefs were told the founders were suspending operations because of 'their failure to raise another round'.",
-     "sourceUrl": "https://inc42.com/buzz/food-aggregator-shutdown/"
-    }
-   ],
-   "currentStatus": "Stopped operations in July 2016. The founder called it a temporary halt, but no restart was found in later coverage.",
-   "currentStatusAsOf": "2016-08",
-   "outcome": "failed",
-   "whyGrewOrFailed": "It could not raise the next funding round during the 2016 food-tech funding downturn. The CEO cited operational problems that came up 'repeatedly' while scaling. Inc42 reported that four Gurgaon food aggregators shut down around the same time.",
-   "goldStandard": {
-    "rating": "Failure",
-    "multiplier": 0,
-    "reason": "Bite Club raised a Rs 3 crore seed in March 2015 and a small pre-Series A in December 2015. It then halted operations in July 2016 after failing to raise another round (Inc42, 19 July and 25 August 2016). No restart, acquisition or return of capital was found, so the seed investors most likely lost their money."
-   },
-   "sources": [
-    {
-     "claim": "Rs 3 crore seed in March 2015, investors and traction",
-     "url": "https://www.restaurantindia.in/news/bite-club-raises-rs-3-crore-funding-from-powai-lake-ventures.n8963",
-     "publisher": "Restaurant India",
-     "publishedDate": "2015-03-12",
-     "quote": "Bite Club raises Rs 3 crore funding from Powai Lake Ventures (headline)"
-    },
-    {
-     "claim": "Seed reported as $500K",
-     "url": "https://franchiseindia.com/entrepreneur/news/Food-startup-Bite-Club-raises-500K-from-Powai-Lake-Ventures-6125",
-     "publisher": "Franchise India / Entrepreneur",
-     "publishedDate": "2015-03-12",
-     "quote": "Food startup Bite Club raises $500K from Powai Lake Ventures (headline)"
-    },
-    {
-     "claim": "Founders, model, competition",
-     "url": "https://yourstory.com/2015/06/bite-club/",
-     "publisher": "YourStory",
-     "publishedDate": "2015-06-09",
-     "quote": "a managed marketplace connecting people who cook with consumers"
-    },
-    {
-     "claim": "Pre-Series A and traction",
-     "url": "https://www.business-standard.com/article/companies/bite-club-raises-pre-series-a-fund-from-growx-ventures-115120100251_1.html",
-     "publisher": "Business Standard",
-     "publishedDate": "2015-12-02",
-     "quote": "The firm has already served over 1,00,000 meals within one year of its inception"
-    },
-    {
-     "claim": "Sub-million-dollar pre-Series A; founders; launched November 2014",
-     "url": "https://cwv.yourstory.com/2015/12/bite-club-growx-funding",
-     "publisher": "YourStory",
-     "publishedDate": "2015-12",
-     "quote": "sub-million dollar round"
-    },
-    {
-     "claim": "Halted operations",
-     "url": "https://inc42.com/?p=52161",
-     "publisher": "Inc42",
-     "publishedDate": "2016-07-19",
-     "quote": "We are on a temporary halt. While scaling up we faced certain problems repeatedly."
-    },
-    {
-     "claim": "Closed in July 2016 after failing to raise",
-     "url": "https://inc42.com/buzz/food-aggregator-shutdown/",
-     "publisher": "Inc42",
-     "publishedDate": "2016-08-25",
-     "quote": "their failure to raise another round"
-    }
-   ],
-   "unverified": [
-    "The city is sometimes misreported. Bite Club was based in Gurgaon (Delhi-NCR), not Bengaluru, in every source checked.",
-    "'$2 million angel-backed seed funding, closed within eight months' is contradicted. The seed was Rs 3 crore (about $500K) in March 2015, roughly four months after the November 2014 launch. A later pre-Series A was undisclosed and described as 'sub-million dollar'. No source reports $2 million.",
-    "A 2015 founding year is sometimes given, which is slightly off. It launched in November 2014.",
-    "It was not a 'curated dinner delivery subscription'. Sources describe a daily-changing menu marketplace of chef-cooked meals with per-order pricing, not a subscription.",
-    "The exact amount of the December 2015 pre-Series A is undisclosed.",
-    "Legal entity name not found.",
-    "Some sources were checked as paraphrased summaries. The Restaurant India and Franchise India quotes are headlines."
-   ]
-  },
-  {
-   "id": "skippi-ice-pops",
-   "name": "Skippi Ice Pops",
-   "legalName": "Kabra Global Products Pvt. Ltd.",
-   "city": "Hyderabad",
-   "foundedYear": 2021,
-   "founders": [
-    "Ravi Kabra",
-    "Anuja Kabra"
-   ],
-   "sector": "FMCG / packaged frozen confectionery (ice pops)",
-   "roundType": "shark-tank",
-   "season": 1,
-   "episode": 6,
-   "airDate": "2021-12-27",
-   "askText": "Rs 45 lakh for 5% equity (implied valuation Rs 9 crore)",
-   "askAmountINR": 4500000,
-   "askEquityPct": 5,
-   "dealText": "Rs 1 crore for 15% equity from all five sharks (implied post-money about Rs 6.67 crore); Peyush Bansal later joined, taking the reported total to Rs 1.2 crore",
-   "dealAmountINR": 10000000,
-   "dealEquityPct": 15,
-   "dealStructureNote": "Pure equity on air; first 'All Shark Deal' of Shark Tank India. No debt or royalty reported. Later reports say Peyush Bansal joined after the show (total Rs 1.2 crore); Entrepreneur India (2025) says Rs 1.2 crore for 18% from six sharks. Inc42 (2024) says 'INR 1.2 Cr in exchange for a 5% equity', which conflicts with all other reports and looks like an error.",
-   "investors": [
-    "Ashneer Grover",
-    "Anupam Mittal",
-    "Aman Gupta",
-    "Vineeta Singh",
-    "Namita Thapar",
-    "Peyush Bansal (joined after the show, per reports)"
-   ],
-   "dealClosedAfterShow": true,
-   "dealClosedNote": "Not confirmed by a filing reviewed here, but post-show reports (The Better India, Business Insider, Entrepreneur India 2025) describe the money as received, and say Peyush Bansal added to it after the show.",
-   "problem": "Ice pops normally need cold-chain storage. Parents wanted a trustworthy brand for a treat that is usually unbranded and full of artificial ingredients. Skippi sells liquid pops at room temperature that buyers freeze at home.",
-   "product": "Liquid ice pops sold at room temperature and frozen at home (about 8 hours), made with natural colours and flavours. Launch flavours included raspberry, orange, mango, bubblegum, cola and lemon. Priced at Rs 240 for a 12-pop box and Rs 666 for a 36-pop bag (Dec 2021).",
-   "businessModel": "Packaged FMCG sold through general retail (660+ outlets in Hyderabad and 2,200 across India in Dec 2021) and e-commerce (Amazon, Flipkart, own site). Later moved into quick commerce. Backed by the founders' family business Prabhat Udyog (40+ years in food and beverage).",
-   "tractionAtPitch": "About Rs 5 lakh a month in sales before the show (The Better India 2023; Business Insider). Inc42 puts FY22 revenue at about Rs 2.5 crore. Earlier the founders had lost Rs 11 lakh during the Covid lockdown. Margins at pitch: not found.",
-   "competitionAtPitch": "Ravi Kabra claimed no direct competitor: 'We are offering a product that has no competitors as of now', citing patented manufacturing technology. Unbranded local ice pops were the de facto alternative.",
-   "milestones": [
-    {
-     "date": "2021-12-27",
-     "event": "Shark Tank India S1 episode airs; all-shark deal of Rs 1 crore for 15%",
-     "sourceUrl": "https://theprint.in/ani-press-releases/skippi-ice-pops-gets-10-million-inr-investment-from-shark-tank-india/790027"
-    },
-    {
-     "date": "2022-05-12",
-     "event": "Ashneer Grover publicly cites '40X growth in sales'",
-     "sourceUrl": "https://zeenews.india.com/companies/shark-tank-india-success-story-ashneer-grover-shares-photo-with-participant-whose-startup-grew-40x-2463012.html/amp"
-    },
-    {
-     "date": "2023-02-18",
-     "event": "Reported monthly sales above Rs 70 lakh, up from Rs 5 lakh before the show",
-     "sourceUrl": "https://www.thebetterindia.com/311178/shark-tank-india-startups-where-are-they-now-hammer-skippi-get-a-whey/"
-    },
-    {
-     "date": "FY23",
-     "event": "Revenue about Rs 15.4 crore (vs about Rs 2.5 crore in FY22)",
-     "sourceUrl": "https://inc42.com/?p=469607"
-    },
-    {
-     "date": "2024-04",
-     "event": "USD 1.43 million seed round",
-     "sourceUrl": "https://india.entrepreneur.com/news-and-trends/skippi-raises-inr-12-cr-in-extended-pre-series-a-to-boost/493721"
-    },
-    {
-     "date": "FY24",
-     "event": "Operating revenue Rs 20 crore, net loss Rs 12.9 crore",
-     "sourceUrl": "https://inc42.com/?p=542461"
-    },
-    {
-     "date": "2025-06-24",
-     "event": "Rs 12 crore extended pre-Series A (Rs 10 crore from Dubai-based family offices of Surya, Rs 2 crore from angels)",
-     "sourceUrl": "https://entrackr.com/snippets/ice-popsicle-brand-skippi-raises-rs-12-cr-in-extended-pre-series-a-round-9396900"
-    },
-    {
-     "date": "FY25",
-     "event": "Operating revenue fell 59% to Rs 8.2 crore; net loss Rs 6.3 crore",
-     "sourceUrl": "https://inc42.com/?p=542461"
-    },
-    {
-     "date": "2025-12-18",
-     "event": "Inc42 reports salary delays, layoffs, unpaid PF dues, overdue borrowings and distributor complaints",
-     "sourceUrl": "https://inc42.com/?p=542461"
-    }
-   ],
-   "currentStatus": "Operating, but under strain. Revenue peaked at Rs 20 crore (FY24), then fell to Rs 8.2 crore (FY25), with continuing losses. Inc42 (Dec 2025) reported layoffs, salary delays, statutory dues and compliance issues. The company says it is now 'fundamentally stronger and profitable' after cost cuts and plans a Rs 30-50 crore Series A in mid-2026. No report of that Series A closing was found.",
-   "currentStatusAsOf": "2025-12-18",
-   "outcome": "mixed",
-   "whyGrewOrFailed": "Shark Tank exposure drove a sharp sales jump: monthly sales rose from about Rs 5 lakh, and revenue grew from Rs 2.5 crore (FY22) to Rs 20 crore (FY24), helped by wider retail and quick-commerce distribution. Rapid expansion came with heavy spending (FY24 expenses Rs 33.3 crore against Rs 20 crore revenue), and distributors were left with unsold stock. Revenue then halved in FY25 amid cost cuts and compliance problems.",
-   "goldStandard": {
-    "rating": "Uncertain",
-    "multiplier": 1,
-    "reason": "The sharks entered at an implied Rs 6.67 crore post-money valuation (Rs 1 crore for 15%; Business Insider, ThePrint/ANI). Skippi later raised a USD 1.43 million seed round (2024) and a Rs 12 crore pre-Series A (Entrackr, June 2025), but no valuation was disclosed for either, so any mark-up on the sharks' stake cannot be verified. Revenue has since fallen 59% to Rs 8.2 crore in FY25, with net losses, overdue borrowings and unpaid PF dues (Inc42, Dec 2025). Early growth was real but did not last, and there is no exit or disclosed valuation, so the conservative rating is Uncertain."
-   },
-   "sources": [
-    {
-     "claim": "Founders, all-shark deal Rs 1 crore for 15%, air date",
-     "url": "https://theprint.in/ani-press-releases/skippi-ice-pops-gets-10-million-inr-investment-from-shark-tank-india/790027",
-     "publisher": "ThePrint (ANI/NewsVoir press release)",
-     "publishedDate": "2021-12-28",
-     "quote": "received funding of a whopping 10 million INR for 15 per cent equity"
-    },
-    {
-     "claim": "Five sharks named; outlets and pricing",
-     "url": "https://telanganatoday.com/hyderabad-based-skippi-ice-pops-gets-rs-1-crore-from-shark-tank-india",
-     "publisher": "Telangana Today",
-     "publishedDate": "2021-12-28",
-     "quote": "Ashneer Grover (BharatPe), Anupam Mittal (Shaadi.com), Aman Gupta (boat), Vineeta Singh (Sugar Cosmetics), and Namita Thapar (Emcure Pharmaceuticals)"
-    },
-    {
-     "claim": "Ask was Rs 45 lakh for 5%",
-     "url": "https://zeenews.india.com/companies/shark-tank-india-success-story-ashneer-grover-shares-photo-with-participant-whose-startup-grew-40x-2463012.html/amp",
-     "publisher": "Zee News",
-     "publishedDate": "2022-05-12",
-     "quote": "Ravi and Anuja Kabra asked for Rs 45 lakhs for a 5% stake (summary of article text)"
-    },
-    {
-     "claim": "40x sales growth per Ashneer Grover",
-     "url": "https://zeenews.india.com/companies/shark-tank-india-success-story-ashneer-grover-shares-photo-with-participant-whose-startup-grew-40x-2463012.html/amp",
-     "publisher": "Zee News",
-     "publishedDate": "2022-05-12",
-     "quote": "probably the biggest success story from @sharktank.india Season 1 with 40X growth in sales"
-    },
-    {
-     "claim": "Rs 11 lakh pandemic loss; no-competitor claim; room-temperature model",
-     "url": "https://www.thebetterindia.com/273408/skippi-ice-popsicles-ravi-anuja-kabra-win-million-shark-tank/",
-     "publisher": "The Better India",
-     "publishedDate": "2022-01-17",
-     "quote": "We are offering a product that has no competitors as of now"
-    },
-    {
-     "claim": "Monthly sales Rs 5 lakh before the show, above Rs 70 lakh after",
-     "url": "https://www.thebetterindia.com/311178/shark-tank-india-startups-where-are-they-now-hammer-skippi-get-a-whey/",
-     "publisher": "The Better India",
-     "publishedDate": "2023-02-18",
-     "quote": "the first business to get an all-shark deal"
-    },
-    {
-     "claim": "Peyush Bansal later raised the total to Rs 1.2 crore; Rs 5 lakh to Rs 2 crore monthly",
-     "url": "https://www.businessinsider.in/business/startups/news/skippi-ice-pops-what-this-hyderabad-popsicle-brand-is-doing-after-raising-rs-1-crore-from-shark-tank-india-season-1/articleshow/96759786.cms",
-     "publisher": "Business Insider India",
-     "publishedDate": "2023-01 (approx.; date not shown on fetched copy)",
-     "quote": "from ₹5 lakh to ₹2 crore"
-    },
-    {
-     "claim": "FY22 Rs 2.5 crore, FY23 Rs 15.4 crore revenue; founded 2021",
-     "url": "https://inc42.com/?p=469607",
-     "publisher": "Inc42",
-     "publishedDate": "2024-07-25",
-     "quote": "Skippi was able to secure a deal from all five judges on the show for INR 1.2 Cr in exchange for a 5% equity."
-    },
-    {
-     "claim": "FY25 revenue Rs 8.2 crore, down 59% from Rs 20 crore; losses; compliance problems",
-     "url": "https://inc42.com/?p=542461",
-     "publisher": "Inc42",
-     "publishedDate": "2025-12-18",
-     "quote": "I've been trying to contact the company for the last one year. No one is picking up the calls."
-    },
-    {
-     "claim": "Rs 12 crore extended pre-Series A",
-     "url": "https://entrackr.com/snippets/ice-popsicle-brand-skippi-raises-rs-12-cr-in-extended-pre-series-a-round-9396900",
-     "publisher": "Entrackr",
-     "publishedDate": "2025-06-24",
-     "quote": "Ice popsicle brand Skippi has raised Rs 12 crore ($1.4 million) in an extended pre-Series A funding round"
-    },
-    {
-     "claim": "USD 1.43M seed (Apr 2024); 1.2 crore from six sharks for 18%",
-     "url": "https://india.entrepreneur.com/news-and-trends/skippi-raises-inr-12-cr-in-extended-pre-series-a-to-boost/493721",
-     "publisher": "Entrepreneur India",
-     "publishedDate": "2025-06-24",
-     "quote": "This funding is a big step for Skippi as we work to become a top FMCG brand in India."
-    }
-   ],
-   "unverified": [
-    "Sometimes reported as 'founders Ravi and Ritu'. Correction: the co-founders are Ravi Kabra and Anuja Kabra (husband and wife).",
-    "Confirmed: 'Rs 1 crore for 15%, Season 1, all five sharks' is the on-air deal. Later reports say Peyush Bansal joined after the show (total Rs 1.2 crore; one source says 18% total). The final post-show cap-table split was not verified from filings.",
-    "Episode number 6 is inferred from the 27 Dec 2021 air date and the weekday schedule (Ep 1 aired 20 Dec 2021). No source stating the episode number was found.",
-    "Founded year: Inc42 says 2021 and The Better India says launched April 2021, but Business Insider says the company started just before Covid in 2020 (the founders lost money in the lockdown, which fits an earlier launch attempt).",
-    "Margins at pitch: not found.",
-    "Valuations of the 2024 seed and 2025 pre-Series A rounds: not disclosed.",
-    "Whether the planned mid-2026 Series A closed: no report found."
-   ]
-  },
-  {
-   "id": "tagz-foods",
-   "name": "TagZ Foods",
-   "legalName": null,
-   "city": "Bengaluru",
-   "foundedYear": 2019,
-   "founders": [
-    "Anish Basu Roy",
-    "Sagar Bhalotia"
-   ],
-   "sector": "FMCG / better-for-you snacks (popped potato chips)",
-   "roundType": "shark-tank",
-   "season": 1,
-   "episode": 2,
-   "airDate": null,
-   "askText": "Rs 70 lakh for 1% equity (implied valuation Rs 70 crore)",
-   "askAmountINR": 7000000,
-   "askEquityPct": 1,
-   "dealText": "Rs 70 lakh for 2.75% equity from Ashneer Grover (implied post-money about Rs 25.5 crore)",
-   "dealAmountINR": 7000000,
-   "dealEquityPct": 2.75,
-   "dealStructureNote": "Pure equity; no debt or royalty reported. Other offers on air reportedly included Namita Thapar (with Aman Gupta, per one source) at Rs 70 lakh for 4%; Koimoi reports a Grover offer of Rs 70 lakh for 3.5% before the final terms. Namita Thapar invested separately after the show (amount undisclosed). One secondary site (ScoopWhoop) says Rs 75 lakh, which conflicts with the other sources.",
-   "investors": [
-    "Ashneer Grover",
-    "Namita Thapar (post-show, separate investment, amount undisclosed)"
-   ],
-   "dealClosedAfterShow": true,
-   "dealClosedNote": "Ashneer Grover listed TagZ as his largest Shark Tank S1 investment when disclosing Rs 2.95 crore across 11 deals (NewsBytes, July 2023). Business Today (Jan 2022) reported that Grover wrote a cheque and Namita Thapar invested after the show.",
-   "problem": "Founder Anish Basu Roy saw that Indian snacking offered 'limited options except for a few brands selling drab products at premium prices', and that mainstream chips are fried and high in fat.",
-   "product": "Popped (not fried or baked) potato chips with about 50% less fat, pitched as the first such brand made in India; also gourmet dips and bar snacks. Later added cookies, corn puffs and bhujia.",
-   "businessModel": "Omnichannel D2C snack brand. At pitch, about 60% of sales came from online (own site, Amazon) plus about 2,000 stores, mostly in Bengaluru. By 2024 about 70% of sales came from offline general trade, plus quick commerce and DMart.",
-   "tractionAtPitch": "Per Startup Hyderabad (secondary): about 35 lakh packets sold in 2019-2021, 2020 revenue Rs 1.25 crore, 60% online, 2,000+ stores. Business Today (Jan 2022): '40 lakh units' sold to date. A Substack newsletter claims 'northwards of Rs 7 crores' annual revenue before the deal, which conflicts and is unverified. Margins: not found.",
-   "competitionAtPitch": "Large incumbent chip brands and premium imported snacks; no specific competitor discussion from the pitch was found in reliable sources.",
-   "milestones": [
-    {
-     "date": "2020",
-     "event": "USD 1.2 million seed from angel investors",
-     "sourceUrl": "https://www.businesstoday.in/amp/entrepreneurship/news/story/shark-tank-fame-start-up-tagz-foods-raises-funds-again-380888-2023-05-11"
-    },
-    {
-     "date": "2021-12 / 2022-01",
-     "event": "Shark Tank India S1 deal with Ashneer Grover; Namita Thapar invests after the show",
-     "sourceUrl": "https://www.businesstoday.in/latest/corporate/story/namita-thapar-ashneer-grover-invest-in-this-snacking-brand-320583-2022-01-27"
-    },
-    {
-     "date": "2023-05-11",
-     "event": "USD 2 million pre-Series A led by 9 Unicorns, with Dexter Angels, Agility Ventures, Venture Catalysts, Klub, Indifi and Rannvijay Singha",
-     "sourceUrl": "https://www.businesstoday.in/amp/entrepreneurship/news/story/shark-tank-fame-start-up-tagz-foods-raises-funds-again-380888-2023-05-11"
-    },
-    {
-     "date": "2023",
-     "event": "Shikhar Dhawan invests (undisclosed) and becomes brand ambassador",
-     "sourceUrl": "https://inc42.com/startups/tagz-foods-offers-better-snacking-without-compromising-taste/"
-    },
-    {
-     "date": "FY23",
-     "event": "Operating revenue Rs 9.6 crore, net loss Rs 10.7 crore",
-     "sourceUrl": "https://inc42.com/buzz/exclusive-reliance-to-acquire-tagz-foods-for-inr-28-cr-in-a-fire-sale"
-    },
-    {
-     "date": "2024 (mid)",
-     "event": "Production reportedly halted; products off e-commerce and retail shelves; employees left",
-     "sourceUrl": "https://inc42.com/buzz/exclusive-reliance-to-acquire-tagz-foods-for-inr-28-cr-in-a-fire-sale"
-    },
-    {
-     "date": "2024-11-13",
-     "event": "Reliance Consumer Products (Reliance Retail) to acquire TagZ for about Rs 28 crore in a reported distress sale, per a regulatory filing",
-     "sourceUrl": "https://inc42.com/buzz/exclusive-reliance-to-acquire-tagz-foods-for-inr-28-cr-in-a-fire-sale"
-    }
-   ],
-   "currentStatus": "Acquired by Reliance Consumer Products (Reliance Retail subsidiary) for about Rs 28 crore in a reported distress or fire sale, announced November 2024. Before the sale, production had reportedly halted and products had left shelves. No independent post-acquisition report on the brand's status was found.",
-   "currentStatusAsOf": "2024-11-18",
-   "outcome": "failed",
-   "whyGrewOrFailed": "Strong early buzz and funding (about USD 3.2 million in total) but the business struggled to scale profitably: FY23 net loss (Rs 10.7 crore) exceeded operating revenue (Rs 9.6 crore). Unnamed sources told Inc42 the company 'halted production a few months ago as it was struggling to scale its business', leading to a distress sale to Reliance.",
-   "goldStandard": {
-    "rating": "Uncertain",
-    "multiplier": 1,
-    "reason": "Ashneer Grover's deal valued TagZ at about Rs 25.5 crore post-money (Rs 70 lakh for 2.75%; Startup Hyderabad, SharkTankTalks; deal closure supported by Grover's own disclosure via NewsBytes). Reliance agreed to buy the company for about Rs 28 crore in what Inc42 called a distress sale (Nov 2024), after a USD 2 million round that diluted earlier holders at an undisclosed valuation. The headline price is close to the Shark Tank valuation, so after dilution the shark most likely recovered about his money or a little less. Payout terms are not public. The operating business failed, but a total loss (0x) is not supported by the evidence, so the conservative rating is Uncertain (about 1x at best)."
-   },
-   "sources": [
-    {
-     "claim": "Founders Anish Basu Roy and Sagar Bhalotia; Bengaluru; 2019; Grover and Thapar invested",
-     "url": "https://www.businesstoday.in/latest/corporate/story/namita-thapar-ashneer-grover-invest-in-this-snacking-brand-320583-2022-01-27",
-     "publisher": "Business Today",
-     "publishedDate": "2022-01-27",
-     "quote": "the first brand in India to manufacture popped potato chips with 50 per cent less fat"
-    },
-    {
-     "claim": "Ask Rs 70 lakh for 1%; deal Rs 70 lakh for 2.75% with Ashneer Grover; 2020 revenue Rs 1.25 crore",
-     "url": "https://startuphyderabad.com/?p=29599",
-     "publisher": "Startup Hyderabad (secondary blog)",
-     "publishedDate": "2022-04-03",
-     "quote": "wanted the money to expand into more international territories"
-    },
-    {
-     "claim": "Episode S1 E2; deal 2.75% for Rs 70 lakh",
-     "url": "https://sharktanktalks.com/?p=217",
-     "publisher": "SharkTankTalks (secondary fan site)",
-     "publishedDate": "2024-09-02",
-     "quote": "Ashneer Grover ultimately closed the deal, investing ₹70 lakhs for a 2.75% equity stake in the company."
-    },
-    {
-     "claim": "Namita invested after the show; Grover offered 3.5% at one stage",
-     "url": "https://koimoi.com/television/shark-tank-indias-namitha-thapar-reveals-losing-investment-opportunity-in-a-brand-due-to-ashneer-grover-i-lost-out-but",
-     "publisher": "Koimoi",
-     "publishedDate": "2022-04-03",
-     "quote": "got in touch with them and invested in them"
-    },
-    {
-     "claim": "Grover's S1 investments; TagZ his largest",
-     "url": "https://www.newsbytesapp.com/news/business/ashneer-grover-shares-his-shark-tank-investment-details/story",
-     "publisher": "NewsBytes",
-     "publishedDate": "2023-07-19",
-     "quote": "I, Ashneer Grover, invested ₹2.95 crores | 11 deals in Shark Tank Season 1"
-    },
-    {
-     "claim": "USD 2M pre-Series A, May 2023",
-     "url": "https://www.businesstoday.in/amp/entrepreneurship/news/story/shark-tank-fame-start-up-tagz-foods-raises-funds-again-380888-2023-05-11",
-     "publisher": "Business Today",
-     "publishedDate": "2023-05-11",
-     "quote": "I love the fact that TagZ as a snack brand revolves around travel, sports and outdoors."
-    },
-    {
-     "claim": "Problem statement; 70% offline; 2x revenue growth FY23",
-     "url": "https://inc42.com/startups/tagz-foods-offers-better-snacking-without-compromising-taste/",
-     "publisher": "Inc42",
-     "publishedDate": "2024-02-29",
-     "quote": "limited options except for a few brands selling drab products at premium prices"
-    },
-    {
-     "claim": "Reliance acquisition Rs 28 crore; FY23 revenue Rs 9.6 crore, loss Rs 10.7 crore; production halted",
-     "url": "https://inc42.com/buzz/exclusive-reliance-to-acquire-tagz-foods-for-inr-28-cr-in-a-fire-sale",
-     "publisher": "Inc42",
-     "publishedDate": "2024-11-13",
-     "quote": "halted production a few months ago as it was struggling to scale its business"
-    },
-    {
-     "claim": "Acquisition reported; distress sale",
-     "url": "https://indianstartupnews.com/news/reliance-to-acquire-shark-tank-india-featured-tagz-foods-for-rs-28-crore-report-7586262",
-     "publisher": "Indian Startup News",
-     "publishedDate": "2024-11-16",
-     "quote": "could alter post due diligence"
-    }
-   ],
-   "unverified": [
-    "Sometimes reported as 'founders Anish Basu Roy and Saurabh Bhatia'. Correction: the co-founder is Sagar Bhalotia, not Saurabh Bhatia.",
-    "The terms 'Rs 70 lakh for 2.75%, Season 1, Ashneer Grover' match the secondary sources (Startup Hyderabad, SharkTankTalks, a Substack newsletter). Tier-1 outlets (Business Today) confirm Grover invested but did not state the terms. ScoopWhoop says Rs 75 lakh.",
-    "Episode number (2) comes only from a fan site; air date not found (if it is Episode 2, it would be 21 Dec 2021 by schedule, but that is inference).",
-    "Sales at pitch conflict: Rs 1.25 crore in 2020 (Startup Hyderabad) vs 'northwards of Rs 7 crores' annual (Substack). Neither is a tier-1 source.",
-    "Legal entity name not confirmed.",
-    "Whether the Reliance deal closed at exactly Rs 28 crore, and what earlier shareholders received, are not public.",
-    "Status of the TagZ brand after the acquisition (2025-2026): no reliable report found."
-   ]
-  },
-  {
-   "id": "hammer-lifestyle",
-   "name": "Hammer (Hammer Lifestyle)",
-   "legalName": null,
-   "city": "Panipat, Haryana",
-   "foundedYear": 2019,
-   "founders": [
-    "Rohit Nandwani"
-   ],
-   "sector": "Consumer electronics / D2C audio and wearables",
-   "roundType": "shark-tank",
-   "season": 1,
-   "episode": 15,
-   "airDate": "2022-01-07",
-   "askText": "Rs 30 lakh for 3% equity (implied valuation Rs 10 crore)",
-   "askAmountINR": 3000000,
-   "askEquityPct": 3,
-   "dealText": "Rs 1 crore for 40% equity from Aman Gupta (implied post-money Rs 2.5 crore)",
-   "dealAmountINR": 10000000,
-   "dealEquityPct": 40,
-   "dealStructureNote": "Pure equity on air; no debt or royalty reported. Aman Gupta first asked about a buyout, then offered Rs 1 crore for 75%, 50% and finally 40%. Ashneer Grover and Anupam Mittal jointly offered Rs 1 crore for 25% (Grover later countered at 20%; one summary says he offered Rs 1.5 crore). Peyush Bansal and Namita Thapar declined. The founder took Aman Gupta's offer.",
-   "investors": [
-    "Aman Gupta"
-   ],
-   "dealClosedAfterShow": null,
-   "dealClosedNote": "Unconfirmed, with signs it may not have closed as aired. Inc42's cap-table page (data as of 31 March 2023) lists only Rohit, Rupa and Balram Nandwani as named shareholders, with Rohit at 83.8% and 'investors' at 16.2%. A 40% stake for Aman Gupta does not appear, and Aman Gupta is not named. No report confirming or denying closure was found. PrivateCircle data says Aman Gupta fulfilled only 43% of his S1 commitments, but without naming companies.",
-   "problem": "Affordable, comfortable audio and fitness gadgets for India's mass market, positioned as a made-in-India 'athleisure tech' brand at a time when the market depended heavily on Chinese imports.",
-   "product": "Wireless earbuds, neckbands, headphones, home audio, fitness bands and smartwatches.",
-   "businessModel": "D2C via own website and marketplaces (Flipkart at the time; later Amazon, Myntra, Nykaa, Tata CLiQ, Swiggy Instamart), plus offline partnership with Reliance Retail. Partly in-house manufacturing (Manesar and Panipat units, about 20% of production in 2021), the rest contract-made abroad.",
-   "tractionAtPitch": "Figures conflict. Company press: about 1.5 lakh customers in around two years. YourStory (Jan 2021): FY20 turnover Rs 6 crore, Rs 12 crore so far in FY21, expected Rs 16-18 crore. Inc42 (Nov 2021): FY21 about Rs 12 crore. The Better India: Rs 70 lakh a month before the show. An episode summary (Bizzbucket, secondary) gives lower numbers (Rs 2.5 crore 2020, Rs 5 crore 2021), which conflict with YourStory and Inc42. Margins: not found.",
-   "competitionAtPitch": "boAt (Aman Gupta's own company) and other budget audio brands. On the show Peyush Bansal compared boAt as 'cool' against Hammer as 'comfort'.",
-   "milestones": [
-    {
-     "date": "FY21",
-     "event": "Turnover about Rs 12 crore, double FY20's Rs 6 crore",
-     "sourceUrl": "https://inc42.com/startups/how-d2c-brand-hammer-is-carving-a-niche-in-the-wearable-tech-market"
-    },
-    {
-     "date": "2022-01-07",
-     "event": "Shark Tank India S1 Ep 15: Rs 1 crore for 40% from Aman Gupta",
-     "sourceUrl": "https://www.medianews4u.com/panipat-based-tech-start-up-hammer-grabs-an-investment-of-1-crore-on-shark-tank-india"
-    },
-    {
-     "date": "2023-02-18",
-     "event": "Reported monthly sales of Rs 2 crore (vs Rs 70 lakh before the show)",
-     "sourceUrl": "https://www.thebetterindia.com/311178/shark-tank-india-startups-where-are-they-now-hammer-skippi-get-a-whey/"
-    },
-    {
-     "date": "FY23",
-     "event": "Revenue about Rs 24.3 crore",
-     "sourceUrl": "https://inc42.com/startups/can-hammers-affordable-smart-tech-shake-up-indias-wearables-market/"
-    },
-    {
-     "date": "FY24",
-     "event": "Revenue about Rs 37 crore",
-     "sourceUrl": "https://inc42.com/startups/can-hammers-affordable-smart-tech-shake-up-indias-wearables-market/"
-    },
-    {
-     "date": "2025-09-23",
-     "event": "Actor Rannvijay Singha joins as strategic investor (amount undisclosed)",
-     "sourceUrl": "https://indiantelevision.com/mam/hammer-ropes-in-rannvijay-singha-as-investor-unveils-fresh-product-lineup/"
-    },
-    {
-     "date": "FY25",
-     "event": "Revenue Rs 38.8 crore, PAT Rs 53.6 lakh (secondary aggregator)",
-     "sourceUrl": "https://www.indianstartuptimes.com/?p=26054"
-    }
-   ],
-   "currentStatus": "Operating and growing modestly. Revenue rose from about Rs 12 crore (FY21) to about Rs 37 crore (FY24, Inc42) and a reported Rs 38.8 crore (FY25, with a small profit, per a secondary aggregator). Rannvijay Singha invested in September 2025. Whether Aman Gupta holds equity is unverified.",
-   "currentStatusAsOf": "2025-09-23",
-   "outcome": "grew",
-   "whyGrewOrFailed": "Low-price, made-in-India positioning across audio and wearables, with expansion from Flipkart onto most major marketplaces, quick commerce and Reliance Retail. Growth slowed sharply in FY25 (about +3.5%) in a crowded budget-wearables market.",
-   "goldStandard": {
-    "rating": "Uncertain",
-    "multiplier": 1,
-    "reason": "The on-air deal valued Hammer at just Rs 2.5 crore post-money (Rs 1 crore for 40%; MediaNews4U, Hammer's own blog, Jan 2022). Revenue has since roughly tripled to about Rs 37-39 crore with a small profit (Inc42 Mar 2025; Indian Startup Times 2026), so an equity holder's stake would very likely be worth well over 2x. But there is no confirmation the Aman Gupta deal closed: Inc42's cap-table data as of March 2023 names only Nandwani family shareholders, with investors at 16.2%, not 40%. There has also been no priced funding round or exit. Until closure is confirmed, the conservative rating is Uncertain. If closure is confirmed, the business evidence would support Success (2x) or better."
-   },
-   "sources": [
-    {
-     "claim": "Rs 1 crore for 40% from Aman Gupta; Panipat; founded 2019; 1.5 lakh customers",
-     "url": "https://www.medianews4u.com/panipat-based-tech-start-up-hammer-grabs-an-investment-of-1-crore-on-shark-tank-india",
-     "publisher": "MediaNews4U (company press release)",
-     "publishedDate": "2022-01-07",
-     "quote": "a whopping investment of 1 crore for 40% equity from Shark Aman Gupta"
-    },
-    {
-     "claim": "Ask Rs 30 lakh for 3%; Episode 15; offers from each shark",
-     "url": "https://hammeronline.in/blogs/news/shark-tank-india-episode-15-hammer-lifestyle-boat-and-a-lot-more-in-debate",
-     "publisher": "Hammer (company blog)",
-     "publishedDate": "2022-01-07",
-     "quote": "Rs. 30 lakh for 3% Equity"
-    },
-    {
-     "claim": "Episode 15 summary, offers and revenue claims",
-     "url": "https://bizzbucket.co/shark-tank-india-episode-15-summary",
-     "publisher": "Bizzbucket (secondary)",
-     "publishedDate": "unknown",
-     "quote": "I think I need to take 50% of the company for 5 crores but I know you'll not agree to that"
-    },
-    {
-     "claim": "FY20 Rs 6 crore turnover; FY21 Rs 12 crore so far; manufacturing",
-     "url": "https://yourstory.com/smbstory/wireless-earphones-audio-devices-hammer-haryana-technology/amp",
-     "publisher": "YourStory",
-     "publishedDate": "2021-01-20",
-     "quote": "Before the pandemic, the electronics market was heavily dependent on China."
-    },
-    {
-     "claim": "FY21 Rs 12 crore; sole founder Rohit Nandwani",
-     "url": "https://inc42.com/startups/how-d2c-brand-hammer-is-carving-a-niche-in-the-wearable-tech-market",
-     "publisher": "Inc42",
-     "publishedDate": "2021-11-09",
-     "quote": "(paraphrase) FY21 revenue about INR 12 Cr, 100% YoY growth"
-    },
-    {
-     "claim": "Monthly sales Rs 70 lakh before, Rs 2 crore after (equity misreported as 15%)",
-     "url": "https://www.thebetterindia.com/311178/shark-tank-india-startups-where-are-they-now-hammer-skippi-get-a-whey/",
-     "publisher": "The Better India",
-     "publishedDate": "2023-02-18",
-     "quote": "a whopping monthly sale of Rs 2 crore"
-    },
-    {
-     "claim": "FY23 Rs 24.3 crore, FY24 Rs 37 crore",
-     "url": "https://inc42.com/startups/can-hammers-affordable-smart-tech-shake-up-indias-wearables-market/",
-     "publisher": "Inc42",
-     "publishedDate": "2025-03-21",
-     "quote": "Hammer has grown by leveraging both ecommerce and offline retail networks."
-    },
-    {
-     "claim": "Cap table: Rohit Nandwani 83.8%, investors 16.2% (31 Mar 2023)",
-     "url": "https://inc42.com/company/hammer/captable/",
-     "publisher": "Inc42 (company database)",
-     "publishedDate": "data as of 2023-03-31",
-     "quote": "(paraphrase) Rohit Nandwani 83.8%; investors 16.2%"
-    },
-    {
-     "claim": "Rannvijay Singha invests",
-     "url": "https://indiantelevision.com/mam/hammer-ropes-in-rannvijay-singha-as-investor-unveils-fresh-product-lineup/",
-     "publisher": "IndianTelevision.com",
-     "publishedDate": "2025-09-23",
-     "quote": "Rannvijay's investment not only strengthens the brand's connect with India's youth"
-    },
-    {
-     "claim": "FY25 revenue Rs 38.8 crore, PAT Rs 53.6 lakh",
-     "url": "https://www.indianstartuptimes.com/?p=26054",
-     "publisher": "Indian Startup Times (secondary aggregator)",
-     "publishedDate": "2026-08-01",
-     "quote": "FY25 revenue Rs 38.8 crore with profit after tax of Rs 53.6 lakh"
-    }
-   ],
-   "unverified": [
-    "No source supports 'founders Rohit and Pulkit'. Inc42 and the company press release name Rohit Nandwani as sole founder. Hammer's own blog also mentions Chand Bhatia and Rohit Singla. No 'Pulkit' was found.",
-    "Confirmed: Rs 1 crore for 40% equity from Aman Gupta, Season 1 Episode 15, no debt reported. The Better India (2023) says 15%, which contradicts the company's own press release and blog and looks like an error.",
-    "Whether the deal closed after the show: unconfirmed. Inc42's cap-table data (Mar 2023) does not show a 40% investor.",
-    "Sales at pitch: sources conflict (see tractionAtPitch).",
-    "FY25 revenue and profit come from a secondary aggregator, not a filing seen directly.",
-    "Legal entity name not confirmed. Founding year 2019 per company and Inc42 2021; one aggregator cites 2018."
-   ]
-  },
-  {
-   "id": "get-a-whey",
-   "name": "Get-A-Whey (now Get-A-Way)",
-   "legalName": "Peanut Butter and Jelly Pvt. Ltd.",
-   "city": "Mumbai",
-   "foundedYear": 2018,
-   "founders": [
-    "Jash Shah",
-    "Pashmi Shah Agarwal",
-    "Jimmy Shah"
-   ],
-   "sector": "FMCG / healthy desserts (protein, no-added-sugar ice cream)",
-   "roundType": "shark-tank",
-   "season": 1,
-   "episode": 21,
-   "airDate": "2022-01-17",
-   "askText": "Rs 1 crore for 8% equity (implied valuation Rs 12.5 crore)",
-   "askAmountINR": 10000000,
-   "askEquityPct": 8,
-   "dealText": "Rs 1 crore for 15% equity jointly from Ashneer Grover, Aman Gupta and Vineeta Singh (implied post-money about Rs 6.67 crore)",
-   "dealAmountINR": 10000000,
-   "dealEquityPct": 15,
-   "dealStructureNote": "Pure equity; no debt or royalty reported. Per an episode summary, Vineeta Singh first offered Rs 1 crore for 15%. Aman Gupta and Ashneer Grover offered 12% and Vineeta matched, then the three combined at 15%. The founders countered at Rs 1.5 crore for 15% or Rs 1 crore for 12%; the sharks refused. Peyush Bansal and Anupam Mittal were out.",
-   "investors": [
-    "Ashneer Grover",
-    "Aman Gupta",
-    "Vineeta Singh"
-   ],
-   "dealClosedAfterShow": true,
-   "dealClosedNote": "Likely closed: Venture Intelligence (Dec 2022) says Get-A-Way 'raised INR 1 crore from Aman Gupta, Ashneer Grover and Vineeta Singh', and the founders credited Aman Gupta with restaurant introductions after the show. Not confirmed from filings.",
-   "problem": "Ice cream is a guilt-laden, sugar-heavy treat. The brand's name was pitched as 'get protein instead of getting guilt' for health-conscious and keto consumers.",
-   "product": "Whey-protein ice cream with no added sugar: '10g of protein per scoop and just 4g of fat per scoop'. 12 international flavours plus 4 keto flavours at the time of the show.",
-   "businessModel": "Packaged desserts sold through supermarkets, own website, online platforms and cloud kitchens in about 7 cities at pitch (Mumbai, Pune, Delhi NCR, Bengaluru, Surat, Hyderabad, Chennai). Later e-commerce, quick commerce and retail chains.",
-   "tractionAtPitch": "About Rs 20 lakh monthly sales before the show (The Better India, ScoopWhoop). Founders later said revenue was Rs 2.5 crore before the sharks invested (Business Outreach). Margins: not found.",
-   "competitionAtPitch": "Peyush Bansal exited citing a very competitive ice cream market (episode summary). Incumbent dairy ice cream brands and other low-calorie ice creams.",
-   "milestones": [
-    {
-     "date": "2022-01-17",
-     "event": "Shark Tank India S1 episode airs; Rs 1 crore for 15% from Grover, Gupta, Singh",
-     "sourceUrl": "https://medianews4u.com/get-a-whey-bags-an-investment-of-rs-1-cr-for-15-equity-on-shark-tank-india"
-    },
-    {
-     "date": "2022",
-     "event": "Malaika Arora invests (undisclosed) and becomes brand ambassador",
-     "sourceUrl": "https://www.businessoutreach.in/?p=47284"
-    },
-    {
-     "date": "2022-12-06",
-     "event": "Sky Gate Hospitality (Biryani By Kilo parent) acquires a majority stake for about USD 2 million (Rs 16.6 crore); brand already called Get-A-Way",
-     "sourceUrl": "https://news.ventureintelligence.com/ma/biryani-by-kilo-picks-up-majority-stake-in-healthy-dessert-brand-get-a-way-for-$2-m"
-    },
-    {
-     "date": "2023-02-18",
-     "event": "Reported monthly sales Rs 80 lakh to Rs 1 crore across 19 cities",
-     "sourceUrl": "https://www.thebetterindia.com/311178/shark-tank-india-startups-where-are-they-now-hammer-skippi-get-a-whey/"
-    },
-    {
-     "date": "FY23",
-     "event": "Turnover Rs 7.89 crore",
-     "sourceUrl": "https://www.outlookbusiness.com/corporate/heritage-foods-acquires-51-stake-in-health-ice-cream-maker-get-a-way-for-9-crore"
-    },
-    {
-     "date": "FY24",
-     "event": "Turnover Rs 14.80 crore",
-     "sourceUrl": "https://www.business-standard.com/industry/news/heritage-foods-acquires-majority-stake-get-a-way-protein-ice-cream-125102701115_1.html"
-    },
-    {
-     "date": "FY25",
-     "event": "Turnover Rs 18.08 crore; company claims EBITDA neutral",
-     "sourceUrl": "https://inc42.com/buzz/heritage-foods-acquires-majority-stake-in-dessert-brand-get-a-way"
-    },
-    {
-     "date": "2025-10-27",
-     "event": "Heritage Foods to buy 51% of Peanut Butter and Jelly Pvt Ltd from Sky Gate Hospitality for Rs 9 crore, with option for 20% more from promoters after March 2026",
-     "sourceUrl": "https://www.business-standard.com/industry/news/heritage-foods-acquires-majority-stake-get-a-way-protein-ice-cream-125102701115_1.html"
-    }
-   ],
-   "currentStatus": "Operating as Get-A-Way under majority ownership of Heritage Foods (51% bought from Sky Gate Hospitality for Rs 9 crore, announced Oct 2025). FY25 turnover was Rs 18.08 crore. Whether Heritage exercised the option for a further 20% after March 2026 was not found.",
-   "currentStatusAsOf": "2025-10-30",
-   "outcome": "grew",
-   "whyGrewOrFailed": "Clear health positioning (high protein, no added sugar) and post-show distribution growth (3 to 19 cities, restaurant tie-ups via Aman Gupta). Turnover more than doubled from FY23 to FY25, and the company was bought by two strategic acquirers in succession (Sky Gate Hospitality in 2022, Heritage Foods in 2025). Heritage's 51%-for-Rs 9 crore price implies a valuation (about Rs 17.6 crore) far below Sky Gate's 2022 entry, so not every later investor did well.",
-   "goldStandard": {
-    "rating": "Success",
-    "multiplier": 2,
-    "reason": "The sharks entered at about Rs 6.67 crore post-money (Rs 1 crore for 15%; MediaNews4U, Venture Intelligence, Jan 2022). Heritage Foods' 2025 purchase of 51% for Rs 9 crore implies about Rs 17.6 crore for the whole company (Business Standard, Outlook Business, Oct 2025), about 2.6x the shark entry valuation before any dilution. Sky Gate's 2022 majority purchase for about USD 2 million (Venture Intelligence; law.asia) gave a possible exit at a likely higher implied value. Turnover grew from Rs 7.89 crore (FY23) to Rs 18.08 crore (FY25). Whether, when and at what price the sharks sold is not public, so the rating is held at Success (2x) rather than Strong Success."
-   },
-   "sources": [
-    {
-     "claim": "Founders, Rs 1 crore for 15%, three sharks, product specs",
-     "url": "https://medianews4u.com/get-a-whey-bags-an-investment-of-rs-1-cr-for-15-equity-on-shark-tank-india",
-     "publisher": "MediaNews4U (company press release)",
-     "publishedDate": "2022-01-18",
-     "quote": "Our ice creams have 10g of protein per scoop and just 4g of fat per scoop"
-    },
-    {
-     "claim": "Rs 1 crore for 15% via Shark Tank, Grover, Gupta, Singh",
-     "url": "https://news.ventureintelligence.com/private-equity/ice-cream-brand-get-a-whey-raises-rs.1-cr-via-shark-tank-india-how",
-     "publisher": "Venture Intelligence (citing YourStory)",
-     "publishedDate": "2022-01-24",
-     "quote": "raised INR 1 crore for 15% equity via the Shark Tank India TV show"
-    },
-    {
-     "claim": "Ask Rs 1 crore for 8%; negotiation; Episode 21",
-     "url": "https://bizzbucket.co/shark-tank-india-episode-21-summary-get-whey-sid-seven-design-quirky-naari",
-     "publisher": "Bizzbucket (secondary)",
-     "publishedDate": "unknown",
-     "quote": "Jimmy and Jash locked the deal at 1 crore for 15% equity, the company valuation is 6.67 crore"
-    },
-    {
-     "claim": "Monthly sales Rs 20 lakh before, Rs 80 lakh-1 crore after (equity misreported as 40%)",
-     "url": "https://www.thebetterindia.com/311178/shark-tank-india-startups-where-are-they-now-hammer-skippi-get-a-whey/",
-     "publisher": "The Better India",
-     "publishedDate": "2023-02-18",
-     "quote": "India's first healthy ice cream"
-    },
-    {
-     "claim": "Revenue Rs 2.5 crore before, Rs 8 crore after; Aman Gupta's help; Malaika Arora",
-     "url": "https://www.businessoutreach.in/?p=47284",
-     "publisher": "Business Outreach",
-     "publishedDate": "2023-02-17",
-     "quote": "Aman Gupta assisted us in connecting with several restaurants"
-    },
-    {
-     "claim": "Sky Gate / Biryani By Kilo majority stake for about USD 2M; Shark Tank investors named",
-     "url": "https://news.ventureintelligence.com/ma/biryani-by-kilo-picks-up-majority-stake-in-healthy-dessert-brand-get-a-way-for-$2-m",
-     "publisher": "Venture Intelligence",
-     "publishedDate": "2022-12-06",
-     "quote": "Get-A-Way had appeared in Shark Tank India Season 1 and raised INR 1 crore from Aman Gupta, Ashneer Grover and Vineeta Singh"
-    },
-    {
-     "claim": "Sky Gate acquisition INR 166 million",
-     "url": "https://law.asia/stratage-law-partners-advised-sky-gate/",
-     "publisher": "Asia Business Law Journal (law.asia)",
-     "publishedDate": "2023-02-13",
-     "quote": "acquisition of a majority stake in healthy dessert startup Get-A-Whey for INR166 million (USD2 million)"
-    },
-    {
-     "claim": "Heritage Foods buys 51% of Peanut Butter and Jelly Pvt Ltd for Rs 9 crore; FY24-25 revenue",
-     "url": "https://www.business-standard.com/industry/news/heritage-foods-acquires-majority-stake-get-a-way-protein-ice-cream-125102701115_1.html",
-     "publisher": "Business Standard",
-     "publishedDate": "2025-10-27",
-     "quote": "Joining the Heritage Foods family is a transformative milestone for us."
-    },
-    {
-     "claim": "FY23-25 turnover; founded 2018",
-     "url": "https://www.outlookbusiness.com/corporate/heritage-foods-acquires-51-stake-in-health-ice-cream-maker-get-a-way-for-9-crore",
-     "publisher": "Outlook Business",
-     "publishedDate": "2025-10-27",
-     "quote": "has acquired a 51 per cent stake... for Rs 9 crore"
-    },
-    {
-     "claim": "Founders siblings plus mother; EBITDA neutral; founded 2018",
-     "url": "https://inc42.com/buzz/heritage-foods-acquires-majority-stake-in-dessert-brand-get-a-way",
-     "publisher": "Inc42",
-     "publishedDate": "2025-10-30",
-     "quote": "Founded in 2018 by siblings duo of Jash and Pashmi, and their mother Jimmy Shah."
-    }
-   ],
-   "unverified": [
-    "Sometimes reported as 'founders Jash Shah and Arsh Shah'. Correction: the founders are Jash Shah, his sister Pashmi Shah Agarwal and their mother Jimmy Shah (Jash and Jimmy pitched on the show). No 'Arsh Shah' was found.",
-    "Confirmed: Rs 1 crore for 15% from Ashneer Grover, Aman Gupta and Vineeta Singh, Season 1. The Better India (2023) says 40%, which contradicts the press release and Venture Intelligence and looks like an error.",
-    "Confirmed: 'now renamed Get-A-Way' is the current brand name: Business Standard, Inc42 and Outlook use Get-A-Way. By Dec 2022 Venture Intelligence already used Get-A-Way while the website was still getawhey.in. The DATE and REASON for the rename were NOT found in any source.",
-    "The ask (Rs 1 crore for 8%) comes from a secondary episode summary only; SharkTankTalks lists the ask as Rs 1 crore for 15%. Treat the ask as weakly sourced.",
-    "Episode 21 / air date 17 Jan 2022 come from a secondary summary plus the press release dated 18 Jan 2022; SharkTankTalks says Episode 20.",
-    "Whether the sharks sold their stakes to Sky Gate in 2022, or still hold them, is not public.",
-    "Heritage's option for a further 20% after March 2026: exercise not confirmed.",
-    "Margins at pitch: not found."
-   ]
-  }
- ]
+  ]
 }

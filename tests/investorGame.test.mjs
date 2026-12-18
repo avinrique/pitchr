@@ -142,6 +142,10 @@ test('a scout quiz and a glossary term each award credit only once across reload
   api.investor.answer(quiz.answer);
   api = await checkReload(api.read());
   assert.equal(api.read().xp, 8);
+  // A right deal check earns 250 coins at once, and the hand starts from the new balance.
+  assert.equal(api.read().bankroll, api.read().campaignStart + 250);
+  assert.equal(api.read().start, api.read().bankroll);
+  assert.equal(api.read().quizCoins, 250);
   api.investor.answer((quiz.answer + 1) % 3);
   assert.equal(api.read().quizAnswer, quiz.answer);
   api.investor.learn('Dilution');
@@ -225,7 +229,8 @@ test('two funded offers close at the fixed returns even with a wrong scout quiz'
   api.investor.reason(2, 1);
   api.investor.lock();
   const result = api.read();
-  assert.equal(result.bankroll, 10_850);
+  // The wrong deal check cost 250 coins before the hand was staked.
+  assert.equal(result.bankroll, 10_600);
   assert.deepEqual(result.journal[0].positions.map(p => p.net), [950, -100]);
   assert.equal(result.journal[0].quizCorrect, false);
   assert.equal(result.xp, 16);
@@ -300,11 +305,18 @@ test('reduced-motion presentation uses its own total deadline and older spins ke
   assert.equal(restored.read().pocket, 2);
 });
 
-test('Get-A-Whey (2x Gold Standard) pays a whole-coin 1.3x after dilution, and less on a misread', async () => {
+test('Layoutly (3x Gold Standard) pays a whole-coin 1.95x after dilution, and less on a misread', async () => {
   const api = await start();
-  assert.equal(api.positionNet(7, 15), 5);
-  assert.equal(api.positionNet(7, 1000), 300);
-  assert.equal(api.positionNet(7, 1000, true), 40);
+  assert.equal(api.positionNet(7, 15), 14);
+  assert.equal(api.positionNet(7, 1000), 950);
+  assert.equal(api.positionNet(7, 1000, true), 560);
+});
+
+test('a 2x Gold Standard pays a whole-coin 1.3x after dilution, and less on a misread', async () => {
+  const { netReturn } = await import('../shared/economy.mjs');
+  assert.equal(netReturn(15, 2), 5);
+  assert.equal(netReturn(1000, 2), 300);
+  assert.equal(netReturn(1000, 2, true), 40);
 });
 
 test('flipping an offered founder reveals it once across visits and the next deal starts face down', async () => {
@@ -474,4 +486,12 @@ test('each revealed founder takes three distinct questions per hand, including a
   passHand(api);
   api.investor.next();
   assert.deepEqual(api.read().interviews, {});
+});
+
+test('a deal check pays 250 coins when right, costs 250 when wrong, and never takes the balance below zero', async () => {
+  const { quizCoins } = await import('../src/investorGame.ts');
+  assert.equal(quizCoins(10_000, true), 250);
+  assert.equal(quizCoins(10_000, false), -250);
+  assert.equal(quizCoins(100, false), -100);
+  assert.equal(quizCoins(0, false), 0);
 });

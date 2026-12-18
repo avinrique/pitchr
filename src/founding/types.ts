@@ -66,6 +66,8 @@ export interface StartupGame {
   askLabel: string;
   equityLabel: string;
   character: Look;
+  /** Founder artwork, relative to public/assets. */
+  portrait: string;
   voice: VoiceProfile;
   segments: Segment[];
   /** Brand colour used on the card and slides. */

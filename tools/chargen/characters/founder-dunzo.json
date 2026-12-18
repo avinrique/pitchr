@@ -1,0 +1,19 @@
+{
+  "id": "founder-dunzo",
+  "startupId": "dunzo",
+  "name": "Karan Desai",
+  "fictionalCompany": "Fetchwise",
+  "subject": "Indian man in his thirties, mature face, short stubble beard",
+  "hair": "short neat black hair",
+  "outfit": "olive overshirt open over plain white t-shirt, dark navy chinos",
+  "shoes": "white sneakers",
+  "extra": "",
+  "voice": "male",
+  "seeds": [
+    1101,
+    1102,
+    1103,
+    1104
+  ],
+  "negativeExtra": "teenager, blue t-shirt, grey trousers, cargo pants, walking"
+}

@@ -1,5 +1,7 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
-import { ArrowLeft, BookOpen, Trophy, Users, Wallet, Volume2, VolumeX } from 'lucide-react';
+import { ArrowLeft, BookOpen, Spade, Trophy, Users, Wallet, Volume2, VolumeX } from 'lucide-react';
+import { useDevice } from './device';
+import { InstallPrompt } from './InstallPrompt';
 import { BrandMark, money } from './Home';
 import { RoundTable } from './RoundTable';
 import { useInvestor } from './investorGame';
@@ -33,6 +35,9 @@ export default function App() {
   const wallet = useRef<HTMLButtonElement>(null);
   const main = useRef<HTMLElement>(null);
   const spinning = phase === 'spinning';
+  const phone = useDevice() === 'phone';
+  const go = (to: 'play' | 'multi' | 'board' | 'learn') => { setMulti(to === 'multi'); setBoard(to === 'board'); setGlossary(to === 'learn'); };
+  const at = board ? 'board' : glossary ? 'learn' : multi ? 'multi' : 'play';
   const finishIntro = useCallback(() => {
     try { sessionStorage.setItem(introKey, 'seen'); } catch { /* Continue for this visit. */ }
     setIntro(false);
@@ -52,12 +57,12 @@ export default function App() {
           {!multi && <button ref={wallet} className="bank-trigger" aria-controls="table-ledger" onClick={() => portfolio.current?.showModal()}
             aria-haspopup="dialog" aria-label={'Portfolio, bankroll '+money(bankroll)} disabled={spinning}>
             <Wallet size={18}/><CoinBalance value={bankroll} anchor={wallet}/></button>}
-          <button className="button" disabled={spinning} onClick={() => { setMulti(!multi); setGlossary(false); setBoard(false); }} aria-pressed={multi}>
+          <button className="button nav-btn" disabled={spinning} onClick={() => { setMulti(!multi); setGlossary(false); setBoard(false); }} aria-pressed={multi}>
             {multi ? <ArrowLeft size={17}/> : <Users size={17}/>} {multi ? 'Solo game' : 'Multiplayer'}</button>
-          <button className="button" disabled={spinning} onClick={() => { setBoard(!board); setGlossary(false); }} aria-pressed={board}>
+          <button className="button nav-btn" disabled={spinning} onClick={() => { setBoard(!board); setGlossary(false); }} aria-pressed={board}>
             {board ? <ArrowLeft size={17}/> : <Trophy size={17}/>} {board ? 'Back' : 'Leaderboard'}</button>
           <SoundToggle/>
-          <button className="button learn-trigger" disabled={spinning} onClick={() => { setGlossary(!glossary); setBoard(false); }}>
+          <button className="button learn-trigger nav-btn" disabled={spinning} onClick={() => { setGlossary(!glossary); setBoard(false); }}>
             {glossary ? <ArrowLeft size={17}/> : <BookOpen size={17}/>} {glossary ? 'Back' : 'Learn'}</button>
         </div>
       </header>
@@ -73,6 +78,12 @@ export default function App() {
         <button className="text-button" disabled={spinning} onClick={() => setIntro(true)}>Replay intro</button>
         <p className="coin-note">Gold Coins are virtual and have no cash value. Startup stories are dramatised from public sources.</p></footer>
     </div>
+    {/* On a phone the header's navigation moves to app-style tabs along the bottom. */}
+    {phone && !intro && <nav className="tabbar" aria-label="Main">
+      {([['play', 'Play', Spade], ['multi', 'Multiplayer', Users], ['board', 'Leaders', Trophy], ['learn', 'Learn', BookOpen]] as const).map(([id, label, Icon]) =>
+        <button key={id} type="button" disabled={spinning} aria-current={at === id ? 'page' : undefined} onClick={() => go(id)}><Icon size={22}/>{label}</button>)}
+    </nav>}
+    {phone && !intro && <InstallPrompt/>}
     {intro && <Intro onDone={finishIntro} shell={shell}/>}
   </>;
 }

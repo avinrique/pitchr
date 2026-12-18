@@ -106,7 +106,7 @@ export function CompanyBrief({ pitch, spotlight = false, dealtFrom }: { pitch: P
         <div><dt>Team</dt><dd>{pitch.team}</dd></div>
       </dl>
       <dl className="company-brief-funding">
-        <div><dt>Raising</dt><dd>{pitch.ask ? rupees(pitch.ask) : 'Not made public'}{pitch.equityLabel && !/not/i.test(pitch.equityLabel) ? ` for ${pitch.equityLabel}` : ''}</dd></div>
+        <div><dt>Raising</dt><dd>{pitch.ask ? rupees(pitch.ask) : pitch.askLabel && !/undisclosed|not /i.test(pitch.askLabel) ? pitch.askLabel : 'Not made public'}{pitch.equityLabel && !/not/i.test(pitch.equityLabel) ? ` for ${pitch.equityLabel}` : ''}</dd></div>
         <div><dt>Implied valuation</dt><dd>{pitch.ask && pitch.valuation ? rupees(pitch.ask + pitch.valuation) + ' after the money' : 'Not made public'}</dd></div>
       </dl>
     </details>

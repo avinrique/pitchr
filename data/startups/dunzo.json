@@ -1,0 +1,433 @@
+{
+  "id": "dunzo",
+  "real": {
+    "id": "dunzo",
+    "name": "Dunzo",
+    "legalName": "Dunzo Digital Private Limited (CIN U74900KA2014PTC075256)",
+    "country": "India",
+    "city": "Bengaluru",
+    "foundedYear": 2014,
+    "founders": [
+      "Kabeer Biswas",
+      "Mukund Jha",
+      "Dalvir Suri",
+      "Ankur Aggarwal"
+    ],
+    "sector": "Hyperlocal delivery",
+    "roundType": "seed",
+    "roundTitle": "Google-led round",
+    "roundDate": "2017-12-05",
+    "roundAmountText": "$12 million in total, $10 million of it from Google, for a minority stake",
+    "investors": [
+      "Google",
+      "Blume Ventures",
+      "Aspada"
+    ],
+    "problem": "Getting errands, pick-ups and local purchases done across a city.",
+    "product": "A chat-based app: users send to-do lists that Dunzo completes with runners and vendor partners, using software plus human operators. Categories in Dec 2017: shipping packages, buying, repairs and home services.",
+    "businessModel": "Fees charged to customers per task; revenue not disclosed in Dec 2017.",
+    "tractionAtPitch": "About 100,000 transactions a month in Bengaluru with about 1,500 runners (Dec 2017). About $2 million raised over 22 months before this round, including a $650K pre-Series A in March 2016.",
+    "competitionAtPitch": "No direct rivals named in Dec 2017 coverage; sector context: over 45 hyperlocal startups raised more than $270 million in the first nine months of 2015.",
+    "milestones": [
+      {
+        "date": "2022-01-06",
+        "event": "Raised $240M led by Reliance Retail ($200M for 25.8%), reported valuation $775M.",
+        "sourceUrl": "https://techcrunch.com/2022/01/06/reliance-retail-backs-dunzo-in-240-million-funding"
+      },
+      {
+        "date": "2023-04-06",
+        "event": "Laid off about 30% of staff (about 300 people); reportedly raised $75M in convertible notes.",
+        "sourceUrl": "https://entrackr.com/2023/04/reliance-backed-dunzo-lays-off-30-of-workforce/"
+      },
+      {
+        "date": "2023-10-02",
+        "event": "Co-founder Dalvir Suri exited; salaries had been delayed for months.",
+        "sourceUrl": "https://inc42.com/buzz/dunzo-cofounder-dalvir-suri-to-exit-financially-stressed-startup/"
+      },
+      {
+        "date": "2023-11-06",
+        "event": "FY23 filings: Rs 226 crore operating revenue, Rs 1,801 crore loss.",
+        "sourceUrl": "https://entrackr.com/2023/11/dunzo-posts-rs-1800-cr-loss-rs-226-cr-revenue-in-fy23"
+      },
+      {
+        "date": "2025-01-13",
+        "event": "App and website taken offline; the CEO joined Flipkart Minutes.",
+        "sourceUrl": "https://www.storyboard18.com/brand-marketing/dunzo-app-and-website-shut-down-after-cofounder-kabeer-biswas-joins-flipkart-53316.htm"
+      },
+      {
+        "date": "2025-08-06",
+        "event": "NCLT Bengaluru admitted an insolvency petition (CIRP) filed by Velvin Packaging.",
+        "sourceUrl": "https://www.livelaw.in/ibc-cases/nclt-bengaluru-admits-insolvency-petition-against-dunzo-digital-private-limited-for-debt-of-rs-191-crore-304593"
+      },
+      {
+        "date": "2026-09-17",
+        "event": "Fresh invitation for resolution plans (Form G) issued.",
+        "sourceUrl": "https://ibbi.gov.in/claims/rp-process/U74900KA2014PTC075256"
+      }
+    ],
+    "currentStatus": "Operations shut since January 2025. The company is in the corporate insolvency resolution process; a third invitation for resolution plans was issued on 17 Sep 2026. No approved plan or liquidation order found.",
+    "currentStatusAsOf": "2026-12-11",
+    "outcome": "failed",
+    "whyGrewOrFailed": "It grew to a reported $775M valuation in 2022, then pushed into dark-store quick commerce that proved too hard to scale. FY23 losses were Rs 1,801 crore on Rs 226 crore of revenue. Layoffs, salary delays and unpaid vendors followed while Blinkit, Zepto and Instamart took most of the market. It shut in January 2025 and entered insolvency in August 2025.",
+    "goldStandard": {
+      "rating": "Failure",
+      "multiplier": 0,
+      "reason": "Operations shut in January 2025 and the company entered insolvency in August 2025; its largest investor wrote off its stake."
+    },
+    "sources": [
+      {
+        "claim": "Dec 2017 $12M round from Google, minority stake; $650K pre-Series A (2016); founders; 2017 goals",
+        "url": "https://inc42.com/buzz/dunzo-hyperlocal-google-funding",
+        "publisher": "Inc42",
+        "publishedDate": "2017-12-05",
+        "quote": "has raised $12 Mn funding from Google against a minority stake in the startup"
+      },
+      {
+        "claim": "Google invested $10M of $12M; ~100,000 transactions a month, ~1,500 runners; ~$2M raised over 22 months; hyperlocal funding context",
+        "url": "https://archive.factordaily.com/dunzo-google-investment-in-india/",
+        "publisher": "FactorDaily",
+        "publishedDate": "2017-12-06",
+        "quote": "With about 1,500 runners, Dunzo services nearly 100,000 transactions a month in the city."
+      },
+      {
+        "claim": "2022 $240M round, Reliance $200M for 25.8%, $775M valuation, 7 cities",
+        "url": "https://techcrunch.com/2022/01/06/reliance-retail-backs-dunzo-in-240-million-funding",
+        "publisher": "TechCrunch",
+        "publishedDate": "2022-01-06",
+        "quote": "Reliance Retail is investing $200 million in the round for a 25.8% stake"
+      },
+      {
+        "claim": "30% layoffs; $75M convertible notes (reported)",
+        "url": "https://entrackr.com/2023/04/reliance-backed-dunzo-lays-off-30-of-workforce/",
+        "publisher": "Entrackr",
+        "publishedDate": "2023-04-06",
+        "quote": "laying off 30% of its workforces, affecting nearly 300 people"
+      },
+      {
+        "claim": "Co-founder exit; salary delays; stalled Series G; 2014 founding",
+        "url": "https://inc42.com/buzz/dunzo-cofounder-dalvir-suri-to-exit-financially-stressed-startup/",
+        "publisher": "Inc42",
+        "publishedDate": "2023-10-02",
+        "quote": "He has been meaning to take a break for sometime now"
+      },
+      {
+        "claim": "FY22 and FY23 revenue and losses; revenue mix",
+        "url": "https://entrackr.com/2023/11/dunzo-posts-rs-1800-cr-loss-rs-226-cr-revenue-in-fy23",
+        "publisher": "Entrackr",
+        "publishedDate": "2023-11-06",
+        "quote": "caused the company's losses to rise 3.8X to Rs 1801 crore in FY23 from Rs 464 crore in FY22"
+      },
+      {
+        "claim": "App and website offline in January 2025",
+        "url": "https://www.storyboard18.com/brand-marketing/dunzo-app-and-website-shut-down-after-cofounder-kabeer-biswas-joins-flipkart-53316.htm",
+        "publisher": "Storyboard18",
+        "publishedDate": "2025-01-14",
+        "quote": "Dunzo abruptly took its website and mobile app offline on Monday."
+      },
+      {
+        "claim": "Downfall analysis: dark-store pivot, $744M peak, $450M+ raised",
+        "url": "https://inc42.com/features/dunzo-kabeer-biswas-downfall-reliance/",
+        "publisher": "Inc42",
+        "publishedDate": "2025-01-19",
+        "quote": "surged to a staggering INR 1,801 Cr, but operating revenue only increased to INR 226.6 Cr"
+      },
+      {
+        "claim": "Shutdown, unpaid dues, Reliance write-off, market share of rivals",
+        "url": "https://restofworld.org/2025/dunzo-shutdown-india-quick-commerce/",
+        "publisher": "Rest of World",
+        "publishedDate": "2025-03",
+        "quote": "did not pay the government taxes that the company had deducted from workers' salaries starting mid-2023"
+      },
+      {
+        "claim": "CIRP admitted on a Section 9 petition by Velvin Packaging",
+        "url": "https://www.livelaw.in/ibc-cases/nclt-bengaluru-admits-insolvency-petition-against-dunzo-digital-private-limited-for-debt-of-rs-191-crore-304593",
+        "publisher": "LiveLaw",
+        "publishedDate": "2025-09-21",
+        "quote": "The section 9 IBC petition was filed by the Velvin Packaging Solutions"
+      },
+      {
+        "claim": "Current insolvency status, legal name and CIN",
+        "url": "https://ibbi.gov.in/claims/rp-process/U74900KA2014PTC075256",
+        "publisher": "Insolvency and Bankruptcy Board of India",
+        "publishedDate": null,
+        "quote": "Fresh Form G is issued on 17/09/2026."
+      }
+    ],
+    "unverified": [
+      "Round label 'Series B' for Dec 2017 (search snippets only).",
+      "$30M post-money / about $17M pre-money valuation in Dec 2017 (Deccan Herald snippet; page returned 403).",
+      "Google's investment in rupees (Rs 64.58 crore / Rs 65 crore; snippets only).",
+      "Founding year: 2015 per Inc42 (2017) vs 2014 per later Inc42, Rest of World and the CIN."
+    ],
+    "conflicts": [
+      {
+        "field": "foundedYear",
+        "values": [
+          "2015 (Inc42, 2017-12-05)",
+          "2014 (Inc42 2023 and 2025; Rest of World 2025; CIN)"
+        ]
+      },
+      {
+        "field": "totalFunding",
+        "values": [
+          "over $450M (Inc42, 2025-01-19)",
+          "close to $485M (Inc42, 2025-09-04)"
+        ]
+      },
+      {
+        "field": "Reliance write-off",
+        "values": [
+          "$200M (Rest of World)",
+          "$240M (Inc42, 2025-09-04)"
+        ]
+      },
+      {
+        "field": "insolvency petitioner",
+        "values": [
+          "Velvin Packaging, admitted 2025-08-06 (LiveLaw, IBBI)",
+          "Exotel Techcom (Inc42, 2025-09-04)"
+        ]
+      }
+    ],
+    "dueDiligence": {
+      "ask": "$12M (verified)",
+      "equityOffered": "Minority stake; percentage not publicly disclosed",
+      "preMoney": "Not publicly disclosed",
+      "postMoney": "Not publicly disclosed",
+      "capTable": "Not publicly disclosed at the round; by 2022 Reliance held the largest stake (verified)",
+      "cac": "Not publicly disclosed",
+      "ltv": "Not publicly disclosed",
+      "grossMargin": "Not publicly disclosed",
+      "burnRate": "Not publicly disclosed; FY23 total costs Rs 2,054 crore (verified)",
+      "runway": "Not publicly disclosed",
+      "tam": "Not publicly disclosed",
+      "sam": "Not publicly disclosed",
+      "som": "Not publicly disclosed",
+      "retention": "Not publicly disclosed",
+      "risks": [
+        "Capital-intensive delivery and later dark stores (verified cost data)",
+        "Well-funded competitors (verified)",
+        "Analysis: a strategic investor that also runs a competing retail business"
+      ],
+      "exitOptions": [
+        "Analysis: at the time, acquisition by a large retailer or e-commerce company",
+        "Now: an insolvency resolution plan or liquidation"
+      ]
+    },
+    "verifiedOn": "2026-12-17",
+    "sharkTankCheck": {
+      "appeared": "no",
+      "checkedOn": "2026-12-17",
+      "queries": [
+        "Dunzo Shark Tank",
+        "\"Dunzo\" \"Shark Tank India\" pitch OR investor OR episode",
+        "Dunzo \"Dragons' Den\""
+      ],
+      "notes": "No result links Dunzo to any Shark Tank edition or Dragons' Den, as a pitch or as an investment by a Shark."
+    }
+  },
+  "game": {
+    "order": 5,
+    "inPlay": true,
+    "fictionalName": "Fetchwise",
+    "fictionalFounders": [
+      {
+        "name": "Karan Desai",
+        "role": "Co-founder and CEO",
+        "background": "Second-time founder who wants every city errand handled through one chat."
+      },
+      {
+        "name": "Rahul Menon",
+        "role": "Co-founder",
+        "background": "Engineer who builds the routing and operations software."
+      },
+      {
+        "name": "Sunil Kapoor",
+        "role": "Co-founder",
+        "background": "Runs city operations and the runner network."
+      },
+      {
+        "name": "Arnav Gill",
+        "role": "Co-founder",
+        "background": "Handles partnerships with local shops and vendors."
+      }
+    ],
+    "aliases": [
+      "Dunzo",
+      "Dunzo Daily",
+      "Dunzo Digital"
+    ],
+    "era": "past",
+    "pitchYear": 2017,
+    "city": "Bengaluru",
+    "sector": "Hyperlocal delivery",
+    "plateSector": "Logistics",
+    "teaser": "A chat app that gets your city errands done for you.",
+    "roundLabel": "Funding round · 2017",
+    "askLabel": "$12 million",
+    "equityLabel": "Not publicly reported",
+    "color": "#2bb673",
+    "emoji": "🛵",
+    "voice": {
+      "gender": "male",
+      "pitch": 1,
+      "rate": 1.04
+    },
+    "ask": [
+      0,
+      0
+    ],
+    "pitch": {
+      "hook": "Text us your to-do list. We’ll get it done across town.",
+      "cards": [
+        {
+          "key": "name",
+          "value": "Fetchwise · Bengaluru, 2017",
+          "say": "We’re the team behind Fetchwise, from Bengaluru."
+        },
+        {
+          "key": "problem",
+          "value": "City errands eat hours every week",
+          "say": "Pick-ups, purchases and repairs eat hours of everyone’s week."
+        },
+        {
+          "key": "solution",
+          "value": "Chat a to-do list; runners do it",
+          "say": "Chat us a task. Our runners and partner shops get it done."
+        },
+        {
+          "key": "audience",
+          "value": "Busy people across Bengaluru",
+          "say": "Built for busy people all over Bengaluru."
+        },
+        {
+          "key": "model",
+          "value": "Customers pay a fee per task",
+          "say": "Customers pay us a fee for each task we complete."
+        },
+        {
+          "key": "market",
+          "value": "45+ hyperlocal startups funded in 2015",
+          "say": "Investors have backed dozens of hyperlocal startups. This space is hot.",
+          "note": "FactorDaily, Dec 2017: over 45 raised $270M+ in nine months of 2015."
+        },
+        {
+          "key": "usp",
+          "value": "~1 lakh tasks a month, 1,500 runners",
+          "say": "About a lakh tasks a month, with fifteen hundred runners.",
+          "note": "FactorDaily, Dec 2017."
+        },
+        {
+          "key": "ask",
+          "value": "$12 million · funding round",
+          "say": "We’re raising twelve million dollars.",
+          "note": "Valuation and stake were not reported."
+        }
+      ],
+      "close": "Let’s give every city a to-do list that does itself. Thank you!"
+    },
+    "table": {
+      "problem": "Getting errands, pick-ups and local purchases done across a city takes time.",
+      "traction": "About 1 lakh transactions a month in Bengaluru with about 1,500 runners (Dec 2017); about $2M raised over 22 months before this round.",
+      "risk": "A runner network costs money for every task, and dozens of funded hyperlocal startups were chasing the same customers.",
+      "terms": [
+        "Unit economics",
+        "Burn rate",
+        "Lead investor"
+      ],
+      "evidence": "About 100,000 transactions a month with roughly 1,500 runners in one city (FactorDaily, Dec 2017). The founder said prices had been raised slightly and logistics did not lose money.",
+      "reasons": [
+        "It already operated profitably in ten cities.",
+        "Usage was real in one city, but the model was unproven at scale and needed a lot of capital.",
+        "It owned the shops it delivered from."
+      ],
+      "supported": 1,
+      "feedback": "Real usage in one city was a good sign, but scaling a runner network means heavy spending before the economics are proven.",
+      "business": "Customers pay us a fee for each task, and we work with local vendor partners."
+    },
+    "character": {
+      "id": "founder-dunzo",
+      "image": "founding/founders/biteclub.webp",
+      "look": {
+        "skin": "#b07a52",
+        "hair": "#16100c",
+        "hairStyle": "short",
+        "outfit": "#2b5d3a",
+        "outfitAccent": "#e8e2d0",
+        "trousers": "#2a2a33",
+        "accessory": "watch",
+        "height": 1
+      },
+      "artStatus": "temporary: shares another founder's image until the character pipeline generates its own"
+    },
+    "answers": {
+      "market": {
+        "say": "In 2015 alone, over forty-five hyperlocal startups raised more than two hundred and seventy million dollars. Investors believe city delivery is big.",
+        "note": "FactorDaily, Dec 2017. Not publicly reported for this pitch: a market-size figure for this company. Treat it as unknown, and price that risk in."
+      },
+      "revenue": {
+        "say": "Customers pay us a fee for each task. We raised prices slightly, and we did not lose money on logistics.",
+        "note": "Founder’s claim (FactorDaily, Dec 2017). Revenue was not reported."
+      },
+      "customers": {
+        "say": "About a lakh tasks a month in Bengaluru, done by roughly fifteen hundred runners.",
+        "note": "FactorDaily, Dec 2017. Repeat rate and acquisition cost were not reported."
+      },
+      "moat": {
+        "say": "We combine software with human operators and a runner network that already handles a lakh tasks a month.",
+        "note": "Dozens of funded hyperlocal startups chased the same customers. No rival was named in Dec 2017 coverage."
+      },
+      "team": {
+        "say": "We are four co-founders. Our CEO built and sold a startup before this one.",
+        "note": "Only the CEO’s earlier startup sale is documented; other prior track records were not in the sources checked."
+      },
+      "runway": {
+        "say": "It took us about two million dollars and twenty-two months to get here. This round is about scale: from a lakh tasks a month to a lakh a day.",
+        "note": "FactorDaily and Inc42, Dec 2017. Not publicly reported for this pitch: burn rate. Treat it as unknown, and price that risk in."
+      },
+      "valuation": {
+        "say": "We are raising twelve million dollars for a minority stake.",
+        "note": "A $30M post-money figure appeared in one report that could not be opened, so the valuation is treated as not reported. A 10× return needs a much larger company and further rounds will dilute you."
+      },
+      "exit": {
+        "say": "The risk is that delivery costs grow as fast as orders. Our goal is to expand to five or six cities.",
+        "note": "No exit route was promised. Hyperlocal exits usually come through a sale to a larger retailer or e-commerce firm."
+      }
+    },
+    "dealChecks": [
+      {
+        "term": "Traction",
+        "prompt": "Fetchwise handles about 1 lakh tasks a month with about 1,500 runners. Roughly how many tasks is that per runner each day?",
+        "options": [
+          "About 2",
+          "About 20",
+          "About 200"
+        ],
+        "answer": 0,
+        "explanation": "100,000 ÷ 30 days ÷ 1,500 runners ≈ 2.2 tasks per runner a day (FactorDaily, Dec 2017). Few tasks per runner means a lot of labour cost in every task."
+      },
+      {
+        "term": "Unit economics",
+        "prompt": "Suppose Fetchwise charges ₹60 a task and spends ₹70 on the runner and fuel. What happens as it grows?",
+        "options": [
+          "It makes ₹10 a task",
+          "It loses more money with every task",
+          "Scale makes it profitable automatically"
+        ],
+        "answer": 1,
+        "explanation": "₹60 − ₹70 = −₹10 a task. These numbers are made up for practice; the real per-task economics were not reported. Growth only helps if each task makes money."
+      },
+      {
+        "term": "Lead investor",
+        "prompt": "Google put $10 million into Fetchwise’s $12 million round. What share of the round is that?",
+        "options": [
+          "About 12%",
+          "About 50%",
+          "About 83%"
+        ],
+        "answer": 2,
+        "explanation": "$10M ÷ $12M ≈ 83% (FactorDaily, Dec 2017). A famous lead adds credibility, but you still need the price, which was not reported."
+      }
+    ]
+  }
+}

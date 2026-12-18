@@ -1,0 +1,483 @@
+{
+  "id": "flutterwave",
+  "real": {
+    "id": "flutterwave",
+    "name": "Flutterwave",
+    "legalName": "Not confirmed from a primary source (discovery sources suggest a US parent, Flutterwave Inc.; see unverified).",
+    "country": "Nigeria / USA",
+    "city": "Lagos (with a US presence in San Francisco)",
+    "foundedYear": 2016,
+    "founders": [
+      "Iyinoluwa Aboyeji",
+      "Olugbenga Agboola",
+      "Adeleke Adekoya"
+    ],
+    "sector": "Payments infrastructure",
+    "roundType": "seed",
+    "roundTitle": "Series A",
+    "roundDate": "2017-08-01",
+    "roundAmountText": "Over $10 million",
+    "investors": [
+      "Greycroft Partners (co-lead)",
+      "Green Visor Capital (co-lead)",
+      "Y Combinator (existing)",
+      "Glynn Capital"
+    ],
+    "problem": "African payments were fragmented across cards, mobile money and bank transfers, and banks lacked seamless technology to offer merchants all of these; global services such as Stripe and PayPal often excluded African countries.",
+    "product": "A payments API that lets businesses and banks process card and local alternative payments (mobile money, bank transfers) across Africa.",
+    "businessModel": "Fees on payments processed for banks, payment providers and merchants (2017 pricing and revenue not publicly disclosed).",
+    "tractionAtPitch": "Over 14 million transactions worth $1.5 billion in the 12 months before the round (Techpoint, Disrupt Africa; Nairametrics reported $1.2 billion and 10 million); 10 banking partners across Africa. Team size and revenue not publicly disclosed.",
+    "competitionAtPitch": "Not named in the Series A coverage reviewed. Analysis: Nigerian gateways and switches (for example Paystack and Interswitch) competed for the same banks and merchants.",
+    "milestones": [
+      {
+        "date": "2016-08",
+        "event": "Accepted into Y Combinator's Summer 2016 batch.",
+        "sourceUrl": "https://www.ycombinator.com/blog/flutterwave"
+      },
+      {
+        "date": "2018-10",
+        "event": "First CEO Iyinoluwa Aboyeji stepped down; CTO Olugbenga Agboola became CEO.",
+        "sourceUrl": "https://nairametrics.com/2021/04/02/olugbenga-agboola-the-making-of-a-unicorn-founder"
+      },
+      {
+        "date": "2020",
+        "event": "$35M Series B; 107 million transactions worth $5.4B processed by then.",
+        "sourceUrl": "https://techcrunch.com/2021/03/09/african-payments-company-flutterwave-raises-170m-now-valued-at-over-1b/"
+      },
+      {
+        "date": "2021-03",
+        "event": "$170M Series C led by Avenir and Tiger Global, valuing it at over $1B; 290,000+ businesses.",
+        "sourceUrl": "https://techcrunch.com/2021/03/09/african-payments-company-flutterwave-raises-170m-now-valued-at-over-1b/"
+      },
+      {
+        "date": "2022-02",
+        "event": "$250M Series D led by B Capital at over $3B; 900,000 businesses; $475M raised in total.",
+        "sourceUrl": "https://techcrunch.com/2022/02/16/african-fintech-flutterwave-triples-valuation-to-over-3b-after-250m-series-d"
+      },
+      {
+        "date": "2023-02",
+        "event": "Kenyan court released about $51.9M frozen since 2022 after the Assets Recovery Agency withdrew its money-laundering case.",
+        "sourceUrl": "https://techpoint.africa/2023/02/28/kenyan-court-releases-frozen-flutterwave-funds/"
+      },
+      {
+        "date": "2026-01",
+        "event": "Acquired open-banking startup Mono (terms not disclosed); CEO says focus is profitability; no IPO timeline.",
+        "sourceUrl": "https://nairametrics.com/2026/01/09/flutterwave-ties-mono-acquisition-to-profitability-push-ipo-plans/"
+      },
+      {
+        "date": "2026-04",
+        "event": "Secured Central Bank of Nigeria approval to operate banking services; over $40B processed.",
+        "sourceUrl": "https://www.thisdaylive.com/2026/04/03/flutterwave-secures-banking-licence-hits-40bn-payments"
+      },
+      {
+        "date": "2026-06",
+        "event": "Series E with Ripple as strategic investor, valuing it at $3.2B.",
+        "sourceUrl": "https://dealroom.co/news/134902-ripple-backs-flutterwaves-series-e-at-a-3-2b-valuation/"
+      }
+    ],
+    "currentStatus": "Active and private. A June 2026 Series E with Ripple as a strategic investor valued it at $3.2B; it gained Central Bank of Nigeria approval to offer banking services in April 2026 and acquired Mono in January 2026. Management says profitability is the focus; no IPO timeline. Revenue and profit not disclosed in the sources reviewed.",
+    "currentStatusAsOf": "2026-06-16",
+    "outcome": "grew",
+    "whyGrewOrFailed": "It went from $1.5 billion processed in the year before its 2017 Series A to over $9 billion cumulative by March 2021 and more than $50 billion by June 2026, serving 900,000 businesses by 2022. Valuation passed $1B in 2021 and $3B in 2022 and held at $3.2B in 2026, despite a 2022-23 Kenyan asset freeze (later lifted), a deferred IPO and undisclosed profitability.",
+    "goldStandard": {
+      "rating": "Strong Success",
+      "multiplier": 3,
+      "reason": "From a $10 million Series A in 2017 to a $3B+ valuation in 2022 that held at $3.2B in 2026; the Series A valuation was not disclosed, but a 10x-plus rise is very likely (Analysis), though there is no exit yet."
+    },
+    "sources": [
+      {
+        "claim": "Series A amount, leads, investors; 14M transactions worth $1.5B; 10 bank partners; use of funds",
+        "url": "https://techpoint.africa/2017/08/01/flutterwave-raises-10-million-dollars/",
+        "publisher": "Techpoint Africa",
+        "publishedDate": "2017-08-01",
+        "quote": "has just raised over $10 million in a series A funding round",
+        "retrievedOn": "2026-12-18"
+      },
+      {
+        "claim": "Series A; Aboyeji as co-founder and CEO; $1.5B processed",
+        "url": "https://old.disruptafrica.com/2017/08/flutterwave-raises-10m-series-a-funding/",
+        "publisher": "Disrupt Africa",
+        "publishedDate": "2017-08-01",
+        "quote": "processed payments to the value of US$1.5 billion",
+        "retrievedOn": "2026-12-18"
+      },
+      {
+        "claim": "Series A investors; $1.2B and 10M transactions figures; target customers",
+        "url": "https://nairametrics.com/2017/08/03/deal-flutterwave-raises-10-million-in-venture-capital/",
+        "publisher": "Nairametrics",
+        "publishedDate": "2017-08-03",
+        "quote": "Greycroft Partners, Green Visor, Y Combinator and Glynn Capital",
+        "retrievedOn": "2026-12-18"
+      },
+      {
+        "claim": "YC Summer 2016; product; problem; founder backgrounds (Andela, PayPal, central bank)",
+        "url": "https://www.ycombinator.com/blog/flutterwave",
+        "publisher": "Y Combinator",
+        "publishedDate": "2016-08-10",
+        "quote": "Flutterwave is an API that lets you process credit card and local alternative payments, like mobile money and ACH",
+        "retrievedOn": "2026-12-18"
+      },
+      {
+        "claim": "Founded 2016, Lagos; founders listed on profile",
+        "url": "https://www.ycombinator.com/companies/flutterwave",
+        "publisher": "Y Combinator",
+        "publishedDate": null,
+        "quote": "Helping businesses make and accept payments from anywhere in Africa.",
+        "retrievedOn": "2026-12-18"
+      },
+      {
+        "claim": "Agboola background; co-founded with Aboyeji; CEO change Oct 2018",
+        "url": "https://nairametrics.com/2021/04/02/olugbenga-agboola-the-making-of-a-unicorn-founder",
+        "publisher": "Nairametrics",
+        "publishedDate": "2021-04-02",
+        "quote": "Together with Iyinoluwa Aboyeji",
+        "retrievedOn": "2026-12-18"
+      },
+      {
+        "claim": "Series B $35M; Series C $170M at over $1B; transactions and businesses",
+        "url": "https://techcrunch.com/2021/03/09/african-payments-company-flutterwave-raises-170m-now-valued-at-over-1b/",
+        "publisher": "TechCrunch",
+        "publishedDate": "2021-03-09",
+        "quote": "more than 290,000 businesses use its platform to carry out payments",
+        "retrievedOn": "2026-12-18"
+      },
+      {
+        "claim": "Series D $250M at over $3B; $475M raised; 900,000 businesses",
+        "url": "https://techcrunch.com/2022/02/16/african-fintech-flutterwave-triples-valuation-to-over-3b-after-250m-series-d",
+        "publisher": "TechCrunch",
+        "publishedDate": "2022-02-16",
+        "quote": "900,000 businesses globally use Flutterwave",
+        "retrievedOn": "2026-12-18"
+      },
+      {
+        "claim": "Kenya asset freeze released",
+        "url": "https://techpoint.africa/2023/02/28/kenyan-court-releases-frozen-flutterwave-funds/",
+        "publisher": "Techpoint Africa",
+        "publishedDate": "2023-02-28",
+        "quote": "withdrew its case against the startup",
+        "retrievedOn": "2026-12-18"
+      },
+      {
+        "claim": "Mono acquisition; profitability focus; IPO deferred, no timeline",
+        "url": "https://nairametrics.com/2026/01/09/flutterwave-ties-mono-acquisition-to-profitability-push-ipo-plans/",
+        "publisher": "Nairametrics",
+        "publishedDate": "2026-01-09",
+        "quote": "Right now, our focus is profitability, resilience and better infrastructure, and that is why we acquired Mono",
+        "retrievedOn": "2026-12-18"
+      },
+      {
+        "claim": "CBN approval for banking services; $40B processed",
+        "url": "https://www.thisdaylive.com/2026/04/03/flutterwave-secures-banking-licence-hits-40bn-payments",
+        "publisher": "ThisDay",
+        "publishedDate": "2026-04-03",
+        "quote": "has secured regulatory approval from the Central Bank of Nigeria (CBN) to operate banking services in Nigeria",
+        "retrievedOn": "2026-12-18"
+      },
+      {
+        "claim": "Series E with Ripple at $3.2B; $500M+ raised; $50B+ processed",
+        "url": "https://dealroom.co/news/134902-ripple-backs-flutterwaves-series-e-at-a-3-2b-valuation/",
+        "publisher": "Dealroom",
+        "publishedDate": "2026-06-16",
+        "quote": "values the business at $3.2 billion",
+        "retrievedOn": "2026-12-18"
+      },
+      {
+        "claim": "Series E strategic investment from Ripple; valuation",
+        "url": "https://techeconomy.ng/flutterwave-hits-3-2bn-valuation-after-ripple-backed-series-e-round/",
+        "publisher": "Techeconomy",
+        "publishedDate": "2026-06-16",
+        "quote": "values the company at $3.2 billion",
+        "retrievedOn": "2026-12-18"
+      }
+    ],
+    "unverified": [
+      "Legal name and US parent entity (Flutterwave Inc., San Francisco): discovery sources only.",
+      "Adeleke Adekoya's role and background: listed as a founder on the accelerator profile, but not in 2017 press.",
+      "Competitors at pitch time (Paystack, Interswitch): analysis, not from 2017 round coverage.",
+      "Series E amount and lead: not disclosed in the sources reviewed.",
+      "Mono deal value (a Nairametrics URL slug mentions up to $40M; not in article text).",
+      "Whether the April 2026 approval is a national microfinance bank licence (search summaries and Bloomberg headline, paywalled)."
+    ],
+    "conflicts": [
+      {
+        "field": "traction at Series A",
+        "values": [
+          "14 million transactions worth $1.5 billion in 12 months (Techpoint, Disrupt Africa)",
+          "10 million transactions worth $1.2 billion in its first year (Nairametrics)"
+        ]
+      },
+      {
+        "field": "founders",
+        "values": [
+          "Iyinoluwa Aboyeji and Olugbenga Agboola (Nairametrics 2021, Wikipedia)",
+          "Olugbenga Agboola and Adeleke Adekoya (Y Combinator profile)"
+        ]
+      },
+      {
+        "field": "Series A announcement date",
+        "values": [
+          "2017-07-31 (VC News Daily, snippet)",
+          "2017-08-01 (Techpoint, Disrupt Africa)",
+          "2017-08-02 (PYMNTS, snippet)"
+        ]
+      },
+      {
+        "field": "lifetime payments processed in 2026",
+        "values": [
+          "$31B, 630M transactions (Nairametrics, Jan 2026, citing its website)",
+          "$40B+ (ThisDay, Apr 2026)",
+          "$50B+, over a billion transactions (Dealroom, Jun 2026)"
+        ]
+      }
+    ],
+    "dueDiligence": {
+      "ask": "Over $10M (verified)",
+      "equityOffered": "Not publicly disclosed",
+      "preMoney": "Not publicly disclosed",
+      "postMoney": "Not publicly disclosed",
+      "capTable": "Founders, Y Combinator, Greycroft, Green Visor, Glynn Capital; percentages not disclosed",
+      "cac": "Not publicly disclosed",
+      "ltv": "Not publicly disclosed",
+      "grossMargin": "Not publicly disclosed",
+      "burnRate": "Not publicly disclosed",
+      "runway": "Not publicly disclosed",
+      "tam": "Not publicly disclosed",
+      "sam": "Not publicly disclosed",
+      "som": "Not publicly disclosed",
+      "retention": "Not publicly disclosed",
+      "risks": [
+        "Verified: sold through bank partners (10 at Series A), so growth depended on them",
+        "Verified (later): licensing and regulatory exposure, e.g. the 2022 Kenyan asset freeze, later withdrawn",
+        "Analysis: currency volatility across African markets",
+        "Analysis: thin per-transaction margins; revenue not disclosed in 2017"
+      ],
+      "exitOptions": [
+        "Verified: IPO discussed since 2022, deferred until profitable, no timeline (2026)",
+        "Analysis: sale to a global payments company"
+      ]
+    },
+    "verifiedOn": "2026-12-18",
+    "sharkTankCheck": {
+      "appeared": "no",
+      "checkedOn": "2026-12-18",
+      "queries": [
+        "Flutterwave Shark Tank",
+        "Olugbenga Agboola Iyinoluwa Aboyeji \"Dragons' Den\" OR \"Shark Tank\" OR \"Lions' Den\" pitched",
+        "Flutterwave \"Lions' Den\" OR \"Dragons' Den\" OR \"Shark Tank Nigeria\" OR \"Shark Tank Africa\""
+      ],
+      "notes": "No pitch by the company or its founders on any Shark Tank, Dragons' Den or Lions' Den edition found. Results mention founders facing sceptical investors in ordinary (untelevised) pitches only."
+    }
+  },
+  "game": {
+    "order": 15,
+    "inPlay": false,
+    "fictionalName": "Crosstide",
+    "fictionalFounders": [
+      {
+        "name": "Seun Adebanjo",
+        "role": "Co-founder and CEO",
+        "background": "Previously co-founded a tech-talent startup."
+      },
+      {
+        "name": "Bayo Okunade",
+        "role": "Co-founder and CTO",
+        "background": "Payments engineer who worked at a global online payments firm and at Nigerian banks."
+      },
+      {
+        "name": "Kunle Oyedeji",
+        "role": "Co-founder",
+        "background": "Engineer from the Lagos banking technology scene."
+      }
+    ],
+    "aliases": [
+      "Flutterwave",
+      "Flutterwave Inc",
+      "Rave",
+      "Barter",
+      "Send App",
+      "Flutterwave MFB",
+      "Mono",
+      "Andela"
+    ],
+    "era": "past",
+    "pitchYear": 2017,
+    "city": "Lagos",
+    "sector": "Payments infrastructure",
+    "plateSector": "Fintech",
+    "teaser": "One payments API for cards, mobile money and bank transfers across Africa.",
+    "roundLabel": "Series A · 2017",
+    "askLabel": "Over $10 million",
+    "equityLabel": "Not publicly reported",
+    "color": "#f5a623",
+    "emoji": "🌍",
+    "voice": {
+      "gender": "male",
+      "pitch": 0.97,
+      "rate": 1.04
+    },
+    "ask": [
+      0,
+      0
+    ],
+    "pitch": {
+      "hook": "One connection to accept any African payment: cards, mobile money, bank transfers.",
+      "cards": [
+        {
+          "key": "name",
+          "value": "Crosstide · Lagos, 2017",
+          "say": "We’re the team behind Crosstide, from Lagos."
+        },
+        {
+          "key": "problem",
+          "value": "African payments are fragmented",
+          "say": "Cards, mobile money, bank transfers: every country and bank works differently.",
+          "note": "Accelerator blog, Aug 2016."
+        },
+        {
+          "key": "solution",
+          "value": "One API for cards and local payments",
+          "say": "One API that lets banks and businesses accept every kind of African payment."
+        },
+        {
+          "key": "audience",
+          "value": "Banks, payment firms, global merchants",
+          "say": "We serve banks, payment providers and global merchants selling into Africa.",
+          "note": "Series A coverage, Aug 2017."
+        },
+        {
+          "key": "model",
+          "value": "Fees on payments we process",
+          "say": "We earn a fee on the payments that flow through us.",
+          "note": "Pricing and revenue were not disclosed."
+        },
+        {
+          "key": "market",
+          "value": "Global giants skip many African countries",
+          "say": "Big global payment services often leave African countries out. We built for them."
+        },
+        {
+          "key": "usp",
+          "value": "$1.5B processed in 12 months",
+          "say": "Fourteen million transactions worth one and a half billion dollars this past year.",
+          "note": "Techpoint and Disrupt Africa, Aug 2017; another outlet reported $1.2B."
+        },
+        {
+          "key": "ask",
+          "value": "Over $10 million · Series A",
+          "say": "We’re raising a Series A of over ten million dollars.",
+          "note": "Valuation and stake were not reported."
+        }
+      ],
+      "close": "Let’s connect every African business to the global economy. Thank you!"
+    },
+    "table": {
+      "problem": "Payments across Africa were split between cards, mobile money and bank transfers, and banks lacked the technology to offer merchants all of them in one place.",
+      "traction": "About 14 million transactions worth $1.5 billion in the 12 months before the round, with 10 bank partners across Africa. Revenue and team size were not disclosed.",
+      "risk": "Growth runs through bank partners and many national regulators, currencies are volatile, and the fee kept on each payment, and so revenue, was not disclosed.",
+      "terms": [
+        "Traction",
+        "Payment volume",
+        "Lead investor"
+      ],
+      "evidence": "Press at the time reported $1.5 billion processed across 14 million transactions in a year (one outlet said $1.2 billion and 10 million) and 10 bank partners. Revenue, margins and pricing were not disclosed.",
+      "reasons": [
+        "It held a payments licence in every African country.",
+        "Large payment volumes were flowing through it, though revenue was not disclosed.",
+        "It was already profitable."
+      ],
+      "supported": 1,
+      "feedback": "Big volumes showed banks and merchants were using it, but how much of that volume it kept as revenue was unknown.",
+      "business": "We earn a fee on the payments we process for banks and businesses."
+    },
+    "character": {
+      "id": "founder-flutterwave",
+      "image": null,
+      "look": {
+        "skin": "#6e4630",
+        "hair": "#0e0a08",
+        "hairStyle": "short",
+        "outfit": "#1f7a8c",
+        "outfitAccent": "#f2efe8",
+        "trousers": "#c9b48a",
+        "accessory": "watch",
+        "height": 1.02
+      },
+      "artStatus": "pending: not in play until its founder character is generated and approved",
+      "brief": {
+        "gender": "male",
+        "age": 27,
+        "appearance": "Young Nigerian man, dark brown skin, close-cropped black hair, short neat beard, friendly confident expression",
+        "outfit": "Teal-blue chambray shirt with sleeves rolled, sand-coloured chinos, white trainers, black wristwatch"
+      }
+    },
+    "answers": {
+      "market": {
+        "say": "Africa’s online payments are growing fast, and global players have mostly left the continent out.",
+        "note": "Not publicly reported for this pitch: a market-size figure. Treat it as unknown, and price that risk in."
+      },
+      "revenue": {
+        "say": "We earn a fee on the payments that flow through us for banks and businesses.",
+        "note": "Pricing, revenue and margins were not disclosed in 2017."
+      },
+      "customers": {
+        "say": "Ten bank partners across Africa, and fourteen million transactions in the past year.",
+        "note": "Techpoint, Aug 2017. Another outlet reported 10 million transactions worth $1.2 billion. Named customers and retention were not reported."
+      },
+      "moat": {
+        "say": "Each bank integration takes time to win. Once banks run on us, every merchant they serve can.",
+        "note": "No competitors were named in the round coverage; local gateways and switches already operated in the market."
+      },
+      "team": {
+        "say": "I co-founded a tech-talent startup before this. My co-founder built payments at a global payments firm and at banks.",
+        "note": "Accelerator blog, Aug 2016; later profiles of the co-founder."
+      },
+      "runway": {
+        "say": "We joined a top startup accelerator last year, and this round funds hiring and expansion across Africa.",
+        "note": "Not publicly reported for this pitch: burn rate and runway. Treat it as unknown, and price that risk in."
+      },
+      "valuation": {
+        "say": "We are raising a Series A of over ten million dollars.",
+        "note": "Valuation and stake were not reported. A 10× return needs the company to grow many times over through later rounds."
+      },
+      "exit": {
+        "say": "The biggest risk is regulation: every country has its own rules and licences.",
+        "note": "No exit route was promised. Payments companies usually exit through an IPO or a sale to a larger financial firm."
+      }
+    },
+    "dealChecks": [
+      {
+        "term": "Traction",
+        "prompt": "Crosstide handled about 14 million transactions worth $1.5 billion in a year. What is the average payment?",
+        "options": [
+          "About $10",
+          "About $100",
+          "About $1,000"
+        ],
+        "answer": 1,
+        "explanation": "$1.5 billion ÷ 14 million ≈ $107 per payment (Techpoint, Aug 2017). Average size tells you whether it handles everyday purchases or large business transfers."
+      },
+      {
+        "term": "Payment volume",
+        "prompt": "Suppose Crosstide keeps 0.5% of every payment. On $1.5 billion processed, what is its revenue?",
+        "options": [
+          "$750,000",
+          "$7.5 million",
+          "$75 million"
+        ],
+        "answer": 1,
+        "explanation": "0.5% × $1.5 billion = $7.5 million. The 0.5% fee is made up: real pricing and revenue were not disclosed, so volume alone does not tell you what the company earns."
+      },
+      {
+        "term": "Lead investor",
+        "prompt": "Two venture firms co-lead this round. Why does that matter to a smaller investor?",
+        "options": [
+          "It guarantees the company will grow",
+          "Experienced investors set the terms and keep watch",
+          "It means the founders keep full control"
+        ],
+        "answer": 1,
+        "explanation": "Two experienced firms co-led the round (Techpoint, Aug 2017). A lead sets the terms and watches the company closely, but it is no guarantee of growth."
+      }
+    ]
+  }
+}
