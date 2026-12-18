@@ -153,6 +153,13 @@ game files, so the game is unchanged by research batches.
   mapping, exclusion log, character/asset register, tools and licences, 162-source register with check marks).
 - Tests 66/66, `npm run build` passes.
 
+- Deal mix (user request): every hand of 5 holds 3 bad investments (Failure/Uncertain, below 1x after dilution)
+  and 2 good ones, in multiplayer and solo (`shared/deal.mjs`; test deals 200 hands). Ratings unchanged.
+- Local-only pages over the tunnel: `/downloads/` (`node scripts/build-downloads.mjs`: dossier PDF, startups.csv,
+  sources.csv) and `/review/` (`node tools/chargen/review.mjs`). Both are git-ignored and never deployed, because
+  the repo is public and they hold real names / unapproved images. Re-run both after `npm run build`.
+- Deployed via the founding-sharks branch (Render builds from it).
+
 ## Known limitations
 - No "Success (2×)" company yet (8 Strong Success, 1 Uncertain, 6 Failure): the next research batch should look for
   moderate outcomes; ratings are never adjusted to fill a gap.
