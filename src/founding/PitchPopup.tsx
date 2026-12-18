@@ -8,6 +8,7 @@ import { useSettings } from './settings.ts';
 import { AvatarFace } from '../avatar/AvatarFace.tsx';
 import { cardMeta, shortPitches, type InfoCard } from './shortPitches.ts';
 import { investQuestion } from './askLine.ts';
+import { dealSheet } from './dealSheet.ts';
 import './pitchPopup.css';
 
 /** Stylised fictional presenters (see data/startups/*.json, game.character). They are not likenesses of the real founders. */
@@ -59,6 +60,7 @@ export function PitchPopup({ startup, originSelector, sector, onClose, questions
   const player = usePitchPlayer(startup, settings.muted);
   const [note, setNote] = useState<string | undefined>();
   const ask = investQuestion(startup);
+  const deal = dealSheet(startup.id);
   const pitch = shortPitches[startup.id]!;
   const [walk, setWalk] = useState<'out' | 'in' | 'here'>(reduced ? 'here' : 'out');
   const [origin, setOrigin] = useState<Origin | null>(null);
@@ -176,7 +178,7 @@ export function PitchPopup({ startup, originSelector, sector, onClose, questions
             <strong>{startup.pitchName}</strong>
             <span>{sector} · {startup.city} · {startup.pitchYear}</span>
           </div>
-          <div className="cp-lower-ask"><span>Asking</span><strong>{ask.terms.replace(/^(Asking|Raising) /, '')}</strong></div>
+          <div className="cp-lower-ask"><span>{startup.roundLabel}</span><strong>{deal.rows[1]?.value === 'Not disclosed' ? 'Amount not disclosed' : `Raising ${deal.rows[1]?.value}`}</strong></div>
         </motion.div>
 
         <div className="cp-controls" role="toolbar" aria-label="Voiceover controls">
@@ -204,6 +206,11 @@ export function PitchPopup({ startup, originSelector, sector, onClose, questions
           <small>{ask.value.replace(/^v/, 'V')}</small>
         </header>
         <div className="cp-body">
+          <details className="cp-deal" open>
+            <summary>Deal sheet · what an angel checks</summary>
+            <dl>{deal.rows.slice(2).map(r => <div key={r.label}><dt>{r.label}</dt><dd>{r.value}</dd></div>)}</dl>
+            {deal.undisclosed.length > 0 && <p className="cp-deal-gaps"><b>Not disclosed:</b> {deal.undisclosed.join(', ')}. Price these unknowns in.</p>}
+          </details>
           <span className="cp-pad-label">Your notepad · what they’ve said</span>
           <ol className="cp-notes" ref={notesRef} aria-label="Pitch summary">
             {pitch.cards.slice(0, settled).map((c, i) => <li key={c.key}>

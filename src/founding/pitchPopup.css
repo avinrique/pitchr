@@ -174,3 +174,12 @@
 
 @media (prefers-reduced-motion: reduce) { .cp-tv *, .cp-tv *::before, .cp-tv *::after { animation: none !important; } .cp-walk-out { opacity: 1; } }
 .cp-tv[data-reduced] *, .cp-tv[data-reduced] *::before, .cp-tv[data-reduced] *::after { animation: none !important; }
+
+/* Deal sheet: the facts an angel investor checks, at the top of the notepad. */
+.cp-deal { background: #fffaf0; border: 1px solid #e8d7ae; border-radius: 8px; padding: 8px 10px; margin: 0 0 10px; }
+.cp-deal summary { cursor: pointer; font-size: 11px; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase; color: #8a5f12; }
+.cp-deal dl { margin: 8px 0 0; display: grid; gap: 6px; }
+.cp-deal dl > div { display: grid; grid-template-columns: 96px 1fr; gap: 8px; }
+.cp-deal dt { font-size: 11px; font-weight: 700; color: #6b6253; }
+.cp-deal dd { margin: 0; font-size: 12.5px; line-height: 1.35; color: #1d2236; }
+.cp-deal-gaps { margin: 8px 0 0; font-size: 12px; color: #7a3a12; }
