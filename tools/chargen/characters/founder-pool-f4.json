@@ -5,13 +5,13 @@
   "fictionalCompany": "Unassigned (reusable)",
   "voice": "female",
   "subject": "Indian woman aged 28, wheat skin, small nose stud",
-  "hair": "long black hair in a high ponytail",
-  "outfit": "lavender hoodie over white t-shirt, black joggers",
-  "shoes": "white sneakers",
-  "negativeExtra": "saree, walking",
+  "hair": "long black hair in a neat low bun",
+  "outfit": "lavender tailored blazer over white blouse, black trousers",
+  "shoes": "black loafers",
+  "negativeExtra": "hoodie, casual, saree, walking",
   "seeds": [
-    10101,
-    10102
+    10201,
+    10202
   ],
   "extra": ""
 }

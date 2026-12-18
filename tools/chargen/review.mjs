@@ -32,7 +32,7 @@ const sections = specs.map(s => {
   return `<section><h2>${esc(company)} <span>· ${esc(s.name)}</span></h2>
   <p class="spec">${esc(s.subject)} · ${esc(s.outfit)} · ${esc(s.shoes)} · ${esc(s.hair)}</p>
   <div class="row">${approved ? `<figure><img src="img/${esc(s.id)}-approved.webp"><figcaption><b style="color:#7fd48a">Approved · in the game</b></figcaption></figure>` : cands.length ? cands.map(f => { const seed = f.match(/\d+/)[0];
-    return `<figure><img src="img/${esc(s.id)}-${f}"><figcaption>Candidate <b>${seed}</b><br><code>approve ${esc(company)} ${seed}</code></figcaption></figure>`; }).join('')
+    return `<figure><img src="img/${esc(s.id)}-${f}"><figcaption>Candidate <b>${seed}</b><br><code>approve ${esc(s.name)} ${seed}</code></figcaption></figure>`; }).join('')
     : `<p class="wait">${existsSync(dir) ? 'New candidates are generating (about 8 minutes each); refresh this page.' : 'Queued: generated after you approve the style.'}</p>`}
   ${earlier.map(([d, f]) => `<figure><img src="img/${esc(s.id)}-${d}-${f}" style="opacity:.75"><figcaption>Earlier ${d === 'test2' ? 'test 2' : d}<br>(before fixes)</figcaption></figure>`).join('')}
   <div class="divider"></div>

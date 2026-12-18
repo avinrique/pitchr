@@ -1,17 +1,17 @@
 {
-  "id": "founder-pool-f5",
   "startupId": null,
-  "name": "Amara Okafor",
   "fictionalCompany": "Unassigned (reusable)",
+  "extra": "",
+  "name": "Lakshmi Nair",
   "voice": "female",
-  "subject": "Nigerian woman aged 40, dark brown skin, warm smile",
-  "hair": "short natural curly afro hair",
-  "outfit": "mustard yellow blouse, olive wide-leg trousers",
-  "shoes": "tan ankle boots",
-  "negativeExtra": "dress, walking",
+  "subject": "South Indian woman aged 40, dark brown skin, small bindi",
+  "hair": "short black bob haircut",
+  "outfit": "mustard yellow kurta with white trousers",
+  "shoes": "tan sandals",
+  "negativeExtra": "saree, walking",
   "seeds": [
-    11101,
-    11102
+    11201,
+    11202
   ],
-  "extra": ""
+  "id": "founder-pool-f5"
 }

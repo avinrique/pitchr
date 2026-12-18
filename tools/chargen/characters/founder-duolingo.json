@@ -1,17 +1,17 @@
 {
-  "id": "founder-duolingo",
-  "startupId": "duolingo",
-  "name": "Mateo Ibarra",
-  "fictionalCompany": "Wordhatch",
+  "startupId": null,
+  "fictionalCompany": "Unassigned (reusable)",
+  "extra": "",
+  "name": "Vikram Menon",
   "voice": "male",
-  "subject": "Central American man aged 34, light brown skin, thin glasses",
-  "hair": "short neat black hair",
-  "outfit": "navy blazer over mustard yellow sweater, light grey chinos",
-  "shoes": "brown suede shoes",
+  "subject": "Indian man aged 46, brown skin, rimless glasses",
+  "hair": "short salt-and-pepper hair",
+  "outfit": "charcoal Nehru jacket over white shirt, grey trousers",
+  "shoes": "black loafers",
   "negativeExtra": "beard, walking",
   "seeds": [
-    8101,
-    8102
+    8201,
+    8202
   ],
-  "extra": ""
+  "id": "founder-duolingo"
 }

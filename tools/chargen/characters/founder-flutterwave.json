@@ -1,17 +1,17 @@
 {
-  "id": "founder-flutterwave",
-  "startupId": "flutterwave",
-  "name": "Seun Adebanjo",
-  "fictionalCompany": "Crosstide",
+  "startupId": null,
+  "fictionalCompany": "Unassigned (reusable)",
+  "extra": "",
+  "name": "Harpreet Sethi",
   "voice": "male",
-  "subject": "Nigerian man aged 27, dark brown skin, short neat beard",
-  "hair": "close-cropped black hair",
-  "outfit": "teal chambray shirt, rolled sleeves, sand chinos, wristwatch",
-  "shoes": "white sneakers",
-  "negativeExtra": "teenager, walking",
+  "subject": "Sikh Indian man aged 55, navy turban, full grey beard",
+  "hair": "navy turban",
+  "outfit": "maroon blazer over white shirt, navy trousers",
+  "shoes": "brown oxford shoes",
+  "negativeExtra": "walking",
   "seeds": [
-    9101,
-    9102
+    9201,
+    9202
   ],
-  "extra": ""
+  "id": "founder-flutterwave"
 }

@@ -6,14 +6,12 @@
   "voice": "male",
   "subject": "Indian man in his early thirties, medium brown skin, neat short beard",
   "hair": "short black hair swept back",
-  "outfit": "forest green polo shirt, beige chinos, brown belt",
-  "shoes": "brown loafers",
-  "negativeExtra": "teenager, walking",
+  "outfit": "charcoal suit, white shirt, no tie",
+  "shoes": "black oxford shoes",
+  "negativeExtra": "polo shirt, walking",
   "seeds": [
-    5101,
-    5102,
-    5103,
-    5104
+    5201,
+    5202
   ],
   "note": "New, separate TrustyHands founder. Does not replace or overwrite founding/founders/urban-company.webp.",
   "extra": ""
