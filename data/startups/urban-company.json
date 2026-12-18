@@ -395,9 +395,9 @@
         "source": "Not in any source checked"
       },
       "revenue": {
-        "value": "Not disclosed; over ₹5 crore of business connected",
-        "status": "reported",
-        "source": "Company claim, YourStory, Apr 2015"
+        "value": "Not publicly disclosed",
+        "status": "not-disclosed",
+        "source": "The company said it was not yet focused on revenue (YourStory, Apr 2015)"
       },
       "burnRate": {
         "value": "Not publicly disclosed",
@@ -410,9 +410,9 @@
         "source": "Not in any source checked"
       },
       "traction": {
-        "value": "10,000+ customers a month in Delhi NCR",
+        "value": "10,000+ customers a month; ₹5 crore+ of jobs booked",
         "status": "reported",
-        "source": "Company-reported, YourStory, Apr 2015"
+        "source": "Company-reported, YourStory, Apr 2015 (value of jobs booked through the platform, not revenue)"
       },
       "unitEconomics": {
         "value": "Not publicly disclosed",

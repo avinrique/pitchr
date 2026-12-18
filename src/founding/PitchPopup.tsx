@@ -182,10 +182,10 @@ export function PitchPopup({ startup, originSelector, sector, onClose, questions
           </div>
           <div className="cp-lower-ask"><span>{startup.roundLabel}</span><strong>{deal.rows[1]?.value === 'Not disclosed' ? 'Amount not disclosed' : `Raising ${deal.rows[1]?.value}`}</strong></div>
         </motion.div>
-        {numbers && <motion.dl className="cp-numbers" aria-label="Investor numbers at the time of the pitch"
+        {numbers && Object.values(numbers).some(n => n.status !== 'not-disclosed') && <motion.dl className="cp-numbers" aria-label="Investor numbers at the time of the pitch"
           initial={reduced ? false : { opacity: 0, y: 14 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: reduced ? 0 : 1.1, duration: 0.5 }}>
           <div className="cp-numbers-head">What an angel checks <small>hover for source</small></div>
-          {(Object.keys(keyNumberLabels) as KeyNumber[]).map(k => { const n = numbers[k];
+          {(Object.keys(keyNumberLabels) as KeyNumber[]).filter(k => numbers[k].status !== 'not-disclosed').map(k => { const n = numbers[k];
             return <div key={k} className={`cp-num cp-num-${n.status}`} title={n.source}>
               <dt>{keyNumberLabels[k]}{n.status === 'estimate' ? ' (estimate)' : ''}</dt><dd>{n.value}</dd></div>; })}
         </motion.dl>}
